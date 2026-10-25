@@ -49,7 +49,6 @@ One of the chieftains of Quraysh and the most vicious persecutor of the Prophet 
 ## Connected Personalities
 
 - [[Muhammad ﷺ — مُحَمَّد]]
-- [[Sumayyah bint Khayyat — سُمَيَّة]]
 
 ---
 

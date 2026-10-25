@@ -2,7 +2,7 @@
 title: "Death & the Grave"
 urdu: "موت و برزخ"
 category: Hereafter
-notes: 145
+notes: 144
 description: "Death, the barzakh & preparing to meet Allah"
 ---
 Death, the barzakh & preparing to meet Allah.

@@ -49,7 +49,7 @@ best possible UI and UX, where nothing looks broken and nothing is a guess.
 Every one of the 6,236 ayaat is tagged with themes drawn from one curated set
 of 152, in 13 categories. So a theme's page is the complete set of ayaat on
 it, in Quran order, each shown with its translation, and the same tags tie in
-the 99 Names of Allah and the 79 personalities the Quran speaks about. A
+the 99 Names of Allah and the 77 personalities the Quran speaks about. A
 reader moves from a verse to an idea to every other verse on that idea.
 
 ## Operating Context
@@ -125,7 +125,7 @@ reader moves from a verse to an idea to every other verse on that idea.
 - **Page addresses may change** when the structure improves; no redirects are
   kept.
 - Recitation audio is streamed from a CDN, not hosted here.
-- Scale: 6,236 ayah pages, 114 surahs, 152 themes, 99 Names, 79 personalities.
+- Scale: 6,236 ayah pages, 114 surahs, 152 themes, 99 Names, 77 personalities.
 - Terminology readers see: surah, ayah (plural ayaat), tafsir, Themes (served
   at `/tags`), Personalities, Asma Ul Husna, Straight / Mixed / Deviated Path.
   On a listing: Filter, Details (Descriptions on Themes), and the arrangement
@@ -145,7 +145,7 @@ the replacement.
   (Maulana Wahiduddin Khan).
 - Recitation by Mishary Rashid Alafasy for every ayah.
 - 114 surah thumbnails in `content/attachments/`.
-- Theme tags for every ayah, 99 Name notes and 79 personality notes.
+- Theme tags for every ayah, 99 Name notes and 77 personality notes.
 - A feedback form that reaches the owner by Telegram.
 
 Not on hand, and not to be invented: usage numbers or analytics findings,

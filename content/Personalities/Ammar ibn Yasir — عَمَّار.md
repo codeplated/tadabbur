@@ -46,7 +46,6 @@ Son of Yasir and Sumayyah. Tortured in Makkah. Under extreme duress he verbally 
 
 ## Connected Personalities
 
-- [[Sumayyah bint Khayyat — سُمَيَّة]]
 - [[Abu Jahl — أَبُو جَهْل]]
 - [[Muhammad ﷺ — مُحَمَّد]]
 
