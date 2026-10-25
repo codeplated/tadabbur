@@ -4,7 +4,7 @@ name: "Qabil (Cain) / قَابِيل / قابیل"
 type: Person
 path: Deviated Path
 era: "First generation of humanity"
-tags: ["story_adam", "hasad", "criminal_law", "family"]
+tags: ["story_adam", "story_sons_of_adam", "hasad", "criminal_law", "family"]
 cssclasses: [profile]
 ---
 <!-- GENERATED:START -->
@@ -16,7 +16,7 @@ cssclasses: [profile]
 >
 > **Also known as:** Cain
 >
-> **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/hasad|Hasad]] · [[tags/criminal_law|Crime & Punishment]] · [[tags/family|Family & Kinship]]
+> **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/hasad|Hasad]] · [[tags/criminal_law|Crime & Punishment]] · [[tags/family|Family & Kinship]]
 
 ---
 
@@ -62,17 +62,17 @@ None of these ayaat names Qabil in the Arabic.
 ### <span class="num">5</span> The Table Spread <span lang="ar">المائدة</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[5_27|5:27]] <span lang="en">And recite to them the story of Adam's two sons, in truth, when they both offered a sacrifice [to Allah], and it was accepted from one of them but was not accepted from the other. Said [the latter], "I will surely kill you." Said [the former], "Indeed, Allah only accepts from the righteous [who fear Him]</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/taqwa|Taqwa]] · [[tags/hasad|Hasad]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/taqwa|Taqwa]] · [[tags/hasad|Hasad]]
 - [[5_28|5:28]] <span lang="en">If you should raise your hand against me to kill me - I shall not raise my hand against you to kill you. Indeed, I fear Allah, Lord of the worlds</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/hilm|Hilm & Afw]] · [[tags/taqwa|Taqwa]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/hilm|Hilm & Afw]] · [[tags/taqwa|Taqwa]]
 - [[5_29|5:29]] <span lang="en">Indeed I want you to obtain [thereby] my sin and your sin so you will be among the companions of the Fire. And that is the recompense of wrongdoers</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/jahannam|Jahannam]] · [[tags/oppression|Oppression]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/jahannam|Jahannam]] · [[tags/oppression|Oppression]]
 - [[5_30|5:30]] <span lang="en">And his soul permitted to him the murder of his brother, so he killed him and became among the losers</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/criminal_law|Crime & Punishment]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/criminal_law|Crime & Punishment]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/success_failure|Success & Failure]]
 - [[5_31|5:31]] <span lang="en">Then Allah sent a crow searching in the ground to show him how to hide the disgrace of his brother. He said, "O woe to me! Have I failed to be like this crow and hide the body of my brother?" And he became of the regretful</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/animals|Animals]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/animals|Animals]]
 - [[5_32|5:32]] <span lang="en">Because of that, We decreed upon the Children of Israel that whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely. And our messengers had certainly come to them with clear proofs. Then indeed many of them, [even] after that, throughout the land, were transgressors</span>
-  [[tags/criminal_law|Crime & Punishment]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/adl|Adl]] · [[tags/commands|Direct Commands]]
+  [[tags/criminal_law|Crime & Punishment]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/adl|Adl]] · [[tags/commands|Direct Commands]]
 
 <!-- GENERATED:END -->
 ## Study Notes

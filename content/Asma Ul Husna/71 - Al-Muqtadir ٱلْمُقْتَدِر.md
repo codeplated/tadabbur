@@ -72,7 +72,7 @@ When the opposition you face seems overwhelming, Al-Muqtadir's prevailing power 
 ### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[54_42|54:42]] <span lang="en">They denied Our signs, all of them, so We seized them with a seizure of one Exalted in Might and Perfect in Ability</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
 - [[54_55|54:55]] <span lang="en">In a seat of honor near a Sovereign, Perfect in Ability</span>
   [[tags/jannah|Jannah]] · [[tags/asma_ul_husna|Asma ul Husna]]
 

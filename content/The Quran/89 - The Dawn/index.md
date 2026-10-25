@@ -20,7 +20,7 @@ The Dawn · <span lang="ur">فجر</span>
 > **Themes:** [[tags/history_lessons#surah-89|Lessons from History]] <span class="count">8</span> · [[tags/akhirah#surah-89|Akhirah & Judgment Day]] <span class="count">7</span> · [[tags/oaths#surah-89|Divine Oaths]] <span class="count">5</span> · [[tags/glad_tidings#surah-89|Glad Tidings]] <span class="count">4</span> · [[tags/oppression#surah-89|Oppression]] <span class="count">4</span> · [[tags/prohibitions#surah-89|Prohibitions]] <span class="count">4</span> · [[tags/jahannam#surah-89|Jahannam]] <span class="count">3</span> · [[tags/jannah#surah-89|Jannah]] <span class="count">3</span>
 
 <details class="surah-themes">
-<summary>All 34 themes in this surah</summary>
+<summary>All 35 themes in this surah</summary>
 
 - [[tags/history_lessons#surah-89|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">8 <span class="unit">ayaat</span></span>
 - [[tags/akhirah#surah-89|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">7 <span class="unit">ayaat</span></span>
@@ -49,6 +49,7 @@ The Dawn · <span lang="ur">فجر</span>
 - [[tags/qadr#surah-89|Qadr]] <span lang="ur">تقدیر</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/rizq#surah-89|Rizq]] <span lang="ur">رزق</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/social_justice#surah-89|Social Justice]] <span lang="ur">سماجی انصاف</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_firawn#surah-89|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_musa#surah-89|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_salih#surah-89|Prophet Salih]] <span lang="ur">صالح علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/taqwa#surah-89|Taqwa]] <span lang="ur">تقویٰ</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -102,7 +103,7 @@ The Dawn · <span lang="ur">فجر</span>
 - [[89_10|10]] <span lang="ar" id="10"><span data-script="madani">وَفِرۡعَوۡنَ ذِي ٱلۡأَوۡتَادِ</span><span data-script="indopak">وَفِرْعَوْنَ ذِي الْاَوْتَادِ ۝١٠ࣕۙ</span></span>
   <span lang="en">And [with] Pharaoh, owner of the stakes</span>
   <span lang="ur">اور میخوں والے فرعون کے ساتھ؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/oppression|Oppression]]
 - [[89_11|11]] <span lang="ar" id="11"><span data-script="madani">ٱلَّذِينَ طَغَوۡاْ فِي ٱلۡبِلَٰدِ</span><span data-script="indopak">الَّذِيْنَ طَغَوْا فِي الْبِلَادِ ۝١١ࣕۙ</span></span>
   <span lang="en">[All of] whom oppressed within the lands</span>
   <span lang="ur">یہ وہ لوگ تھے جنہوں نے دنیا کے ملکوں میں بڑی سرکشی کی تھی</span>

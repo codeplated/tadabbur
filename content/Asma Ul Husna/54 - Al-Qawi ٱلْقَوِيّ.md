@@ -67,7 +67,7 @@ Whatever strength you lack in facing your challenges — Al-Qawi can supply it. 
 ### <span class="num">8</span> The Spoils of War <span lang="ar">الأنفال</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[8_52|8:52]] <span lang="en">[Theirs is] like the custom of the people of Pharaoh and of those before them. They disbelieved in the signs of Allah, so Allah seized them for their sins. Indeed, Allah is Powerful and severe in penalty</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 

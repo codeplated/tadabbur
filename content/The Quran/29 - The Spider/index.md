@@ -20,7 +20,7 @@ The Spider · <span lang="ur">مکڑی</span>
 > **Themes:** [[tags/akhirah#surah-29|Akhirah & Judgment Day]] <span class="count">9</span> · [[tags/history_lessons#surah-29|Lessons from History]] <span class="count">9</span> · [[tags/iman#surah-29|Iman]] <span class="count">8</span> · [[tags/story_ibrahim#surah-29|Prophet Ibrahim]] <span class="count">8</span> · [[tags/story_lut#surah-29|Prophet Lut]] <span class="count">8</span> · [[tags/shirk#surah-29|Shirk]] <span class="count">6</span> · [[tags/tawheed#surah-29|Tawheed]] <span class="count">6</span> · [[tags/knowledge#surah-29|Knowledge & Wisdom]] <span class="count">5</span>
 
 <details class="surah-themes">
-<summary>All 70 themes in this surah</summary>
+<summary>All 72 themes in this surah</summary>
 
 - [[tags/akhirah#surah-29|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">9 <span class="unit">ayaat</span></span>
 - [[tags/history_lessons#surah-29|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">9 <span class="unit">ayaat</span></span>
@@ -65,7 +65,9 @@ The Spider · <span lang="ur">مکڑی</span>
 - [[tags/resurrection#surah-29|Resurrection]] <span lang="ur">بعث بعد الموت</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/sabr#surah-29|Sabr]] <span lang="ur">صبر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/sidq#surah-29|Sidq]] <span lang="ur">صدق</span> <span class="count">2 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-29|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/story_nuh#surah-29|Prophet Nuh]] <span lang="ur">نوح علیہ السلام</span> <span class="count">2 <span class="unit">ayaat</span></span>
+- [[tags/story_qarun#surah-29|Qarun]] <span lang="ur">قارون</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/story_shuayb#surah-29|Prophet Shuayb]] <span lang="ur">شعیب علیہ السلام</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/wala_bara#surah-29|Alliances & Loyalty]] <span lang="ur">ولاء و براء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/adl#surah-29|Adl]] <span lang="ur">عدل</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -254,11 +256,11 @@ The Spider · <span lang="ur">مکڑی</span>
 - [[29_39|39]] <span lang="ar" id="39"><span data-script="madani">وَقَٰرُونَ وَفِرۡعَوۡنَ وَهَٰمَٰنَۖ وَلَقَدۡ جَآءَهُم مُّوسَىٰ بِٱلۡبَيِّنَٰتِ فَٱسۡتَكۡبَرُواْ فِي ٱلۡأَرۡضِ وَمَا كَانُواْ سَٰبِقِينَ</span><span data-script="indopak">وَقَارُوْنَ وَفِرْعَوْنَ وَهَامٰنَࣞ وَلَقَدْ جَا࢜ءَهُمْ مُّوْسٰي بِالْبَيِّنٰتِ فَاسْتَكْبَرُوْا فِي الْاَرْضِ وَمَا كَانُوْا سٰبِقِيْنَ ۝٣٩ۚۖ</span></span>
   <span lang="en">And [We destroyed] Qarun and Pharaoh and Haman. And Moses had already come to them with clear evidences, and they were arrogant in the land, but they were not outrunners [of Our punishment]</span>
   <span lang="ur">اور قارون و فرعون و ہامان کو ہم نے ہلاک کیا موسیٰؑ اُن کے پاس بیّنات لے کر آیا مگر انہوں نے زمین میں اپنی بڑائی کا زعم کیا حالانکہ وہ سبقت لے جانے والے نہ تھے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_qarun|Qarun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/history_lessons|Lessons from History]]
 - [[29_40|40]] <span lang="ar" id="40"><span data-script="madani">فَكُلًّا أَخَذۡنَا بِذَنۢبِهِۦۖ فَمِنۡهُم مَّنۡ أَرۡسَلۡنَا عَلَيۡهِ حَاصِبٗا وَمِنۡهُم مَّنۡ أَخَذَتۡهُ ٱلصَّيۡحَةُ وَمِنۡهُم مَّنۡ خَسَفۡنَا بِهِ ٱلۡأَرۡضَ وَمِنۡهُم مَّنۡ أَغۡرَقۡنَاۚ وَمَا كَانَ ٱللَّهُ لِيَظۡلِمَهُمۡ وَلَٰكِن كَانُوٓاْ أَنفُسَهُمۡ يَظۡلِمُونَ</span><span data-script="indopak">فَكُلًّا اَخَذْنَا بِذَنۢ͏ْبِهٖۚ فَمِنْهُمْ مَّنْ اَرْسَلْنَا عَلَيْهِ حَاصِبًاۚ وَمِنْهُمْ مَّنْ اَخَذَتْهُ الصَّيْحَةُۚ وَمِنْهُمْ مَّنْ خَسَفْنَا بِهِ الْاَرْضَۚ وَمِنْهُمْ مَّنْ اَغْرَقْنَاۚ وَمَا كَانَ اللّٰهُ لِيَظْلِمَهُمْ وَلٰكِنْ كَانُوْٓا اَنْفُسَهُمْ يَظْلِمُوْنَ ۝٤٠</span></span>
   <span lang="en">So each We seized for his sin; and among them were those upon whom We sent a storm of stones, and among them were those who were seized by the blast [from the sky], and among them were those whom We caused the earth to swallow, and among them were those whom We drowned. And Allah would not have wronged them, but it was they who were wronging themselves</span>
   <span lang="ur">آخر کار ہر ایک کو ہم نے اس کے گناہ میں پکڑا، پھر ان میں سے کسی پر ہم نے پتھراؤ کرنے والی ہوا بھیجی، اور کسی کو ایک زبردست دھماکے نے آ لیا، اور کسی کو ہم نے زمین میں دھسا دیا، اور کسی کو غرق کر دیا اللہ اُن پر ظلم کرنے والا نہ تھا، مگر وہ خود ہی اپنے اوپر ظلم کر رہے تھے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
+  [[tags/story_qarun|Qarun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
 - [[29_41|41]] <span lang="ar" id="41"><span data-script="madani">مَثَلُ ٱلَّذِينَ ٱتَّخَذُواْ مِن دُونِ ٱللَّهِ أَوۡلِيَآءَ كَمَثَلِ ٱلۡعَنكَبُوتِ ٱتَّخَذَتۡ بَيۡتٗاۖ وَإِنَّ أَوۡهَنَ ٱلۡبُيُوتِ لَبَيۡتُ ٱلۡعَنكَبُوتِۚ لَوۡ كَانُواْ يَعۡلَمُونَ</span><span data-script="indopak">مَثَلُ الَّذِيْنَ اتَّخَذُوْا مِنْ دُوْنِ اللّٰهِ اَوْلِيَا࢜ءَ كَمَثَلِ الْعَنْكَبُوْتِۖۚ اِتَّخَذَتْ بَيْتًاؕ وَاِنَّ اَوْهَنَ الْبُيُوْتِ لَبَيْتُ الْعَنْكَبُوْتِۘ لَوْ كَانُوْا يَعْلَمُوْنَ ۝٤١</span></span>
   <span lang="en">The example of those who take allies other than Allah is like that of the spider who takes a home. And indeed, the weakest of homes is the home of the spider, if they only knew</span>
   <span lang="ur">جن لوگوں نے اللہ کو چھوڑ کر دُوسرے سرپرست بنا لیے ہیں اُن کی مثال مکڑی جیسی ہے جو اپنا ایک گھر بناتی ہے اور سب گھروں سے زیادہ کمزور گھر مکڑی کا گھر ہی ہوتا ہے کاش یہ لوگ علم رکھتے</span>

@@ -20,7 +20,7 @@ The Enshrouded One · <span lang="ur">کپڑا لپیٹنے والا</span>
 > **Themes:** [[tags/salah#surah-73|Salah]] <span class="count">6</span> · [[tags/commands#surah-73|Direct Commands]] <span class="count">4</span> · [[tags/time#surah-73|Time]] <span class="count">4</span> · [[tags/akhirah#surah-73|Akhirah & Judgment Day]] <span class="count">3</span> · [[tags/dhikr#surah-73|Dhikr & Tasbih]] <span class="count">3</span> · [[tags/kufr#surah-73|Kufr]] <span class="count">3</span> · [[tags/story_muhammad#surah-73|Prophet Muhammad ﷺ]] <span class="count">3</span> · [[tags/jahannam#surah-73|Jahannam]] <span class="count">2</span>
 
 <details class="surah-themes">
-<summary>All 28 themes in this surah</summary>
+<summary>All 29 themes in this surah</summary>
 
 - [[tags/salah#surah-73|Salah]] <span lang="ur">نماز</span> <span class="count">6 <span class="unit">ayaat</span></span>
 - [[tags/commands#surah-73|Direct Commands]] <span lang="ur">اوامر</span> <span class="count">4 <span class="unit">ayaat</span></span>
@@ -32,6 +32,7 @@ The Enshrouded One · <span lang="ur">کپڑا لپیٹنے والا</span>
 - [[tags/jahannam#surah-73|Jahannam]] <span lang="ur">جہنم</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/quran_recitation#surah-73|Tilawah & Tadabbur]] <span lang="ur">تلاوت و تدبر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/revelation#surah-73|Revelation]] <span lang="ur">وحی و کتب</span> <span class="count">2 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-73|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-73|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/warnings#surah-73|Warnings]] <span lang="ur">تنبیہ</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/conflict#surah-73|War, Ethics & Peace]] <span lang="ur">جنگ و صلح</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -116,11 +117,11 @@ The Enshrouded One · <span lang="ur">کپڑا لپیٹنے والا</span>
 - [[73_15|15]] <span lang="ar" id="15"><span data-script="madani">إِنَّآ أَرۡسَلۡنَآ إِلَيۡكُمۡ رَسُولٗا شَٰهِدًا عَلَيۡكُمۡ كَمَآ أَرۡسَلۡنَآ إِلَىٰ فِرۡعَوۡنَ رَسُولٗا</span><span data-script="indopak">اِنَّا͏ٓ اَرْسَلْنَا͏ٓ اِلَيْكُمْ رَسُوْلًا࣢ۙ شَاهِدًا عَلَيْكُمْ كَمَا͏ٓ اَرْسَلْنَا͏ٓ اِلٰي فِرْعَوْنَ رَسُوْلًا ۝١٥ؕ</span></span>
   <span lang="en">Indeed, We have sent to you a Messenger as a witness upon you just as We sent to Pharaoh a messenger</span>
   <span lang="ur">تم لوگوں کے پاس ہم نے اُسی طرح ایک رسول تم پر گواہ بنا کر بھیجا ہے جس طرح ہم نے فرعون کی طرف ایک رسول بھیجا تھا</span>
-  [[tags/prophethood|Prophethood]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
+  [[tags/prophethood|Prophethood]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[73_16|16]] <span lang="ar" id="16"><span data-script="madani">فَعَصَىٰ فِرۡعَوۡنُ ٱلرَّسُولَ فَأَخَذۡنَٰهُ أَخۡذٗا وَبِيلٗا</span><span data-script="indopak">فَعَصٰي فِرْعَوْنُ الرَّسُوْلَ فَاَخَذْنٰهُ اَخْذًا وَّبِيْلًا ۝١٦</span></span>
   <span lang="en">But Pharaoh disobeyed the messenger, so We seized him with a ruinous seizure</span>
   <span lang="ur">(پھر دیکھ لو کہ جب) فرعون نے اُس رسول کی بات نہ مانی تو ہم نے اس کو بڑی سختی کے ساتھ پکڑ لیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 - [[73_17|17]] <span lang="ar" id="17"><span data-script="madani">فَكَيۡفَ تَتَّقُونَ إِن كَفَرۡتُمۡ يَوۡمٗا يَجۡعَلُ ٱلۡوِلۡدَٰنَ شِيبًا</span><span data-script="indopak">فَكَيْفَ تَتَّقُوْنَ اِنْ كَفَرْتُمْ يَوْمًا يَّجْعَلُ الْوِلْدَانَ شِيْبَا ۝١٧ࣗۖ</span></span>
   <span lang="en">Then how can you fear, if you disbelieve, a Day that will make the children white- haired</span>
   <span lang="ur">اگر تم ماننے سے انکار کرو گے تو اُس دن کیسے بچ جاؤ گے جو بچوں کو بوڑھا کر دے گا</span>

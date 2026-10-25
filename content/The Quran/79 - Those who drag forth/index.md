@@ -17,12 +17,13 @@ Those who drag forth · <span lang="ur">زور سے کھینچنے والے</spa
 
 > Surah 79 of 114 · Meccan · 46 ayaat · [[The Quran/78 - The Tidings/index|← An-Naba]] · [[The Quran/80 - He Frowned/index|'Abasa →]]
 >
-> **Themes:** [[tags/akhirah#surah-79|Akhirah & Judgment Day]] <span class="count">17</span> · [[tags/story_musa#surah-79|Prophet Musa]] <span class="count">11</span> · [[tags/resurrection#surah-79|Resurrection]] <span class="count">8</span> · [[tags/nature_signs#surah-79|Signs in Creation]] <span class="count">7</span> · [[tags/angels#surah-79|Angels]] <span class="count">5</span> · [[tags/kufr#surah-79|Kufr]] <span class="count">5</span> · [[tags/oaths#surah-79|Divine Oaths]] <span class="count">5</span> · [[tags/dawah#surah-79|Da'wah]] <span class="count">4</span>
+> **Themes:** [[tags/akhirah#surah-79|Akhirah & Judgment Day]] <span class="count">17</span> · [[tags/story_firawn#surah-79|Fir'awn (Pharaoh)]] <span class="count">12</span> · [[tags/story_musa#surah-79|Prophet Musa]] <span class="count">11</span> · [[tags/resurrection#surah-79|Resurrection]] <span class="count">8</span> · [[tags/nature_signs#surah-79|Signs in Creation]] <span class="count">7</span> · [[tags/angels#surah-79|Angels]] <span class="count">5</span> · [[tags/kufr#surah-79|Kufr]] <span class="count">5</span> · [[tags/oaths#surah-79|Divine Oaths]] <span class="count">5</span>
 
 <details class="surah-themes">
-<summary>All 35 themes in this surah</summary>
+<summary>All 36 themes in this surah</summary>
 
 - [[tags/akhirah#surah-79|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">17 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-79|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">12 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-79|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">11 <span class="unit">ayaat</span></span>
 - [[tags/resurrection#surah-79|Resurrection]] <span lang="ur">بعث بعد الموت</span> <span class="count">8 <span class="unit">ayaat</span></span>
 - [[tags/nature_signs#surah-79|Signs in Creation]] <span lang="ur">قدرت کی نشانیاں</span> <span class="count">7 <span class="unit">ayaat</span></span>
@@ -123,51 +124,51 @@ Those who drag forth · <span lang="ur">زور سے کھینچنے والے</spa
 - [[79_15|15]] <span lang="ar" id="15"><span data-script="madani">هَلۡ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ</span><span data-script="indopak">هَلْ اَتٰىكَ حَدِيْثُ مُوْسٰي ۝١٥ۘ</span></span>
   <span lang="en">Has there reached you the story of Moses</span>
   <span lang="ur">کیا تمہیں موسیٰؑ کے قصے کی خبر پہنچی ہے؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[79_16|16]] <span lang="ar" id="16"><span data-script="madani">إِذۡ نَادَىٰهُ رَبُّهُۥ بِٱلۡوَادِ ٱلۡمُقَدَّسِ طُوًى</span><span data-script="indopak">اِذْ نَادٰىهُ رَبُّهٗ بِالْوَادِ الْمُقَدَّسِ طُوًي ۝١٦ۚ</span></span>
   <span lang="en">When his Lord called to him in the sacred valley of Tuwa</span>
   <span lang="ur">جب اس کے رب نے اُسے طویٰ کی مقدس وادی میں پکارا تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/revelation|Revelation]]
 - [[79_17|17]] <span lang="ar" id="17"><span data-script="madani">ٱذۡهَبۡ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ</span><span data-script="indopak">اِذْهَبْ اِلٰي فِرْعَوْنَ اِنَّهٗ طَغٰي ۝١٧ؗۖ</span></span>
   <span lang="en">Go to Pharaoh. Indeed, he has transgressed</span>
   <span lang="ur">کہ "فرعون کے پاس جا، وہ سرکش ہو گیا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/dawah|Da'wah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/dawah|Da'wah]]
 - [[79_18|18]] <span lang="ar" id="18"><span data-script="madani">فَقُلۡ هَل لَّكَ إِلَىٰٓ أَن تَزَكَّىٰ</span><span data-script="indopak">فَقُلْ هَلْ لَّكَ اِلٰٓي اَنْ تَزَكّٰي ۝١٨ۙ</span></span>
   <span lang="en">And say to him, 'Would you [be willing to] purify yourself</span>
   <span lang="ur">اور اس سے کہہ کیا تو اِس کے لیے تیار ہے کہ پاکیزگی اختیار کرے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/tazkiyah|Tazkiyah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/tazkiyah|Tazkiyah]]
 - [[79_19|19]] <span lang="ar" id="19"><span data-script="madani">وَأَهۡدِيَكَ إِلَىٰ رَبِّكَ فَتَخۡشَىٰ</span><span data-script="indopak">وَاَهْدِيَكَ اِلٰي رَبِّكَ فَتَخْشٰي ۝١٩ۚ</span></span>
   <span lang="en">And let me guide you to your Lord so you would fear [Him]</span>
   <span lang="ur">اور میں تیرے رب کی طرف تیری رہنمائی کروں تو (اُس کا) خوف تیرے اندر پیدا ہو؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]] · [[tags/hidayah|Guidance]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]] · [[tags/hidayah|Guidance]]
 - [[79_20|20]] <span lang="ar" id="20"><span data-script="madani">فَأَرَىٰهُ ٱلۡأٓيَةَ ٱلۡكُبۡرَىٰ</span><span data-script="indopak">فَاَرٰىهُ الْاٰيَةَ الْكُبْرٰي ۝٢٠ؗۖ</span></span>
   <span lang="en">And he showed him the greatest sign</span>
   <span lang="ur">پھر موسیٰؑ نے (فرعون کے پاس جا کر) اُس کو بڑی نشانی دکھائی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[79_21|21]] <span lang="ar" id="21"><span data-script="madani">فَكَذَّبَ وَعَصَىٰ</span><span data-script="indopak">فَكَذَّبَ وَعَصٰي ۝٢١ؗۖ</span></span>
   <span lang="en">But Pharaoh denied and disobeyed</span>
   <span lang="ur">مگر اُس نے جھٹلا دیا اور نہ مانا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]]
 - [[79_22|22]] <span lang="ar" id="22"><span data-script="madani">ثُمَّ أَدۡبَرَ يَسۡعَىٰ</span><span data-script="indopak">ثُمَّ اَدْبَرَ يَسْعٰي ۝٢٢ؗۖ</span></span>
   <span lang="en">Then he turned his back, striving</span>
   <span lang="ur">پھر چالبازیاں کرنے کے لیے پلٹا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]]
 - [[79_23|23]] <span lang="ar" id="23"><span data-script="madani">فَحَشَرَ فَنَادَىٰ</span><span data-script="indopak">فَحَشَرَ فَنَادٰي ۝٢٣ؗۖ</span></span>
   <span lang="en">And he gathered [his people] and called out</span>
   <span lang="ur">اور لوگوں کو جمع کر کے اس نے پکار کر کہا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/leadership|Leadership & Authority]]
 - [[79_24|24]] <span lang="ar" id="24"><span data-script="madani">فَقَالَ أَنَا۠ رَبُّكُمُ ٱلۡأَعۡلَىٰ</span><span data-script="indopak">فَقَالَ اَنَا رَبُّكُمُ الْاَعْلٰي ۝٢٤ؗۖ</span></span>
   <span lang="en">And said, "I am your most exalted lord</span>
   <span lang="ur">میں تمہارا سب سے بڑا رب ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]]
 - [[79_25|25]] <span lang="ar" id="25"><span data-script="madani">فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلۡأٓخِرَةِ وَٱلۡأُولَىٰٓ</span><span data-script="indopak">فَاَخَذَهُ اللّٰهُ نَكَالَ الْاٰخِرَةِ وَالْاُوْلٰي ۝٢٥ؕ</span></span>
   <span lang="en">So Allah seized him in exemplary punishment for the last and the first [transgression]</span>
   <span lang="ur">آخرکار اللہ نے اسے آخرت اور دنیا کے عذاب میں پکڑ لیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 - [[79_26|26]] <span lang="ar" id="26"><span data-script="madani">إِنَّ فِي ذَٰلِكَ لَعِبۡرَةٗ لِّمَن يَخۡشَىٰٓ</span><span data-script="indopak">اِنَّ فِيْ ذٰلِكَ لَعِبْرَةً لِّمَنْ يَّخْشٰي ۝٢٦ؕࣖ</span></span>
   <span lang="en">Indeed in that is a warning for whoever would fear [Allah]</span>
   <span lang="ur">درحقیقت اِس میں بڑی عبرت ہے ہر اُس شخص کے لیے جو ڈرے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/taqwa|Taqwa]] · [[tags/warnings|Warnings]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/taqwa|Taqwa]] · [[tags/warnings|Warnings]]
 - [[79_27|27]] <span lang="ar" id="27"><span data-script="madani">ءَأَنتُمۡ أَشَدُّ خَلۡقًا أَمِ ٱلسَّمَآءُۚ بَنَىٰهَا</span><span data-script="indopak">ءَاَنْتُمْ اَشَدُّ خَلْقًا اَمِ السَّمَا࢜ءُؕ بَنٰىهَا ۝٢٧ۙ</span></span>
   <span lang="en">Are you a more difficult creation or is the heaven? Allah constructed it</span>
   <span lang="ur">کیا تم لوگوں کی تخلیق زیادہ سخت کام ہے یا آسمان کی؟ اللہ نے اُس کو بنایا</span>

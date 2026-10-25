@@ -64,7 +64,7 @@ When you turn toward Him in repentance, you find He was already facing you. The 
 - [[2_37|2:37]] <span lang="en">Then Adam received from his Lord [some] words, and He accepted his repentance. Indeed, it is He who is the Accepting of repentance, the Merciful</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[2_54|2:54]] <span lang="en">And [recall] when Moses said to his people, "O my people, indeed you have wronged yourselves by your taking of the calf [for worship]. So repent to your Creator and kill yourselves. That is best for [all of] you in the sight of your Creator." Then He accepted your repentance; indeed, He is the Accepting of repentance, the Merciful</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/tawbah|Tawbah]] · [[tags/shirk|Shirk]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/tawbah|Tawbah]] · [[tags/shirk|Shirk]]
 - [[2_128|2:128]] <span lang="en">Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/dua|Dua]] · [[tags/hajj|Hajj & Umrah]] · [[tags/tawbah|Tawbah]]
 - [[2_160|2:160]] <span lang="en">Except for those who repent and correct themselves and make evident [what they concealed]. Those - I will accept their repentance, and I am the Accepting of repentance, the Merciful</span>

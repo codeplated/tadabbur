@@ -17,11 +17,12 @@ The Forgiver · <span lang="ur">بخشنے والا</span>
 
 > Surah 40 of 114 · Meccan · 85 ayaat · [[The Quran/39 - The Troops/index|← Az-Zumar]] · [[The Quran/41 - Explained in Detail/index|Fussilat →]]
 >
-> **Themes:** [[tags/story_musa#surah-40|Prophet Musa]] <span class="count">23</span> · [[tags/akhirah#surah-40|Akhirah & Judgment Day]] <span class="count">12</span> · [[tags/jahannam#surah-40|Jahannam]] <span class="count">12</span> · [[tags/history_lessons#surah-40|Lessons from History]] <span class="count">11</span> · [[tags/kufr#surah-40|Kufr]] <span class="count">11</span> · [[tags/dua#surah-40|Dua]] <span class="count">9</span> · [[tags/kibr#surah-40|Arrogance & Humility]] <span class="count">9</span> · [[tags/shirk#surah-40|Shirk]] <span class="count">8</span>
+> **Themes:** [[tags/story_firawn#surah-40|Fir'awn (Pharaoh)]] <span class="count">24</span> · [[tags/story_musa#surah-40|Prophet Musa]] <span class="count">23</span> · [[tags/akhirah#surah-40|Akhirah & Judgment Day]] <span class="count">12</span> · [[tags/jahannam#surah-40|Jahannam]] <span class="count">12</span> · [[tags/history_lessons#surah-40|Lessons from History]] <span class="count">11</span> · [[tags/kufr#surah-40|Kufr]] <span class="count">11</span> · [[tags/dua#surah-40|Dua]] <span class="count">9</span> · [[tags/kibr#surah-40|Arrogance & Humility]] <span class="count">9</span>
 
 <details class="surah-themes">
-<summary>All 53 themes in this surah</summary>
+<summary>All 55 themes in this surah</summary>
 
+- [[tags/story_firawn#surah-40|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">24 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-40|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">23 <span class="unit">ayaat</span></span>
 - [[tags/akhirah#surah-40|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">12 <span class="unit">ayaat</span></span>
 - [[tags/jahannam#surah-40|Jahannam]] <span lang="ur">جہنم</span> <span class="count">12 <span class="unit">ayaat</span></span>
@@ -70,6 +71,7 @@ The Forgiver · <span lang="ur">بخشنے والا</span>
 - [[tags/shukr#surah-40|Shukr]] <span lang="ur">شکر</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/sidq#surah-40|Sidq]] <span lang="ur">صدق</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_bani_israil#surah-40|Bani Israil]] <span lang="ur">بنی اسرائیل</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_qarun#surah-40|Qarun]] <span lang="ur">قارون</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_yusuf#surah-40|Prophet Yusuf]] <span lang="ur">یوسف علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/taqwa#surah-40|Taqwa]] <span lang="ur">تقویٰ</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/tazkiyah#surah-40|Tazkiyah]] <span lang="ur">تزکیۂ نفس</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -173,99 +175,99 @@ The Forgiver · <span lang="ur">بخشنے والا</span>
 - [[40_23|23]] <span lang="ar" id="23"><span data-script="madani">وَلَقَدۡ أَرۡسَلۡنَا مُوسَىٰ بِـَٔايَٰتِنَا وَسُلۡطَٰنٖ مُّبِينٍ</span><span data-script="indopak">وَلَقَدْ اَرْسَلْنَا مُوْسٰي بِاٰيٰتِنَا وَسُلْطٰنٍ مُّبِيْنٍ ۝٢٣ۙ</span></span>
   <span lang="en">And We did certainly send Moses with Our signs and a clear authority</span>
   <span lang="ur">ہم نے موسیٰؑ کو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[40_24|24]] <span lang="ar" id="24"><span data-script="madani">إِلَىٰ فِرۡعَوۡنَ وَهَٰمَٰنَ وَقَٰرُونَ فَقَالُواْ سَٰحِرٞ كَذَّابٞ</span><span data-script="indopak">اِلٰي فِرْعَوْنَ وَهَامٰنَ وَقَارُوْنَ فَقَالُوْا سٰحِرٌ كَذَّابٌ ۝٢٤</span></span>
   <span lang="en">To Pharaoh, Haman and Qarun; but they said, "[He is] a magician and a liar</span>
   <span lang="ur">فرعون اور ہامان اور قارون کی طرف اپنے نشانیوں اور نمایاں سندِ ماموریت کے ساتھ بھیجا، مگر انہوں نے کہا "ساحر ہے، کذاب ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_qarun|Qarun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]]
 - [[40_25|25]] <span lang="ar" id="25"><span data-script="madani">فَلَمَّا جَآءَهُم بِٱلۡحَقِّ مِنۡ عِندِنَا قَالُواْ ٱقۡتُلُوٓاْ أَبۡنَآءَ ٱلَّذِينَ ءَامَنُواْ مَعَهُۥ وَٱسۡتَحۡيُواْ نِسَآءَهُمۡۚ وَمَا كَيۡدُ ٱلۡكَٰفِرِينَ إِلَّا فِي ضَلَٰلٖ</span><span data-script="indopak">فَلَمَّا جَا࢜ءَهُمْ بِالْحَقِّ مِنْ عِنْدِنَا قَالُوا اقْتُلُوْٓا اَبْنَا࢜ءَ الَّذِيْنَ اٰمَنُوْا مَعَهٗ وَاسْتَحْيُوْا نِسَا࢜ءَهُمْؕ وَمَا كَيْدُ الْكٰفِرِيْنَ اِلَّا فِيْ ضَلٰلٍ ۝٢٥</span></span>
   <span lang="en">And when he brought them the truth from Us, they said, "Kill the sons of those who have believed with him and keep their women alive." But the plan of the disbelievers is not except in error</span>
   <span lang="ur">پھر جب وہ ہماری طرف سے حق ان کے سامنے لے آیا تو انہوں نے کہا "جو لوگ ایمان لا کر اس کے ساتھ شامل ہوئے ہیں ان سب کے لڑکوں کو قتل کرو اور لڑکیاں کو جیتا چھوڑ دو" مگر کافروں کی چال اکارت ہی گئی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[40_26|26]] <span lang="ar" id="26"><span data-script="madani">وَقَالَ فِرۡعَوۡنُ ذَرُونِيٓ أَقۡتُلۡ مُوسَىٰ وَلۡيَدۡعُ رَبَّهُۥٓۖ إِنِّيٓ أَخَافُ أَن يُبَدِّلَ دِينَكُمۡ أَوۡ أَن يُظۡهِرَ فِي ٱلۡأَرۡضِ ٱلۡفَسَادَ</span><span data-script="indopak">وَقَالَ فِرْعَوْنُ ذَرُوْنِيْٓ اَقْتُلْ مُوْسٰي وَلْيَدْعُ رَبَّهٗۚ اِنِّيْٓ اَخَافُ اَنْ يُّبَدِّلَ دِيْنَكُمْ اَوْ اَنْ يُّظْهِرَ فِي الْاَرْضِ الْفَسَادَ ۝٢٦</span></span>
   <span lang="en">And Pharaoh said, "Let me kill Moses and let him call upon his Lord. Indeed, I fear that he will change your religion or that he will cause corruption in the land</span>
   <span lang="ur">ایک روز فرعون نے اپنے درباریوں سے کہا "چھوڑو مجھے، میں اِس موسیٰؑ کو قتل کیے دیتا ہوں، اور پکار دیکھے یہ اپنے رب کو مجھے اندیشہ ہے کہ یہ تمہارا دین بدل ڈالے گا، یا ملک میں فساد برپا کرے گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[40_27|27]] <span lang="ar" id="27"><span data-script="madani">وَقَالَ مُوسَىٰٓ إِنِّي عُذۡتُ بِرَبِّي وَرَبِّكُم مِّن كُلِّ مُتَكَبِّرٖ لَّا يُؤۡمِنُ بِيَوۡمِ ٱلۡحِسَابِ</span><span data-script="indopak">وَقَالَ مُوْسٰٓي اِنِّيْ عُذْتُ بِرَبِّيْ وَرَبِّكُمْ مِّنْ كُلِّ مُتَكَبِّرٍ لَّا يُو͏ٔ͏ْمِنُ بِيَوْمِ الْحِسَابِ ۝٢٧ࣖ</span></span>
   <span lang="en">But Moses said, "Indeed, I have sought refuge in my Lord and your Lord from every arrogant one who does not believe in the Day of Account</span>
   <span lang="ur">موسیٰؑ نے کہا "میں نے تو ہر اُس متکبر کے مقابلے میں جو یَوم الحساب پر ایمان نہیں رکھتا اپنے ر ب اور تمہارے رب کی پناہ لے لی ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/kibr|Arrogance & Humility]]
 - [[40_28|28]] <span lang="ar" id="28"><span data-script="madani">وَقَالَ رَجُلٞ مُّؤۡمِنٞ مِّنۡ ءَالِ فِرۡعَوۡنَ يَكۡتُمُ إِيمَٰنَهُۥٓ أَتَقۡتُلُونَ رَجُلًا أَن يَقُولَ رَبِّيَ ٱللَّهُ وَقَدۡ جَآءَكُم بِٱلۡبَيِّنَٰتِ مِن رَّبِّكُمۡۖ وَإِن يَكُ كَٰذِبٗا فَعَلَيۡهِ كَذِبُهُۥۖ وَإِن يَكُ صَادِقٗا يُصِبۡكُم بَعۡضُ ٱلَّذِي يَعِدُكُمۡۖ إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ مُسۡرِفٞ كَذَّابٞ</span><span data-script="indopak">وَقَالَ رَجُلٌ مُّو͏ٔ͏ْمِنٌࣗۖ مِّنْ اٰلِ فِرْعَوْنَ يَكْتُمُ اِيْمَانَهٗٓ اَتَقْتُلُوْنَ رَجُلًا اَنْ يَّقُوْلَ رَبِّيَ اللّٰهُ وَقَدْ جَا࢜ءَكُمْ بِالْبَيِّنٰتِ مِنْ رَّبِّكُمْؕ وَاِنْ يَّكُ كَاذِبًا فَعَلَيْهِ كَذِبُهٗۚ وَاِنْ يَّكُ صَادِقًا يُّصِبْكُمْ بَعْضُ الَّذِيْ يَعِدُكُمْؕ اِنَّ اللّٰهَ لَا يَهْدِيْ مَنْ هُوَ مُسْرِفٌ كَذَّابٌ ۝٢٨</span></span>
   <span lang="en">And a believing man from the family of Pharaoh who concealed his faith said, "Do you kill a man [merely] because he says, 'My Lord is Allah' while he has brought you clear proofs from your Lord? And if he should be lying, then upon him is [the consequence of] his lie; but if he should be truthful, there will strike you some of what he promises you. Indeed, Allah does not guide one who is a transgressor and a liar</span>
   <span lang="ur">اس موقع پر آل فرعون میں سے ایک مومن شخص، جو اپنا ایمان چھپائے ہوئے تھا، بول اٹھا: "کیا تم ایک شخص کو صرف اِس بنا پر قتل کر دو گے کہ وہ کہتا ہے میرا رب اللہ ہے؟ حالانکہ وہ تمہارے رب کی طرف سے تمہارے پاس بینات لے آیا اگر وہ جھوٹا ہے تو اس کا جھوٹ خود اسی پر پلٹ پڑے گا لیکن اگر وہ سچا ہے تو جن ہولناک نتائج کا وہ تم کو خوف دلاتا ہے ان میں سے کچھ تو تم پر ضرور ہی آ جائیں گے اللہ کسی شخص کو ہدایت نہیں دیتا جو حد سے گزر جانے والا اور کذاب ہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/iman|Iman]] · [[tags/sidq|Sidq]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/iman|Iman]] · [[tags/sidq|Sidq]]
 - [[40_29|29]] <span lang="ar" id="29"><span data-script="madani">يَٰقَوۡمِ لَكُمُ ٱلۡمُلۡكُ ٱلۡيَوۡمَ ظَٰهِرِينَ فِي ٱلۡأَرۡضِ فَمَن يَنصُرُنَا مِنۢ بَأۡسِ ٱللَّهِ إِن جَآءَنَاۚ قَالَ فِرۡعَوۡنُ مَآ أُرِيكُمۡ إِلَّا مَآ أَرَىٰ وَمَآ أَهۡدِيكُمۡ إِلَّا سَبِيلَ ٱلرَّشَادِ</span><span data-script="indopak">يٰقَوْمِ لَكُمُ الْمُلْكُ الْيَوْمَ ظٰهِرِيْنَ فِي الْاَرْضِؗ فَمَنْ يَّنْصُرُنَا مِنْۢ بَاْسِ اللّٰهِ اِنْ جَا࢜ءَنَاؕ قَالَ فِرْعَوْنُ مَا͏ٓ اُرِيْكُمْ اِلَّا مَا͏ٓ اَرٰي وَمَا͏ٓ اَهْدِيْكُمْ اِلَّا سَبِيْلَ الرَّشَادِ ۝٢٩</span></span>
   <span lang="en">O my people, sovereignty is yours today, [your being] dominant in the land. But who would protect us from the punishment of Allah if it came to us?" Pharaoh said, "I do not show you except what I see, and I do not guide you except to the way of right conduct</span>
   <span lang="ur">اے میری قوم کے لوگو! آج تمہیں بادشاہی حاصل ہے اور زمین میں تم غالب ہو، لیکن اگر خدا کا عذاب ہم پر آ گیا تو پھر کون ہے جو ہماری مدد کر سکے گا" فرعون نے کہا "میں تو تم لوگوں کو وہی رائے دے رہا ہوں جو مجھے مناسب نظر آتی ہے اور میں اُسی راستے کی طرف تمہاری رہنمائی کرتا ہوں جو ٹھیک ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/leadership|Leadership & Authority]]
 - [[40_30|30]] <span lang="ar" id="30"><span data-script="madani">وَقَالَ ٱلَّذِيٓ ءَامَنَ يَٰقَوۡمِ إِنِّيٓ أَخَافُ عَلَيۡكُم مِّثۡلَ يَوۡمِ ٱلۡأَحۡزَابِ</span><span data-script="indopak">وَقَالَ الَّذِيْٓ اٰمَنَ يٰقَوْمِ اِنِّيْٓ اَخَافُ عَلَيْكُمْ مِّثْلَ يَوْمِ الْاَحْزَابِ ۝٣٠ۙ</span></span>
   <span lang="en">And he who believed said, "O my people, indeed I fear for you [a fate] like the day of the companies</span>
   <span lang="ur">وہ شخص جو ایمان لایا تھا اُس نے کہا "اے میری قوم کے لوگو، مجھے خوف ہے کہ کہیں تم پر بھی وہ دن نہ آ جائے جو اس سے پہلے بہت سے جتھوں پر آ چکا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
 - [[40_31|31]] <span lang="ar" id="31"><span data-script="madani">مِثۡلَ دَأۡبِ قَوۡمِ نُوحٖ وَعَادٖ وَثَمُودَ وَٱلَّذِينَ مِنۢ بَعۡدِهِمۡۚ وَمَا ٱللَّهُ يُرِيدُ ظُلۡمٗا لِّلۡعِبَادِ</span><span data-script="indopak">مِثْلَ دَاْبِ قَوْمِ نُوْحٍ وَّعَادٍ وَّثَمُوْدَ وَالَّذِيْنَ مِنْۢ بَعْدِهِمْؕ وَمَا اللّٰهُ يُرِيْدُ ظُلْمًا لِّلْعِبَادِ ۝٣١</span></span>
   <span lang="en">Like the custom of the people of Noah and of 'Aad and Thamud and those after them. And Allah wants no injustice for [His] servants</span>
   <span lang="ur">جیسا دن قوم نوحؑ اور عاد اور ثمود اور ان کے بعد والی قوموں پر آیا تھا اور یہ حقیقت ہے کہ اللہ اپنے بندوں پر ظلم کا کوئی ارادہ نہیں رکھتا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
 - [[40_32|32]] <span lang="ar" id="32"><span data-script="madani">وَيَٰقَوۡمِ إِنِّيٓ أَخَافُ عَلَيۡكُمۡ يَوۡمَ ٱلتَّنَادِ</span><span data-script="indopak">وَيٰقَوْمِ اِنِّيْٓ اَخَافُ عَلَيْكُمْ يَوْمَ التَّنَادِ ۝٣٢ۙ</span></span>
   <span lang="en">And O my people, indeed I fear for you the Day of Calling</span>
   <span lang="ur">اے قوم، مجھے ڈر ہے کہ کہیں تم پر فریاد و فغاں کا دن نہ آ جائے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[40_33|33]] <span lang="ar" id="33"><span data-script="madani">يَوۡمَ تُوَلُّونَ مُدۡبِرِينَ مَا لَكُم مِّنَ ٱللَّهِ مِنۡ عَاصِمٖۗ وَمَن يُضۡلِلِ ٱللَّهُ فَمَا لَهُۥ مِنۡ هَادٖ</span><span data-script="indopak">يَوْمَ تُوَلُّوْنَ مُدْبِرِيْنَۚ مَا لَكُمْ مِّنَ اللّٰهِ مِنْ عَاصِمٍۚ وَمَنْ يُّضْلِلِ اللّٰهُ فَمَا لَهٗ مِنْ هَادٍ ۝٣٣</span></span>
   <span lang="en">The Day you will turn your backs fleeing; there is not for you from Allah any protector. And whoever Allah leaves astray - there is not for him any guide</span>
   <span lang="ur">جب تم ایک دوسرے کو پکارو گے اور بھاگے بھاگے پھرو گے، مگر اُس وقت اللہ سے بچانے والا کوئی نہ ہو گا سچ یہ ہے کہ جسے اللہ بھٹکا دے اُسے پھر کوئی راستہ دکھانے والا نہیں ہوتا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/hidayah|Guidance]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/hidayah|Guidance]]
 - [[40_34|34]] <span lang="ar" id="34"><span data-script="madani">وَلَقَدۡ جَآءَكُمۡ يُوسُفُ مِن قَبۡلُ بِٱلۡبَيِّنَٰتِ فَمَا زِلۡتُمۡ فِي شَكّٖ مِّمَّا جَآءَكُم بِهِۦۖ حَتَّىٰٓ إِذَا هَلَكَ قُلۡتُمۡ لَن يَبۡعَثَ ٱللَّهُ مِنۢ بَعۡدِهِۦ رَسُولٗاۚ كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَنۡ هُوَ مُسۡرِفٞ مُّرۡتَابٌ</span><span data-script="indopak">وَلَقَدْ جَا࢜ءَكُمْ يُوْسُفُ مِنْ قَبْلُ بِالْبَيِّنٰتِ فَمَا زِلْتُمْ فِيْ شَكٍّ مِّمَّا جَا࢜ءَكُمْ بِهٖؕ حَتّٰٓي اِذَا هَلَكَ قُلْتُمْ لَنْ يَّبْعَثَ اللّٰهُ مِنْۢ بَعْدِهٖ رَسُوْلًاؕ كَذٰلِكَ يُضِلُّ اللّٰهُ مَنْ هُوَ مُسْرِفٌ مُّرْتَابُ ۝٣٤ۚۖ</span></span>
   <span lang="en">And Joseph had already come to you before with clear proofs, but you remained in doubt of that which he brought to you, until when he died, you said, 'Never will Allah send a messenger after him.' Thus does Allah leave astray he who is a transgressor and skeptic</span>
   <span lang="ur">اس سے پہلے یوسفؑ تمہارے پاس بینات لے کر آئے تھے مگر تم اُن کی لائی ہوئی تعلیم کی طرف سے شک ہی میں پڑے رہے پھر جب اُن کا انتقال ہو گیا تو تم نے کہا اب اُن کے بعد اللہ کوئی رسول ہرگز نہ بھیجے گا" اِسی طرح اللہ اُن سب لوگوں کو گمراہی میں ڈال دیتا ہے جو حد سے گزرنے والے اور شکی ہوتے ہیں</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[40_35|35]] <span lang="ar" id="35"><span data-script="madani">ٱلَّذِينَ يُجَٰدِلُونَ فِيٓ ءَايَٰتِ ٱللَّهِ بِغَيۡرِ سُلۡطَٰنٍ أَتَىٰهُمۡۖ كَبُرَ مَقۡتًا عِندَ ٱللَّهِ وَعِندَ ٱلَّذِينَ ءَامَنُواْۚ كَذَٰلِكَ يَطۡبَعُ ٱللَّهُ عَلَىٰ كُلِّ قَلۡبِ مُتَكَبِّرٖ جَبَّارٖ</span><span data-script="indopak">اࣙلَّذِيْنَ يُجَادِلُوْنَ فِيْٓ اٰيٰتِ اللّٰهِ بِغَيْرِ سُلْطٰنٍ اَتٰىهُمْؕ كَبُرَ مَقْتًا عِنْدَ اللّٰهِ وَعِنْدَ الَّذِيْنَ اٰمَنُوْاؕ كَذٰلِكَ يَطْبَعُ اللّٰهُ عَلٰي كُلِّ قَلْبِ مُتَكَبِّرٍ جَبَّارٍ ۝٣٥</span></span>
   <span lang="en">Those who dispute concerning the signs of Allah without an authority having come to them - great is hatred [of them] in the sight of Allah and in the sight of those who have believed. Thus does Allah seal over every heart [belonging to] an arrogant tyrant</span>
   <span lang="ur">اور اللہ کی آیات میں جھگڑے کرتے ہیں بغیر اس کے کہ ان کے پاس کوئی سند یا دلیل آئی ہو یہ رویہ اللہ اور ایمان لانے والوں کے نزدیک سخت مبغوض ہے اِسی طرح اللہ ہر متکر و جبار کے دل پر ٹھپہ لگا دیتا ہے</span>
-  [[tags/kibr|Arrogance & Humility]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/kufr|Kufr]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/kufr|Kufr]]
 - [[40_36|36]] <span lang="ar" id="36"><span data-script="madani">وَقَالَ فِرۡعَوۡنُ يَٰهَٰمَٰنُ ٱبۡنِ لِي صَرۡحٗا لَّعَلِّيٓ أَبۡلُغُ ٱلۡأَسۡبَٰبَ</span><span data-script="indopak">وَقَالَ فِرْعَوْنُ يٰهَامٰنُ ابْنِ لِيْ صَرْحًا لَّعَلِّيْٓ اَبْلُغُ الْاَسْبَابَ ۝٣٦ۙ</span></span>
   <span lang="en">And Pharaoh said, "O Haman, construct for me a tower that I might reach the ways</span>
   <span lang="ur">فرعون نے کہا "اے ہامان، میرے لیے ایک بلند عمارت بنا تاکہ میں راستوں تک پہنچ سکوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]]
 - [[40_37|37]] <span lang="ar" id="37"><span data-script="madani">أَسۡبَٰبَ ٱلسَّمَٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَٰهِ مُوسَىٰ وَإِنِّي لَأَظُنُّهُۥ كَٰذِبٗاۚ وَكَذَٰلِكَ زُيِّنَ لِفِرۡعَوۡنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِۚ وَمَا كَيۡدُ فِرۡعَوۡنَ إِلَّا فِي تَبَابٖ</span><span data-script="indopak">اَسْبَابَ السَّمٰوٰتِ فَاَطَّلِعَ اِلٰٓي اِلٰهِ مُوْسٰي وَاِنِّيْ لَاَظُنُّهٗ كَاذِبًاؕ وَكَذٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوْ࢜ءُ عَمَلِهٖ وَصُدَّ عَنِ السَّبِيْلِؕ وَمَا كَيْدُ فِرْعَوْنَ اِلَّا فِيْ تَبَابٍ ۝٣٧ࣖ</span></span>
   <span lang="en">The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar." And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin</span>
   <span lang="ur">آسمانوں کے راستوں تک، اور موسیٰؑ کے خدا کو جھانک کر دیکھوں مجھے تو یہ موسیٰؑ جھوٹا ہی معلوم ہوتا ہے" اس طرح فرعون کے لیے اس کی بد عملی خوشنما بنا دی گئی اور وہ راہ راست سے روک دیا گیا فرعون کی ساری چال بازی (اُس کی اپنی) تباہی کے راستہ ہی میں صرف ہوئی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]] · [[tags/success_failure|Success & Failure]]
 - [[40_38|38]] <span lang="ar" id="38"><span data-script="madani">وَقَالَ ٱلَّذِيٓ ءَامَنَ يَٰقَوۡمِ ٱتَّبِعُونِ أَهۡدِكُمۡ سَبِيلَ ٱلرَّشَادِ</span><span data-script="indopak">وَقَالَ الَّذِيْٓ اٰمَنَ يٰقَوْمِ اتَّبِعُوْنِ اَهْدِكُمْ سَبِيْلَ الرَّشَادِ ۝٣٨ۚ</span></span>
   <span lang="en">And he who believed said, "O my people, follow me, I will guide you to the way of right conduct</span>
   <span lang="ur">وہ شخص جو ایمان لایا تھا، بولا "اے میری قوم کے لوگو، میری بات مانو، میں تمہیں صحیح راستہ بتاتا ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/hidayah|Guidance]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/hidayah|Guidance]]
 - [[40_39|39]] <span lang="ar" id="39"><span data-script="madani">يَٰقَوۡمِ إِنَّمَا هَٰذِهِ ٱلۡحَيَوٰةُ ٱلدُّنۡيَا مَتَٰعٞ وَإِنَّ ٱلۡأٓخِرَةَ هِيَ دَارُ ٱلۡقَرَارِ</span><span data-script="indopak">يٰقَوْمِ اِنَّمَا هٰذِهِ الْحَيٰوةُ الدُّنْيَا مَتَاعٌؗ وَّاِنَّ الْاٰخِرَةَ هِيَ دَارُ الْقَرَارِ ۝٣٩</span></span>
   <span lang="en">O my people, this worldly life is only [temporary] enjoyment, and indeed, the Hereafter - that is the home of [permanent] settlement</span>
   <span lang="ur">اے قوم، یہ دنیا کی زندگی تو چند روزہ ہے، ہمیشہ کے قیام کی جگہ آخرت ہی ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dunya|Dunya]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dunya|Dunya]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[40_40|40]] <span lang="ar" id="40"><span data-script="madani">مَنۡ عَمِلَ سَيِّئَةٗ فَلَا يُجۡزَىٰٓ إِلَّا مِثۡلَهَاۖ وَمَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَأُوْلَـٰٓئِكَ يَدۡخُلُونَ ٱلۡجَنَّةَ يُرۡزَقُونَ فِيهَا بِغَيۡرِ حِسَابٖ</span><span data-script="indopak">مَنْ عَمِلَ سَيِّي͏ٔ͏َةً فَلَا يُجْزٰٓي اِلَّا مِثْلَهَاۚ وَمَنْ عَمِلَ صَالِحًا مِّنْ ذَكَرٍ اَوْ اُنْثٰي وَهُوَ مُو͏ٔ͏ْمِنٌ فَاُولٰ࢜ىِٕكَ يَدْخُلُوْنَ الْجَنَّةَ يُرْزَقُوْنَ فِيْهَا بِغَيْرِ حِسَابٍ ۝٤٠</span></span>
   <span lang="en">Whoever does an evil deed will not be recompensed except by the like thereof; but whoever does righteousness, whether male or female, while he is a believer - those will enter Paradise, being given provision therein without account</span>
   <span lang="ur">جو برائی کرے گا اُس کو اتنا ہی بدلہ ملے گا جتنی اُس نے برائی کی ہو گی اور جو نیک عمل کرے گا، خواہ وہ مرد ہو یا عورت، بشرطیکہ ہو وہ مومن، ایسے سب لوگ جنت میں داخل ہوں گے جہاں اُن کو بے حساب رزق دیا جائے گا</span>
-  [[tags/adl|Adl]] · [[tags/women|Women]] · [[tags/iman|Iman]] · [[tags/jannah|Jannah]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/adl|Adl]] · [[tags/women|Women]] · [[tags/iman|Iman]] · [[tags/jannah|Jannah]]
 - [[40_41|41]] <span lang="ar" id="41"><span data-script="madani">۞وَيَٰقَوۡمِ مَا لِيٓ أَدۡعُوكُمۡ إِلَى ٱلنَّجَوٰةِ وَتَدۡعُونَنِيٓ إِلَى ٱلنَّارِ</span><span data-script="indopak">وَيٰقَوْمِ مَا لِيْٓ اَدْعُوْكُمْ اِلَي النَّجٰوةِ وَتَدْعُوْنَنِيْٓ اِلَي النَّارِ ۝٤١ؕ</span></span>
   <span lang="en">And O my people, how is it that I invite you to salvation while you invite me to the Fire</span>
   <span lang="ur">اے قوم، آخر یہ کیا ماجرا ہے کہ میں تو تم لوگوں کو نجات کی طرف بلاتا ہوں اور تم لوگ مجھے آگ کی طرف دعوت دیتے ہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]]
 - [[40_42|42]] <span lang="ar" id="42"><span data-script="madani">تَدۡعُونَنِي لِأَكۡفُرَ بِٱللَّهِ وَأُشۡرِكَ بِهِۦ مَا لَيۡسَ لِي بِهِۦ عِلۡمٞ وَأَنَا۠ أَدۡعُوكُمۡ إِلَى ٱلۡعَزِيزِ ٱلۡغَفَّـٰرِ</span><span data-script="indopak">تَدْعُوْنَنِيْ لِاَكْفُرَ بِاللّٰهِ وَاُشْرِكَ بِهٖ مَا لَيْسَ لِيْ بِهٖ عِلْمٌؗ وَّاَنَا اَدْعُوْكُمْ اِلَي الْعَزِيْزِ الْغَفَّارِ ۝٤٢</span></span>
   <span lang="en">You invite me to disbelieve in Allah and associate with Him that of which I have no knowledge, and I invite you to the Exalted in Might, the Perpetual Forgiver</span>
   <span lang="ur">تم مجھے اس بات کی دعوت دیتے ہو کہ میں اللہ سے کفر کروں اور اس کے ساتھ اُن ہستیوں کو شریک ٹھیراؤں جنہیں میں نہیں جانتا، حالانکہ میں تمہیں اُس زبردست مغفرت کرنے والے خدا کی طرف بلا رہا ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]] · [[tags/dawah|Da'wah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shirk|Shirk]] · [[tags/dawah|Da'wah]]
 - [[40_43|43]] <span lang="ar" id="43"><span data-script="madani">لَا جَرَمَ أَنَّمَا تَدۡعُونَنِيٓ إِلَيۡهِ لَيۡسَ لَهُۥ دَعۡوَةٞ فِي ٱلدُّنۡيَا وَلَا فِي ٱلۡأٓخِرَةِ وَأَنَّ مَرَدَّنَآ إِلَى ٱللَّهِ وَأَنَّ ٱلۡمُسۡرِفِينَ هُمۡ أَصۡحَٰبُ ٱلنَّارِ</span><span data-script="indopak">لَا جَرَمَ اَنَّمَا تَدْعُوْنَنِيْٓ اِلَيْهِ لَيْسَ لَهٗ دَعْوَةٌ فِي الدُّنْيَا وَلَا فِي الْاٰخِرَةِ وَاَنَّ مَرَدَّنَا͏ٓ اِلَي اللّٰهِ وَاَنَّ الْمُسْرِفِيْنَ هُمْ اَصْحٰبُ النَّارِ ۝٤٣</span></span>
   <span lang="en">Assuredly, that to which you invite me has no [response to a] supplication in this world or in the Hereafter; and indeed, our return is to Allah, and indeed, the transgressors will be companions of the Fire</span>
   <span lang="ur">نہیں، حق یہ ہے اور اِس کے خلاف نہیں ہو سکتا کہ جن کی طرف تم مجھے بلا رہے ہو اُن کے لیے نہ دنیا میں کوئی دعوت ہے نہ آخرت میں، اور ہم سب کو پلٹنا اللہ ہی کی طرف ہے، اور حد سے گزرنے والے آگ میں جانے والے ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shirk|Shirk]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[40_44|44]] <span lang="ar" id="44"><span data-script="madani">فَسَتَذۡكُرُونَ مَآ أَقُولُ لَكُمۡۚ وَأُفَوِّضُ أَمۡرِيٓ إِلَى ٱللَّهِۚ إِنَّ ٱللَّهَ بَصِيرُۢ بِٱلۡعِبَادِ</span><span data-script="indopak">فَسَتَذْكُرُوْنَ مَا͏ٓ اَقُوْلُ لَكُمْؕ وَاُفَوِّضُ اَمْرِيْٓ اِلَي اللّٰهِؕ اِنَّ اللّٰهَ بَصِيْرٌۢ بِالْعِبَادِ ۝٤٤</span></span>
   <span lang="en">And you will remember what I [now] say to you, and I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants</span>
   <span lang="ur">آج جو کچھ میں کہہ رہا ہوں، عنقریب وہ وقت آئے گا جب تم اُسے یاد کرو گے اور اپنا معاملہ میں اللہ کے سپرد کرتا ہوں، وہ اپنے بندوں کا نگہبان ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawakkul|Tawakkul]] · [[tags/tawheed|Tawheed]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/tawheed|Tawheed]]
 - [[40_45|45]] <span lang="ar" id="45"><span data-script="madani">فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُواْۖ وَحَاقَ بِـَٔالِ فِرۡعَوۡنَ سُوٓءُ ٱلۡعَذَابِ</span><span data-script="indopak">فَوَقٰىهُ اللّٰهُ سَيِّاٰتِ مَا مَكَرُوْا وَحَاقَ بِاٰلِ فِرْعَوْنَ سُوْ࢜ءُ الْعَذَابِ ۝٤٥ۚ</span></span>
   <span lang="en">So Allah protected him from the evils they plotted, and the people of Pharaoh were enveloped by the worst of punishment</span>
   <span lang="ur">آخرکار اُن لوگوں نے جو بری سے بری چالیں اُس مومن کے خلاف چلیں، اللہ نے اُن سب سے اُس کو بچا لیا، اور فرعون کے ساتھی خود بدترین عذاب کے پھیر میں آ گئے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawakkul|Tawakkul]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/history_lessons|Lessons from History]]
 - [[40_46|46]] <span lang="ar" id="46"><span data-script="madani">ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ</span><span data-script="indopak">اَلنَّارُ يُعْرَضُوْنَ عَلَيْهَا غُدُوًّا وَّعَشِيًّاۚ وَيَوْمَ تَقُوْمُ السَّاعَةُࣞ اَدْخِلُوْٓا اٰلَ فِرْعَوْنَ اَشَدَّ الْعَذَابِ ۝٤٦</span></span>
   <span lang="en">The Fire, they are exposed to it morning and evening. And the Day the Hour appears [it will be said], "Make the people of Pharaoh enter the severest punishment</span>
   <span lang="ur">دوزخ کی آگ ہے جس کے سامنے صبح و شام وہ پیش کیے جاتے ہیں، اور جب قیامت کی گھڑی آ جائے گی تو حکم ہو گا کہ آل فرعون کو شدید تر عذاب میں داخل کرو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/death_reminder|Death & the Grave]] · [[tags/jahannam|Jahannam]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/death_reminder|Death & the Grave]] · [[tags/jahannam|Jahannam]]
 - [[40_47|47]] <span lang="ar" id="47"><span data-script="madani">وَإِذۡ يَتَحَآجُّونَ فِي ٱلنَّارِ فَيَقُولُ ٱلضُّعَفَـٰٓؤُاْ لِلَّذِينَ ٱسۡتَكۡبَرُوٓاْ إِنَّا كُنَّا لَكُمۡ تَبَعٗا فَهَلۡ أَنتُم مُّغۡنُونَ عَنَّا نَصِيبٗا مِّنَ ٱلنَّارِ</span><span data-script="indopak">وَاِذْ يَتَحَا࢜جُّوْنَ فِي النَّارِ فَيَقُوْلُ الضُّعَفٰ࢜و͏ٔ͏ُا لِلَّذِيْنَ اسْتَكْبَرُوْٓا اِنَّا كُنَّا لَكُمْ تَبَعًا فَهَلْ اَنْتُمْ مُّغْنُوْنَ عَنَّا نَصِيْبًا مِّنَ النَّارِ ۝٤٧</span></span>
   <span lang="en">And [mention] when they will argue within the Fire, and the weak will say to those who had been arrogant, "Indeed, we were [only] your followers, so will you relieve us of a share of the Fire</span>
   <span lang="ur">پھر ذرا خیال کرو اُس وقت کا جب یہ لوگ دوزخ میں ایک دوسرے سے جھگڑ رہے ہوں گے دنیا میں جو لوگ کمزور تھے وہ بڑے بننے والوں سے کہیں گے کہ "ہم تمہارے تابع تھے، اب کیا یہاں تم نار جہنم کی تکلیف کے کچھ حصے سے ہم کو بچا لو گے؟</span>

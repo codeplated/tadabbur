@@ -17,12 +17,13 @@ Jonah · <span lang="ur">یونس</span>
 
 > Surah 10 of 114 · Meccan · 109 ayaat · [[The Quran/9 - The Repentance/index|← At-Tawbah]] · [[The Quran/11 - Hud/index|Hud →]]
 >
-> **Themes:** [[tags/kufr#surah-10|Kufr]] <span class="count">18</span> · [[tags/story_musa#surah-10|Prophet Musa]] <span class="count">16</span> · [[tags/akhirah#surah-10|Akhirah & Judgment Day]] <span class="count">14</span> · [[tags/iman#surah-10|Iman]] <span class="count">10</span> · [[tags/revelation#surah-10|Revelation]] <span class="count">10</span> · [[tags/shirk#surah-10|Shirk]] <span class="count">10</span> · [[tags/tawheed#surah-10|Tawheed]] <span class="count">10</span> · [[tags/hidayah#surah-10|Guidance]] <span class="count">9</span>
+> **Themes:** [[tags/kufr#surah-10|Kufr]] <span class="count">18</span> · [[tags/story_firawn#surah-10|Fir'awn (Pharaoh)]] <span class="count">18</span> · [[tags/story_musa#surah-10|Prophet Musa]] <span class="count">16</span> · [[tags/akhirah#surah-10|Akhirah & Judgment Day]] <span class="count">14</span> · [[tags/iman#surah-10|Iman]] <span class="count">10</span> · [[tags/revelation#surah-10|Revelation]] <span class="count">10</span> · [[tags/shirk#surah-10|Shirk]] <span class="count">10</span> · [[tags/tawheed#surah-10|Tawheed]] <span class="count">10</span>
 
 <details class="surah-themes">
-<summary>All 66 themes in this surah</summary>
+<summary>All 67 themes in this surah</summary>
 
 - [[tags/kufr#surah-10|Kufr]] <span lang="ur">کفر</span> <span class="count">18 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-10|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">18 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-10|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">16 <span class="unit">ayaat</span></span>
 - [[tags/akhirah#surah-10|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">14 <span class="unit">ayaat</span></span>
 - [[tags/iman#surah-10|Iman]] <span lang="ur">ایمان</span> <span class="count">10 <span class="unit">ayaat</span></span>
@@ -394,75 +395,75 @@ Jonah · <span lang="ur">یونس</span>
 - [[10_75|75]] <span lang="ar" id="75"><span data-script="madani">ثُمَّ بَعَثۡنَا مِنۢ بَعۡدِهِم مُّوسَىٰ وَهَٰرُونَ إِلَىٰ فِرۡعَوۡنَ وَمَلَإِيْهِۦ بِـَٔايَٰتِنَا فَٱسۡتَكۡبَرُواْ وَكَانُواْ قَوۡمٗا مُّجۡرِمِينَ</span><span data-script="indopak">ثُمَّ بَعَثْنَا مِنْۢ بَعْدِهِمْ مُّوْسٰي وَهٰرُوْنَ اِلٰي فِرْعَوْنَ وَمَلَا۟ىِٕهٖ بِاٰيٰتِنَا فَاسْتَكْبَرُوْا وَكَانُوْا قَوْمًا مُّجْرِمِيْنَ ۝٧٥</span></span>
   <span lang="en">Then We sent after them Moses and Aaron to Pharaoh and his establishment with Our signs, but they behaved arrogantly and were a criminal people</span>
   <span lang="ur">پھر ان کے بعد ہم نے موسیٰؑ اور ہارونؑ کو اپنی نشانیوں کے ساتھ فرعون اور اس کے سرداروں کی طرف بھیجا، مگر انہوں نے اپنی بڑائی کا گھمنڈ کیا اور وہ مجرم لوگ تھے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]]
 - [[10_76|76]] <span lang="ar" id="76"><span data-script="madani">فَلَمَّا جَآءَهُمُ ٱلۡحَقُّ مِنۡ عِندِنَا قَالُوٓاْ إِنَّ هَٰذَا لَسِحۡرٞ مُّبِينٞ</span><span data-script="indopak">فَلَمَّا جَا࢜ءَهُمُ الْحَقُّ مِنْ عِنْدِنَا قَالُوْٓا اِنَّ هٰذَا لَسِحْرٌ مُّبِيْنٌ ۝٧٦</span></span>
   <span lang="en">So when there came to them the truth from Us, they said, "Indeed, this is obvious magic</span>
   <span lang="ur">پس جب ہمارے پاس سے حق ان کے سامنے آیا تو انہوں نے کہہ دیا کہ یہ تو کھلا جادو ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]]
 - [[10_77|77]] <span lang="ar" id="77"><span data-script="madani">قَالَ مُوسَىٰٓ أَتَقُولُونَ لِلۡحَقِّ لَمَّا جَآءَكُمۡۖ أَسِحۡرٌ هَٰذَا وَلَا يُفۡلِحُ ٱلسَّـٰحِرُونَ</span><span data-script="indopak">قَالَ مُوْسٰٓي اَتَقُوْلُوْنَ لِلْحَقِّ لَمَّا جَا࢜ءَكُمْؕ اَسِحْرٌ هٰذَاؕ وَلَا يُفْلِحُ السّٰحِرُوْنَ ۝٧٧</span></span>
   <span lang="en">Moses said, "Do you say [thus] about the truth when it has come to you? Is this magic? But magicians will not succeed</span>
   <span lang="ur">موسیٰؑ نے کہا: “تم حق کو یہ کہتے ہو جبکہ وہ تمہارے سامنے آگیا؟ کیا یہ جادو ہے؟ حالانکہ جادو گر فلاح نہیں پایا کرتے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/success_failure|Success & Failure]]
 - [[10_78|78]] <span lang="ar" id="78"><span data-script="madani">قَالُوٓاْ أَجِئۡتَنَا لِتَلۡفِتَنَا عَمَّا وَجَدۡنَا عَلَيۡهِ ءَابَآءَنَا وَتَكُونَ لَكُمَا ٱلۡكِبۡرِيَآءُ فِي ٱلۡأَرۡضِ وَمَا نَحۡنُ لَكُمَا بِمُؤۡمِنِينَ</span><span data-script="indopak">قَالُوْٓا اَجِي͏ٔ͏ْتَنَا لِتَلْفِتَنَا عَمَّا وَجَدْنَا عَلَيْهِ اٰبَا࢜ءَنَا وَتَكُوْنَ لَكُمَا الْكِبْرِيَا࢜ءُ فِي الْاَرْضِؕ وَمَا نَحْنُ لَكُمَا بِمُو͏ٔ͏ْمِنِيْنَ ۝٧٨</span></span>
   <span lang="en">They said, "Have you come to us to turn us away from that upon which we found our fathers and so that you two may have grandeur in the land? And we are not believers in you</span>
   <span lang="ur">اُنہوں نے جواب میں کہا “کیا تواس لیے آیا ہے کہ ہمیں اُ س طریقے سے پھیر دے جس پر ہم نے اپنے باپ دادا کو پایا ہے اور زمین میں بڑائی تم دونوں کی قائم ہو جائے؟ تمہارے بات تو ہم ماننے والے نہیں ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
 - [[10_79|79]] <span lang="ar" id="79"><span data-script="madani">وَقَالَ فِرۡعَوۡنُ ٱئۡتُونِي بِكُلِّ سَٰحِرٍ عَلِيمٖ</span><span data-script="indopak">وَقَالَ فِرْعَوْنُ اي͏ٔ͏ْتُوْنِيْ بِكُلِّ سٰحِرٍ عَلِيْمٍ ۝٧٩</span></span>
   <span lang="en">And Pharaoh said, "Bring to me every learned magician</span>
   <span lang="ur">اور فرعون نے (اپنے آدمیوں سے) کہا کہ “ہر ماہر فن جادوگر کو میرے پاس حاضر کرو</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[10_80|80]] <span lang="ar" id="80"><span data-script="madani">فَلَمَّا جَآءَ ٱلسَّحَرَةُ قَالَ لَهُم مُّوسَىٰٓ أَلۡقُواْ مَآ أَنتُم مُّلۡقُونَ</span><span data-script="indopak">فَلَمَّا جَا࢜ءَ السَّحَرَةُ قَالَ لَهُمْ مُّوْسٰٓي اَلْقُوْا مَا͏ٓ اَنْتُمْ مُّلْقُوْنَ ۝٨٠</span></span>
   <span lang="en">So when the magicians came, Moses said to them, "Throw down whatever you will throw</span>
   <span lang="ur">جب جادو گر آ گئے تو موسیٰؑ نے ان سے کہا “جو کچھ تمہیں پھینکنا ہے پھینکو</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[10_81|81]] <span lang="ar" id="81"><span data-script="madani">فَلَمَّآ أَلۡقَوۡاْ قَالَ مُوسَىٰ مَا جِئۡتُم بِهِ ٱلسِّحۡرُۖ إِنَّ ٱللَّهَ سَيُبۡطِلُهُۥٓ إِنَّ ٱللَّهَ لَا يُصۡلِحُ عَمَلَ ٱلۡمُفۡسِدِينَ</span><span data-script="indopak">فَلَمَّا͏ٓ اَلْقَوْا قَالَ مُوْسٰي مَا جِي͏ٔ͏ْتُمْ بِهِۙ السِّحْرُؕ اِنَّ اللّٰهَ سَيُبْطِلُهٗؕ اِنَّ اللّٰهَ لَا يُصْلِحُ عَمَلَ الْمُفْسِدِيْنَ ۝٨١</span></span>
   <span lang="en">And when they had thrown, Moses said, "What you have brought is [only] magic. Indeed, Allah will expose its worthlessness. Indeed, Allah does not amend the work of corrupters</span>
   <span lang="ur">پھر جب انہوں نے اپنے آنچھر پھینک دیے تو موسیٰؑ نے کہا “یہ جو کچھ تم نے پھینکا ہے یہ جادو ہے، اللہ ابھی اِسے باطل کیے دیتا ہے، مفسدوں کے کام کو اللہ سدھرنے نہیں دیتا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/environment|Earth & Corruption]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/environment|Earth & Corruption]]
 - [[10_82|82]] <span lang="ar" id="82"><span data-script="madani">وَيُحِقُّ ٱللَّهُ ٱلۡحَقَّ بِكَلِمَٰتِهِۦ وَلَوۡ كَرِهَ ٱلۡمُجۡرِمُونَ</span><span data-script="indopak">وَيُحِقُّ اللّٰهُ الْحَقَّ بِكَلِمٰتِهٖ وَلَوْ كَرِهَ الْمُجْرِمُوْنَ ۝٨٢ࣖ</span></span>
   <span lang="en">And Allah will establish the truth by His words, even if the criminals dislike it</span>
   <span lang="ur">اور اللہ اپنے فرمانوں سے حق کو حق کر دکھاتا ہے، خواہ مجرموں کو وہ کتنا ہی ناگوار ہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sidq|Sidq]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/sidq|Sidq]]
 - [[10_83|83]] <span lang="ar" id="83"><span data-script="madani">فَمَآ ءَامَنَ لِمُوسَىٰٓ إِلَّا ذُرِّيَّةٞ مِّن قَوۡمِهِۦ عَلَىٰ خَوۡفٖ مِّن فِرۡعَوۡنَ وَمَلَإِيْهِمۡ أَن يَفۡتِنَهُمۡۚ وَإِنَّ فِرۡعَوۡنَ لَعَالٖ فِي ٱلۡأَرۡضِ وَإِنَّهُۥ لَمِنَ ٱلۡمُسۡرِفِينَ</span><span data-script="indopak">فَمَا͏ٓ اٰمَنَ لِمُوْسٰٓي اِلَّا ذُرِّيَّةٌ مِّنْ قَوْمِهٖ عَلٰي خَوْفٍ مِّنْ فِرْعَوْنَ وَمَلَا۟ىِٕهِمْ اَنْ يَّفْتِنَهُمْؕ وَاِنَّ فِرْعَوْنَ لَعَالٍ فِي الْاَرْضِۚ وَاِنَّهٗ لَمِنَ الْمُسْرِفِيْنَ ۝٨٣</span></span>
   <span lang="en">But no one believed Moses, except [some] youths among his people, for fear of Pharaoh and his establishment that they would persecute them. And indeed, Pharaoh was haughty within the land, and indeed, he was of the transgressors</span>
   <span lang="ur">(پھر دیکھو کہ) موسیٰؑ کو اس کی قوم میں سے چند نوجوانوں کے سوا کسی نے نہ مانا، فرعون کے ڈر سے اور خود اپنی قوم کے سر بر آوردہ لوگوں کے ڈر سے (جنہیں خوف تھا کہ) فرعون ان کو عذاب میں مبتلا کرے گا اور واقعہ یہ ہے کہ فرعون زمین میں غلبہ رکھتا تھا اور وہ اُن لوگوں میں سے تھا جو کسی حد پر رکتے نہیں ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/iman|Iman]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/iman|Iman]]
 - [[10_84|84]] <span lang="ar" id="84"><span data-script="madani">وَقَالَ مُوسَىٰ يَٰقَوۡمِ إِن كُنتُمۡ ءَامَنتُم بِٱللَّهِ فَعَلَيۡهِ تَوَكَّلُوٓاْ إِن كُنتُم مُّسۡلِمِينَ</span><span data-script="indopak">وَقَالَ مُوْسٰي يٰقَوْمِ اِنْ كُنْتُمْ اٰمَنْتُمْ بِاللّٰهِ فَعَلَيْهِ تَوَكَّلُوْٓا اِنْ كُنْتُمْ مُّسْلِمِيْنَ ۝٨٤</span></span>
   <span lang="en">And Moses said, "O my people, if you have believed in Allah, then rely upon Him, if you should be Muslims</span>
   <span lang="ur">موسیٰؑ نے اپنی قوم سے کہا کہ “لوگو، اگر تم واقعی اللہ پر ایمان رکھتے ہو تو اس پر بھروسہ کرو اگر مسلمان ہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawakkul|Tawakkul]] · [[tags/iman|Iman]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/iman|Iman]]
 - [[10_85|85]] <span lang="ar" id="85"><span data-script="madani">فَقَالُواْ عَلَى ٱللَّهِ تَوَكَّلۡنَا رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلۡقَوۡمِ ٱلظَّـٰلِمِينَ</span><span data-script="indopak">فَقَالُوْا عَلَي اللّٰهِ تَوَكَّلْنَاۚ رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ الظّٰلِمِيْنَ ۝٨٥ۙ</span></span>
   <span lang="en">So they said, "Upon Allah do we rely. Our Lord, make us not [objects of] trial for the wrongdoing people</span>
   <span lang="ur">انہوں نے جواب دیا “ہم نے اللہ ہی پر بھروسہ کیا، اے ہمارے رب، ہمیں ظالم لوگوں کے لیے فتنہ نہ بنا</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/tawakkul|Tawakkul]] · [[tags/dua|Dua]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/dua|Dua]]
 - [[10_86|86]] <span lang="ar" id="86"><span data-script="madani">وَنَجِّنَا بِرَحۡمَتِكَ مِنَ ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ</span><span data-script="indopak">وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكٰفِرِيْنَ ۝٨٦</span></span>
   <span lang="en">And save us by Your mercy from the disbelieving people</span>
   <span lang="ur">اور اپنی رحمت سے ہم کو کافروں سے نجات دے</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/dua|Dua]] · [[tags/rahmah|Mercy & Forgiveness]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[10_87|87]] <span lang="ar" id="87"><span data-script="madani">وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰ وَأَخِيهِ أَن تَبَوَّءَا لِقَوۡمِكُمَا بِمِصۡرَ بُيُوتٗا وَٱجۡعَلُواْ بُيُوتَكُمۡ قِبۡلَةٗ وَأَقِيمُواْ ٱلصَّلَوٰةَۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ</span><span data-script="indopak">وَاَوْحَيْنَا͏ٓ اِلٰي مُوْسٰي وَاَخِيْهِ اَنْ تَبَوَّاٰ لِقَوْمِكُمَا بِمِصْرَ بُيُوْتًا وَّاجْعَلُوْا بُيُوْتَكُمْ قِبْلَةً وَّاَقِيْمُوا الصَّلٰوةَؕ وَبَشِّرِ الْمُو͏ٔ͏ْمِنِيْنَ ۝٨٧</span></span>
   <span lang="en">And We inspired to Moses and his brother, "Settle your people in Egypt in houses and make your houses [facing the] qiblah and establish prayer and give good tidings to the believers</span>
   <span lang="ur">اور ہم نے موسیٰؑ اور اس کے بھائی کو اشارہ کیا کہ “مصر میں چند مکان اپنی قوم کے لیے مہیا کرو اور اپنے ان مکانوں کو قبلہ ٹھیرا لو اور نماز قائم کرو اور اہل ایمان کو بشارت دے دو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/salah|Salah]] · [[tags/glad_tidings|Glad Tidings]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/salah|Salah]] · [[tags/glad_tidings|Glad Tidings]]
 - [[10_88|88]] <span lang="ar" id="88"><span data-script="madani">وَقَالَ مُوسَىٰ رَبَّنَآ إِنَّكَ ءَاتَيۡتَ فِرۡعَوۡنَ وَمَلَأَهُۥ زِينَةٗ وَأَمۡوَٰلٗا فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا رَبَّنَا لِيُضِلُّواْ عَن سَبِيلِكَۖ رَبَّنَا ٱطۡمِسۡ عَلَىٰٓ أَمۡوَٰلِهِمۡ وَٱشۡدُدۡ عَلَىٰ قُلُوبِهِمۡ فَلَا يُؤۡمِنُواْ حَتَّىٰ يَرَوُاْ ٱلۡعَذَابَ ٱلۡأَلِيمَ</span><span data-script="indopak">وَقَالَ مُوْسٰي رَبَّنَا͏ٓ اِنَّكَ اٰتَيْتَ فِرْعَوْنَ وَمَلَاَهٗ زِيْنَةً وَّاَمْوَالًا فِي الْحَيٰوةِ الدُّنْيَاۙ رَبَّنَا لِيُضِلُّوْا عَنْ سَبِيْلِكَۚ رَبَّنَا اطْمِسْ عَلٰٓي اَمْوَالِهِمْ وَاشْدُدْ عَلٰي قُلُوْبِهِمْ فَلَا يُو͏ٔ͏ْمِنُوْا حَتّٰي يَرَوُا الْعَذَابَ الْاَلِيْمَ ۝٨٨</span></span>
   <span lang="en">And Moses said, "Our Lord, indeed You have given Pharaoh and his establishment splendor and wealth in the worldly life, our Lord, that they may lead [men] astray from Your way. Our Lord, obliterate their wealth and harden their hearts so that they will not believe until they see the painful punishment</span>
   <span lang="ur">موسیٰؑ نے دعا کی “اے ہمارے رب، تو نے فرعون اور اس کے سرداروں کو دنیا کی زندگی میں زینت اور اموال سے نواز رکھا ہے اے رب، کیا یہ اس لیے ہے کہ وہ لوگوں کو تیری راہ سے بھٹکائیں؟ اے رب، ان کے مال غارت کر دے اور ان کے دلوں پر ایسی مہر کر دے کہ ایمان نہ لائیں جب تک دردناک عذاب نہ دیکھ لیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]]
 - [[10_89|89]] <span lang="ar" id="89"><span data-script="madani">قَالَ قَدۡ أُجِيبَت دَّعۡوَتُكُمَا فَٱسۡتَقِيمَا وَلَا تَتَّبِعَآنِّ سَبِيلَ ٱلَّذِينَ لَا يَعۡلَمُونَ</span><span data-script="indopak">قَالَ قَدْ اُجِيْبَتْ دَّعْوَتُكُمَا فَاسْتَقِيْمَا وَلَا تَتَّبِعٰ࢜نِّ سَبِيْلَ الَّذِيْنَ لَا يَعْلَمُوْنَ ۝٨٩</span></span>
   <span lang="en">[Allah] said, "Your supplication has been answered." So remain on a right course and follow not the way of those who do not know</span>
   <span lang="ur">اللہ تعالیٰ نے جواب میں فرمایا “تم دونوں کی دعا قبول کی گئی ثابت قدم رہو اور اُن لوگوں کے طریقے کی ہرگز پیروی نہ کرو جو علم نہیں رکھتے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/hidayah|Guidance]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/hidayah|Guidance]]
 - [[10_90|90]] <span lang="ar" id="90"><span data-script="madani">۞وَجَٰوَزۡنَا بِبَنِيٓ إِسۡرَـٰٓءِيلَ ٱلۡبَحۡرَ فَأَتۡبَعَهُمۡ فِرۡعَوۡنُ وَجُنُودُهُۥ بَغۡيٗا وَعَدۡوًاۖ حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِيٓ ءَامَنَتۡ بِهِۦ بَنُوٓاْ إِسۡرَـٰٓءِيلَ وَأَنَا۠ مِنَ ٱلۡمُسۡلِمِينَ</span><span data-script="indopak">وَجٰوَزْنَا بِبَنِيْٓ اِسْرَا࢜ءِيْلَ الْبَحْرَ فَاَتْبَعَهُمْ فِرْعَوْنُ وَجُنُوْدُهٗ بَغْيًا وَّعَدْوًاؕ حَتّٰٓي اِذَا͏ٓ اَدْرَكَهُ الْغَرَقُۙ قَالَ اٰمَنْتُ اَنَّهٗ لَا͏ٓ اِلٰهَ اِلَّا الَّذِيْٓ اٰمَنَتْ بِهٖ بَنُوْٓا اِسْرَا࢜ءِيْلَ وَاَنَا مِنَ الْمُسْلِمِيْنَ ۝٩٠</span></span>
   <span lang="en">And We took the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and enmity until, when drowning overtook him, he said, "I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims</span>
   <span lang="ur">اور ہم بنی اسرائیل کو سمندر سے گزار لے گئے پھر فرعون اور اس کے لشکر ظلم اور زیادتی کی غرض سے ان کے پیچھے چلے حتیٰ کہ جب فرعون ڈوبنے لگا تو بول اٹھا "میں نے مان لیا کہ خداوند حقیقی اُس کے سوا کوئی نہیں ہے جس پر بنی اسرائیل ایمان لائے، اور میں بھی سر اطاعت جھکا دینے والوں میں سے ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawbah|Tawbah]] · [[tags/death_reminder|Death & the Grave]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawbah|Tawbah]] · [[tags/death_reminder|Death & the Grave]]
 - [[10_91|91]] <span lang="ar" id="91"><span data-script="madani">ءَآلۡـَٰٔنَ وَقَدۡ عَصَيۡتَ قَبۡلُ وَكُنتَ مِنَ ٱلۡمُفۡسِدِينَ</span><span data-script="indopak">اٰ࢜لْـٰٔنَ وَقَدْ عَصَيْتَ قَبْلُ وَكُنْتَ مِنَ الْمُفْسِدِيْنَ ۝٩١</span></span>
   <span lang="en">Now? And you had disobeyed [Him] before and were of the corrupters</span>
   <span lang="ur">(جواب دیا گیا) “اب ایمان لاتا ہے! حالانکہ اِس سے پہلے تک تو نافرمانی کرتا رہا اور فساد برپا کرنے والوں میں سے تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawbah|Tawbah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawbah|Tawbah]]
 - [[10_92|92]] <span lang="ar" id="92"><span data-script="madani">فَٱلۡيَوۡمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنۡ خَلۡفَكَ ءَايَةٗۚ وَإِنَّ كَثِيرٗا مِّنَ ٱلنَّاسِ عَنۡ ءَايَٰتِنَا لَغَٰفِلُونَ</span><span data-script="indopak">فَالْيَوْمَ نُنَجِّيْكَ بِبَدَنِكَ لِتَكُوْنَ لِمَنْ خَلْفَكَ اٰيَةًؕ وَاِنَّ كَثِيْرًا مِّنَ النَّاسِ عَنْ اٰيٰتِنَا لَغٰفِلُوْنَ ۝٩٢ࣖ</span></span>
   <span lang="en">So today We will save you in body that you may be to those who succeed you a sign. And indeed, many among the people, of Our signs, are heedless</span>
   <span lang="ur">اب تو ہم صرف تیری لاش ہی کو بچائیں گے تاکہ تو بعد کی نسلوں کے لیے نشان عبرت بنے اگرچہ بہت سے انسان ایسے ہیں جو ہماری نشانیوں سے غفلت برتتے ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/miracles|Miracles]]
 - [[10_93|93]] <span lang="ar" id="93"><span data-script="madani">وَلَقَدۡ بَوَّأۡنَا بَنِيٓ إِسۡرَـٰٓءِيلَ مُبَوَّأَ صِدۡقٖ وَرَزَقۡنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ فَمَا ٱخۡتَلَفُواْ حَتَّىٰ جَآءَهُمُ ٱلۡعِلۡمُۚ إِنَّ رَبَّكَ يَقۡضِي بَيۡنَهُمۡ يَوۡمَ ٱلۡقِيَٰمَةِ فِيمَا كَانُواْ فِيهِ يَخۡتَلِفُونَ</span><span data-script="indopak">وَلَقَدْ بَوَّاْنَا بَنِيْٓ اِسْرَا࢜ءِيْلَ مُبَوَّاَ صِدْقٍ وَّرَزَقْنٰهُمْ مِّنَ الطَّيِّبٰتِۚ فَمَا اخْتَلَفُوْا حَتّٰي جَا࢜ءَهُمُ الْعِلْمُؕ اِنَّ رَبَّكَ يَقْضِيْ بَيْنَهُمْ يَوْمَ الْقِيٰمَةِ فِيْمَا كَانُوْا فِيْهِ يَخْتَلِفُوْنَ ۝٩٣</span></span>
   <span lang="en">And We had certainty settled the Children of Israel in an agreeable settlement and provided them with good things. And they did not differ until [after] knowledge had come to them. Indeed, your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ</span>
   <span lang="ur">ہم نے بنی اسرائیل کو بہت اچھا ٹھکانا دیا اور نہایت عمدہ وسائل زندگی انہیں عطا کیے پھر انہوں نے باہم اختلاف نہیں کیا مگراُس وقت جبکہ علم اُن کے پاس آ چکا تھا یقیناً تیرا رب قیامت کے روز اُن کے درمیان اُس چیز کا فیصلہ کر دے گا جس میں وہ اختلاف کرتے رہے ہیں</span>

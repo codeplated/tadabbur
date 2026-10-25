@@ -17,12 +17,13 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 
 > Surah 7 of 114 · Meccan · 206 ayaat · [[The Quran/6 - The Cattle/index|← Al-An'am]] · [[The Quran/8 - The Spoils of War/index|Al-Anfal →]]
 >
-> **Themes:** [[tags/story_musa#surah-7|Prophet Musa]] <span class="count">47</span> · [[tags/history_lessons#surah-7|Lessons from History]] <span class="count">25</span> · [[tags/story_bani_israil#surah-7|Bani Israil]] <span class="count">22</span> · [[tags/shaytan#surah-7|Shaytan]] <span class="count">18</span> · [[tags/akhirah#surah-7|Akhirah & Judgment Day]] <span class="count">17</span> · [[tags/kufr#surah-7|Kufr]] <span class="count">17</span> · [[tags/hidayah#surah-7|Guidance]] <span class="count">16</span> · [[tags/kibr#surah-7|Arrogance & Humility]] <span class="count">16</span>
+> **Themes:** [[tags/story_musa#surah-7|Prophet Musa]] <span class="count">47</span> · [[tags/story_firawn#surah-7|Fir'awn (Pharaoh)]] <span class="count">36</span> · [[tags/history_lessons#surah-7|Lessons from History]] <span class="count">25</span> · [[tags/story_bani_israil#surah-7|Bani Israil]] <span class="count">22</span> · [[tags/shaytan#surah-7|Shaytan]] <span class="count">18</span> · [[tags/akhirah#surah-7|Akhirah & Judgment Day]] <span class="count">17</span> · [[tags/kufr#surah-7|Kufr]] <span class="count">17</span> · [[tags/hidayah#surah-7|Guidance]] <span class="count">16</span>
 
 <details class="surah-themes">
-<summary>All 84 themes in this surah</summary>
+<summary>All 88 themes in this surah</summary>
 
 - [[tags/story_musa#surah-7|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">47 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-7|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">36 <span class="unit">ayaat</span></span>
 - [[tags/history_lessons#surah-7|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">25 <span class="unit">ayaat</span></span>
 - [[tags/story_bani_israil#surah-7|Bani Israil]] <span lang="ur">بنی اسرائیل</span> <span class="count">22 <span class="unit">ayaat</span></span>
 - [[tags/shaytan#surah-7|Shaytan]] <span lang="ur">شیطان</span> <span class="count">18 <span class="unit">ayaat</span></span>
@@ -34,6 +35,7 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[tags/story_adam#surah-7|Prophet Adam]] <span lang="ur">آدم علیہ السلام</span> <span class="count">16 <span class="unit">ayaat</span></span>
 - [[tags/success_failure#surah-7|Success & Failure]] <span lang="ur">کامیابی و ناکامی</span> <span class="count">14 <span class="unit">ayaat</span></span>
 - [[tags/revelation#surah-7|Revelation]] <span lang="ur">وحی و کتب</span> <span class="count">13 <span class="unit">ayaat</span></span>
+- [[tags/story_iblis#surah-7|Iblis]] <span lang="ur">ابلیس</span> <span class="count">13 <span class="unit">ayaat</span></span>
 - [[tags/dawah#surah-7|Da'wah]] <span lang="ur">دعوت و تبلیغ</span> <span class="count">12 <span class="unit">ayaat</span></span>
 - [[tags/dua#surah-7|Dua]] <span lang="ur">دعا</span> <span class="count">12 <span class="unit">ayaat</span></span>
 - [[tags/taqwa#surah-7|Taqwa]] <span lang="ur">تقویٰ</span> <span class="count">12 <span class="unit">ayaat</span></span>
@@ -55,6 +57,7 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[tags/story_hud#surah-7|Prophet Hud]] <span lang="ur">ہود علیہ السلام</span> <span class="count">8 <span class="unit">ayaat</span></span>
 - [[tags/tawheed#surah-7|Tawheed]] <span lang="ur">توحید</span> <span class="count">8 <span class="unit">ayaat</span></span>
 - [[tags/knowledge#surah-7|Knowledge & Wisdom]] <span lang="ur">علم و حکمت</span> <span class="count">7 <span class="unit">ayaat</span></span>
+- [[tags/story_golden_calf#surah-7|The Golden Calf]] <span lang="ur">سنہری بچھڑا</span> <span class="count">7 <span class="unit">ayaat</span></span>
 - [[tags/story_salih#surah-7|Prophet Salih]] <span lang="ur">صالح علیہ السلام</span> <span class="count">7 <span class="unit">ayaat</span></span>
 - [[tags/amanah#surah-7|Amanah & Promises]] <span lang="ur">امانت و عہد</span> <span class="count">6 <span class="unit">ayaat</span></span>
 - [[tags/story_muhammad#surah-7|Prophet Muhammad ﷺ]] <span lang="ur">محمد ﷺ</span> <span class="count">6 <span class="unit">ayaat</span></span>
@@ -68,6 +71,7 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[tags/rizq#surah-7|Rizq]] <span lang="ur">رزق</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/sabr#surah-7|Sabr]] <span lang="ur">صبر</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/salah#surah-7|Salah]] <span lang="ur">نماز</span> <span class="count">4 <span class="unit">ayaat</span></span>
+- [[tags/story_ashab_al_sabt#surah-7|People of the Sabbath]] <span lang="ur">اصحاب السبت</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/tawakkul#surah-7|Tawakkul]] <span lang="ur">توکل</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/tazkiyah#surah-7|Tazkiyah]] <span lang="ur">تزکیۂ نفس</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/wala_bara#surah-7|Alliances & Loyalty]] <span lang="ur">ولاء و براء</span> <span class="count">4 <span class="unit">ayaat</span></span>
@@ -156,51 +160,51 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[7_11|11]] <span lang="ar" id="11"><span data-script="madani">وَلَقَدۡ خَلَقۡنَٰكُمۡ ثُمَّ صَوَّرۡنَٰكُمۡ ثُمَّ قُلۡنَا لِلۡمَلَـٰٓئِكَةِ ٱسۡجُدُواْ لِأٓدَمَ فَسَجَدُوٓاْ إِلَّآ إِبۡلِيسَ لَمۡ يَكُن مِّنَ ٱلسَّـٰجِدِينَ</span><span data-script="indopak">وَلَقَدْ خَلَقْنٰكُمْ ثُمَّ صَوَّرْنٰكُمْ ثُمَّ قُلْنَا لِلْمَلٰ࢜ىِٕكَةِ اسْجُدُوْا لِاٰدَمَࣗۖ فَسَجَدُوْٓا اِلَّا͏ٓ اِبْلِيْسَؕ لَمْ يَكُنْ مِّنَ السّٰجِدِيْنَ ۝١١</span></span>
   <span lang="en">And We have certainly created you, [O Mankind], and given you [human] form. Then We said to the angels, "Prostrate to Adam"; so they prostrated, except for Iblees. He was not of those who prostrated</span>
   <span lang="ur">ہم نے تمہاری تخلیق کی ابتدا کی، پھر تمہاری صورت بنائی، پھر فرشتوں سے کہا آدمؑ کو سجدہ کرو اس حکم پر سب نے سجدہ کیا مگر ابلیس سجدہ کرنے والوں میں شامل نہ ہوا</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]] · [[tags/human_creation|Creation of Mankind]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]] · [[tags/human_creation|Creation of Mankind]]
 - [[7_12|12]] <span lang="ar" id="12"><span data-script="madani">قَالَ مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ</span><span data-script="indopak">قَالَ مَا مَنَعَكَ اَلَّا تَسْجُدَ اِذْ اَمَرْتُكَؕ قَالَ اَنَا خَيْرٌ مِّنْهُۚ خَلَقْتَنِيْ مِنْ نَّارٍ وَّخَلَقْتَهٗ مِنْ طِيْنٍ ۝١٢</span></span>
   <span lang="en">[Allah] said, "What prevented you from prostrating when I commanded you?" [Satan] said, "I am better than him. You created me from fire and created him from clay</span>
   <span lang="ur">پوچھا، "تجھے کس چیز نے سجدہ کرنے سے روکا جب کہ میں نے تجھ کو حکم دیا تھا؟" بولا، "میں اُس سے بہتر ہوں، تو نے مجھے آگ سے پیدا کیا ہے اور اُسے مٹی سے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[7_13|13]] <span lang="ar" id="13"><span data-script="madani">قَالَ فَٱهۡبِطۡ مِنۡهَا فَمَا يَكُونُ لَكَ أَن تَتَكَبَّرَ فِيهَا فَٱخۡرُجۡ إِنَّكَ مِنَ ٱلصَّـٰغِرِينَ</span><span data-script="indopak">قَالَ فَاهْبِطْ مِنْهَا فَمَا يَكُوْنُ لَكَ اَنْ تَتَكَبَّرَ فِيْهَا فَاخْرُجْ اِنَّكَ مِنَ الصّٰغِرِيْنَ ۝١٣</span></span>
   <span lang="en">[Allah] said, "Descend from Paradise, for it is not for you to be arrogant therein. So get out; indeed, you are of the debased</span>
   <span lang="ur">فرمایا، "اچھا تو یہاں سے نیچے اتر تجھے حق نہیں ہے کہ یہاں بڑائی کا گھمنڈ کرے نکل جا کہ در حقیقت تو ان لوگوں میں سے ہے جو خود اپنی ذلت چاہتے ہیں</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[7_14|14]] <span lang="ar" id="14"><span data-script="madani">قَالَ أَنظِرۡنِيٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ</span><span data-script="indopak">قَالَ اَنْظِرْنِيْٓ اِلٰي يَوْمِ يُبْعَثُوْنَ ۝١٤</span></span>
   <span lang="en">[Satan] said, "Reprieve me until the Day they are resurrected</span>
   <span lang="ur">بولا، "مجھے اُس دن تک مہلت دے جب کہ یہ سب دوبارہ اٹھائے جائیں گے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]]
+  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]]
 - [[7_15|15]] <span lang="ar" id="15"><span data-script="madani">قَالَ إِنَّكَ مِنَ ٱلۡمُنظَرِينَ</span><span data-script="indopak">قَالَ اِنَّكَ مِنَ الْمُنْظَرِيْنَ ۝١٥</span></span>
   <span lang="en">[Allah] said, "Indeed, you are of those reprieved</span>
   <span lang="ur">فرمایا، "تجھے مہلت ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]]
+  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]]
 - [[7_16|16]] <span lang="ar" id="16"><span data-script="madani">قَالَ فَبِمَآ أَغۡوَيۡتَنِي لَأَقۡعُدَنَّ لَهُمۡ صِرَٰطَكَ ٱلۡمُسۡتَقِيمَ</span><span data-script="indopak">قَالَ فَبِمَا͏ٓ اَغْوَيْتَنِيْ لَاَقْعُدَنَّ لَهُمْ صِرَاطَكَ الْمُسْتَقِيْمَ ۝١٦ۙ</span></span>
   <span lang="en">[Satan] said, "Because You have put me in error, I will surely sit in wait for them on Your straight path</span>
   <span lang="ur">بولا، "اچھا تو جس طرح تو نے مجھے گمراہی میں مبتلا کیا میں بھی اب تیری سیدھی راہ پر</span>
-  [[tags/shaytan|Shaytan]] · [[tags/hidayah|Guidance]] · [[tags/story_adam|Prophet Adam]]
+  [[tags/shaytan|Shaytan]] · [[tags/hidayah|Guidance]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]]
 - [[7_17|17]] <span lang="ar" id="17"><span data-script="madani">ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ</span><span data-script="indopak">ثُمَّ لَاٰتِيَنَّهُمْ مِّنْۢ بَيْنِ اَيْدِيْهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ اَيْمَانِهِمْ وَعَنْ شَمَا࢜ىِٕلِهِمْؕ وَلَا تَجِدُ اَكْثَرَهُمْ شٰكِرِيْنَ ۝١٧</span></span>
   <span lang="en">Then I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful [to You]</span>
   <span lang="ur">اِن انسانوں کی گھات میں لگا رہوں گا، آگے اور پیچھے، دائیں اور بائیں، ہر طرف سے اِن کو گھیروں گا اور تو ان میں سے اکثر کو شکر گزار نہ پائے گا</span>
-  [[tags/shaytan|Shaytan]] · [[tags/shukr|Shukr]] · [[tags/story_adam|Prophet Adam]]
+  [[tags/shaytan|Shaytan]] · [[tags/shukr|Shukr]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]]
 - [[7_18|18]] <span lang="ar" id="18"><span data-script="madani">قَالَ ٱخۡرُجۡ مِنۡهَا مَذۡءُومٗا مَّدۡحُورٗاۖ لَّمَن تَبِعَكَ مِنۡهُمۡ لَأَمۡلَأَنَّ جَهَنَّمَ مِنكُمۡ أَجۡمَعِينَ</span><span data-script="indopak">قَالَ اخْرُجْ مِنْهَا مَذْءُوْمًا مَّدْحُوْرًاؕ لَمَنْ تَبِعَكَ مِنْهُمْ لَاَمْلَـَٔنَّ جَهَنَّمَ مِنْكُمْ اَجْمَعِيْنَ ۝١٨</span></span>
   <span lang="en">[Allah] said, "Get out of Paradise, reproached and expelled. Whoever follows you among them - I will surely fill Hell with you, all together</span>
   <span lang="ur">فرمایا، " نکل جا یہاں سے ذلیل اور ٹھکرایا ہوا یقین رکھ کہ اِن میں سے جو تیری پیروی کریں گے، تجھ سمیت ان سب سے جہنم کو بھر دوں گا</span>
-  [[tags/shaytan|Shaytan]] · [[tags/jahannam|Jahannam]] · [[tags/story_adam|Prophet Adam]]
+  [[tags/shaytan|Shaytan]] · [[tags/jahannam|Jahannam]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]]
 - [[7_19|19]] <span lang="ar" id="19"><span data-script="madani">وَيَـٰٓـَٔادَمُ ٱسۡكُنۡ أَنتَ وَزَوۡجُكَ ٱلۡجَنَّةَ فَكُلَا مِنۡ حَيۡثُ شِئۡتُمَا وَلَا تَقۡرَبَا هَٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّـٰلِمِينَ</span><span data-script="indopak">وَيٰٓاٰدَمُ اسْكُنْ اَنْتَ وَزَوْجُكَ الْجَنَّةَ فَكُلَا مِنْ حَيْثُ شِي͏ٔ͏ْتُمَا وَلَا تَقْرَبَا هٰذِهِ الشَّجَرَةَ فَتَكُوْنَا مِنَ الظّٰلِمِيْنَ ۝١٩</span></span>
   <span lang="en">And "O Adam, dwell, you and your wife, in Paradise and eat from wherever you will but do not approach this tree, lest you be among the wrongdoers</span>
   <span lang="ur">اور اے آدمؑ، تو اور تیری بیوی، دونوں اس جنت میں رہو، جہاں جس چیز کو تمہارا جی چاہے کھاؤ، مگر اس درخت کے پاس نہ پھٹکنا ورنہ ظالموں میں سے ہو جاؤ گے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/jannah|Jannah]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/jannah|Jannah]] · [[tags/trial_test|Trials & Tests]]
 - [[7_20|20]] <span lang="ar" id="20"><span data-script="madani">فَوَسۡوَسَ لَهُمَا ٱلشَّيۡطَٰنُ لِيُبۡدِيَ لَهُمَا مَا وُۥرِيَ عَنۡهُمَا مِن سَوۡءَٰتِهِمَا وَقَالَ مَا نَهَىٰكُمَا رَبُّكُمَا عَنۡ هَٰذِهِ ٱلشَّجَرَةِ إِلَّآ أَن تَكُونَا مَلَكَيۡنِ أَوۡ تَكُونَا مِنَ ٱلۡخَٰلِدِينَ</span><span data-script="indopak">فَوَسْوَسَ لَهُمَا الشَّيْطٰنُ لِيُبْدِيَ لَهُمَا مَا وٗرِيَ عَنْهُمَا مِنْ سَوْاٰتِهِمَا وَقَالَ مَا نَهٰىكُمَا رَبُّكُمَا عَنْ هٰذِهِ الشَّجَرَةِ اِلَّا͏ٓ اَنْ تَكُوْنَا مَلَكَيْنِ اَوْ تَكُوْنَا مِنَ الْخٰلِدِيْنَ ۝٢٠</span></span>
   <span lang="en">But Satan whispered to them to make apparent to them that which was concealed from them of their private parts. He said, "Your Lord did not forbid you this tree except that you become angels or become of the immortal</span>
   <span lang="ur">پھر شیطان نے اُن کو بہکایا تاکہ ان کی شرمگاہیں جو ایک دوسرے سے چھپائی گئی تھیں ان کے سامنے کھول دے اس نے ان سے کہا، "تمہارے رب نے تمہیں جو اس درخت سے روکا ہے اس کی وجہ اِس کے سوا کچھ نہیں ہے کہ کہیں تم فرشتے نہ بن جاؤ، یا تمہیں ہمیشگی کی زندگی حاصل نہ ہو جائے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/haya|Haya]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/haya|Haya]]
 - [[7_21|21]] <span lang="ar" id="21"><span data-script="madani">وَقَاسَمَهُمَآ إِنِّي لَكُمَا لَمِنَ ٱلنَّـٰصِحِينَ</span><span data-script="indopak">وَقَاسَمَهُمَا͏ٓ اِنِّيْ لَكُمَا لَمِنَ النّٰصِحِيْنَ ۝٢١ۙ</span></span>
   <span lang="en">And he swore [by Allah] to them, "Indeed, I am to you from among the sincere advisors</span>
   <span lang="ur">اور اس نے قسم کھا کر ان سے کہا کہ میں تمہارا سچا خیر خواہ ہوں</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/sidq|Sidq]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/sidq|Sidq]]
 - [[7_22|22]] <span lang="ar" id="22"><span data-script="madani">فَدَلَّىٰهُمَا بِغُرُورٖۚ فَلَمَّا ذَاقَا ٱلشَّجَرَةَ بَدَتۡ لَهُمَا سَوۡءَٰتُهُمَا وَطَفِقَا يَخۡصِفَانِ عَلَيۡهِمَا مِن وَرَقِ ٱلۡجَنَّةِۖ وَنَادَىٰهُمَا رَبُّهُمَآ أَلَمۡ أَنۡهَكُمَا عَن تِلۡكُمَا ٱلشَّجَرَةِ وَأَقُل لَّكُمَآ إِنَّ ٱلشَّيۡطَٰنَ لَكُمَا عَدُوّٞ مُّبِينٞ</span><span data-script="indopak">فَدَلّٰىهُمَا بِغُرُوْرٍۚ فَلَمَّا ذَاقَا الشَّجَرَةَ بَدَتْ لَهُمَا سَوْاٰتُهُمَا وَطَفِقَا يَخْصِفٰنِ عَلَيْهِمَا مِنْ وَّرَقِ الْجَنَّةِؕ وَنَادٰىهُمَا رَبُّهُمَا͏ٓ اَلَمْ اَنْهَكُمَا عَنْ تِلْكُمَا الشَّجَرَةِ وَاَقُلْ لَّكُمَا͏ٓ اِنَّ الشَّيْطٰنَ لَكُمَا عَدُوٌّ مُّبِيْنٌ ۝٢٢</span></span>
   <span lang="en">So he made them fall, through deception. And when they tasted of the tree, their private parts became apparent to them, and they began to fasten together over themselves from the leaves of Paradise. And their Lord called to them, "Did I not forbid you from that tree and tell you that Satan is to you a clear enemy</span>
   <span lang="ur">اس طرح دھو کا دے کر وہ ان دونوں کو رفتہ رفتہ اپنے ڈھب پرلے آیا آخرکار جب انہوں نے اس درخت کا مزا چکھا تو ان کے ستر ایک دوسرے کے سامنے کھل گئے اور اپنے جسموں کو جنت کے پتوں سے ڈھانکنے لگے تب ان کے رب نے انہیں پکارا، " کیا میں نے تمہیں اس درخت سے نہ روکا تھا اور نہ کہا تھا کہ شیطان تمہارا کھلا دشمن ہے؟</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/haya|Haya]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/haya|Haya]]
 - [[7_23|23]] <span lang="ar" id="23"><span data-script="madani">قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ</span><span data-script="indopak">قَالَا رَبَّنَا ظَلَمْنَا͏ٓ اَنْفُسَنَاࣝ وَاِنْ لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُوْنَنَّ مِنَ الْخٰسِرِيْنَ ۝٢٣</span></span>
   <span lang="en">They said, "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers</span>
   <span lang="ur">دونوں بول اٹھے، "اے رب، ہم نے اپنے اوپر ستم کیا، اب اگر تو نے ہم سے در گزر نہ فرمایا اور رحم نہ کیا تو یقیناً ہم تباہ ہو جائیں گے</span>
@@ -220,7 +224,7 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[7_27|27]] <span lang="ar" id="27"><span data-script="madani">يَٰبَنِيٓ ءَادَمَ لَا يَفۡتِنَنَّكُمُ ٱلشَّيۡطَٰنُ كَمَآ أَخۡرَجَ أَبَوَيۡكُم مِّنَ ٱلۡجَنَّةِ يَنزِعُ عَنۡهُمَا لِبَاسَهُمَا لِيُرِيَهُمَا سَوۡءَٰتِهِمَآۚ إِنَّهُۥ يَرَىٰكُمۡ هُوَ وَقَبِيلُهُۥ مِنۡ حَيۡثُ لَا تَرَوۡنَهُمۡۗ إِنَّا جَعَلۡنَا ٱلشَّيَٰطِينَ أَوۡلِيَآءَ لِلَّذِينَ لَا يُؤۡمِنُونَ</span><span data-script="indopak">يٰبَنِيْٓ اٰدَمَ لَا يَفْتِنَنَّكُمُ الشَّيْطٰنُ كَمَا͏ٓ اَخْرَجَ اَبَوَيْكُمْ مِّنَ الْجَنَّةِ يَنْزِعُ عَنْهُمَا لِبَاسَهُمَا لِيُرِيَهُمَا سَوْاٰتِهِمَاؕ اِنَّهٗ يَرٰىكُمْ هُوَ وَقَبِيْلُهٗ مِنْ حَيْثُ لَا تَرَوْنَهُمْؕ اِنَّا جَعَلْنَا الشَّيٰطِيْنَ اَوْلِيَا࢜ءَ لِلَّذِيْنَ لَا يُو͏ٔ͏ْمِنُوْنَ ۝٢٧</span></span>
   <span lang="en">O children of Adam, let not Satan tempt you as he removed your parents from Paradise, stripping them of their clothing to show them their private parts. Indeed, he sees you, he and his tribe, from where you do not see them. Indeed, We have made the devils allies to those who do not believe</span>
   <span lang="ur">اے بنی آدم، ایسا نہ ہو کہ شیطان تمہیں پھر اُسی طرح فتنے میں مبتلا کر دے جس طرح اس نے تمہارے والدین کو جنت سے نکلوایا تھا اور ا ن کے لباس ان پر سے اتروا دیے تھے تاکہ ان کی شرمگاہیں ایک دوسرے کے سامنے کھولے وہ اور اس کے ساتھی تمہیں ایسی جگہ سے دیکھتے ہیں جہاں سے تم انہیں نہیں دیکھ سکتے اِن شیاطین کو ہم نے اُن لوگوں کا سرپرست بنا دیا ہے جو ایمان نہیں لاتے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]] · [[tags/haya|Haya]] · [[tags/wala_bara|Alliances & Loyalty]]
+  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/haya|Haya]] · [[tags/wala_bara|Alliances & Loyalty]]
 - [[7_28|28]] <span lang="ar" id="28"><span data-script="madani">وَإِذَا فَعَلُواْ فَٰحِشَةٗ قَالُواْ وَجَدۡنَا عَلَيۡهَآ ءَابَآءَنَا وَٱللَّهُ أَمَرَنَا بِهَاۗ قُلۡ إِنَّ ٱللَّهَ لَا يَأۡمُرُ بِٱلۡفَحۡشَآءِۖ أَتَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ</span><span data-script="indopak">وَاِذَا فَعَلُوْا فَاحِشَةً قَالُوْا وَجَدْنَا عَلَيْهَا͏ٓ اٰبَا࢜ءَنَا وَاللّٰهُ اَمَرَنَا بِهَاؕ قُلْ اِنَّ اللّٰهَ لَا يَاْمُرُ بِالْفَحْشَا࢜ءِؕ اَتَقُوْلُوْنَ عَلَي اللّٰهِ مَا لَا تَعْلَمُوْنَ ۝٢٨</span></span>
   <span lang="en">And when they commit an immorality, they say, "We found our fathers doing it, and Allah has ordered us to do it." Say, "Indeed, Allah does not order immorality. Do you say about Allah that which you do not know</span>
   <span lang="ur">یہ لوگ جب کوئی شرمناک کام کرتے ہیں تو کہتے ہیں ہم نے اپنے باپ دادا کو اسی طریقہ پر پایا ہے اور اللہ ہی نے ہمیں ایسا کرنے کا حکم دیا ہے اِن سے کہو اللہ بے حیائی کا حکم کبھی نہیں دیا کرتا کیا تم اللہ کا نام لے کر وہ باتیں کہتے ہو جن کے متعلق تمہیں علم نہیں ہے (وہ اللہ کی طرف سے ہیں)؟</span>
@@ -524,143 +528,143 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[7_103|103]] <span lang="ar" id="103"><span data-script="madani">ثُمَّ بَعَثۡنَا مِنۢ بَعۡدِهِم مُّوسَىٰ بِـَٔايَٰتِنَآ إِلَىٰ فِرۡعَوۡنَ وَمَلَإِيْهِۦ فَظَلَمُواْ بِهَاۖ فَٱنظُرۡ كَيۡفَ كَانَ عَٰقِبَةُ ٱلۡمُفۡسِدِينَ</span><span data-script="indopak">ثُمَّ بَعَثْنَا مِنْۢ بَعْدِهِمْ مُّوْسٰي بِاٰيٰتِنَا͏ٓ اِلٰي فِرْعَوْنَ وَمَلَا۟ىِٕهٖ فَظَلَمُوْا بِهَاۚ فَانْظُرْ كَيْفَ كَانَ عَاقِبَةُ الْمُفْسِدِيْنَ ۝١٠٣</span></span>
   <span lang="en">Then We sent after them Moses with Our signs to Pharaoh and his establishment, but they were unjust toward them. So see how was the end of the corrupters</span>
   <span lang="ur">پھر اُن قوموں کے بعد (جن کا ذکر اوپر کیا گیا) ہم نے موسیٰؑ کو اپنی نشانیوں کے ساتھ فرعون اور اس کی قوم کے سرداروں کے پاس بھیجا مگر انہوں نے بھی ہماری نشانیوں کے ساتھ ظلم کیا، پس دیکھو کہ ان مفسدوں کا کیا انجام ہوا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
 - [[7_104|104]] <span lang="ar" id="104"><span data-script="madani">وَقَالَ مُوسَىٰ يَٰفِرۡعَوۡنُ إِنِّي رَسُولٞ مِّن رَّبِّ ٱلۡعَٰلَمِينَ</span><span data-script="indopak">وَقَالَ مُوْسٰي يٰفِرْعَوْنُ اِنِّيْ رَسُوْلٌ مِّنْ رَّبِّ الْعٰلَمِيْنَ ۝١٠٤ۙ</span></span>
   <span lang="en">And Moses said, "O Pharaoh, I am a messenger from the Lord of the worlds</span>
   <span lang="ur">موسیٰؑ نے کہا "اے فرعون، میں کائنات کے مالک کی طرف سے بھیجا ہوا آیا ہو ں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/prophethood|Prophethood]]
 - [[7_105|105]] <span lang="ar" id="105"><span data-script="madani">حَقِيقٌ عَلَىٰٓ أَن لَّآ أَقُولَ عَلَى ٱللَّهِ إِلَّا ٱلۡحَقَّۚ قَدۡ جِئۡتُكُم بِبَيِّنَةٖ مِّن رَّبِّكُمۡ فَأَرۡسِلۡ مَعِيَ بَنِيٓ إِسۡرَـٰٓءِيلَ</span><span data-script="indopak">حَقِيْقٌ عَلٰٓي اَنْ لَّا͏ٓ اَقُوْلَ عَلَي اللّٰهِ اِلَّا الْحَقَّؕ قَدْ جِي͏ٔ͏ْتُكُمْ بِبَيِّنَةٍ مِّنْ رَّبِّكُمْ فَاَرْسِلْ مَعِيَ بَنِيْٓ اِسْرَا࢜ءِيْلَ ۝١٠٥ؕ</span></span>
   <span lang="en">[Who is] obligated not to say about Allah except the truth. I have come to you with clear evidence from your Lord, so send with me the Children of Israel</span>
   <span lang="ur">میرا منصب یہی ہے کہ اللہ کا نام لے کر کوئی بات حق کے سوا نہ کہوں، میں تم لوگوں کے پاس تمہارے رب کی طرف سے صریح دلیل ماموریت لے کر آیا ہوں، لہٰذا تو بنی اسرائیل کو میرے ساتھ بھیج دے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/sidq|Sidq]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/sidq|Sidq]]
 - [[7_106|106]] <span lang="ar" id="106"><span data-script="madani">قَالَ إِن كُنتَ جِئۡتَ بِـَٔايَةٖ فَأۡتِ بِهَآ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ</span><span data-script="indopak">قَالَ اِنْ كُنْتَ جِي͏ٔ͏ْتَ بِاٰيَةٍ فَاْتِ بِهَا͏ٓ اِنْ كُنْتَ مِنَ الصّٰدِقِيْنَ ۝١٠٦</span></span>
   <span lang="en">[Pharaoh] said, "If you have come with a sign, then bring it forth, if you should be of the truthful</span>
   <span lang="ur">فرعون نے کہا "اگر تو کوئی نشانی لایا ہے اور اپنے دعوے میں سچا ہے تو اسے پیش کر</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[7_107|107]] <span lang="ar" id="107"><span data-script="madani">فَأَلۡقَىٰ عَصَاهُ فَإِذَا هِيَ ثُعۡبَانٞ مُّبِينٞ</span><span data-script="indopak">فَاَلْقٰي عَصَاهُ فَاِذَا هِيَ ثُعْبَانٌ مُّبِيْنٌ ۝١٠٧ۚۖ</span></span>
   <span lang="en">So Moses threw his staff, and suddenly it was a serpent, manifest</span>
   <span lang="ur">موسیٰؑ نے اپنا عصا پھینکا اور یکا یک وہ ایک جیتا جاگتا اژدہا تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[7_108|108]] <span lang="ar" id="108"><span data-script="madani">وَنَزَعَ يَدَهُۥ فَإِذَا هِيَ بَيۡضَآءُ لِلنَّـٰظِرِينَ</span><span data-script="indopak">وَّنَزَعَ يَدَهٗ فَاِذَا هِيَ بَيْضَا࢜ءُ لِلنّٰظِرِيْنَ ۝١٠٨ࣖ</span></span>
   <span lang="en">And he drew out his hand; thereupon it was white [with radiance] for the observers</span>
   <span lang="ur">اس نے اپنی جیب سے ہاتھ نکالا اور سب دیکھنے والوں کے سامنے وہ چمک رہا تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[7_109|109]] <span lang="ar" id="109"><span data-script="madani">قَالَ ٱلۡمَلَأُ مِن قَوۡمِ فِرۡعَوۡنَ إِنَّ هَٰذَا لَسَٰحِرٌ عَلِيمٞ</span><span data-script="indopak">قَالَ الْمَلَاُ مِنْ قَوْمِ فِرْعَوْنَ اِنَّ هٰذَا لَسٰحِرٌ عَلِيْمٌ ۝١٠٩ۙ</span></span>
   <span lang="en">Said the eminent among the people of Pharaoh, "Indeed, this is a learned magician</span>
   <span lang="ur">ا س پر فرعون کی قوم کے سرداروں نے آپس میں کہا کہ "یقیناً یہ شخص بڑا ماہر جادو گر ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]]
 - [[7_110|110]] <span lang="ar" id="110"><span data-script="madani">يُرِيدُ أَن يُخۡرِجَكُم مِّنۡ أَرۡضِكُمۡۖ فَمَاذَا تَأۡمُرُونَ</span><span data-script="indopak">يُّرِيْدُ اَنْ يُّخْرِجَكُمْ مِّنْ اَرْضِكُمْۚ فَمَاذَا تَاْمُرُوْنَ ۝١١٠</span></span>
   <span lang="en">Who wants to expel you from your land [through magic], so what do you instruct</span>
   <span lang="ur">تمہیں تمہاری زمین سے بے دخل کرنا چاہتا ہے، اب کہو کیا کہتے ہو؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[7_111|111]] <span lang="ar" id="111"><span data-script="madani">قَالُوٓاْ أَرۡجِهۡ وَأَخَاهُ وَأَرۡسِلۡ فِي ٱلۡمَدَآئِنِ حَٰشِرِينَ</span><span data-script="indopak">قَالُوْٓا اَرْجِهْ وَاَخَاهُ وَاَرْسِلْ فِي الْمَدَا࢜ىِٕنِ حٰشِرِيْنَ ۝١١١ۙ</span></span>
   <span lang="en">They said, "Postpone [the matter of] him and his brother and send among the cities gatherers</span>
   <span lang="ur">پھر اُن سب نے فرعون کو مشورہ دیا کہ اسے اور اس کے بھائی کو انتظار میں رکھیے اور تمام شہروں میں ہرکارے بھیج دیجیے</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[7_112|112]] <span lang="ar" id="112"><span data-script="madani">يَأۡتُوكَ بِكُلِّ سَٰحِرٍ عَلِيمٖ</span><span data-script="indopak">يَاْتُوْكَ بِكُلِّ سٰحِرٍ عَلِيْمٍ ۝١١٢</span></span>
   <span lang="en">Who will bring you every learned magician</span>
   <span lang="ur">کہ ہر ماہر فن جادوگر کو آپ کے پاس لے آئیں</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[7_113|113]] <span lang="ar" id="113"><span data-script="madani">وَجَآءَ ٱلسَّحَرَةُ فِرۡعَوۡنَ قَالُوٓاْ إِنَّ لَنَا لَأَجۡرًا إِن كُنَّا نَحۡنُ ٱلۡغَٰلِبِينَ</span><span data-script="indopak">وَجَا࢜ءَ السَّحَرَةُ فِرْعَوْنَ قَالُوْٓا اِنَّ لَنَا لَاَجْرًا اِنْ كُنَّا نَحْنُ الْغٰلِبِيْنَ ۝١١٣</span></span>
   <span lang="en">And the magicians came to Pharaoh. They said, "Indeed for us is a reward if we are the predominant</span>
   <span lang="ur">چنانچہ جادوگر فرعون کے پاس آ گئے اُنہوں نے "اگر ہم غالب رہے تو ہمیں اس کا صلہ تو ضرور ملے گا؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dunya|Dunya]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dunya|Dunya]]
 - [[7_114|114]] <span lang="ar" id="114"><span data-script="madani">قَالَ نَعَمۡ وَإِنَّكُمۡ لَمِنَ ٱلۡمُقَرَّبِينَ</span><span data-script="indopak">قَالَ نَعَمْ وَاِنَّكُمْ لَمِنَ الْمُقَرَّبِيْنَ ۝١١٤</span></span>
   <span lang="en">He said, "Yes, and, [moreover], you will be among those made near [to me]</span>
   <span lang="ur">فرعون نے جواب دیا "ہاں، اور تم مقرب بارگاہ ہو گے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dunya|Dunya]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dunya|Dunya]]
 - [[7_115|115]] <span lang="ar" id="115"><span data-script="madani">قَالُواْ يَٰمُوسَىٰٓ إِمَّآ أَن تُلۡقِيَ وَإِمَّآ أَن نَّكُونَ نَحۡنُ ٱلۡمُلۡقِينَ</span><span data-script="indopak">قَالُوْا يٰمُوْسٰٓي اِمَّا͏ٓ اَنْ تُلْقِيَ وَاِمَّا͏ٓ اَنْ نَّكُوْنَ نَحْنُ الْمُلْقِيْنَ ۝١١٥</span></span>
   <span lang="en">They said, "O Moses, either you throw [your staff], or we will be the ones to throw [first]</span>
   <span lang="ur">پھر اُنہوں نے موسیٰؑ سے کہا "تم پھینکتے ہو یا ہم پھینکیں؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[7_116|116]] <span lang="ar" id="116"><span data-script="madani">قَالَ أَلۡقُواْۖ فَلَمَّآ أَلۡقَوۡاْ سَحَرُوٓاْ أَعۡيُنَ ٱلنَّاسِ وَٱسۡتَرۡهَبُوهُمۡ وَجَآءُو بِسِحۡرٍ عَظِيمٖ</span><span data-script="indopak">قَالَ اَلْقُوْاۚ فَلَمَّا͏ٓ اَلْقَوْا سَحَرُوْٓا اَعْيُنَ النَّاسِ وَاسْتَرْهَبُوْهُمْ وَجَا࢜ءُوْ بِسِحْرٍ عَظِيْمٍ ۝١١٦</span></span>
   <span lang="en">He said, "Throw," and when they threw, they bewitched the eyes of the people and struck terror into them, and they presented a great [feat of] magic</span>
   <span lang="ur">موسیٰؑ نے جواب دیا "تم ہی پھینکو" انہوں نے جو اپنے آنچھر پھینکے تو نگاہوں کو مسحور اور دلوں کو خوف زدہ کر دیا اور بڑا ہی زبردست جادو بنا لائے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shaytan|Shaytan]]
 - [[7_117|117]] <span lang="ar" id="117"><span data-script="madani">۞وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰٓ أَنۡ أَلۡقِ عَصَاكَۖ فَإِذَا هِيَ تَلۡقَفُ مَا يَأۡفِكُونَ</span><span data-script="indopak">وَاَوْحَيْنَا͏ٓ اِلٰي مُوْسٰٓي اَنْ اَلْقِ عَصَاكَۚ فَاِذَا هِيَ تَلْقَفُ مَا يَاْفِكُوْنَ ۝١١٧ۚ</span></span>
   <span lang="en">And We inspired to Moses, "Throw your staff," and at once it devoured what they were falsifying</span>
   <span lang="ur">ہم نے موسیٰؑ کو اشارہ کیا کہ پھینک اپنا عصا اس کا پھینکنا تھا کہ آن کی آن میں وہ ان کے اس جھوٹے طلسم کو نگلتا چلا گیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[7_118|118]] <span lang="ar" id="118"><span data-script="madani">فَوَقَعَ ٱلۡحَقُّ وَبَطَلَ مَا كَانُواْ يَعۡمَلُونَ</span><span data-script="indopak">فَوَقَعَ الْحَقُّ وَبَطَلَ مَا كَانُوْا يَعْمَلُوْنَ ۝١١٨ۚ</span></span>
   <span lang="en">So the truth was established, and abolished was what they were doing</span>
   <span lang="ur">اس طرح جو حق تھا وہ حق ثابت ہوا اور جو کچھ اُنہوں نے بنا رکھا تھا وہ باطل ہو کر رہ گیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[7_119|119]] <span lang="ar" id="119"><span data-script="madani">فَغُلِبُواْ هُنَالِكَ وَٱنقَلَبُواْ صَٰغِرِينَ</span><span data-script="indopak">فَغُلِبُوْا هُنَالِكَ وَانْقَلَبُوْا صٰغِرِيْنَ ۝١١٩ۚ</span></span>
   <span lang="en">And Pharaoh and his people were overcome right there and became debased</span>
   <span lang="ur">فرعون اور اس کے ساتھی میدان مقابلہ میں مغلوب ہوئے اور (فتح مند ہونے کے بجائے) الٹے ذلیل ہو گئے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]]
 - [[7_120|120]] <span lang="ar" id="120"><span data-script="madani">وَأُلۡقِيَ ٱلسَّحَرَةُ سَٰجِدِينَ</span><span data-script="indopak">وَاُلْقِيَ السَّحَرَةُ سٰجِدِيْنَ ۝١٢٠ۚۖ</span></span>
   <span lang="en">And the magicians fell down in prostration [to Allah]</span>
   <span lang="ur">اور جادوگروں کا حال یہ ہوا کہ گویا کسی چیز نے اندر سے انہیں سجدے میں گرا دیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]] · [[tags/salah|Salah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]] · [[tags/salah|Salah]]
 - [[7_121|121]] <span lang="ar" id="121"><span data-script="madani">قَالُوٓاْ ءَامَنَّا بِرَبِّ ٱلۡعَٰلَمِينَ</span><span data-script="indopak">قَالُوْٓا اٰمَنَّا بِرَبِّ الْعٰلَمِيْنَ ۝١٢١ۙ</span></span>
   <span lang="en">They said, "We have believed in the Lord of the worlds</span>
   <span lang="ur">کہنے لگے "ہم نے مان لیا رب العالمین کو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]]
 - [[7_122|122]] <span lang="ar" id="122"><span data-script="madani">رَبِّ مُوسَىٰ وَهَٰرُونَ</span><span data-script="indopak">رَبِّ مُوْسٰي وَهٰرُوْنَ ۝١٢٢</span></span>
   <span lang="en">The Lord of Moses and Aaron</span>
   <span lang="ur">اُس رب کو جسے موسیٰؑ اور ہارونؑ مانتے ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/iman|Iman]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]]
 - [[7_123|123]] <span lang="ar" id="123"><span data-script="madani">قَالَ فِرۡعَوۡنُ ءَامَنتُم بِهِۦ قَبۡلَ أَنۡ ءَاذَنَ لَكُمۡۖ إِنَّ هَٰذَا لَمَكۡرٞ مَّكَرۡتُمُوهُ فِي ٱلۡمَدِينَةِ لِتُخۡرِجُواْ مِنۡهَآ أَهۡلَهَاۖ فَسَوۡفَ تَعۡلَمُونَ</span><span data-script="indopak">قَالَ فِرْعَوْنُ اٰمَنْتُمْ بِهٖ قَبْلَ اَنْ اٰذَنَ لَكُمْۚ اِنَّ هٰذَا لَمَكْرٌ مَّكَرْتُمُوْهُ فِي الْمَدِيْنَةِ لِتُخْرِجُوْا مِنْهَا͏ٓ اَهْلَهَاۚ فَسَوْفَ تَعْلَمُوْنَ ۝١٢٣</span></span>
   <span lang="en">Said Pharaoh, "You believed in him before I gave you permission. Indeed, this is a conspiracy which you conspired in the city to expel therefrom its people. But you are going to know</span>
   <span lang="ur">فرعون نے کہا "تم اس پر ایمان لے آئے قبل اس کے کہ میں تمہیں اجازت دوں؟ یقیناً یہ کوئی خفیہ ساز ش تھی جو تم لوگوں نے اس دارالسلطنت میں کی تاکہ اس کے مالکوں کو اقتدار سے بے دخل کر دو اچھا توا س کا نتیجہ اب تمہیں معلوم ہوا جاتا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[7_124|124]] <span lang="ar" id="124"><span data-script="madani">لَأُقَطِّعَنَّ أَيۡدِيَكُمۡ وَأَرۡجُلَكُم مِّنۡ خِلَٰفٖ ثُمَّ لَأُصَلِّبَنَّكُمۡ أَجۡمَعِينَ</span><span data-script="indopak">لَاُقَطِّعَنَّ اَيْدِيَكُمْ وَاَرْجُلَكُمْ مِّنْ خِلَافٍ ثُمَّ لَاُصَلِّبَنَّكُمْ اَجْمَعِيْنَ ۝١٢٤</span></span>
   <span lang="en">I will surely cut off your hands and your feet on opposite sides; then I will surely crucify you all</span>
   <span lang="ur">میں تمہارے ہاتھ پاؤں مخالف سمتوں سے کٹوا دوں گا اور اس کے بعد تم سب کو سولی پر چڑھاؤں گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[7_125|125]] <span lang="ar" id="125"><span data-script="madani">قَالُوٓاْ إِنَّآ إِلَىٰ رَبِّنَا مُنقَلِبُونَ</span><span data-script="indopak">قَالُوْٓا اِنَّا͏ٓ اِلٰي رَبِّنَا مُنْقَلِبُوْنَ ۝١٢٥ۚ</span></span>
   <span lang="en">They said, "Indeed, to our Lord we will return</span>
   <span lang="ur">انہوں نے جواب دیا "بہر حال ہمیں پلٹنا اپنے رب ہی کی طرف ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]] · [[tags/death_reminder|Death & the Grave]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]] · [[tags/death_reminder|Death & the Grave]]
 - [[7_126|126]] <span lang="ar" id="126"><span data-script="madani">وَمَا تَنقِمُ مِنَّآ إِلَّآ أَنۡ ءَامَنَّا بِـَٔايَٰتِ رَبِّنَا لَمَّا جَآءَتۡنَاۚ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ</span><span data-script="indopak">وَمَا تَنْقِمُ مِنَّا͏ٓ اِلَّا͏ٓ اَنْ اٰمَنَّا بِاٰيٰتِ رَبِّنَا لَمَّا جَا࢜ءَتْنَاؕ رَبَّنَا͏ٓ اَفْرِغْ عَلَيْنَا صَبْرًا وَّتَوَفَّنَا مُسْلِمِيْنَ ۝١٢٦ࣖ</span></span>
   <span lang="en">And you do not resent us except because we believed in the signs of our Lord when they came to us. Our Lord, pour upon us patience and let us die as Muslims [in submission to You]</span>
   <span lang="ur">تو جس بات پر ہم سے انتقام لینا چاہتا ہے وہ اِس کے سوا کچھ نہیں کہ ہمارے رب کی نشانیاں جب ہمارے سامنے آ گئیں تو ہم نے انہیں مان لیا اے رب، ہم پر صبر کا فیضان کر اور ہمیں دنیا سے اٹھا تو اِس حال میں کہ ہم تیرے فرماں بردار ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/sabr|Sabr]] · [[tags/iman|Iman]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/sabr|Sabr]] · [[tags/iman|Iman]]
 - [[7_127|127]] <span lang="ar" id="127"><span data-script="madani">وَقَالَ ٱلۡمَلَأُ مِن قَوۡمِ فِرۡعَوۡنَ أَتَذَرُ مُوسَىٰ وَقَوۡمَهُۥ لِيُفۡسِدُواْ فِي ٱلۡأَرۡضِ وَيَذَرَكَ وَءَالِهَتَكَۚ قَالَ سَنُقَتِّلُ أَبۡنَآءَهُمۡ وَنَسۡتَحۡيِۦ نِسَآءَهُمۡ وَإِنَّا فَوۡقَهُمۡ قَٰهِرُونَ</span><span data-script="indopak">وَقَالَ الْمَلَاُ مِنْ قَوْمِ فِرْعَوْنَ اَتَذَرُ مُوْسٰي وَقَوْمَهٗ لِيُفْسِدُوْا فِي الْاَرْضِ وَيَذَرَكَ وَاٰلِهَتَكَؕ قَالَ سَنُقَتِّلُ اَبْنَا࢜ءَهُمْ وَنَسْتَحْيٖ نِسَا࢜ءَهُمْۚ وَاِنَّا فَوْقَهُمْ قٰهِرُوْنَ ۝١٢٧</span></span>
   <span lang="en">And the eminent among the people of Pharaoh said," Will you leave Moses and his people to cause corruption in the land and abandon you and your gods?" [Pharaoh] said, "We will kill their sons and keep their women alive; and indeed, we are subjugators over them</span>
   <span lang="ur">فرعون سے اُس کی قوم کے سرداروں نے کہا "کیا تو موسیٰؑ اور اُس کی قوم کو یونہی چھوڑ دے گا کہ ملک میں فساد پھیلائیں اور وہ تیری اور تیرے معبودوں کی بندگی چھوڑ بیٹھے؟" فرعون نے جواب دیا "میں اُن کے بیٹوں کو قتل کراؤں گا اور اُن کی عورتوں کو جیتا رہنے دوں گا ہمارے اقتدار کی گرفت ان پر مضبوط ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[7_128|128]] <span lang="ar" id="128"><span data-script="madani">قَالَ مُوسَىٰ لِقَوۡمِهِ ٱسۡتَعِينُواْ بِٱللَّهِ وَٱصۡبِرُوٓاْۖ إِنَّ ٱلۡأَرۡضَ لِلَّهِ يُورِثُهَا مَن يَشَآءُ مِنۡ عِبَادِهِۦۖ وَٱلۡعَٰقِبَةُ لِلۡمُتَّقِينَ</span><span data-script="indopak">قَالَ مُوْسٰي لِقَوْمِهِ اسْتَعِيْنُوْا بِاللّٰهِ وَاصْبِرُوْاۚ اِنَّ الْاَرْضَ لِلّٰهِࣞۙ يُوْرِثُهَا مَنْ يَّشَا࢜ءُ مِنْ عِبَادِهٖؕ وَالْعَاقِبَةُ لِلْمُتَّقِيْنَ ۝١٢٨</span></span>
   <span lang="en">Said Moses to his people, "Seek help through Allah and be patient. Indeed, the earth belongs to Allah. He causes to inherit it whom He wills of His servants. And the [best] outcome is for the righteous</span>
   <span lang="ur">موسیٰؑ نے اپنی قوم سے کہا "اللہ سے مدد مانگو اور صبر کرو، زمین اللہ کی ہے، اپنے بندوں میں سے جس کو چاہتا ہے اس کا وارث بنا دیتا ہے، اور آخری کامیابی انہی کے لیے جو اس سے ڈرتے ہوئے کام کریں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]] · [[tags/tawakkul|Tawakkul]] · [[tags/taqwa|Taqwa]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/sabr|Sabr]] · [[tags/tawakkul|Tawakkul]] · [[tags/taqwa|Taqwa]] · [[tags/success_failure|Success & Failure]]
 - [[7_129|129]] <span lang="ar" id="129"><span data-script="madani">قَالُوٓاْ أُوذِينَا مِن قَبۡلِ أَن تَأۡتِيَنَا وَمِنۢ بَعۡدِ مَا جِئۡتَنَاۚ قَالَ عَسَىٰ رَبُّكُمۡ أَن يُهۡلِكَ عَدُوَّكُمۡ وَيَسۡتَخۡلِفَكُمۡ فِي ٱلۡأَرۡضِ فَيَنظُرَ كَيۡفَ تَعۡمَلُونَ</span><span data-script="indopak">قَالُوْٓا اُوْذِيْنَا مِنْ قَبْلِ اَنْ تَاْتِيَنَا وَمِنْۢ بَعْدِ مَا جِي͏ٔ͏ْتَنَاؕ قَالَ عَسٰي رَبُّكُمْ اَنْ يُّهْلِكَ عَدُوَّكُمْ وَيَسْتَخْلِفَكُمْ فِي الْاَرْضِ فَيَنْظُرَ كَيْفَ تَعْمَلُوْنَ ۝١٢٩ࣖ</span></span>
   <span lang="en">They said, "We have been harmed before you came to us and after you have come to us." He said, "Perhaps your Lord will destroy your enemy and grant you succession in the land and see how you will do</span>
   <span lang="ur">اس کی قوم کے لوگوں نے کہا "تیرے آنے سے پہلے بھی ہم ستائے جاتے تھے اور اب تیرے آنے پر بھی ستائے جا رہے ہیں" اس نے جواب دیا "قریب ہے وہ وقت کہ تمہارا رب تمہارے دشمن کو ہلاک کر دے اور تم کو زمین میں خلیفہ بنائے، پھر دیکھے کہ تم کیسے عمل کرتے ہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/hope_raja|Hope & Raja]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/hope_raja|Hope & Raja]] · [[tags/trial_test|Trials & Tests]]
 - [[7_130|130]] <span lang="ar" id="130"><span data-script="madani">وَلَقَدۡ أَخَذۡنَآ ءَالَ فِرۡعَوۡنَ بِٱلسِّنِينَ وَنَقۡصٖ مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمۡ يَذَّكَّرُونَ</span><span data-script="indopak">وَلَقَدْ اَخَذْنَا͏ٓ اٰلَ فِرْعَوْنَ بِالسِّنِيْنَ وَنَقْصٍ مِّنَ الثَّمَرٰتِ لَعَلَّهُمْ يَذَّكَّرُوْنَ ۝١٣٠</span></span>
   <span lang="en">And We certainly seized the people of Pharaoh with years of famine and a deficiency in fruits that perhaps they would be reminded</span>
   <span lang="ur">ہم نے فرعون کے لوگوں کو کئی سال تک قحط اور پیداوار کی کمی میں مبتلا رکھا کہ شاید ان کو ہوش آئے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/trial_test|Trials & Tests]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/trial_test|Trials & Tests]] · [[tags/history_lessons|Lessons from History]]
 - [[7_131|131]] <span lang="ar" id="131"><span data-script="madani">فَإِذَا جَآءَتۡهُمُ ٱلۡحَسَنَةُ قَالُواْ لَنَا هَٰذِهِۦۖ وَإِن تُصِبۡهُمۡ سَيِّئَةٞ يَطَّيَّرُواْ بِمُوسَىٰ وَمَن مَّعَهُۥٓۗ أَلَآ إِنَّمَا طَـٰٓئِرُهُمۡ عِندَ ٱللَّهِ وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ</span><span data-script="indopak">فَاِذَا جَا࢜ءَتْهُمُ الْحَسَنَةُ قَالُوْا لَنَا هٰذِهٖۚ وَاِنْ تُصِبْهُمْ سَيِّي͏ٔ͏َةٌ يَّطَّيَّرُوْا بِمُوْسٰي وَمَنْ مَّعَهٗؕ اَلَا͏ٓ اِنَّمَا طٰ࢜ىِٕرُهُمْ عِنْدَ اللّٰهِ وَلٰكِنَّ اَكْثَرَهُمْ لَا يَعْلَمُوْنَ ۝١٣١</span></span>
   <span lang="en">But when good came to them, they said, "This is ours [by right]." And if a bad [condition] struck them, they saw an evil omen in Moses and those with him. Unquestionably, their fortune is with Allah, but most of them do not know</span>
   <span lang="ur">مگر اُن کا حال یہ تھا کہ جب اچھا زمانہ آتا تو کہتے کہ ہم اِسی کے مستحق ہیں، اور جب برا زمانہ آتا تو موسیٰؑ اور اس کے ساتھیوں کو اپنے لیے فال بد ٹھیراتے، حالانکہ در حقیقت ان کی فال بد تو اللہ کے پاس تھی، مگر ان میں سے اکثر بے علم تھے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shukr|Shukr]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shukr|Shukr]] · [[tags/kufr|Kufr]]
 - [[7_132|132]] <span lang="ar" id="132"><span data-script="madani">وَقَالُواْ مَهۡمَا تَأۡتِنَا بِهِۦ مِنۡ ءَايَةٖ لِّتَسۡحَرَنَا بِهَا فَمَا نَحۡنُ لَكَ بِمُؤۡمِنِينَ</span><span data-script="indopak">وَقَالُوْا مَهْمَا تَاْتِنَا بِهٖ مِنْ اٰيَةٍ لِّتَسْحَرَنَا بِهَاۙ فَمَا نَحْنُ لَكَ بِمُو͏ٔ͏ْمِنِيْنَ ۝١٣٢</span></span>
   <span lang="en">And they said, "No matter what sign you bring us with which to bewitch us, we will not be believers in you</span>
   <span lang="ur">انہوں نے موسیٰؑ سے کہا کہ "تو ہمیں مسحور کرنے کے لیے خواہ کوئی نشانی لے آئے، ہم تو تیری بات ماننے والے نہیں ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]]
 - [[7_133|133]] <span lang="ar" id="133"><span data-script="madani">فَأَرۡسَلۡنَا عَلَيۡهِمُ ٱلطُّوفَانَ وَٱلۡجَرَادَ وَٱلۡقُمَّلَ وَٱلضَّفَادِعَ وَٱلدَّمَ ءَايَٰتٖ مُّفَصَّلَٰتٖ فَٱسۡتَكۡبَرُواْ وَكَانُواْ قَوۡمٗا مُّجۡرِمِينَ</span><span data-script="indopak">فَاَرْسَلْنَا عَلَيْهِمُ الطُّوْفَانَ وَالْجَرَادَ وَالْقُمَّلَ وَالضَّفَادِعَ وَالدَّمَ اٰيٰتٍ مُّفَصَّلٰتٍࣞ فَاسْتَكْبَرُوْا وَكَانُوْا قَوْمًا مُّجْرِمِيْنَ ۝١٣٣</span></span>
   <span lang="en">So We sent upon them the flood and locusts and lice and frogs and blood as distinct signs, but they were arrogant and were a criminal people</span>
   <span lang="ur">آخر کار ہم نے ان پر طوفان بھیجا، ٹڈی دل چھوڑے، سرسریاں پھیلائیں، مینڈک نکالے، اور خو ن برسایا یہ سب نشانیاں الگ الگ کر کے دکھائیں، مگر وہ سر کشی کیے چلے گئے اور وہ بڑے ہی مجرم لوگ تھے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
 - [[7_134|134]] <span lang="ar" id="134"><span data-script="madani">وَلَمَّا وَقَعَ عَلَيۡهِمُ ٱلرِّجۡزُ قَالُواْ يَٰمُوسَى ٱدۡعُ لَنَا رَبَّكَ بِمَا عَهِدَ عِندَكَۖ لَئِن كَشَفۡتَ عَنَّا ٱلرِّجۡزَ لَنُؤۡمِنَنَّ لَكَ وَلَنُرۡسِلَنَّ مَعَكَ بَنِيٓ إِسۡرَـٰٓءِيلَ</span><span data-script="indopak">وَلَمَّا وَقَعَ عَلَيْهِمُ الرِّجْزُ قَالُوْا يٰمُوْسَي ادْعُ لَنَا رَبَّكَ بِمَا عَهِدَ عِنْدَكَۚ لَىِٕنْ كَشَفْتَ عَنَّا الرِّجْزَ لَنُو͏ٔ͏ْمِنَنَّ لَكَ وَلَنُرْسِلَنَّ مَعَكَ بَنِيْٓ اِسْرَا࢜ءِيْلَ ۝١٣٤ۚ</span></span>
   <span lang="en">And when the punishment descended upon them, they said, "O Moses, invoke for us your Lord by what He has promised you. If you [can] remove the punishment from us, we will surely believe you, and we will send with you the Children of Israel</span>
   <span lang="ur">جب کبھی اُن پر بلا نازل ہو جاتی تو کہتے "اے موسیٰؑ، تجھے اپنے رب کی طرف سے جو منصب حاصل ہے اس کی بنا پر ہمارے حق میں دعا کر، اگر اب کے تو ہم پر سے یہ بلا ٹلوا دے تو ہم تیری بات مان لیں گے اور بنی اسرائیل کو تیرے ساتھ بھیج دیں گے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/amanah|Amanah & Promises]]
 - [[7_135|135]] <span lang="ar" id="135"><span data-script="madani">فَلَمَّا كَشَفۡنَا عَنۡهُمُ ٱلرِّجۡزَ إِلَىٰٓ أَجَلٍ هُم بَٰلِغُوهُ إِذَا هُمۡ يَنكُثُونَ</span><span data-script="indopak">فَلَمَّا كَشَفْنَا عَنْهُمُ الرِّجْزَ اِلٰٓي اَجَلٍ هُمْ بٰلِغُوْهُ اِذَا هُمْ يَنْكُثُوْنَ ۝١٣٥</span></span>
   <span lang="en">But when We removed the punishment from them until a term which they were to reach, then at once they broke their word</span>
   <span lang="ur">مگر جب ہم ان پر سے اپنا عذاب ایک وقت مقرر تک کے لیے، جس کو وہ بہرحال پہنچنے والے تھے، ہٹا لیتے تو وہ یکلخت اپنے عہد سے پھر جاتے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/amanah|Amanah & Promises]]
 - [[7_136|136]] <span lang="ar" id="136"><span data-script="madani">فَٱنتَقَمۡنَا مِنۡهُمۡ فَأَغۡرَقۡنَٰهُمۡ فِي ٱلۡيَمِّ بِأَنَّهُمۡ كَذَّبُواْ بِـَٔايَٰتِنَا وَكَانُواْ عَنۡهَا غَٰفِلِينَ</span><span data-script="indopak">فَانْتَقَمْنَا مِنْهُمْ فَاَغْرَقْنٰهُمْ فِي الْيَمِّ بِاَنَّهُمْ كَذَّبُوْا بِاٰيٰتِنَا وَكَانُوْا عَنْهَا غٰفِلِيْنَ ۝١٣٦</span></span>
   <span lang="en">So We took retribution from them, and We drowned them in the sea because they denied Our signs and were heedless of them</span>
   <span lang="ur">تب ہم نے اُن سے انتقام لیا اور انہیں سمندر میں غرق کر دیا کیونکہ انہوں نے ہماری نشانیوں کو جھٹلایا تھا اور اُن سے بے پروا ہو گئے تھے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[7_137|137]] <span lang="ar" id="137"><span data-script="madani">وَأَوۡرَثۡنَا ٱلۡقَوۡمَ ٱلَّذِينَ كَانُواْ يُسۡتَضۡعَفُونَ مَشَٰرِقَ ٱلۡأَرۡضِ وَمَغَٰرِبَهَا ٱلَّتِي بَٰرَكۡنَا فِيهَاۖ وَتَمَّتۡ كَلِمَتُ رَبِّكَ ٱلۡحُسۡنَىٰ عَلَىٰ بَنِيٓ إِسۡرَـٰٓءِيلَ بِمَا صَبَرُواْۖ وَدَمَّرۡنَا مَا كَانَ يَصۡنَعُ فِرۡعَوۡنُ وَقَوۡمُهُۥ وَمَا كَانُواْ يَعۡرِشُونَ</span><span data-script="indopak">وَاَوْرَثْنَا الْقَوْمَ الَّذِيْنَ كَانُوْا يُسْتَضْعَفُوْنَ مَشَارِقَ الْاَرْضِ وَمَغَارِبَهَا الَّتِيْ بٰرَكْنَا فِيْهَاؕ وَتَمَّتْ كَلِمَتُ رَبِّكَ الْحُسْنٰي عَلٰي بَنِيْٓ اِسْرَا࢜ءِيْلَ࣢ۙ بِمَا صَبَرُوْاؕ وَدَمَّرْنَا مَا كَانَ يَصْنَعُ فِرْعَوْنُ وَقَوْمُهٗ وَمَا كَانُوْا يَعْرِشُوْنَ ۝١٣٧</span></span>
   <span lang="en">And We caused the people who had been oppressed to inherit the eastern regions of the land and the western ones, which We had blessed. And the good word of your Lord was fulfilled for the Children of Israel because of what they had patiently endured. And We destroyed [all] that Pharaoh and his people were producing and what they had been building</span>
   <span lang="ur">اور اُن کی جگہ ہم نے اُن لوگوں کو جو کمزور بنا کر رکھے گئے تھے، اُس سرزمین کے مشرق و مغرب کا وارث بنا دیا جسے ہم نے برکتوں سے مالا مال کیا تھا اس طرح بنی اسرائیل کے حق میں تیرے رب کا وعدہ خیر پورا ہوا کیونکہ اُنہوں نے صبر سے کام لیا تھا اور فرعون اور اس کی قوم کا وہ سب کچھ برباد کر دیا گیا جو وہ بناتے اور چڑھاتے تھے</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]] · [[tags/oppression|Oppression]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/sabr|Sabr]] · [[tags/oppression|Oppression]]
 - [[7_138|138]] <span lang="ar" id="138"><span data-script="madani">وَجَٰوَزۡنَا بِبَنِيٓ إِسۡرَـٰٓءِيلَ ٱلۡبَحۡرَ فَأَتَوۡاْ عَلَىٰ قَوۡمٖ يَعۡكُفُونَ عَلَىٰٓ أَصۡنَامٖ لَّهُمۡۚ قَالُواْ يَٰمُوسَى ٱجۡعَل لَّنَآ إِلَٰهٗا كَمَا لَهُمۡ ءَالِهَةٞۚ قَالَ إِنَّكُمۡ قَوۡمٞ تَجۡهَلُونَ</span><span data-script="indopak">وَجٰوَزْنَا بِبَنِيْٓ اِسْرَا࢜ءِيْلَ الْبَحْرَ فَاَتَوْا عَلٰي قَوْمٍ يَّعْكُفُوْنَ عَلٰٓي اَصْنَامٍ لَّهُمْۚ قَالُوْا يٰمُوْسَي اجْعَلْ لَّنَا͏ٓ اِلٰهًا كَمَا لَهُمْ اٰلِهَةٌؕ قَالَ اِنَّكُمْ قَوْمٌ تَجْهَلُوْنَ ۝١٣٨</span></span>
   <span lang="en">And We took the Children of Israel across the sea; then they came upon a people intent in devotion to [some] idols of theirs. They said, "O Moses, make for us a god just as they have gods." He said, "Indeed, you are a people behaving ignorantly</span>
   <span lang="ur">بنی اسرائیل کو ہم نے سمندر سے گزار دیا، پھر وہ چلے اور راستے میں ایک ایسی قوم پر اُن کا گزر ہوا جو اپنے چند بتوں کی گرویدہ بنی ہوئی تھی کہنے لگے، "اے موسیٰؑ، ہمارے لیے بھی کوئی ایسا معبود بنا دے جیسے اِن لوگوں کے معبود ہیں" موسیٰؑ نے کہا "تم لوگ بڑی نادانی کی باتیں کرتے ہو</span>
@@ -676,7 +680,7 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[7_141|141]] <span lang="ar" id="141"><span data-script="madani">وَإِذۡ أَنجَيۡنَٰكُم مِّنۡ ءَالِ فِرۡعَوۡنَ يَسُومُونَكُمۡ سُوٓءَ ٱلۡعَذَابِ يُقَتِّلُونَ أَبۡنَآءَكُمۡ وَيَسۡتَحۡيُونَ نِسَآءَكُمۡۚ وَفِي ذَٰلِكُم بَلَآءٞ مِّن رَّبِّكُمۡ عَظِيمٞ</span><span data-script="indopak">وَاِذْ اَنْجَيْنٰكُمْ مِّنْ اٰلِ فِرْعَوْنَ يَسُوْمُوْنَكُمْ سُوْ࢜ءَ الْعَذَابِۚ يُقَتِّلُوْنَ اَبْنَا࢜ءَكُمْ وَيَسْتَحْيُوْنَ نِسَا࢜ءَكُمْؕ وَفِيْ ذٰلِكُمْ بَلَا࢜ءٌ مِّنْ رَّبِّكُمْ عَظِيْمٌ ۝١٤١ࣖ</span></span>
   <span lang="en">And [recall, O Children of Israel], when We saved you from the people of Pharaoh, [who were] afflicting you with the worst torment - killing your sons and keeping your women alive. And in that was a great trial from your Lord</span>
   <span lang="ur">اور (اللہ فرماتا ہے) وہ وقت یاد کرو جب ہم نے فرعون والوں سے تمہیں نجات دی جن کا حال یہ تھا کہ تمہیں سخت عذاب میں مبتلا رکھتے تھے، تمہارے بیٹوں کو قتل کرتے اور تمہاری عورتوں کو زندہ رہنے دیتے تھے اور اس میں تمہارے رب کی طرف سے تمہاری بڑی آزمائش تھی</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
 - [[7_142|142]] <span lang="ar" id="142"><span data-script="madani">۞وَوَٰعَدۡنَا مُوسَىٰ ثَلَٰثِينَ لَيۡلَةٗ وَأَتۡمَمۡنَٰهَا بِعَشۡرٖ فَتَمَّ مِيقَٰتُ رَبِّهِۦٓ أَرۡبَعِينَ لَيۡلَةٗۚ وَقَالَ مُوسَىٰ لِأَخِيهِ هَٰرُونَ ٱخۡلُفۡنِي فِي قَوۡمِي وَأَصۡلِحۡ وَلَا تَتَّبِعۡ سَبِيلَ ٱلۡمُفۡسِدِينَ</span><span data-script="indopak">وَوٰعَدْنَا مُوْسٰي ثَلٰثِيْنَ لَيْلَةً وَّاَتْمَمْنٰهَا بِعَشْرٍ فَتَمَّ مِيْقَاتُ رَبِّهٖٓ اَرْبَعِيْنَ لَيْلَةًۚ وَقَالَ مُوْسٰي لِاَخِيْهِ هٰرُوْنَ اخْلُفْنِيْ فِيْ قَوْمِيْ وَاَصْلِحْ وَلَا تَتَّبِعْ سَبِيْلَ الْمُفْسِدِيْنَ ۝١٤٢</span></span>
   <span lang="en">And We made an appointment with Moses for thirty nights and perfected them by [the addition of] ten; so the term of his Lord was completed as forty nights. And Moses said to his brother Aaron, "Take my place among my people, do right [by them], and do not follow the way of the corrupters</span>
   <span lang="ur">ہم نے موسیٰؑ کو تیس شب و روز کے لیے (کوہ سینا پر) طلب کیا اور بعد میں دس دن کا اور اضافہ کر دیا، اِس طرح اُس کے رب کی مقرر کردہ مدت پورے چالیس دن ہو گئی موسیٰؑ نے چلتے ہوئے اپنے بھائی ہارونؑ سے کہا کہ "میرے پیچھے تم میری قوم میں میری جانشینی کرنا اور ٹھیک کام کرتے رہنا اور بگاڑ پیدا کرنے والوں کے طریقے پر نہ چلنا</span>
@@ -704,31 +708,31 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[7_148|148]] <span lang="ar" id="148"><span data-script="madani">وَٱتَّخَذَ قَوۡمُ مُوسَىٰ مِنۢ بَعۡدِهِۦ مِنۡ حُلِيِّهِمۡ عِجۡلٗا جَسَدٗا لَّهُۥ خُوَارٌۚ أَلَمۡ يَرَوۡاْ أَنَّهُۥ لَا يُكَلِّمُهُمۡ وَلَا يَهۡدِيهِمۡ سَبِيلًاۘ ٱتَّخَذُوهُ وَكَانُواْ ظَٰلِمِينَ</span><span data-script="indopak">وَاتَّخَذَ قَوْمُ مُوْسٰي مِنْۢ بَعْدِهٖ مِنْ حُلِيِّهِمْ عِجْلًا جَسَدًا لَّهٗ خُوَارٌؕ اَلَمْ يَرَوْا اَنَّهٗ لَا يُكَلِّمُهُمْ وَلَا يَهْدِيْهِمْ سَبِيْلًاۘ اِتَّخَذُوْهُ وَكَانُوْا ظٰلِمِيْنَ ۝١٤٨</span></span>
   <span lang="en">And the people of Moses made, after [his departure], from their ornaments a calf - an image having a lowing sound. Did they not see that it could neither speak to them nor guide them to a way? They took it [for worship], and they were wrongdoers</span>
   <span lang="ur">موسیٰؑ کے پیچھے اس کی قوم کے لوگوں نے اپنے زیوروں سے ایک بچھڑے کا پتلا بنا لیا جس میں سے بیل کی سی آواز نکلتی تھی کیا اُنہیں نظر نہ آتا تھا کہ وہ نہ ان سے بولتا ہے نہ کسی معاملہ میں ان کی رہنمائی کرتا ہے؟ مگر پھر بھی اُنہوں نے اسے معبود بنا لیا اور وہ سخت ظالم تھے</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]] · [[tags/story_musa|Prophet Musa]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]]
 - [[7_149|149]] <span lang="ar" id="149"><span data-script="madani">وَلَمَّا سُقِطَ فِيٓ أَيۡدِيهِمۡ وَرَأَوۡاْ أَنَّهُمۡ قَدۡ ضَلُّواْ قَالُواْ لَئِن لَّمۡ يَرۡحَمۡنَا رَبُّنَا وَيَغۡفِرۡ لَنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ</span><span data-script="indopak">وَلَمَّا سُقِطَ فِيْٓ اَيْدِيْهِمْ وَرَاَوْا اَنَّهُمْ قَدْ ضَلُّوْاۙ قَالُوْا لَىِٕنْ لَّمْ يَرْحَمْنَا رَبُّنَا وَيَغْفِرْ لَنَا لَنَكُوْنَنَّ مِنَ الْخٰسِرِيْنَ ۝١٤٩</span></span>
   <span lang="en">And when regret overcame them and they saw that they had gone astray, they said, "If our Lord does not have mercy upon us and forgive us, we will surely be among the losers</span>
   <span lang="ur">پھر جب ان کی فریب خوردگی کا طلسم ٹوٹ گیا او ر اُنہوں نے دیکھ لیا کہ در حقیقت وہ گمراہ ہو گئے ہیں تو کہنے لگے کہ "اگر ہمارے رب نے ہم پر رحم نہ فرمایا اور ہم سے درگزر نہ کیا تو ہم برباد ہو جائیں گے</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/tawbah|Tawbah]] · [[tags/dua|Dua]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/tawbah|Tawbah]] · [[tags/dua|Dua]] · [[tags/success_failure|Success & Failure]]
 - [[7_150|150]] <span lang="ar" id="150"><span data-script="madani">وَلَمَّا رَجَعَ مُوسَىٰٓ إِلَىٰ قَوۡمِهِۦ غَضۡبَٰنَ أَسِفٗا قَالَ بِئۡسَمَا خَلَفۡتُمُونِي مِنۢ بَعۡدِيٓۖ أَعَجِلۡتُمۡ أَمۡرَ رَبِّكُمۡۖ وَأَلۡقَى ٱلۡأَلۡوَاحَ وَأَخَذَ بِرَأۡسِ أَخِيهِ يَجُرُّهُۥٓ إِلَيۡهِۚ قَالَ ٱبۡنَ أُمَّ إِنَّ ٱلۡقَوۡمَ ٱسۡتَضۡعَفُونِي وَكَادُواْ يَقۡتُلُونَنِي فَلَا تُشۡمِتۡ بِيَ ٱلۡأَعۡدَآءَ وَلَا تَجۡعَلۡنِي مَعَ ٱلۡقَوۡمِ ٱلظَّـٰلِمِينَ</span><span data-script="indopak">وَلَمَّا رَجَعَ مُوْسٰٓي اِلٰي قَوْمِهٖ غَضْبَانَ اَسِفًاۙ قَالَ بِي͏ٔ͏ْسَمَا خَلَفْتُمُوْنِيْ مِنْۢ بَعْدِيْۚ اَعَجِلْتُمْ اَمْرَ رَبِّكُمْۚ وَاَلْقَي الْاَلْوَاحَ وَاَخَذَ بِرَاْسِ اَخِيْهِ يَجُرُّهٗٓ اِلَيْهِؕ قَالَ ابْنَ اُمَّ اِنَّ الْقَوْمَ اسْتَضْعَفُوْنِيْ وَكَادُوْا يَقْتُلُوْنَنِيْؗۖ فَلَا تُشْمِتْ بِيَ الْاَعْدَا࢜ءَ وَلَا تَجْعَلْنِيْ مَعَ الْقَوْمِ الظّٰلِمِيْنَ ۝١٥٠</span></span>
   <span lang="en">And when Moses returned to his people, angry and grieved, he said, "How wretched is that by which you have replaced me after [my departure]. Were you impatient over the matter of your Lord?" And he threw down the tablets and seized his brother by [the hair of] his head, pulling him toward him. [Aaron] said, "O son of my mother, indeed the people oppressed me and were about to kill me, so let not the enemies rejoice over me and do not place me among the wrongdoing people</span>
   <span lang="ur">ادھر سے موسیٰؑ غصے اور رنج میں بھرا ہوا اپنی قوم کی طرف پلٹا آتے ہی اس نے کہا "بہت بری جانشینی کی تم لوگوں نے میرے بعد! کیا تم سے اتنا صبر نہ ہوا کہ اپنے رب کے حکم کا انتظار کر لیتے؟" اور تختیاں پھینک دیں اور اپنے بھا ئی (ہارونؑ) کے سر کے بال پکڑ کر اسے کھینچا ہارونؑ نے کہا "اے میری ماں کے بیٹے، اِن لوگوں نے مجھے دبا لیا اور قریب تھا کہ مجھے مار ڈالتے پس تو دشمنوں کو مجھ پر ہنسنے کا موقع نہ دے اور اس ظالم گروہ کے ساتھ مجھے نہ شامل کر</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/grief_loss|Grief & Loss]] · [[tags/family|Family & Kinship]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/grief_loss|Grief & Loss]] · [[tags/family|Family & Kinship]]
 - [[7_151|151]] <span lang="ar" id="151"><span data-script="madani">قَالَ رَبِّ ٱغۡفِرۡ لِي وَلِأَخِي وَأَدۡخِلۡنَا فِي رَحۡمَتِكَۖ وَأَنتَ أَرۡحَمُ ٱلرَّـٰحِمِينَ</span><span data-script="indopak">قَالَ رَبِّ اغْفِرْ لِيْ وَلِاَخِيْ وَاَدْخِلْنَا فِيْ رَحْمَتِكَؗۖ وَاَنْتَ اَرْحَمُ الرّٰحِمِيْنَ ۝١٥١ࣖ</span></span>
   <span lang="en">[Moses] said, "My Lord, forgive me and my brother and admit us into Your mercy, for You are the most merciful of the merciful</span>
   <span lang="ur">تب موسیٰؑ نے کہا "اے رب، مجھے اور میرے بھائی کو معاف کر اور ہمیں اپنی رحمت میں داخل فرما، تو سب سے بڑھ کر رحیم ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/rahmah|Mercy & Forgiveness]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/dua|Dua]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[7_152|152]] <span lang="ar" id="152"><span data-script="madani">إِنَّ ٱلَّذِينَ ٱتَّخَذُواْ ٱلۡعِجۡلَ سَيَنَالُهُمۡ غَضَبٞ مِّن رَّبِّهِمۡ وَذِلَّةٞ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ وَكَذَٰلِكَ نَجۡزِي ٱلۡمُفۡتَرِينَ</span><span data-script="indopak">اِنَّ الَّذِيْنَ اتَّخَذُوا الْعِجْلَ سَيَنَالُهُمْ غَضَبٌ مِّنْ رَّبِّهِمْ وَذِلَّةٌ فِي الْحَيٰوةِ الدُّنْيَاؕ وَكَذٰلِكَ نَجْزِي الْمُفْتَرِيْنَ ۝١٥٢</span></span>
   <span lang="en">Indeed, those who took the calf [for worship] will obtain anger from their Lord and humiliation in the life of this world, and thus do We recompense the inventors [of falsehood]</span>
   <span lang="ur">(جواب میں ارشاد ہوا کہ) "جن لوگوں نے بچھڑے کو معبود بنایا وہ ضرور اپنے رب کے غضب میں گرفتار ہو کر رہیں گے اور دنیا کی زندگی میں ذلیل ہوں گے جھوٹ گھڑنے والوں کو ہم ایسی ہی سزا دیتے ہیں</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]] · [[tags/warnings|Warnings]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]] · [[tags/warnings|Warnings]]
 - [[7_153|153]] <span lang="ar" id="153"><span data-script="madani">وَٱلَّذِينَ عَمِلُواْ ٱلسَّيِّـَٔاتِ ثُمَّ تَابُواْ مِنۢ بَعۡدِهَا وَءَامَنُوٓاْ إِنَّ رَبَّكَ مِنۢ بَعۡدِهَا لَغَفُورٞ رَّحِيمٞ</span><span data-script="indopak">وَالَّذِيْنَ عَمِلُوا السَّيِّاٰتِ ثُمَّ تَابُوْا مِنْۢ بَعْدِهَا وَاٰمَنُوْٓاؗ اِنَّ رَبَّكَ مِنْۢ بَعْدِهَا لَغَفُوْرٌ رَّحِيْمٌ ۝١٥٣</span></span>
   <span lang="en">But those who committed misdeeds and then repented after them and believed - indeed your Lord, thereafter, is Forgiving and Merciful</span>
   <span lang="ur">اور جو لوگ برے عمل کریں پھر توبہ کر لیں اور ایمان لے آئیں تو یقیناً اِس توبہ و ایمان کے بعد تیرا رب درگزر اور رحم فرمانے والا ہے</span>
-  [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/iman|Iman]]
+  [[tags/story_golden_calf|The Golden Calf]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/iman|Iman]]
 - [[7_154|154]] <span lang="ar" id="154"><span data-script="madani">وَلَمَّا سَكَتَ عَن مُّوسَى ٱلۡغَضَبُ أَخَذَ ٱلۡأَلۡوَاحَۖ وَفِي نُسۡخَتِهَا هُدٗى وَرَحۡمَةٞ لِّلَّذِينَ هُمۡ لِرَبِّهِمۡ يَرۡهَبُونَ</span><span data-script="indopak">وَلَمَّا سَكَتَ عَنْ مُّوْسَي الْغَضَبُ اَخَذَ الْاَلْوَاحَۚۖ وَفِيْ نُسْخَتِهَا هُدًي وَّرَحْمَةٌ لِّلَّذِيْنَ هُمْ لِرَبِّهِمْ يَرْهَبُوْنَ ۝١٥٤</span></span>
   <span lang="en">And when the anger subsided in Moses, he took up the tablets; and in their inscription was guidance and mercy for those who are fearful of their Lord</span>
   <span lang="ur">پھر جب موسیٰؑ کا غصہ ٹھنڈا ہوا تو اس نے وہ تختیاں اٹھا لیں جن کی تحریر میں ہدایت اور رحمت تھی اُن لوگوں کے لیے جو اپنے رب سے ڈرتے ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]] · [[tags/taqwa|Taqwa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]] · [[tags/taqwa|Taqwa]]
 - [[7_155|155]] <span lang="ar" id="155"><span data-script="madani">وَٱخۡتَارَ مُوسَىٰ قَوۡمَهُۥ سَبۡعِينَ رَجُلٗا لِّمِيقَٰتِنَاۖ فَلَمَّآ أَخَذَتۡهُمُ ٱلرَّجۡفَةُ قَالَ رَبِّ لَوۡ شِئۡتَ أَهۡلَكۡتَهُم مِّن قَبۡلُ وَإِيَّـٰيَۖ أَتُهۡلِكُنَا بِمَا فَعَلَ ٱلسُّفَهَآءُ مِنَّآۖ إِنۡ هِيَ إِلَّا فِتۡنَتُكَ تُضِلُّ بِهَا مَن تَشَآءُ وَتَهۡدِي مَن تَشَآءُۖ أَنتَ وَلِيُّنَا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَاۖ وَأَنتَ خَيۡرُ ٱلۡغَٰفِرِينَ</span><span data-script="indopak">وَاخْتَارَ مُوْسٰي قَوْمَهٗ سَبْعِيْنَ رَجُلًا لِّمِيْقَاتِنَاۚ فَلَمَّا͏ٓ اَخَذَتْهُمُ الرَّجْفَةُ قَالَ رَبِّ لَوْ شِي͏ٔ͏ْتَ اَهْلَكْتَهُمْ مِّنْ قَبْلُ وَاِيَّايَؕ اَتُهْلِكُنَا بِمَا فَعَلَ السُّفَهَا࢜ءُ مِنَّاۚ اِنْ هِيَ اِلَّا فِتْنَتُكَؕ تُضِلُّ بِهَا مَنْ تَشَا࢜ءُ وَتَهْدِيْ مَنْ تَشَا࢜ءُؕ اَنْتَ وَلِيُّنَا فَاغْفِرْ لَنَا وَارْحَمْنَا وَاَنْتَ خَيْرُ الْغٰفِرِيْنَ ۝١٥٥</span></span>
   <span lang="en">And Moses chose from his people seventy men for Our appointment. And when the earthquake seized them, he said, "My Lord, if You had willed, You could have destroyed them before and me [as well]. Would You destroy us for what the foolish among us have done? This is not but Your trial by which You send astray whom You will and guide whom You will. You are our Protector, so forgive us and have mercy upon us; and You are the best of forgivers</span>
   <span lang="ur">اور اُس نے اپنی قوم کے ستر آدمیوں کو منتخب کیا تاکہ وہ (اُس کے ساتھ) ہمارے مقرر کیے ہوئے وقت پر حاضر ہوں جب اِن لوگوں کو ایک سخت زلزلے نے آ پکڑا تو موسیٰؑ نے عرض کیا "اے میرے سرکار، آپ چاہتے تو پہلے ہی اِن کو اور مجھے ہلاک کرسکتے تھے کیا آپ اُس قصور میں جو ہم میں سے چند نادانوں نے کیا تھا ہم سب کو ہلاک کر دیں گے؟ یہ تو آپ کی ڈالی ہوئی ایک آزمائش تھی جس کے ذریعہ سے آپ جسے چاہتے ہیں گمراہی میں مبتلا کر دیتے ہیں اور جسے چاہتے ہیں ہدایت بخش دیتے ہیں ہمارے سر پرست تو آپ ہی ہیں پس ہمیں معاف کر دیجیے اور ہم پر رحم فرمائیے، آپ سب سے بڑھ کر معاف فرمانے والے ہیں</span>
@@ -764,19 +768,19 @@ The Heights · <span lang="ur">اونچی جگہ</span>
 - [[7_163|163]] <span lang="ar" id="163"><span data-script="madani">وَسۡـَٔلۡهُمۡ عَنِ ٱلۡقَرۡيَةِ ٱلَّتِي كَانَتۡ حَاضِرَةَ ٱلۡبَحۡرِ إِذۡ يَعۡدُونَ فِي ٱلسَّبۡتِ إِذۡ تَأۡتِيهِمۡ حِيتَانُهُمۡ يَوۡمَ سَبۡتِهِمۡ شُرَّعٗا وَيَوۡمَ لَا يَسۡبِتُونَ لَا تَأۡتِيهِمۡۚ كَذَٰلِكَ نَبۡلُوهُم بِمَا كَانُواْ يَفۡسُقُونَ</span><span data-script="indopak">وَسْـَٔلْهُمْ عَنِ الْقَرْيَةِ الَّتِيْ كَانَتْ حَاضِرَةَ الْبَحْرِۘ اِذْ يَعْدُوْنَ فِي السَّبْتِ اِذْ تَاْتِيْهِمْ حِيْتَانُهُمْ يَوْمَ سَبْتِهِمْ شُرَّعًا وَّيَوْمَ لَا يَسْبِتُوْنَۙ لَا تَاْتِيْهِمْۚۛ كَذٰلِكَۚۛ نَبْلُوْهُمْ بِمَا كَانُوْا يَفْسُقُوْنَ ۝١٦٣</span></span>
   <span lang="en">And ask them about the town that was by the sea - when they transgressed in [the matter of] the sabbath - when their fish came to them openly on their sabbath day, and the day they had no sabbath they did not come to them. Thus did We give them trial because they were defiantly disobedient</span>
   <span lang="ur">اور ذرا اِن سے اُ س بستی کا حال بھی پوچھو جو سمندر کے کنارے واقع تھی اِنہیں یاد دلاؤ وہ واقعہ کہ وہاں کے لوگ سبت (ہفتہ) کے دن احکام الٰہی کی خلاف ورزی کرتے تھے اور یہ کہ مچھلیاں سبت ہی کے دن ابھر ابھر کر سطح پر اُن کے سامنے آتی تھیں اور سبت کے سوا باقی دنوں میں نہیں آتی تھیں یہ اس لیے ہوتا تھا کہ ہم ان کی نافرمانیوں کی وجہ سے ان کو آزمائش میں ڈال رہے تھے</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/trial_test|Trials & Tests]]
 - [[7_164|164]] <span lang="ar" id="164"><span data-script="madani">وَإِذۡ قَالَتۡ أُمَّةٞ مِّنۡهُمۡ لِمَ تَعِظُونَ قَوۡمًا ٱللَّهُ مُهۡلِكُهُمۡ أَوۡ مُعَذِّبُهُمۡ عَذَابٗا شَدِيدٗاۖ قَالُواْ مَعۡذِرَةً إِلَىٰ رَبِّكُمۡ وَلَعَلَّهُمۡ يَتَّقُونَ</span><span data-script="indopak">وَاِذْ قَالَتْ اُمَّةٌ مِّنْهُمْ لِمَ تَعِظُوْنَ قَوْمَاۙ اࣙللّٰهُ مُهْلِكُهُمْ اَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيْدًاؕ قَالُوْا مَعْذِرَةً اِلٰي رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُوْنَ ۝١٦٤</span></span>
   <span lang="en">And when a community among them said, "Why do you advise [or warn] a people whom Allah is [about] to destroy or to punish with a severe punishment?" they [the advisors] said, "To be absolved before your Lord and perhaps they may fear Him</span>
   <span lang="ur">اور انہیں یہ بھی یاد لاؤ کہ جب اُن میں سے ایک گروہ نے دوسرے گروہ سے کہا تھا کہ "تم ایسے لوگوں کو کیوں نصیحت کرتے ہو جنہیں اللہ ہلاک کرنے والا یا سخت سزا دینے والا ہے " تو انہوں نے جواب دیا تھا کہ "ہم یہ سب کچھ تمہارے رب کے حضور اپنی معذرت پیش کرنے کے لیے کرتے ہیں اور اس امید پر کرتے ہیں کہ شاید یہ لوگ اس کی نافرمانی سے پرہیز کرنے لگیں</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
 - [[7_165|165]] <span lang="ar" id="165"><span data-script="madani">فَلَمَّا نَسُواْ مَا ذُكِّرُواْ بِهِۦٓ أَنجَيۡنَا ٱلَّذِينَ يَنۡهَوۡنَ عَنِ ٱلسُّوٓءِ وَأَخَذۡنَا ٱلَّذِينَ ظَلَمُواْ بِعَذَابِۭ بَـِٔيسِۭ بِمَا كَانُواْ يَفۡسُقُونَ</span><span data-script="indopak">فَلَمَّا نَسُوْا مَا ذُكِّرُوْا بِهٖٓ اَنْجَيْنَا الَّذِيْنَ يَنْهَوْنَ عَنِ السُّوْ࢜ءِ وَاَخَذْنَا الَّذِيْنَ ظَلَمُوْا بِعَذَابٍۭ بَىِٕيْسٍۭ بِمَا كَانُوْا يَفْسُقُوْنَ ۝١٦٥</span></span>
   <span lang="en">And when they forgot that by which they had been reminded, We saved those who had forbidden evil and seized those who wronged, with a wretched punishment, because they were defiantly disobeying</span>
   <span lang="ur">آخرکارجب وہ اُن ہدایات کو بالکل ہی فراموش کر گئے جو انہیں یاد کرائی گئی تھیں تو ہم نے اُن لوگوں کو بچا لیا جو برائی سے روکتے تھے اور باقی سب لوگوں کو جو ظالم تھے ان کی نافرمانیوں پر سخت عذاب میں پکڑ لیا</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
 - [[7_166|166]] <span lang="ar" id="166"><span data-script="madani">فَلَمَّا عَتَوۡاْ عَن مَّا نُهُواْ عَنۡهُ قُلۡنَا لَهُمۡ كُونُواْ قِرَدَةً خَٰسِـِٔينَ</span><span data-script="indopak">فَلَمَّا عَتَوْا عَنْ مَّا نُهُوْا عَنْهُ قُلْنَا لَهُمْ كُوْنُوْا قِرَدَةً خٰسِىِٕيْنَ ۝١٦٦</span></span>
   <span lang="en">So when they were insolent about that which they had been forbidden, We said to them, "Be apes, despised</span>
   <span lang="ur">پھر جب وہ پوری سرکشی کے ساتھ وہی کام کیے چلے گئے جس سے انہیں روکا گیا تھا، تو ہم نے کہا کہ بندر ہو جاؤ ذلیل اور خوار</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/history_lessons|Lessons from History]]
 - [[7_167|167]] <span lang="ar" id="167"><span data-script="madani">وَإِذۡ تَأَذَّنَ رَبُّكَ لَيَبۡعَثَنَّ عَلَيۡهِمۡ إِلَىٰ يَوۡمِ ٱلۡقِيَٰمَةِ مَن يَسُومُهُمۡ سُوٓءَ ٱلۡعَذَابِۗ إِنَّ رَبَّكَ لَسَرِيعُ ٱلۡعِقَابِ وَإِنَّهُۥ لَغَفُورٞ رَّحِيمٞ</span><span data-script="indopak">وَاِذْ تَاَذَّنَ رَبُّكَ لَيَبْعَثَنَّ عَلَيْهِمْ اِلٰي يَوْمِ الْقِيٰمَةِ مَنْ يَّسُوْمُهُمْ سُوْ࢜ءَ الْعَذَابِؕ اِنَّ رَبَّكَ لَسَرِيْعُ الْعِقَابِۚۖ وَاِنَّهٗ لَغَفُوْرٌ رَّحِيْمٌ ۝١٦٧</span></span>
   <span lang="en">And [mention] when your Lord declared that He would surely [continue to] send upon them until the Day of Resurrection those who would afflict them with the worst torment. Indeed, your Lord is swift in penalty; but indeed, He is Forgiving and Merciful</span>
   <span lang="ur">اور یاد کرو جبکہ تمہارے رب نے اعلان کر دیا کہ "وہ قیامت تک برابر ایسے لوگ بنی اسرائیل پر مسلط کرتا رہے گا جو ان کو بدترین عذاب دیں گے،" یقیناً تمہارا رب سزا دینے میں تیز دست ہے اور یقیناً وہ در گزر اور رحم سے بھی کام لینے والا ہے</span>

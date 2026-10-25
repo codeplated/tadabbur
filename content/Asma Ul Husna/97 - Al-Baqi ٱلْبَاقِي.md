@@ -67,7 +67,7 @@ Every act of worship, every sadaqah jariyah, every prayer for others — these '
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[20_73|20:73]] <span lang="en">Indeed, we have believed in our Lord that He may forgive us our sins and what you compelled us [to do] of magic. And Allah is better and more enduring</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]] · [[tags/tawbah|Tawbah]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]] · [[tags/tawbah|Tawbah]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 ### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -4,7 +4,7 @@ name: "Zulaikha (Wife of Al-Aziz) / زُلَيْخَا / زلیخا"
 type: Person
 path: Mixed — Erred, Repented, or Complex
 era: "Time of Yusuf, Egypt"
-tags: ["story_yusuf", "women", "tazkiyah", "haya", "sidq", "tawbah"]
+tags: ["story_yusuf", "story_wife_of_aziz", "women", "tazkiyah", "haya", "sidq", "tawbah"]
 cssclasses: [profile]
 ---
 <!-- GENERATED:START -->
@@ -12,11 +12,11 @@ cssclasses: [profile]
 
 زلیخا
 
-> [[Personalities/index#People|Person]] · Mixed Path · Time of Yusuf, Egypt · [[#Mentioned in Quran|11 ayaat in 1 surah]]
+> [[Personalities/index#People|Person]] · Mixed Path · Time of Yusuf, Egypt · [[#Mentioned in Quran|18 ayaat in 1 surah]]
 >
 > **Also known as:** Wife of Al-Aziz, Imra'at al-Aziz
 >
-> **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/women|Women]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/haya|Haya]] · [[tags/sidq|Sidq]] · [[tags/tawbah|Tawbah]]
+> **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/women|Women]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/haya|Haya]] · [[tags/sidq|Sidq]] · [[tags/tawbah|Tawbah]]
 
 ---
 
@@ -55,32 +55,46 @@ Wife of the Egyptian nobleman (Al-Aziz) who bought Yusuf. She fell deeply in lov
 
 ## Mentioned in Quran
 
-**Named** in 2 ayaat: the Arabic names Zulaikha. **Not named** in 9 ayaat: the ayah is about Zulaikha, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 2 ayaat: the Arabic names Zulaikha. **Not named** in 16 ayaat: the ayah is about Zulaikha, but the name is not in the Arabic (the English sometimes adds it).
 
-### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">11 <span class="unit">ayaat</span></span>
+### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
+- [[12_21|12:21]] <span lang="en">And the one from Egypt who bought him said to his wife, "Make his residence comfortable. Perhaps he will benefit us, or we will adopt him as a son." And thus, We established Joseph in the land that We might teach him the interpretation of events. And Allah is predominant over His affair, but most of the people do not know</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/qadr|Qadr]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[12_23|12:23]] <span lang="en">And she, in whose house he was, sought to seduce him. She closed the doors and said, "Come, you." He said, "[I seek] the refuge of Allah. Indeed, he is my master, who has made good my residence. Indeed, wrongdoers will not succeed</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/haya|Haya]] · [[tags/amanah|Amanah & Promises]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/haya|Haya]] · [[tags/amanah|Amanah & Promises]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/success_failure|Success & Failure]]
 - [[12_24|12:24]] <span lang="en">And she certainly determined [to seduce] him, and he would have inclined to her had he not seen the proof of his Lord. And thus [it was] that We should avert from him evil and immorality. Indeed, he was of Our chosen servants</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/haya|Haya]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/ikhlas|Ikhlas]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/haya|Haya]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/ikhlas|Ikhlas]]
 - [[12_25|12:25]] <span lang="en">And they both raced to the door, and she tore his shirt from the back, and they found her husband at the door. She said, "What is the recompense of one who intended evil for your wife but that he be imprisoned or a painful punishment</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/haya|Haya]] · [[tags/sidq|Sidq]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/haya|Haya]] · [[tags/sidq|Sidq]]
 - [[12_26|12:26]] <span lang="en">[Joseph] said, "It was she who sought to seduce me." And a witness from her family testified. "If his shirt is torn from the front, then she has told the truth, and he is of the liars</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]] · [[tags/adl|Adl]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/sidq|Sidq]] · [[tags/adl|Adl]]
 - [[12_27|12:27]] <span lang="en">But if his shirt is torn from the back, then she has lied, and he is of the truthful</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]] · [[tags/adl|Adl]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/sidq|Sidq]] · [[tags/adl|Adl]]
 - [[12_28|12:28]] <span lang="en">So when her husband saw his shirt torn from the back, he said, "Indeed, it is of the women's plan. Indeed, your plan is great</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/sidq|Sidq]]
 - [[12_29|12:29]] <span lang="en">Joseph, ignore this. And, [my wife], ask forgiveness for your sin. Indeed, you were of the sinful</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawbah|Tawbah]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/tawbah|Tawbah]]
 - [[12_30|12:30]] <span class="named">Named</span> <span lang="en">And women in the city said, "The wife of al-'Azeez is seeking to seduce her slave boy; he has impassioned her with love. Indeed, we see her [to be] in clear error</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/women|Women]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/women|Women]]
 - [[12_31|12:31]] <span lang="en">So when she heard of their scheming, she sent for them and prepared for them a banquet and gave each one of them a knife and said [to Joseph], "Come out before them." And when they saw him, they greatly admired him and cut their hands and said, "Perfect is Allah! This is not a man; this is none but a noble angel</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/women|Women]] · [[tags/haya|Haya]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/women|Women]] · [[tags/haya|Haya]]
 - [[12_32|12:32]] <span lang="en">She said, "That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/haya|Haya]] · [[tags/oppression|Oppression]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/haya|Haya]] · [[tags/oppression|Oppression]]
+- [[12_33|12:33]] <span lang="en">He said, "My Lord, prison is more to my liking than that to which they invite me. And if You do not avert from me their plan, I might incline toward them and [thus] be of the ignorant</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/dua|Dua]] · [[tags/haya|Haya]] · [[tags/sabr|Sabr]]
+- [[12_34|12:34]] <span lang="en">So his Lord responded to him and averted from him their plan. Indeed, He is the Hearing, the Knowing</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/dua|Dua]]
+- [[12_35|12:35]] <span lang="en">Then it appeared to them after they had seen the signs that al-'Azeez should surely imprison him for a time</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/oppression|Oppression]]
+- [[12_50|12:50]] <span lang="en">And the king said, "Bring him to me." But when the messenger came to him, [Joseph] said, "Return to your master and ask him what is the case of the women who cut their hands. Indeed, my Lord is Knowing of their plan</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/sabr|Sabr]] · [[tags/adl|Adl]]
 - [[12_51|12:51]] <span class="named">Named</span> <span lang="en">Said [the king to the women], "What was your condition when you sought to seduce Joseph?" They said, "Perfect is Allah! We know about him no evil." The wife of al-'Azeez said, "Now the truth has become evident. It was I who sought to seduce him, and indeed, he is of the truthful</span>
-  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]] · [[tags/women|Women]] · [[tags/tawbah|Tawbah]]
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/sidq|Sidq]] · [[tags/women|Women]] · [[tags/tawbah|Tawbah]]
+- [[12_52|12:52]] <span lang="en">That is so al-'Azeez will know that I did not betray him in [his] absence and that Allah does not guide the plan of betrayers</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/amanah|Amanah & Promises]]
+- [[12_53|12:53]] <span lang="en">And I do not acquit myself. Indeed, the soul is a persistent enjoiner of evil, except those upon which my Lord has mercy. Indeed, my Lord is Forgiving and Merciful</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/rahmah|Mercy & Forgiveness]]
 
 <!-- GENERATED:END -->
 ## Study Notes

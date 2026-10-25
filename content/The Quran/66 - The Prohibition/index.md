@@ -20,7 +20,7 @@ The Prohibition · <span lang="ur">حرمت</span>
 > **Themes:** [[tags/prophets_household#surah-66|Prophet's Household]] <span class="count">4</span> · [[tags/women#surah-66|Women]] <span class="count">4</span> · [[tags/commands#surah-66|Direct Commands]] <span class="count">3</span> · [[tags/parables#surah-66|Parables & Amthal]] <span class="count">3</span> · [[tags/story_muhammad#surah-66|Prophet Muhammad ﷺ]] <span class="count">3</span> · [[tags/tawbah#surah-66|Tawbah]] <span class="count">3</span> · [[tags/amanah#surah-66|Amanah & Promises]] <span class="count">2</span> · [[tags/angels#surah-66|Angels]] <span class="count">2</span>
 
 <details class="surah-themes">
-<summary>All 33 themes in this surah</summary>
+<summary>All 34 themes in this surah</summary>
 
 - [[tags/prophets_household#surah-66|Prophet's Household]] <span lang="ur">اہل بیت و ازواج مطہرات</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/women#surah-66|Women]] <span lang="ur">خواتین</span> <span class="count">4 <span class="unit">ayaat</span></span>
@@ -50,6 +50,7 @@ The Prohibition · <span lang="ur">حرمت</span>
 - [[tags/parenting#surah-66|Parenting & Children]] <span lang="ur">اولاد</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/rahmah#surah-66|Mercy & Forgiveness]] <span lang="ur">رحمت و مغفرت</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/speech_ethics#surah-66|Ethics of Speech]] <span lang="ur">زبان کے آداب</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_firawn#surah-66|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_lut#surah-66|Prophet Lut]] <span lang="ur">لوط علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_maryam#surah-66|Maryam]] <span lang="ur">مریم علیہا السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_musa#surah-66|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -105,7 +106,7 @@ The Prohibition · <span lang="ur">حرمت</span>
 - [[66_11|11]] <span lang="ar" id="11"><span data-script="madani">وَضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ ءَامَنُواْ ٱمۡرَأَتَ فِرۡعَوۡنَ إِذۡ قَالَتۡ رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ وَنَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّـٰلِمِينَ</span><span data-script="indopak">وَضَرَبَ اللّٰهُ مَثَلًا لِّلَّذِيْنَ اٰمَنُوا امْرَاَتَ فِرْعَوْنَۘ اِذْ قَالَتْ رَبِّ ابْنِ لِيْ عِنْدَكَ بَيْتًا فِي الْجَنَّةِ وَنَجِّنِيْ مِنْ فِرْعَوْنَ وَعَمَلِهٖ وَنَجِّنِيْ مِنَ الْقَوْمِ الظّٰلِمِيْنَ ۝١١ۙ</span></span>
   <span lang="en">And Allah presents an example of those who believed: the wife of Pharaoh, when she said, "My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people</span>
   <span lang="ur">اور اہل ایمان کے معاملہ میں اللہ فرعون کی بیوی کی مثال پیش کرتا ہے جبکہ اس نے دعا کی "اے میرے رب، میرے لیے اپنے ہاں جنت میں ایک گھر بنا دے اور مجھے فرعون اور اس کے عمل سے بچا لے اور ظالم قوم سے مجھ کو نجات دے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/dua|Dua]] · [[tags/jannah|Jannah]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/dua|Dua]] · [[tags/jannah|Jannah]] · [[tags/oppression|Oppression]]
 - [[66_12|12]] <span lang="ar" id="12"><span data-script="madani">وَمَرۡيَمَ ٱبۡنَتَ عِمۡرَٰنَ ٱلَّتِيٓ أَحۡصَنَتۡ فَرۡجَهَا فَنَفَخۡنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتۡ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ</span><span data-script="indopak">وَمَرْيَمَ ابْنَتَ عِمْرٰنَ الَّتِيْٓ اَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيْهِ مِنْ رُّوْحِنَا وَصَدَّقَتْ بِكَلِمٰتِ رَبِّهَا وَكُتُبِهٖ وَكَانَتْ مِنَ الْقٰنِتِيْنَ ۝١٢ࣖ</span></span>
   <span lang="en">And [the example of] Mary, the daughter of 'Imran, who guarded her chastity, so We blew into [her garment] through Our angel, and she believed in the words of her Lord and His scriptures and was of the devoutly obedient</span>
   <span lang="ur">اور عمران کی بیٹی مریمؑ کی مثال دیتا ہے جس نے اپنی شرمگاہ کی حفاظت کی تھی، پھر ہم نے اس کے اندر اپنی طرف سے روح پھونک دی، اور اس نے اپنے رب کے ارشادات اور اس کی کتابوں کی تصدیق کی اور وہ اطاعت گزار لوگوں میں سے تھی</span>

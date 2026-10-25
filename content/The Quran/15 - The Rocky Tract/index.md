@@ -17,11 +17,12 @@ The Rocky Tract · <span lang="ur">پتھر</span>
 
 > Surah 15 of 114 · Meccan · 99 ayaat · [[The Quran/14 - Abraham/index|← Ibrahim]] · [[The Quran/16 - The Bee/index|An-Nahl →]]
 >
-> **Themes:** [[tags/story_lut#surah-15|Prophet Lut]] <span class="count">17</span> · [[tags/shaytan#surah-15|Shaytan]] <span class="count">14</span> · [[tags/history_lessons#surah-15|Lessons from History]] <span class="count">12</span> · [[tags/kufr#surah-15|Kufr]] <span class="count">12</span> · [[tags/angels#surah-15|Angels]] <span class="count">11</span> · [[tags/story_adam#surah-15|Prophet Adam]] <span class="count">9</span> · [[tags/story_ibrahim#surah-15|Prophet Ibrahim]] <span class="count">7</span> · [[tags/story_muhammad#surah-15|Prophet Muhammad ﷺ]] <span class="count">7</span>
+> **Themes:** [[tags/story_iblis#surah-15|Iblis]] <span class="count">17</span> · [[tags/story_lut#surah-15|Prophet Lut]] <span class="count">17</span> · [[tags/shaytan#surah-15|Shaytan]] <span class="count">14</span> · [[tags/history_lessons#surah-15|Lessons from History]] <span class="count">12</span> · [[tags/kufr#surah-15|Kufr]] <span class="count">12</span> · [[tags/angels#surah-15|Angels]] <span class="count">11</span> · [[tags/story_adam#surah-15|Prophet Adam]] <span class="count">9</span> · [[tags/story_ibrahim#surah-15|Prophet Ibrahim]] <span class="count">7</span>
 
 <details class="surah-themes">
-<summary>All 62 themes in this surah</summary>
+<summary>All 63 themes in this surah</summary>
 
+- [[tags/story_iblis#surah-15|Iblis]] <span lang="ur">ابلیس</span> <span class="count">17 <span class="unit">ayaat</span></span>
 - [[tags/story_lut#surah-15|Prophet Lut]] <span lang="ur">لوط علیہ السلام</span> <span class="count">17 <span class="unit">ayaat</span></span>
 - [[tags/shaytan#surah-15|Shaytan]] <span lang="ur">شیطان</span> <span class="count">14 <span class="unit">ayaat</span></span>
 - [[tags/history_lessons#surah-15|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">12 <span class="unit">ayaat</span></span>
@@ -202,71 +203,71 @@ The Rocky Tract · <span lang="ur">پتھر</span>
 - [[15_28|28]] <span lang="ar" id="28"><span data-script="madani">وَإِذۡ قَالَ رَبُّكَ لِلۡمَلَـٰٓئِكَةِ إِنِّي خَٰلِقُۢ بَشَرٗا مِّن صَلۡصَٰلٖ مِّنۡ حَمَإٖ مَّسۡنُونٖ</span><span data-script="indopak">وَاِذْ قَالَ رَبُّكَ لِلْمَلٰ࢜ىِٕكَةِ اِنِّيْ خَالِقٌۢ بَشَرًا مِّنْ صَلْصَالٍ مِّنْ حَمَاٍ مَّسْنُوْنٍ ۝٢٨</span></span>
   <span lang="en">And [mention, O Muhammad], when your Lord said to the angels, "I will create a human being out of clay from an altered black mud</span>
   <span lang="ur">پھر یاد کرو اُس موقع کو جب تمہارے رب نے فرشتوں سے کہا کہ "میں سڑی ہوئی مٹی کے سوکھے گارے سے ایک بشر پیدا کر رہا ہوں</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
 - [[15_29|29]] <span lang="ar" id="29"><span data-script="madani">فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ</span><span data-script="indopak">فَاِذَا سَوَّيْتُهٗ وَنَفَخْتُ فِيْهِ مِنْ رُّوْحِيْ فَقَعُوْا لَهٗ سٰجِدِيْنَ ۝٢٩</span></span>
   <span lang="en">And when I have proportioned him and breathed into him of My [created] soul, then fall down to him in prostration</span>
   <span lang="ur">جب میں اُسے پورا بنا چکوں اور اس میں اپنی روح سے کچھ پھونک دوں تو تم سب اس کے آگے سجدے میں گر جانا</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
 - [[15_30|30]] <span lang="ar" id="30"><span data-script="madani">فَسَجَدَ ٱلۡمَلَـٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ</span><span data-script="indopak">فَسَجَدَ الْمَلٰ࢜ىِٕكَةُ كُلُّهُمْ اَجْمَعُوْنَ ۝٣٠ۙ</span></span>
   <span lang="en">So the angels prostrated - all of them entirely</span>
   <span lang="ur">چنانچہ تمام فرشتوں نے سجدہ کیا</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]]
 - [[15_31|31]] <span lang="ar" id="31"><span data-script="madani">إِلَّآ إِبۡلِيسَ أَبَىٰٓ أَن يَكُونَ مَعَ ٱلسَّـٰجِدِينَ</span><span data-script="indopak">اِلَّا͏ٓ اِبْلِيْسَؕ اَبٰٓي اَنْ يَّكُوْنَ مَعَ السّٰجِدِيْنَ ۝٣١</span></span>
   <span lang="en">Except Iblees, he refused to be with those who prostrated</span>
   <span lang="ur">سوائے ابلیس کے کہ اُس نے سجدہ کرنے والوں کا ساتھ دینے سے انکار کر دیا</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[15_32|32]] <span lang="ar" id="32"><span data-script="madani">قَالَ يَـٰٓإِبۡلِيسُ مَا لَكَ أَلَّا تَكُونَ مَعَ ٱلسَّـٰجِدِينَ</span><span data-script="indopak">قَالَ يٰٓاِبْلِيْسُ مَا لَكَ اَلَّا تَكُوْنَ مَعَ السّٰجِدِيْنَ ۝٣٢</span></span>
   <span lang="en">[Allah] said, O Iblees, what is [the matter] with you that you are not with those who prostrate</span>
   <span lang="ur">رب نے پوچھا "اے ابلیس، تجھے کیا ہوا کہ تو نے سجدہ کرنے والوں کا ساتھ نہ دیا؟</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[15_33|33]] <span lang="ar" id="33"><span data-script="madani">قَالَ لَمۡ أَكُن لِّأَسۡجُدَ لِبَشَرٍ خَلَقۡتَهُۥ مِن صَلۡصَٰلٖ مِّنۡ حَمَإٖ مَّسۡنُونٖ</span><span data-script="indopak">قَالَ لَمْ اَكُنْ لِّاَسْجُدَ لِبَشَرٍ خَلَقْتَهٗ مِنْ صَلْصَالٍ مِّنْ حَمَاٍ مَّسْنُوْنٍ ۝٣٣</span></span>
   <span lang="en">He said, "Never would I prostrate to a human whom You created out of clay from an altered black mud</span>
   <span lang="ur">اس نے کہا "میرا یہ کام نہیں ہے کہ میں اِس بشر کو سجدہ کروں جسے تو نے سڑی ہوئی مٹی کے سوکھے گارے سے پیدا کیا ہے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[15_34|34]] <span lang="ar" id="34"><span data-script="madani">قَالَ فَٱخۡرُجۡ مِنۡهَا فَإِنَّكَ رَجِيمٞ</span><span data-script="indopak">قَالَ فَاخْرُجْ مِنْهَا فَاِنَّكَ رَجِيْمٌ ۝٣٤ۙ</span></span>
   <span lang="en">[Allah] said, "Then get out of it, for indeed, you are expelled</span>
   <span lang="ur">رب نے فرمایا "اچھا تو نکل جا یہاں سے کیونکہ تو مردود ہے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[15_35|35]] <span lang="ar" id="35"><span data-script="madani">وَإِنَّ عَلَيۡكَ ٱللَّعۡنَةَ إِلَىٰ يَوۡمِ ٱلدِّينِ</span><span data-script="indopak">وَّاِنَّ عَلَيْكَ اللَّعْنَةَ اِلٰي يَوْمِ الدِّيْنِ ۝٣٥</span></span>
   <span lang="en">And indeed, upon you is the curse until the Day of Recompense</span>
   <span lang="ur">اور اب روز جزا تک تجھ پر لعنت ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[15_36|36]] <span lang="ar" id="36"><span data-script="madani">قَالَ رَبِّ فَأَنظِرۡنِيٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ</span><span data-script="indopak">قَالَ رَبِّ فَاَنْظِرْنِيْٓ اِلٰي يَوْمِ يُبْعَثُوْنَ ۝٣٦</span></span>
   <span lang="en">He said, "My Lord, then reprieve me until the Day they are resurrected</span>
   <span lang="ur">اُس نے عرض کیا "میرے رب، یہ بات ہے تو پھر مجھے اُس روز تک کے لیے مہلت دے جبکہ سب انسان دوبارہ اٹھائے جائیں گے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]]
+  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]]
 - [[15_37|37]] <span lang="ar" id="37"><span data-script="madani">قَالَ فَإِنَّكَ مِنَ ٱلۡمُنظَرِينَ</span><span data-script="indopak">قَالَ فَاِنَّكَ مِنَ الْمُنْظَرِيْنَ ۝٣٧ۙ</span></span>
   <span lang="en">[Allah] said, "So indeed, you are of those reprieved</span>
   <span lang="ur">فرمایا "اچھا، تجھے مہلت ہے</span>
-  [[tags/shaytan|Shaytan]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[15_38|38]] <span lang="ar" id="38"><span data-script="madani">إِلَىٰ يَوۡمِ ٱلۡوَقۡتِ ٱلۡمَعۡلُومِ</span><span data-script="indopak">اِلٰي يَوْمِ الْوَقْتِ الْمَعْلُوْمِ ۝٣٨</span></span>
   <span lang="en">Until the Day of the time well-known</span>
   <span lang="ur">اُس دن تک جس کا وقت ہمیں معلوم ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[15_39|39]] <span lang="ar" id="39"><span data-script="madani">قَالَ رَبِّ بِمَآ أَغۡوَيۡتَنِي لَأُزَيِّنَنَّ لَهُمۡ فِي ٱلۡأَرۡضِ وَلَأُغۡوِيَنَّهُمۡ أَجۡمَعِينَ</span><span data-script="indopak">قَالَ رَبِّ بِمَا͏ٓ اَغْوَيْتَنِيْ لَاُزَيِّنَنَّ لَهُمْ فِي الْاَرْضِ وَلَاُغْوِيَنَّهُمْ اَجْمَعِيْنَ ۝٣٩ۙ</span></span>
   <span lang="en">[Iblees] said, "My Lord, because You have put me in error, I will surely make [disobedience] attractive to them on earth, and I will mislead them all</span>
   <span lang="ur">وہ بولا "میرے رب، جیسا تو نے مجھے بہکایا اُسی طرح اب میں زمین میں اِن کے لیے دل فریبیاں پیدا کر کے اِن سب کو بہکا دوں گا</span>
-  [[tags/shaytan|Shaytan]] · [[tags/hidayah|Guidance]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/hidayah|Guidance]]
 - [[15_40|40]] <span lang="ar" id="40"><span data-script="madani">إِلَّا عِبَادَكَ مِنۡهُمُ ٱلۡمُخۡلَصِينَ</span><span data-script="indopak">اِلَّا عِبَادَكَ مِنْهُمُ الْمُخْلَصِيْنَ ۝٤٠</span></span>
   <span lang="en">Except, among them, Your chosen servants</span>
   <span lang="ur">سوائے تیرے اُن بندوں کے جنہیں تو نے اِن میں سے خالص کر لیا ہو</span>
-  [[tags/shaytan|Shaytan]] · [[tags/ikhlas|Ikhlas]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/ikhlas|Ikhlas]]
 - [[15_41|41]] <span lang="ar" id="41"><span data-script="madani">قَالَ هَٰذَا صِرَٰطٌ عَلَيَّ مُسۡتَقِيمٌ</span><span data-script="indopak">قَالَ هٰذَا صِرَاطٌ عَلَيَّ مُسْتَقِيْمٌ ۝٤١</span></span>
   <span lang="en">[Allah] said, "This is a path [of return] to Me [that is] straight</span>
   <span lang="ur">فرمایا "یہ راستہ ہے جو سیدھا مجھ تک پہنچتا ہے</span>
-  [[tags/hidayah|Guidance]]
+  [[tags/story_iblis|Iblis]] · [[tags/hidayah|Guidance]]
 - [[15_42|42]] <span lang="ar" id="42"><span data-script="madani">إِنَّ عِبَادِي لَيۡسَ لَكَ عَلَيۡهِمۡ سُلۡطَٰنٌ إِلَّا مَنِ ٱتَّبَعَكَ مِنَ ٱلۡغَاوِينَ</span><span data-script="indopak">اِنَّ عِبَادِيْ لَيْسَ لَكَ عَلَيْهِمْ سُلْطٰنٌ اِلَّا مَنِ اتَّبَعَكَ مِنَ الْغٰوِيْنَ ۝٤٢</span></span>
   <span lang="en">Indeed, My servants - no authority will you have over them, except those who follow you of the deviators</span>
   <span lang="ur">بے شک، جو میرے حقیقی بندے ہیں ان پر تیرا بس نہ چلے گا تیرا بس تو صرف اُن بہکے ہوئے لوگوں ہی پر چلے گا جو تیری پیروی کریں</span>
-  [[tags/shaytan|Shaytan]] · [[tags/iman|Iman]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/iman|Iman]]
 - [[15_43|43]] <span lang="ar" id="43"><span data-script="madani">وَإِنَّ جَهَنَّمَ لَمَوۡعِدُهُمۡ أَجۡمَعِينَ</span><span data-script="indopak">وَاِنَّ جَهَنَّمَ لَمَوْعِدُهُمْ اَجْمَعِيْنَ ۝٤٣ࣞۙ</span></span>
   <span lang="en">And indeed, Hell is the promised place for them all</span>
   <span lang="ur">اور ان سب کے لیے جہنم کی وعید ہے</span>
-  [[tags/jahannam|Jahannam]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_iblis|Iblis]] · [[tags/jahannam|Jahannam]] · [[tags/shaytan|Shaytan]]
 - [[15_44|44]] <span lang="ar" id="44"><span data-script="madani">لَهَا سَبۡعَةُ أَبۡوَٰبٖ لِّكُلِّ بَابٖ مِّنۡهُمۡ جُزۡءٞ مَّقۡسُومٌ</span><span data-script="indopak">لَهَا سَبْعَةُ اَبْوَابٍؕ لِكُلِّ بَابٍ مِّنْهُمْ جُزْءٌ مَّقْسُوْمٌ ۝٤٤ࣖ</span></span>
   <span lang="en">It has seven gates; for every gate is of them a portion designated</span>
   <span lang="ur">یہ جہنم (جس کی وعید پیروان ابلیس کے لیے کی گئی ہے) اس کے سات دروازے ہیں ہر دروازے کے لیے اُن میں سے ایک حصہ مخصوص کر دیا گیا ہے</span>
-  [[tags/jahannam|Jahannam]]
+  [[tags/story_iblis|Iblis]] · [[tags/jahannam|Jahannam]]
 - [[15_45|45]] <span lang="ar" id="45"><span data-script="madani">إِنَّ ٱلۡمُتَّقِينَ فِي جَنَّـٰتٖ وَعُيُونٍ</span><span data-script="indopak">اِنَّ الْمُتَّقِيْنَ فِيْ جَنّٰتٍ وَّعُيُوْنٍ ۝٤٥ؕ</span></span>
   <span lang="en">Indeed, the righteous will be within gardens and springs</span>
   <span lang="ur">بخلاف اِس کے متقی لوگ باغوں اور چشموں میں ہوں گے</span>

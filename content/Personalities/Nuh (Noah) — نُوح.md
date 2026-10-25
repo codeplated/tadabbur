@@ -290,14 +290,14 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[38_12|38:12]] <span class="named">Named</span> <span lang="en">The people of Noah denied before them, and [the tribe of] 'Aad and Pharaoh, the owner of stakes</span>
-  [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[40_5|40:5]] <span class="named">Named</span> <span lang="en">The people of Noah denied before them and the [disbelieving] factions after them, and every nation intended [a plot] for their messenger to seize him, and they disputed by [using] falsehood to [attempt to] invalidate thereby the truth. So I seized them, and how [terrible] was My penalty</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/prophethood|Prophethood]]
 - [[40_31|40:31]] <span class="named">Named</span> <span lang="en">Like the custom of the people of Noah and of 'Aad and Thamud and those after them. And Allah wants no injustice for [His] servants</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
 
 ### <span class="num">42</span> The Consultation <span lang="ar">الشورى</span> <span class="count">1 <span class="unit">ayah</span></span>
 

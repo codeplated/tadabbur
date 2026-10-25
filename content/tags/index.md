@@ -2,7 +2,7 @@
 title: Themes
 cssclasses: [index-page, themes-index]
 ---
-The 140 themes of the Quran, in 13 categories. Open a theme for every ayah that carries it.
+The 152 themes of the Quran, in 13 categories. Open a theme for every ayah that carries it.
 
 ## Belief
 
@@ -64,6 +64,18 @@ The 140 themes of the Quran, in 13 categories. Open a theme for every ayah that 
 - [[tags/story_dhulqarnayn|Dhul-Qarnayn]] <span lang="ur">ذوالقرنین</span> <span class="count">18 <span class="unit">ayaat</span></span> <small>A just ruler's journeys, the barrier & Ya'juj and Ma'juj</small>
 - [[tags/story_ashab_al_kahf|People of the Cave]] <span lang="ur">اصحاب کہف</span> <span class="count">16 <span class="unit">ayaat</span></span> <small>Youths who fled with their faith & slept for centuries</small>
 - [[tags/story_bani_israil|Bani Israil]] <span lang="ur">بنی اسرائیل</span> <span class="count">127 <span class="unit">ayaat</span></span> <small>Children of Israel: favours, covenants, the calf, the cow & the Sabbath</small>
+- [[tags/story_iblis|Iblis]] <span lang="ur">ابلیس</span> <span class="count">65 <span class="unit">ayaat</span></span> <small>His refusal to bow to Adam, his expulsion, his respite & his vow to mislead</small>
+- [[tags/story_firawn|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">286 <span class="unit">ayaat</span></span> <small>The tyrant who claimed lordship: his court, his magicians, the signs & his drowning</small>
+- [[tags/story_khidr|Musa and Khidr]] <span lang="ur">موسیٰ و خضر</span> <span class="count">23 <span class="unit">ayaat</span></span> <small>The journey to the meeting of the seas & the knowledge behind the ship, the boy & the wall</small>
+- [[tags/story_qarun|Qarun]] <span lang="ur">قارون</span> <span class="count">10 <span class="unit">ayaat</span></span> <small>The treasures that made him proud & the earth that swallowed him</small>
+- [[tags/story_golden_calf|The Golden Calf]] <span lang="ur">سنہری بچھڑا</span> <span class="count">30 <span class="unit">ayaat</span></span> <small>Al-Samiri's calf, the people who worshipped it, Harun's warning & Musa's return</small>
+- [[tags/story_bilqis|The Queen of Saba]] <span lang="ur">ملکۂ سبا</span> <span class="count">25 <span class="unit">ayaat</span></span> <small>The hoopoe's news, Sulayman's letter, the throne & the queen who submitted</small>
+- [[tags/story_wife_of_aziz|The Wife of al-Aziz]] <span lang="ur">عزیزِ مصر کی بیوی</span> <span class="count">18 <span class="unit">ayaat</span></span> <small>Her attempt to seduce Yusuf, the torn shirt, the women of the city & her confession</small>
+- [[tags/story_talut|Talut and Jalut]] <span lang="ur">طالوت و جالوت</span> <span class="count">6 <span class="unit">ayaat</span></span> <small>The king Allah chose, the test at the river & Dawud's victory over Jalut</small>
+- [[tags/story_sons_of_adam|The Two Sons of Adam]] <span lang="ur">آدم کے دو بیٹے</span> <span class="count">6 <span class="unit">ayaat</span></span> <small>The two offerings, the first murder & the crow</small>
+- [[tags/story_ashab_al_sabt|People of the Sabbath]] <span lang="ur">اصحاب السبت</span> <span class="count">10 <span class="unit">ayaat</span></span> <small>The town by the sea that broke the Sabbath, those who warned them & their punishment</small>
+- [[tags/story_ashab_al_ukhdud|People of the Ditch]] <span lang="ur">اصحاب الاخدود</span> <span class="count">7 <span class="unit">ayaat</span></span> <small>The believers burned in the trench for their faith, and those who watched</small>
+- [[tags/story_abu_lahab|Abu Lahab]] <span lang="ur">ابو لہب</span> <span class="count">5 <span class="unit">ayaat</span></span> <small>The Prophet's uncle who opposed him, and his wife, the carrier of firewood</small>
 
 ## Seerah
 

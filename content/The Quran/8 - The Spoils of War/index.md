@@ -20,7 +20,7 @@ The Spoils of War · <span lang="ur">مال غنیمت</span>
 > **Themes:** [[tags/battle_badr#surah-8|Battle of Badr]] <span class="count">24</span> · [[tags/conflict#surah-8|War, Ethics & Peace]] <span class="count">19</span> · [[tags/kufr#surah-8|Kufr]] <span class="count">15</span> · [[tags/commands#surah-8|Direct Commands]] <span class="count">10</span> · [[tags/qadr#surah-8|Qadr]] <span class="count">9</span> · [[tags/tawakkul#surah-8|Tawakkul]] <span class="count">7</span> · [[tags/o_believers#surah-8|O You Who Believe]] <span class="count">6</span> · [[tags/story_muhammad#surah-8|Prophet Muhammad ﷺ]] <span class="count">6</span>
 
 <details class="surah-themes">
-<summary>All 60 themes in this surah</summary>
+<summary>All 61 themes in this surah</summary>
 
 - [[tags/battle_badr#surah-8|Battle of Badr]] <span lang="ur">غزوۂ بدر</span> <span class="count">24 <span class="unit">ayaat</span></span>
 - [[tags/conflict#surah-8|War, Ethics & Peace]] <span lang="ur">جنگ و صلح</span> <span class="count">19 <span class="unit">ayaat</span></span>
@@ -48,6 +48,7 @@ The Spoils of War · <span lang="ur">مال غنیمت</span>
 - [[tags/jihad#surah-8|Jihad & Striving]] <span lang="ur">جہاد و جدوجہد</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/rahmah#surah-8|Mercy & Forgiveness]] <span lang="ur">رحمت و مغفرت</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/sahabah#surah-8|Sahabah]] <span lang="ur">صحابہ کرام</span> <span class="count">3 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-8|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/tawbah#surah-8|Tawbah]] <span lang="ur">توبہ و استغفار</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/trial_test#surah-8|Trials & Tests]] <span lang="ur">آزمائش</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/wala_bara#surah-8|Alliances & Loyalty]] <span lang="ur">ولاء و براء</span> <span class="count">3 <span class="unit">ayaat</span></span>
@@ -296,15 +297,15 @@ The Spoils of War · <span lang="ur">مال غنیمت</span>
 - [[8_52|52]] <span lang="ar" id="52"><span data-script="madani">كَدَأۡبِ ءَالِ فِرۡعَوۡنَ وَٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَفَرُواْ بِـَٔايَٰتِ ٱللَّهِ فَأَخَذَهُمُ ٱللَّهُ بِذُنُوبِهِمۡۚ إِنَّ ٱللَّهَ قَوِيّٞ شَدِيدُ ٱلۡعِقَابِ</span><span data-script="indopak">كَدَاْبِ اٰلِ فِرْعَوْنَۙ وَالَّذِيْنَ مِنْ قَبْلِهِمْؕ كَفَرُوْا بِاٰيٰتِ اللّٰهِ فَاَخَذَهُمُ اللّٰهُ بِذُنُوْبِهِمْؕ اِنَّ اللّٰهَ قَوِيٌّ شَدِيْدُ الْعِقَابِ ۝٥٢</span></span>
   <span lang="en">[Theirs is] like the custom of the people of Pharaoh and of those before them. They disbelieved in the signs of Allah, so Allah seized them for their sins. Indeed, Allah is Powerful and severe in penalty</span>
   <span lang="ur">یہ معاملہ ان کے ساتھ اُسی طرح پیش آیا جس طرح آلِ فرعون اور ان سے پہلے کے دُوسرے لوگوں کے ساتھ پیش آتا رہا ہے کہ انہوں نے اللہ کی آیات کو ماننے سے انکار کیا اور اللہ نے ان کے گناہوں پر انہیں پکڑ لیا اللہ قوت رکھتا ہے اور سخت سزا دینے والا ہے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 - [[8_53|53]] <span lang="ar" id="53"><span data-script="madani">ذَٰلِكَ بِأَنَّ ٱللَّهَ لَمۡ يَكُ مُغَيِّرٗا نِّعۡمَةً أَنۡعَمَهَا عَلَىٰ قَوۡمٍ حَتَّىٰ يُغَيِّرُواْ مَا بِأَنفُسِهِمۡ وَأَنَّ ٱللَّهَ سَمِيعٌ عَلِيمٞ</span><span data-script="indopak">ذٰلِكَ بِاَنَّ اللّٰهَ لَمْ يَكُ مُغَيِّرًا نِّعْمَةً اَنْعَمَهَا عَلٰي قَوْمٍ حَتّٰي يُغَيِّرُوْا مَا بِاَنْفُسِهِمْۙ وَاَنَّ اللّٰهَ سَمِيْعٌ عَلِيْمٌ ۝٥٣ۙ</span></span>
   <span lang="en">That is because Allah would not change a favor which He had bestowed upon a people until they change what is within themselves. And indeed, Allah is Hearing and Knowing</span>
   <span lang="ur">یہ اللہ کی اِس سنت کے مطابق ہوا کہ وہ کسی نعمت کو جو اس نے کسی قوم کو عطا کی ہو اس وقت تک نہیں بدلتا جب تک کہ وہ قوم خود اپنے طرزِ عمل کو نہیں بدل دیتی اللہ سب کچھ سننے اور جاننے والا ہے</span>
-  [[tags/tazkiyah|Tazkiyah]] · [[tags/shukr|Shukr]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/shukr|Shukr]] · [[tags/history_lessons|Lessons from History]]
 - [[8_54|54]] <span lang="ar" id="54"><span data-script="madani">كَدَأۡبِ ءَالِ فِرۡعَوۡنَ وَٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَذَّبُواْ بِـَٔايَٰتِ رَبِّهِمۡ فَأَهۡلَكۡنَٰهُم بِذُنُوبِهِمۡ وَأَغۡرَقۡنَآ ءَالَ فِرۡعَوۡنَۚ وَكُلّٞ كَانُواْ ظَٰلِمِينَ</span><span data-script="indopak">كَدَاْبِ اٰلِ فِرْعَوْنَۙ وَالَّذِيْنَ مِنْ قَبْلِهِمْؕ كَذَّبُوْا بِاٰيٰتِ رَبِّهِمْ فَاَهْلَكْنٰهُمْ بِذُنُوْبِهِمْ وَاَغْرَقْنَا͏ٓ اٰلَ فِرْعَوْنَۚ وَكُلٌّ كَانُوْا ظٰلِمِيْنَ ۝٥٤</span></span>
   <span lang="en">[Theirs is] like the custom of the people of Pharaoh and of those before them. They denied the signs of their Lord, so We destroyed them for their sins, and We drowned the people of Pharaoh. And all [of them] were wrongdoers</span>
   <span lang="ur">آلِ فرعون اور ان سے پہلے کی قوموں کے ساتھ جو کچھ پیش آیا وہ اِسی ضابطہ کے مطابق تھا انہوں نے اپنے رب کی آیات کو جھٹلایا تب ہم نے ان کے گناہوں کی پاداش میں انہیں ہلاک کیا اور آل فرعون کو غرق کر دیا یہ سب ظالم لوگ تھے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 - [[8_55|55]] <span lang="ar" id="55"><span data-script="madani">إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلَّذِينَ كَفَرُواْ فَهُمۡ لَا يُؤۡمِنُونَ</span><span data-script="indopak">اِنَّ شَرَّ الدَّوَا࢜بِّ عِنْدَ اللّٰهِ الَّذِيْنَ كَفَرُوْا فَهُمْ لَا يُو͏ٔ͏ْمِنُوْنَ ۝٥٥ۖۚ</span></span>
   <span lang="en">Indeed, the worst of living creatures in the sight of Allah are those who have disbelieved, and they will not [ever] believe</span>
   <span lang="ur">یقیناً اللہ کے نزدیک زمین پر چلنے والی مخلوق میں سب سے بدتر وہ لوگ ہیں جنہوں نے حق کو ماننے سے انکار کر دیا پھر کسی طرح وہ اسے قبول کرنے پر تیار نہیں</span>

@@ -20,7 +20,7 @@ Family of Imran · <span lang="ur">عمران کا خاندان</span>
 > **Themes:** [[tags/ahl_al_kitab#surah-3|People of the Book]] <span class="count">30</span> · [[tags/kufr#surah-3|Kufr]] <span class="count">29</span> · [[tags/iman#surah-3|Iman]] <span class="count">26</span> · [[tags/battle_uhud#surah-3|Battle of Uhud]] <span class="count">21</span> · [[tags/taqwa#surah-3|Taqwa]] <span class="count">21</span> · [[tags/warnings#surah-3|Warnings]] <span class="count">21</span> · [[tags/tawheed#surah-3|Tawheed]] <span class="count">19</span> · [[tags/revelation#surah-3|Revelation]] <span class="count">17</span>
 
 <details class="surah-themes">
-<summary>All 86 themes in this surah</summary>
+<summary>All 87 themes in this surah</summary>
 
 - [[tags/ahl_al_kitab#surah-3|People of the Book]] <span lang="ur">اہلِ کتاب</span> <span class="count">30 <span class="unit">ayaat</span></span>
 - [[tags/kufr#surah-3|Kufr]] <span lang="ur">کفر</span> <span class="count">29 <span class="unit">ayaat</span></span>
@@ -106,6 +106,7 @@ Family of Imran · <span lang="ur">عمران کا خاندان</span>
 - [[tags/shura#surah-3|Shura]] <span lang="ur">شوریٰ</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_adam#surah-3|Prophet Adam]] <span lang="ur">آدم علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_bani_israil#surah-3|Bani Israil]] <span lang="ur">بنی اسرائیل</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_firawn#surah-3|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_yahya#surah-3|Prophet Yahya]] <span lang="ur">یحییٰ علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_yaqub#surah-3|Prophet Yaqub]] <span lang="ur">یعقوب علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -158,7 +159,7 @@ Family of Imran · <span lang="ur">عمران کا خاندان</span>
 - [[3_11|11]] <span lang="ar" id="11"><span data-script="madani">كَدَأۡبِ ءَالِ فِرۡعَوۡنَ وَٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَذَّبُواْ بِـَٔايَٰتِنَا فَأَخَذَهُمُ ٱللَّهُ بِذُنُوبِهِمۡۗ وَٱللَّهُ شَدِيدُ ٱلۡعِقَابِ</span><span data-script="indopak">كَدَاْبِ اٰلِ فِرْعَوْنَۙ وَالَّذِيْنَ مِنْ قَبْلِهِمْؕ كَذَّبُوْا بِاٰيٰتِنَاۚ فَاَخَذَهُمُ اللّٰهُ بِذُنُوْبِهِمْؕ وَاللّٰهُ شَدِيْدُ الْعِقَابِ ۝١١</span></span>
   <span lang="en">[Theirs is] like the custom of the people of Pharaoh and those before them. They denied Our signs, so Allah seized them for their sins. And Allah is severe in penalty</span>
   <span lang="ur">اُن کا انجام ویسا ہی ہوگا، جیسا فرعون کے ساتھیوں اور اُن سے پہلے کے نافرمانوں کا ہو چکا ہے کہ اُنہوں نے آیات الٰہی کو جھٹلایا، نتیجہ یہ ہوا کہ اللہ نے ان کے گناہوں پر انہیں پکڑ لیا اور حق یہ ہے کہ اللہ سخت سزا دینے والا ہے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]] · [[tags/warnings|Warnings]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]] · [[tags/warnings|Warnings]]
 - [[3_12|12]] <span lang="ar" id="12"><span data-script="madani">قُل لِّلَّذِينَ كَفَرُواْ سَتُغۡلَبُونَ وَتُحۡشَرُونَ إِلَىٰ جَهَنَّمَۖ وَبِئۡسَ ٱلۡمِهَادُ</span><span data-script="indopak">قُلْ لِّلَّذِيْنَ كَفَرُوْا سَتُغْلَبُوْنَ وَتُحْشَرُوْنَ اِلٰي جَهَنَّمَؕ وَبِي͏ٔ͏ْسَ الْمِهَادُ ۝١٢</span></span>
   <span lang="en">Say to those who disbelieve, "You will be overcome and gathered together to Hell, and wretched is the resting place</span>
   <span lang="ur">پس اے محمدؐ! جن لوگوں نے تمہاری دعوت کو قبول کرنے سے انکار کر دیا ہے، اُن سے کہہ دو کہ قریب ہے وہ وقت، جب تم مغلوب ہو جاؤ گے اور جہنم کی طرف ہانکے جاؤ گے اور جہنم بڑا ہی برا ٹھکانا ہے</span>

@@ -748,7 +748,7 @@ The final prophet and messenger of Allah. Born in Makkah, the city of Ibrahim. N
 - [[73_5|73:5]] <span lang="en">Indeed, We will cast upon you a heavy word</span>
   [[tags/revelation|Revelation]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
 - [[73_15|73:15]] <span lang="en">Indeed, We have sent to you a Messenger as a witness upon you just as We sent to Pharaoh a messenger</span>
-  [[tags/prophethood|Prophethood]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
+  [[tags/prophethood|Prophethood]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 
 ### <span class="num">74</span> The Cloaked One <span lang="ar">المدثر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
@@ -867,7 +867,7 @@ The final prophet and messenger of Allah. Born in Makkah, the city of Ibrahim. N
 ### <span class="num">111</span> The Palm Fiber <span lang="ar">المسد</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[111_1|111:1]] <span lang="en">May the hands of Abu Lahab be ruined, and ruined is he</span>
-  [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/warnings|Warnings]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/warnings|Warnings]] · [[tags/success_failure|Success & Failure]]
 
 <!-- GENERATED:END -->
 ## Study Notes

@@ -17,12 +17,13 @@ The Mansions of the Stars · <span lang="ur">برج</span>
 
 > Surah 85 of 114 · Meccan · 22 ayaat · [[The Quran/84 - The Sundering/index|← Al-Inshiqaq]] · [[The Quran/86 - The Nightcommer/index|At-Tariq →]]
 >
-> **Themes:** [[tags/oppression#surah-85|Oppression]] <span class="count">7</span> · [[tags/history_lessons#surah-85|Lessons from History]] <span class="count">4</span> · [[tags/iman#surah-85|Iman]] <span class="count">4</span> · [[tags/qadr#surah-85|Qadr]] <span class="count">4</span> · [[tags/tawheed#surah-85|Tawheed]] <span class="count">4</span> · [[tags/asma_ul_husna#surah-85|Asma ul Husna]] <span class="count">3</span> · [[tags/oaths#surah-85|Divine Oaths]] <span class="count">3</span> · [[tags/akhirah#surah-85|Akhirah & Judgment Day]] <span class="count">2</span>
+> **Themes:** [[tags/oppression#surah-85|Oppression]] <span class="count">7</span> · [[tags/story_ashab_al_ukhdud#surah-85|People of the Ditch]] <span class="count">7</span> · [[tags/history_lessons#surah-85|Lessons from History]] <span class="count">4</span> · [[tags/iman#surah-85|Iman]] <span class="count">4</span> · [[tags/qadr#surah-85|Qadr]] <span class="count">4</span> · [[tags/tawheed#surah-85|Tawheed]] <span class="count">4</span> · [[tags/asma_ul_husna#surah-85|Asma ul Husna]] <span class="count">3</span> · [[tags/oaths#surah-85|Divine Oaths]] <span class="count">3</span>
 
 <details class="surah-themes">
-<summary>All 28 themes in this surah</summary>
+<summary>All 30 themes in this surah</summary>
 
 - [[tags/oppression#surah-85|Oppression]] <span lang="ur">ظلم</span> <span class="count">7 <span class="unit">ayaat</span></span>
+- [[tags/story_ashab_al_ukhdud#surah-85|People of the Ditch]] <span lang="ur">اصحاب الاخدود</span> <span class="count">7 <span class="unit">ayaat</span></span>
 - [[tags/history_lessons#surah-85|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/iman#surah-85|Iman]] <span lang="ur">ایمان</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/qadr#surah-85|Qadr]] <span lang="ur">تقدیر</span> <span class="count">4 <span class="unit">ayaat</span></span>
@@ -33,6 +34,7 @@ The Mansions of the Stars · <span lang="ur">برج</span>
 - [[tags/jahannam#surah-85|Jahannam]] <span lang="ur">جہنم</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/knowledge#surah-85|Knowledge & Wisdom]] <span lang="ur">علم و حکمت</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/revelation#surah-85|Revelation]] <span lang="ur">وحی و کتب</span> <span class="count">2 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-85|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/adl#surah-85|Adl]] <span lang="ur">عدل</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/glad_tidings#surah-85|Glad Tidings]] <span lang="ur">بشارت</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/jannah#surah-85|Jannah]] <span lang="ur">جنت</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -72,31 +74,31 @@ The Mansions of the Stars · <span lang="ur">برج</span>
 - [[85_4|4]] <span lang="ar" id="4"><span data-script="madani">قُتِلَ أَصۡحَٰبُ ٱلۡأُخۡدُودِ</span><span data-script="indopak">قُتِلَ اَصْحٰبُ الْاُخْدُوْدِ ۝٤ۙ</span></span>
   <span lang="en">Cursed were the companions of the trench</span>
   <span lang="ur">کہ مارے گئے گڑھے والے</span>
-  [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/history_lessons|Lessons from History]]
 - [[85_5|5]] <span lang="ar" id="5"><span data-script="madani">ٱلنَّارِ ذَاتِ ٱلۡوَقُودِ</span><span data-script="indopak">النَّارِ ذَاتِ الْوَقُوْدِ ۝٥ۙ</span></span>
   <span lang="en">[Containing] the fire full of fuel</span>
   <span lang="ur">(اُس گڑھے والے) جس میں خوب بھڑکتے ہوئے ایندھن کی آگ تھی</span>
-  [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
+  [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
 - [[85_6|6]] <span lang="ar" id="6"><span data-script="madani">إِذۡ هُمۡ عَلَيۡهَا قُعُودٞ</span><span data-script="indopak">اِذْ هُمْ عَلَيْهَا قُعُوْدٌ ۝٦ۙ</span></span>
   <span lang="en">When they were sitting near it</span>
   <span lang="ur">جبکہ وہ اُس گڑھے کے کنارے بیٹھے ہوئے تھے</span>
-  [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
 - [[85_7|7]] <span lang="ar" id="7"><span data-script="madani">وَهُمۡ عَلَىٰ مَا يَفۡعَلُونَ بِٱلۡمُؤۡمِنِينَ شُهُودٞ</span><span data-script="indopak">وَّهُمْ عَلٰي مَا يَفْعَلُوْنَ بِالْمُو͏ٔ͏ْمِنِيْنَ شُهُوْدٌ ۝٧ؕ</span></span>
   <span lang="en">And they, to what they were doing against the believers, were witnesses</span>
   <span lang="ur">اور جو کچھ وہ ایمان لانے والوں کے ساتھ کر رہے تھے اُسے دیکھ رہے تھے</span>
-  [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/sabr|Sabr]]
+  [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/sabr|Sabr]]
 - [[85_8|8]] <span lang="ar" id="8"><span data-script="madani">وَمَا نَقَمُواْ مِنۡهُمۡ إِلَّآ أَن يُؤۡمِنُواْ بِٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَمِيدِ</span><span data-script="indopak">وَمَا نَقَمُوْا مِنْهُمْ اِلَّا͏ٓ اَنْ يُّو͏ٔ͏ْمِنُوْا بِاللّٰهِ الْعَزِيْزِ الْحَمِيْدِ ۝٨ۙ</span></span>
   <span lang="en">And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy</span>
   <span lang="ur">اور اُن اہل ایمان سے اُن کی دشمنی اِس کے سوا کسی وجہ سے نہ تھی کہ وہ اُس خدا پر ایمان لے آئے تھے جو زبردست اور اپنی ذات میں آپ محمود ہے</span>
-  [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/asma_ul_husna|Asma ul Husna]]
+  [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/asma_ul_husna|Asma ul Husna]]
 - [[85_9|9]] <span lang="ar" id="9"><span data-script="madani">ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ شَهِيدٌ</span><span data-script="indopak">الَّذِيْ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِؕ وَاللّٰهُ عَلٰي كُلِّ شَيْءٍ شَهِيْدٌ ۝٩ؕ</span></span>
   <span lang="en">To whom belongs the dominion of the heavens and the earth. And Allah, over all things, is Witness</span>
   <span lang="ur">جو آسمانوں اور زمین کی سلطنت کا مالک ہے، اور وہ خدا سب کچھ دیکھ رہا ہے</span>
-  [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/taqwa|Taqwa]]
+  [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/taqwa|Taqwa]]
 - [[85_10|10]] <span lang="ar" id="10"><span data-script="madani">إِنَّ ٱلَّذِينَ فَتَنُواْ ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ ثُمَّ لَمۡ يَتُوبُواْ فَلَهُمۡ عَذَابُ جَهَنَّمَ وَلَهُمۡ عَذَابُ ٱلۡحَرِيقِ</span><span data-script="indopak">اِنَّ الَّذِيْنَ فَتَنُوا الْمُو͏ٔ͏ْمِنِيْنَ وَالْمُو͏ٔ͏ْمِنٰتِ ثُمَّ لَمْ يَتُوْبُوْا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيْقِ ۝١٠ؕ</span></span>
   <span lang="en">Indeed, those who have tortured the believing men and believing women and then have not repented will have the punishment of Hell, and they will have the punishment of the Burning Fire</span>
   <span lang="ur">جن لوگوں نے مومن مردوں اور عورتوں پر ظلم و ستم توڑا اور پھر اس سے تائب نہ ہوئے، یقیناً اُن کے لیے جہنم کا عذاب ہے اور ان کے لیے جلائے جانے کی سزا ہے</span>
-  [[tags/oppression|Oppression]] · [[tags/tawbah|Tawbah]] · [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
+  [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/tawbah|Tawbah]] · [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
 - [[85_11|11]] <span lang="ar" id="11"><span data-script="madani">إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ لَهُمۡ جَنَّـٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡكَبِيرُ</span><span data-script="indopak">اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ جَنّٰتٌ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ࣢ؕؔ ذٰلِكَ الْفَوْزُ الْكَبِيْرُ ۝١١ؕ</span></span>
   <span lang="en">Indeed, those who have believed and done righteous deeds will have gardens beneath which rivers flow. That is the great attainment</span>
   <span lang="ur">جو لوگ ایمان لائے اور جنہوں نے نیک عمل کیے، یقیناً اُن کے لیے جنت کے باغ ہیں جن کے نیچے نہریں بہتی ہوں گی، یہ ہے بڑی کامیابی</span>
@@ -124,11 +126,11 @@ The Mansions of the Stars · <span lang="ur">برج</span>
 - [[85_17|17]] <span lang="ar" id="17"><span data-script="madani">هَلۡ أَتَىٰكَ حَدِيثُ ٱلۡجُنُودِ</span><span data-script="indopak">هَلْ اَتٰىكَ حَدِيْثُ الْجُنُوْدِ ۝١٧ۙ</span></span>
   <span lang="en">Has there reached you the story of the soldiers</span>
   <span lang="ur">کیا تمہیں لشکروں کی خبر پہنچی ہے؟</span>
-  [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[85_18|18]] <span lang="ar" id="18"><span data-script="madani">فِرۡعَوۡنَ وَثَمُودَ</span><span data-script="indopak">فِرْعَوْنَ وَثَمُوْدَ ۝١٨ؕ</span></span>
   <span lang="en">[Those of] Pharaoh and Thamud</span>
   <span lang="ur">فرعون اور ثمود (کے لشکروں) کی؟</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_salih|Prophet Salih]]
+  [[tags/history_lessons|Lessons from History]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_salih|Prophet Salih]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[85_19|19]] <span lang="ar" id="19"><span data-script="madani">بَلِ ٱلَّذِينَ كَفَرُواْ فِي تَكۡذِيبٖ</span><span data-script="indopak">بَلِ الَّذِيْنَ كَفَرُوْا فِيْ تَكْذِيْبٍ ۝١٩ۙ</span></span>
   <span lang="en">But they who disbelieve are in [persistent] denial</span>
   <span lang="ur">مگر جنہوں نے کفر کیا ہے وہ جھٹلانے میں لگے ہوئے ہیں</span>

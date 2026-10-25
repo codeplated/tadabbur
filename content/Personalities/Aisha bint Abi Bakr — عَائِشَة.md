@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 عائشہ رضی اللہ عنہا
 
-> [[Personalities/index#Companions|Companion]] · Straight Path · 613-678 CE, Makkah and Madinah · [[#Mentioned in Quran|10 ayaat in 3 surahs]]
+> [[Personalities/index#Companions|Companion]] · Straight Path · 613-678 CE, Makkah and Madinah · [[#Mentioned in Quran|16 ayaat in 3 surahs]]
 >
 > **Also known as:** Umm al-Mu'minin (Mother of the Believers), Al-Humayra, Scholar of Islam
 >
@@ -58,18 +58,30 @@ Youngest wife of the Prophet ﷺ and daughter of Abu Bakr. The incident of Al-If
 
 None of these ayaat names Aisha bint Abi Bakr in the Arabic.
 
-### <span class="num">24</span> The Light <span lang="ar">النور</span> <span class="count">5 <span class="unit">ayaat</span></span>
+### <span class="num">24</span> The Light <span lang="ar">النور</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[24_11|24:11]] <span lang="en">Indeed, those who came with falsehood are a group among you. Do not think it bad for you; rather it is good for you. For every person among them is what [punishment] he has earned from the sin, and he who took upon himself the greater portion thereof - for him is a great punishment</span>
   [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/trial_test|Trials & Tests]]
 - [[24_12|24:12]] <span lang="en">Why, when you heard it, did not the believing men and believing women think good of one another and say, "This is an obvious falsehood</span>
   [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/iman|Iman]] · [[tags/community|Ummah & Brotherhood]]
+- [[24_13|24:13]] <span lang="en">Why did they [who slandered] not produce for it four witnesses? And when they do not produce the witnesses, then it is they, in the sight of Allah, who are the liars</span>
+  [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/sidq|Sidq]]
+- [[24_14|24:14]] <span lang="en">And if it had not been for the favor of Allah upon you and His mercy in this world and the Hereafter, you would have been touched for that [lie] in which you were involved by a great punishment</span>
+  [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/rahmah|Mercy & Forgiveness]]
+- [[24_15|24:15]] <span lang="en">When you received it with your tongues and said with your mouths that of which you had no knowledge and thought it was insignificant while it was, in the sight of Allah, tremendous</span>
+  [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[24_16|24:16]] <span lang="en">And why, when you heard it, did you not say, "It is not for us to speak of this. Exalted are You, [O Allah]; this is a great slander</span>
   [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/dhikr|Dhikr & Tasbih]]
 - [[24_17|24:17]] <span lang="en">Allah warns you against returning to the likes of this [conduct], ever, if you should be believers</span>
   [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/warnings|Warnings]] · [[tags/iman|Iman]]
+- [[24_20|24:20]] <span lang="en">And if it had not been for the favor of Allah upon you and His mercy... and because Allah is Kind and Merciful</span>
+  [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/rahmah|Mercy & Forgiveness]]
+- [[24_22|24:22]] <span lang="en">And let not those of virtue among you and wealth swear not to give [aid] to their relatives and the needy and the emigrants for the cause of Allah, and let them pardon and overlook. Would you not like that Allah should forgive you? And Allah is Forgiving and Merciful</span>
+  [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/hilm|Hilm & Afw]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/family|Family & Kinship]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[24_23|24:23]] <span lang="en">Indeed, those who [falsely] accuse chaste, unaware and believing women are cursed in this world and the Hereafter; and they will have a great punishment</span>
   [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/women|Women]] · [[tags/warnings|Warnings]]
+- [[24_26|24:26]] <span lang="en">Evil words are for evil men, and evil men are [subjected] to evil words. And good words are for good men, and good men are [an object] of good words. Those [good people] are declared innocent of what the slanderers say. For them is forgiveness and noble provision</span>
+  [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/haya|Haya]] · [[tags/glad_tidings|Glad Tidings]]
 
 ### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">3 <span class="unit">ayaat</span></span>
 

@@ -60,7 +60,7 @@ You were created distinct from every other human who has ever lived. Al-Bari' di
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[2_54|2:54]] <span lang="en">And [recall] when Moses said to his people, "O my people, indeed you have wronged yourselves by your taking of the calf [for worship]. So repent to your Creator and kill yourselves. That is best for [all of] you in the sight of your Creator." Then He accepted your repentance; indeed, He is the Accepting of repentance, the Merciful</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/tawbah|Tawbah]] · [[tags/shirk|Shirk]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/tawbah|Tawbah]] · [[tags/shirk|Shirk]]
 
 ### <span class="num">59</span> The Exile <span lang="ar">الحشر</span> <span class="count">1 <span class="unit">ayah</span></span>
 

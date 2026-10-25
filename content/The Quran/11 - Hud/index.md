@@ -20,7 +20,7 @@ Hud · <span lang="ur">حود</span>
 > **Themes:** [[tags/story_nuh#surah-11|Prophet Nuh]] <span class="count">23</span> · [[tags/history_lessons#surah-11|Lessons from History]] <span class="count">14</span> · [[tags/akhirah#surah-11|Akhirah & Judgment Day]] <span class="count">12</span> · [[tags/story_shuayb#surah-11|Prophet Shuayb]] <span class="count">12</span> · [[tags/kufr#surah-11|Kufr]] <span class="count">11</span> · [[tags/story_hud#surah-11|Prophet Hud]] <span class="count">11</span> · [[tags/success_failure#surah-11|Success & Failure]] <span class="count">11</span> · [[tags/dawah#surah-11|Da'wah]] <span class="count">10</span>
 
 <details class="surah-themes">
-<summary>All 74 themes in this surah</summary>
+<summary>All 75 themes in this surah</summary>
 
 - [[tags/story_nuh#surah-11|Prophet Nuh]] <span lang="ur">نوح علیہ السلام</span> <span class="count">23 <span class="unit">ayaat</span></span>
 - [[tags/history_lessons#surah-11|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">14 <span class="unit">ayaat</span></span>
@@ -54,6 +54,7 @@ Hud · <span lang="ur">حود</span>
 - [[tags/angels#surah-11|Angels]] <span lang="ur">ملائکہ</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/miracles#surah-11|Miracles]] <span lang="ur">معجزات</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/rizq#surah-11|Rizq]] <span lang="ur">رزق</span> <span class="count">4 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-11|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/taqwa#surah-11|Taqwa]] <span lang="ur">تقویٰ</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/animals#surah-11|Animals]] <span lang="ur">جانور</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/commands#surah-11|Direct Commands]] <span lang="ur">اوامر</span> <span class="count">3 <span class="unit">ayaat</span></span>
@@ -486,19 +487,19 @@ Hud · <span lang="ur">حود</span>
 - [[11_96|96]] <span lang="ar" id="96"><span data-script="madani">وَلَقَدۡ أَرۡسَلۡنَا مُوسَىٰ بِـَٔايَٰتِنَا وَسُلۡطَٰنٖ مُّبِينٍ</span><span data-script="indopak">وَلَقَدْ اَرْسَلْنَا مُوْسٰي بِاٰيٰتِنَا وَسُلْطٰنٍ مُّبِيْنٍ ۝٩٦ۙ</span></span>
   <span lang="en">And We did certainly send Moses with Our signs and a clear authority</span>
   <span lang="ur">اور موسیٰؑ کو ہم نے اپنی نشانیوں اور کھلی کھلی سند ماموریت کے ساتھ فرعون اور اس کے اعیان سلطنت کی طرف بھیجا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/prophethood|Prophethood]]
 - [[11_97|97]] <span lang="ar" id="97"><span data-script="madani">إِلَىٰ فِرۡعَوۡنَ وَمَلَإِيْهِۦ فَٱتَّبَعُوٓاْ أَمۡرَ فِرۡعَوۡنَۖ وَمَآ أَمۡرُ فِرۡعَوۡنَ بِرَشِيدٖ</span><span data-script="indopak">اِلٰي فِرْعَوْنَ وَمَلَا۟ىِٕهٖ فَاتَّبَعُوْٓا اَمْرَ فِرْعَوْنَۚ وَمَا͏ٓ اَمْرُ فِرْعَوْنَ بِرَشِيْدٍ ۝٩٧</span></span>
   <span lang="en">To Pharaoh and his establishment, but they followed the command of Pharaoh, and the command of Pharaoh was not [at all] discerning</span>
   <span lang="ur">مگر انہوں نے فرعون کے حکم کی پیروی کی حالانکہ فرعون کا حکم راستی پر نہ تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/leadership|Leadership & Authority]] · [[tags/oppression|Oppression]]
 - [[11_98|98]] <span lang="ar" id="98"><span data-script="madani">يَقۡدُمُ قَوۡمَهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ فَأَوۡرَدَهُمُ ٱلنَّارَۖ وَبِئۡسَ ٱلۡوِرۡدُ ٱلۡمَوۡرُودُ</span><span data-script="indopak">يَقْدُمُ قَوْمَهٗ يَوْمَ الْقِيٰمَةِ فَاَوْرَدَهُمُ النَّارَؕ وَبِي͏ٔ͏ْسَ الْوِرْدُ الْمَوْرُوْدُ ۝٩٨</span></span>
   <span lang="en">He will precede his people on the Day of Resurrection and lead them into the Fire; and wretched is the place to which they are led</span>
   <span lang="ur">قیامت کے روز وہ اپنی قوم کے آگے آگے ہوگا اور اپنی پیشوائی میں انہیں دوزخ کی طرف لے جائے گا کیسی بدتر جائے وُرُود ہے یہ جس پر کوئی پہنچے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/jahannam|Jahannam]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/leadership|Leadership & Authority]] · [[tags/jahannam|Jahannam]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[11_99|99]] <span lang="ar" id="99"><span data-script="madani">وَأُتۡبِعُواْ فِي هَٰذِهِۦ لَعۡنَةٗ وَيَوۡمَ ٱلۡقِيَٰمَةِۚ بِئۡسَ ٱلرِّفۡدُ ٱلۡمَرۡفُودُ</span><span data-script="indopak">وَاُتْبِعُوْا فِيْ هٰذِهٖ لَعْنَةً وَّيَوْمَ الْقِيٰمَةِؕ بِي͏ٔ͏ْسَ الرِّفْدُ الْمَرْفُوْدُ ۝٩٩</span></span>
   <span lang="en">And they were followed in this [world] with a curse and on the Day of Resurrection. And wretched is the gift which is given</span>
   <span lang="ur">اور ان لوگوں پر دنیا میں بھی لعنت پڑی اور قیامت کے روز بھی پڑے گی کیسا برا صلہ ہے یہ جو کسی کو ملے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[11_100|100]] <span lang="ar" id="100"><span data-script="madani">ذَٰلِكَ مِنۡ أَنۢبَآءِ ٱلۡقُرَىٰ نَقُصُّهُۥ عَلَيۡكَۖ مِنۡهَا قَآئِمٞ وَحَصِيدٞ</span><span data-script="indopak">ذٰلِكَ مِنْ اَنۢ͏ْبَا࢜ءِ الْقُرٰي نَقُصُّهٗ عَلَيْكَ مِنْهَا قَا࢜ىِٕمٌ وَّحَصِيْدٌ ۝١٠٠</span></span>
   <span lang="en">That is from the news of the cities, which We relate to you; of them, some are [still] standing and some are [as] a harvest [mowed down]</span>
   <span lang="ur">یہ چند بستیوں کی سرگزشت ہے جو ہم تمہیں سنا رہے ہیں ان میں سے بعض اب بھی کھڑی ہیں اور بعض کی فصل کٹ چکی ہے</span>

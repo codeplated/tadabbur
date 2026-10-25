@@ -70,15 +70,15 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 - [[2_47|2:47]] <span class="named">Named</span> <span lang="en">O Children of Israel, remember My favor that I have bestowed upon you and that I preferred you over the worlds</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]]
 - [[2_49|2:49]] <span lang="en">And [recall] when We saved your forefathers from the people of Pharaoh, who afflicted you with the worst torment, slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
 - [[2_50|2:50]] <span lang="en">And [recall] when We parted the sea for you and saved you and drowned the people of Pharaoh while you were looking on</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[2_51|2:51]] <span lang="en">And [recall] when We made an appointment with Moses for forty nights. Then you took [for worship] the calf after him, while you were wrongdoers</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[2_52|2:52]] <span lang="en">Then We forgave you after that so perhaps you would be grateful</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/shukr|Shukr]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/shukr|Shukr]]
 - [[2_54|2:54]] <span lang="en">And [recall] when Moses said to his people, "O my people, indeed you have wronged yourselves by your taking of the calf [for worship]. So repent to your Creator and kill yourselves. That is best for [all of] you in the sight of your Creator." Then He accepted your repentance; indeed, He is the Accepting of repentance, the Merciful</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/tawbah|Tawbah]] · [[tags/shirk|Shirk]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/tawbah|Tawbah]] · [[tags/shirk|Shirk]]
 - [[2_55|2:55]] <span lang="en">And [recall] when you said, "O Moses, we will never believe you until we see Allah outright"; so the thunderbolt took you while you were looking on</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
 - [[2_56|2:56]] <span lang="en">Then We revived you after your death that perhaps you would be grateful</span>
@@ -98,9 +98,9 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 - [[2_64|2:64]] <span lang="en">Then you turned away after that. And if not for the favor of Allah upon you and His mercy, you would have been among the losers</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/success_failure|Success & Failure]]
 - [[2_65|2:65]] <span lang="en">And you had already known about those who transgressed among you concerning the sabbath, and We said to them, "Be apes, despised</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 - [[2_66|2:66]] <span lang="en">And We made it a deterrent punishment for those who were present and those who succeeded [them] and a lesson for those who fear Allah</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/history_lessons|Lessons from History]] · [[tags/taqwa|Taqwa]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/history_lessons|Lessons from History]] · [[tags/taqwa|Taqwa]]
 - [[2_67|2:67]] <span lang="en">And [recall] when Moses said to his people, "Indeed, Allah commands you to slaughter a cow." They said, "Do you take us in ridicule?" He said, "I seek refuge in Allah from being among the ignorant</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/speech_ethics|Ethics of Speech]]
 - [[2_68|2:68]] <span lang="en">They said, "Call upon your Lord to make clear to us what it is." [Moses] said, "[Allah] says, 'It is a cow which is neither old nor virgin, but median between that,' so do what you are commanded</span>
@@ -124,25 +124,25 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 - [[2_87|2:87]] <span lang="en">And We did certainly give Moses the Torah and followed up after him with messengers. And We gave Jesus, the son of Mary, clear proofs and supported him with the Pure Spirit. But is it [not] that every time a messenger came to you, [O Children of Israel], with what your souls did not desire, you were arrogant? And a party [of messengers] you denied and another party you killed</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_isa|Prophet Isa]] · [[tags/kibr|Arrogance & Humility]]
 - [[2_92|2:92]] <span lang="en">And Moses had certainly brought you clear proofs. Then you took the calf [in worship] after that, while you were wrongdoers</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[2_93|2:93]] <span lang="en">And [recall] when We took your covenant and raised over you the mount, [saying], "Take what We have given you with determination and listen." They said [instead], "We hear and disobey." And their hearts absorbed [the worship of] the calf because of their disbelief. Say, "How wretched is that which your faith enjoins upon you, if you should be believers</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/amanah|Amanah & Promises]] · [[tags/shirk|Shirk]] · [[tags/kufr|Kufr]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/amanah|Amanah & Promises]] · [[tags/shirk|Shirk]] · [[tags/kufr|Kufr]]
 - [[2_122|2:122]] <span class="named">Named</span> <span lang="en">O Children of Israel, remember My favor which I have bestowed upon you and that I preferred you over the worlds</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]]
 - [[2_211|2:211]] <span class="named">Named</span> <span lang="en">Ask the Children of Israel how many a sign of evidence We have given them. And whoever exchanges the favor of Allah [for disbelief] after it has come to him - then indeed, Allah is severe in penalty</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]] · [[tags/warnings|Warnings]]
 - [[2_246|2:246]] <span class="named">Named</span> <span lang="en">Have you not considered the assembly of the Children of Israel after [the time of] Moses when they said to a prophet of theirs, "Send to us a king, and we will fight in the way of Allah "? He said, "Would you perhaps refrain from fighting if fighting was prescribed for you?" They said, "And why should we not fight in the cause of Allah when we have been driven out from our homes and from our children?" But when fighting was prescribed for them, they turned away, except for a few of them. And Allah is Knowing of the wrongdoers</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/leadership|Leadership & Authority]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/leadership|Leadership & Authority]] · [[tags/trial_test|Trials & Tests]]
 - [[2_247|2:247]] <span lang="en">And their prophet said to them, "Indeed, Allah has sent to you Saul as a king." They said, "How can he have kingship over us while we are more worthy of kingship than him and he has not been given any measure of wealth?" He said, "Indeed, Allah has chosen him over you and has increased him abundantly in knowledge and stature. And Allah gives His sovereignty to whom He wills. And Allah is all-Encompassing [in favor] and Knowing</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/leadership|Leadership & Authority]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/leadership|Leadership & Authority]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/kibr|Arrogance & Humility]]
 - [[2_248|2:248]] <span lang="en">And their prophet said to them, "Indeed, a sign of his kingship is that the chest will come to you in which is assurance from your Lord and a remnant of what the family of Moses and the family of Aaron had left, carried by the angels. Indeed in that is a sign for you, if you are believers</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/miracles|Miracles]] · [[tags/angels|Angels]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/miracles|Miracles]] · [[tags/angels|Angels]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[2_249|2:249]] <span lang="en">And when Saul went forth with the soldiers, he said, "Indeed, Allah will be testing you with a river. So whoever drinks from it is not of me, and whoever does not taste it is indeed of me, excepting one who takes [from it] in the hollow of his hand." But they drank from it, except a [very] few of them. Then when he had crossed it along with those who believed with him, they said, "There is no power for us today against Goliath and his soldiers." But those who were certain that they would meet Allah said, "How many a small company has overcome a large company by permission of Allah. And Allah is with the patient</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]] · [[tags/sabr|Sabr]] · [[tags/iman|Iman]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/trial_test|Trials & Tests]] · [[tags/sabr|Sabr]] · [[tags/iman|Iman]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/success_failure|Success & Failure]]
 - [[2_250|2:250]] <span lang="en">And when they went forth to [face] Goliath and his soldiers, they said, "Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/dua|Dua]] · [[tags/sabr|Sabr]] · [[tags/conflict|War, Ethics & Peace]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/dua|Dua]] · [[tags/sabr|Sabr]] · [[tags/conflict|War, Ethics & Peace]]
 - [[2_251|2:251]] <span lang="en">So they defeated them by permission of Allah, and David killed Goliath, and Allah gave him the kingship and prophethood and taught him from that which He willed. And if it were not for Allah checking [some] people by means of others, the earth would have been corrupted, but Allah is full of bounty to the worlds</span>
-  [[tags/story_dawud|Prophet Dawud]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/environment|Earth & Corruption]]
+  [[tags/story_dawud|Prophet Dawud]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/environment|Earth & Corruption]]
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
@@ -154,9 +154,9 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[4_153|4:153]] <span lang="en">The People of the Scripture ask you to bring down to them a book from the heaven. But they had asked of Moses [even] greater than that and said, "Show us Allah outright," so the thunderbolt struck them for their wrongdoing. Then they took the calf [for worship] after clear evidences had come to them, and We pardoned that. And We gave Moses a clear authority</span>
-  [[tags/ahl_al_kitab|People of the Book]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]]
+  [[tags/ahl_al_kitab|People of the Book]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[4_154|4:154]] <span lang="en">And We raised over them the mount for [refusal of] their covenant; and We said to them, "Enter the gate bowing humbly", and We said to them, "Do not transgress on the sabbath", and We took from them a solemn covenant</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/amanah|Amanah & Promises]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/amanah|Amanah & Promises]]
 - [[4_155|4:155]] <span lang="en">And [We cursed them] for their breaking of the covenant and their disbelief in the signs of Allah and their killing of the prophets without right and their saying, "Our hearts are wrapped". Rather, Allah has sealed them because of their disbelief, so they believe not, except for a few</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/amanah|Amanah & Promises]] · [[tags/kufr|Kufr]] · [[tags/tazkiyah|Tazkiyah]]
 - [[4_156|4:156]] <span lang="en">And [We cursed them] for their disbelief and their saying against Mary a great slander</span>
@@ -185,7 +185,7 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 - [[5_26|5:26]] <span lang="en">[Allah] said, "Then indeed, it is forbidden to them for forty years [in which] they will wander throughout the land. So do not grieve over the defiantly disobedient people</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 - [[5_32|5:32]] <span class="named">Named</span> <span lang="en">Because of that, We decreed upon the Children of Israel that whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely. And our messengers had certainly come to them with clear proofs. Then indeed many of them, [even] after that, throughout the land, were transgressors</span>
-  [[tags/criminal_law|Crime & Punishment]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/adl|Adl]] · [[tags/commands|Direct Commands]]
+  [[tags/criminal_law|Crime & Punishment]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/adl|Adl]] · [[tags/commands|Direct Commands]]
 - [[5_70|5:70]] <span class="named">Named</span> <span lang="en">We had already taken the covenant of the Children of Israel and had sent to them messengers. Whenever there came to them a messenger with what their souls did not desire, a party [of messengers] they denied, and another party they killed</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/amanah|Amanah & Promises]] · [[tags/prophethood|Prophethood]]
 - [[5_71|5:71]] <span lang="en">And they thought there would be no [resulting] punishment, so they became blind and deaf. Then Allah turned to them in forgiveness; then [again] many of them became blind and deaf. And Allah is Seeing of what they do</span>
@@ -207,27 +207,27 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">23 <span class="unit">ayaat</span></span>
 
 - [[7_105|7:105]] <span class="named">Named</span> <span lang="en">[Who is] obligated not to say about Allah except the truth. I have come to you with clear evidence from your Lord, so send with me the Children of Israel</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/sidq|Sidq]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/sidq|Sidq]]
 - [[7_127|7:127]] <span lang="en">And the eminent among the people of Pharaoh said," Will you leave Moses and his people to cause corruption in the land and abandon you and your gods?" [Pharaoh] said, "We will kill their sons and keep their women alive; and indeed, we are subjugators over them</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[7_129|7:129]] <span lang="en">They said, "We have been harmed before you came to us and after you have come to us." He said, "Perhaps your Lord will destroy your enemy and grant you succession in the land and see how you will do</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/hope_raja|Hope & Raja]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/hope_raja|Hope & Raja]] · [[tags/trial_test|Trials & Tests]]
 - [[7_134|7:134]] <span class="named">Named</span> <span lang="en">And when the punishment descended upon them, they said, "O Moses, invoke for us your Lord by what He has promised you. If you [can] remove the punishment from us, we will surely believe you, and we will send with you the Children of Israel</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/amanah|Amanah & Promises]]
 - [[7_137|7:137]] <span class="named">Named</span> <span lang="en">And We caused the people who had been oppressed to inherit the eastern regions of the land and the western ones, which We had blessed. And the good word of your Lord was fulfilled for the Children of Israel because of what they had patiently endured. And We destroyed [all] that Pharaoh and his people were producing and what they had been building</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]] · [[tags/oppression|Oppression]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/sabr|Sabr]] · [[tags/oppression|Oppression]]
 - [[7_138|7:138]] <span class="named">Named</span> <span lang="en">And We took the Children of Israel across the sea; then they came upon a people intent in devotion to [some] idols of theirs. They said, "O Moses, make for us a god just as they have gods." He said, "Indeed, you are a people behaving ignorantly</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]]
 - [[7_139|7:139]] <span lang="en">Indeed, those [worshippers] - destroyed is that in which they are [engaged], and worthless is whatever they were doing</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]] · [[tags/success_failure|Success & Failure]]
 - [[7_141|7:141]] <span lang="en">And [recall, O Children of Israel], when We saved you from the people of Pharaoh, [who were] afflicting you with the worst torment - killing your sons and keeping your women alive. And in that was a great trial from your Lord</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
 - [[7_148|7:148]] <span lang="en">And the people of Moses made, after [his departure], from their ornaments a calf - an image having a lowing sound. Did they not see that it could neither speak to them nor guide them to a way? They took it [for worship], and they were wrongdoers</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]] · [[tags/story_musa|Prophet Musa]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]]
 - [[7_149|7:149]] <span lang="en">And when regret overcame them and they saw that they had gone astray, they said, "If our Lord does not have mercy upon us and forgive us, we will surely be among the losers</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/tawbah|Tawbah]] · [[tags/dua|Dua]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/tawbah|Tawbah]] · [[tags/dua|Dua]] · [[tags/success_failure|Success & Failure]]
 - [[7_152|7:152]] <span lang="en">Indeed, those who took the calf [for worship] will obtain anger from their Lord and humiliation in the life of this world, and thus do We recompense the inventors [of falsehood]</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]] · [[tags/warnings|Warnings]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]] · [[tags/warnings|Warnings]]
 - [[7_159|7:159]] <span lang="en">And among the people of Moses is a community which guides by truth and by it establishes justice</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/hidayah|Guidance]] · [[tags/adl|Adl]]
 - [[7_160|7:160]] <span lang="en">And We divided them into twelve descendant tribes [as distinct] nations. And We inspired to Moses when his people implored him for water, "Strike with your staff the stone," and there gushed forth from it twelve springs. Every people knew its watering place. And We shaded them with clouds and sent down upon them manna and quails, [saying], "Eat from the good things with which We have provided you." And they wronged Us not, but they were [only] wronging themselves</span>
@@ -237,13 +237,13 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 - [[7_162|7:162]] <span lang="en">But those who wronged among them changed [the words] to a statement other than that which had been said to them. So We sent upon them a punishment from the sky for the wrong that they were doing</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/history_lessons|Lessons from History]]
 - [[7_163|7:163]] <span lang="en">And ask them about the town that was by the sea - when they transgressed in [the matter of] the sabbath - when their fish came to them openly on their sabbath day, and the day they had no sabbath they did not come to them. Thus did We give them trial because they were defiantly disobedient</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/trial_test|Trials & Tests]]
 - [[7_164|7:164]] <span lang="en">And when a community among them said, "Why do you advise [or warn] a people whom Allah is [about] to destroy or to punish with a severe punishment?" they [the advisors] said, "To be absolved before your Lord and perhaps they may fear Him</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
 - [[7_165|7:165]] <span lang="en">And when they forgot that by which they had been reminded, We saved those who had forbidden evil and seized those who wronged, with a wretched punishment, because they were defiantly disobeying</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
 - [[7_166|7:166]] <span lang="en">So when they were insolent about that which they had been forbidden, We said to them, "Be apes, despised</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/history_lessons|Lessons from History]]
 - [[7_167|7:167]] <span lang="en">And [mention] when your Lord declared that He would surely [continue to] send upon them until the Day of Resurrection those who would afflict them with the worst torment. Indeed, your Lord is swift in penalty; but indeed, He is Forgiving and Merciful</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/warnings|Warnings]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[7_168|7:168]] <span lang="en">And We divided them throughout the earth into nations. Of them some were righteous, and of them some were otherwise. And We tested them with good [times] and bad that perhaps they would return [to obedience]</span>
@@ -256,25 +256,25 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 ### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
 - [[10_85|10:85]] <span lang="en">So they said, "Upon Allah do we rely. Our Lord, make us not [objects of] trial for the wrongdoing people</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/tawakkul|Tawakkul]] · [[tags/dua|Dua]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/dua|Dua]]
 - [[10_86|10:86]] <span lang="en">And save us by Your mercy from the disbelieving people</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/dua|Dua]] · [[tags/rahmah|Mercy & Forgiveness]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[10_90|10:90]] <span class="named">Named</span> <span lang="en">And We took the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and enmity until, when drowning overtook him, he said, "I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawbah|Tawbah]] · [[tags/death_reminder|Death & the Grave]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawbah|Tawbah]] · [[tags/death_reminder|Death & the Grave]]
 - [[10_93|10:93]] <span class="named">Named</span> <span lang="en">And We had certainty settled the Children of Israel in an agreeable settlement and provided them with good things. And they did not differ until [after] knowledge had come to them. Indeed, your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/rizq|Rizq]] · [[tags/community|Ummah & Brotherhood]]
 
 ### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[14_6|14:6]] <span lang="en">And [recall, O Children of Israel], when Moses said to His people, "Remember the favor of Allah upon you when He saved you from the people of Pharaoh, who were afflicting you with the worst torment and were slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shukr|Shukr]] · [[tags/oppression|Oppression]]
 
 ### <span class="num">16</span> The Bee <span lang="ar">النحل</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[16_118|16:118]] <span lang="en">And to those who are Jews We have prohibited that which We related to you before. And We did not wrong them [thereby], but they were wronging themselves</span>
   [[tags/food_halal|Halal & Haram Food]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/adl|Adl]]
 - [[16_124|16:124]] <span lang="en">The sabbath was only appointed for those who differed over it. And indeed, your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 ### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
@@ -291,45 +291,45 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 - [[17_8|17:8]] <span lang="en">[Then Allah said], "It is expected, [if you repent], that your Lord will have mercy upon you. But if you return [to sin], We will return [to punishment]. And We have made Hell, for the disbelievers, a prison-bed</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/tawbah|Tawbah]] · [[tags/jahannam|Jahannam]]
 - [[17_101|17:101]] <span class="named">Named</span> <span lang="en">And We had certainly given Moses nine evident signs, so ask the Children of Israel [about] when he came to them and Pharaoh said to him, "Indeed I think, O Moses, that you are affected by magic</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[17_104|17:104]] <span class="named">Named</span> <span lang="en">And We said after Pharaoh to the Children of Israel, "Dwell in the land, and when there comes the promise of the Hereafter, We will bring you forth in [one] gathering</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[20_47|20:47]] <span class="named">Named</span> <span lang="en">So go to him and say, 'Indeed, we are messengers of your Lord, so send with us the Children of Israel and do not torment them. We have come to you with a sign from your Lord. And peace will be upon he who follows the guidance</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/dawah|Da'wah]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/dawah|Da'wah]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_77|20:77]] <span lang="en">And We had inspired to Moses, "Travel by night with My servants and strike for them a dry path through the sea; you will not fear being overtaken [by Pharaoh] nor be afraid [of drowning]</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_80|20:80]] <span class="named">Named</span> <span lang="en">O Children of Israel, We delivered you from your enemy, and We made an appointment with you at the right side of the mount, and We sent down to you manna and quails</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]] · [[tags/rizq|Rizq]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shukr|Shukr]] · [[tags/rizq|Rizq]]
 - [[20_81|20:81]] <span lang="en">[Saying], "Eat from the good things with which We have provided you and do not transgress [or oppress others] therein, lest My anger should descend upon you. And he upon whom My anger descends has certainly fallen</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/food_halal|Halal & Haram Food]] · [[tags/warnings|Warnings]]
 - [[20_85|20:85]] <span lang="en">[Allah] said, "But indeed, We have tried your people after you [departed], and the Samiri has led them astray</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]] · [[tags/shirk|Shirk]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/trial_test|Trials & Tests]] · [[tags/shirk|Shirk]]
 - [[20_86|20:86]] <span lang="en">So Moses returned to his people, angry and grieved. He said, "O my people, did your Lord not make you a good promise? Then, was the time [of its fulfillment] too long for you, or did you wish that wrath from your Lord descend upon you, so you broke your promise [of obedience] to me</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/grief_loss|Grief & Loss]] · [[tags/amanah|Amanah & Promises]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/grief_loss|Grief & Loss]] · [[tags/amanah|Amanah & Promises]]
 - [[20_87|20:87]] <span lang="en">They said, "We did not break our promise to you by our will, but we were made to carry burdens from the ornaments of the people [of Pharaoh], so we threw them [into the fire], and thus did the Samiri throw</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[20_88|20:88]] <span lang="en">And he extracted for them [the statue of] a calf which had a lowing sound, and they said, "This is your god and the god of Moses, but he forgot</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[20_90|20:90]] <span lang="en">And Aaron had already told them before [the return of Moses], "O my people, you are only being tested by it, and indeed, your Lord is the Most Merciful, so follow me and obey my order</span>
-  [[tags/story_harun|Prophet Harun]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]] · [[tags/dawah|Da'wah]]
+  [[tags/story_harun|Prophet Harun]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/trial_test|Trials & Tests]] · [[tags/dawah|Da'wah]]
 - [[20_91|20:91]] <span lang="en">They said, "We will never cease being devoted to the calf until Moses returns to us</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[20_94|20:94]] <span class="named">Named</span> <span lang="en">[Aaron] said, "O son of my mother, do not seize [me] by my beard or by my head. Indeed, I feared that you would say, 'You caused division among the Children of Israel, and you did not observe [or await] my word</span>
-  [[tags/story_harun|Prophet Harun]] · [[tags/story_musa|Prophet Musa]] · [[tags/community|Ummah & Brotherhood]] · [[tags/family|Family & Kinship]]
+  [[tags/story_harun|Prophet Harun]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/community|Ummah & Brotherhood]] · [[tags/family|Family & Kinship]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[26_17|26:17]] <span class="named">Named</span> <span lang="en">[Commanded to say], "Send with us the Children of Israel</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[26_22|26:22]] <span class="named">Named</span> <span lang="en">And is this a favor of which you remind me - that you have enslaved the Children of Israel</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[26_52|26:52]] <span lang="en">And We inspired to Moses, "Travel by night with My servants; indeed, you will be pursued</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[26_59|26:59]] <span class="named">Named</span> <span lang="en">Thus. And We caused to inherit it the Children of Israel</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[26_197|26:197]] <span class="named">Named</span> <span lang="en">And has it not been a sign to them that it is recognized by the scholars of the Children of Israel</span>
   [[tags/revelation|Revelation]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/knowledge|Knowledge & Wisdom]]
 
@@ -341,9 +341,9 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 ### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[28_5|28:5]] <span lang="en">And We wanted to confer favor upon those who were oppressed in the land and make them leaders and make them inheritors</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/leadership|Leadership & Authority]]
 - [[28_6|28:6]] <span lang="en">And establish them in the land and show Pharaoh and [his minister] Haman and their soldiers through them that which they had feared</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 
 ### <span class="num">32</span> The Prostration <span lang="ar">السجدة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
@@ -370,11 +370,11 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 ### <span class="num">44</span> The Smoke <span lang="ar">الدخان</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[44_18|44:18]] <span lang="en">[Saying], "Render to me the servants of Allah. Indeed, I am to you a trustworthy messenger</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[44_23|44:23]] <span lang="en">[Allah said], "Then set out with My servants by night. Indeed, you are to be pursued</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/qadr|Qadr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/qadr|Qadr]]
 - [[44_30|44:30]] <span class="named">Named</span> <span lang="en">And We certainly saved the Children of Israel from the humiliating torment</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/rahmah|Mercy & Forgiveness]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[44_32|44:32]] <span lang="en">And We certainly chose them by knowledge over [all] the worlds</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[44_33|44:33]] <span lang="en">And We gave them of signs that in which there was a clear trial</span>

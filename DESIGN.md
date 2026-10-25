@@ -363,6 +363,11 @@ it is.
   link to its entry across its whole width. Hovering the card turns its
   outline Olive Leaf; hovering a row gives the row an Ink Teal Wash.
 
+- **Personalities' entries:** two numbers per figure, in right-aligned columns
+  under one small heading in Faded Ink Strong, "Named" and "Not named" (the
+  words of the switch on a person's page); each number keeps its word for a
+  screen reader.
+
 ### A page's own head (a theme, a person, a Name)
 
 - **Style:** the heading, with the Urdu name at the other end of the line on a

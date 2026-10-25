@@ -62,12 +62,12 @@ Every one of these ayaat names the wife of Fir'awn in the Arabic.
 ### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[28_9|28:9]] <span lang="en">And the wife of Pharaoh said, "[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son." And they perceived not</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/women|Women]] · [[tags/parenting|Parenting & Children]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/women|Women]] · [[tags/parenting|Parenting & Children]]
 
 ### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[66_11|66:11]] <span lang="en">And Allah presents an example of those who believed: the wife of Pharaoh, when she said, "My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/dua|Dua]] · [[tags/jannah|Jannah]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/dua|Dua]] · [[tags/jannah|Jannah]] · [[tags/oppression|Oppression]]
 
 <!-- GENERATED:END -->
 ## Study Notes

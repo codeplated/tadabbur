@@ -20,7 +20,7 @@ The Night Journey · <span lang="ur">رات کا صفر</span>
 > **Themes:** [[tags/kufr#surah-17|Kufr]] <span class="count">15</span> · [[tags/revelation#surah-17|Revelation]] <span class="count">13</span> · [[tags/akhirah#surah-17|Akhirah & Judgment Day]] <span class="count">12</span> · [[tags/story_muhammad#surah-17|Prophet Muhammad ﷺ]] <span class="count">11</span> · [[tags/prohibitions#surah-17|Prohibitions]] <span class="count">9</span> · [[tags/history_lessons#surah-17|Lessons from History]] <span class="count">8</span> · [[tags/miracles#surah-17|Miracles]] <span class="count">8</span> · [[tags/rahmah#surah-17|Mercy & Forgiveness]] <span class="count">8</span>
 
 <details class="surah-themes">
-<summary>All 75 themes in this surah</summary>
+<summary>All 77 themes in this surah</summary>
 
 - [[tags/kufr#surah-17|Kufr]] <span lang="ur">کفر</span> <span class="count">15 <span class="unit">ayaat</span></span>
 - [[tags/revelation#surah-17|Revelation]] <span lang="ur">وحی و کتب</span> <span class="count">13 <span class="unit">ayaat</span></span>
@@ -45,11 +45,13 @@ The Night Journey · <span lang="ur">رات کا صفر</span>
 - [[tags/human_creation#surah-17|Creation of Mankind]] <span lang="ur">تخلیقِ انسان</span> <span class="count">5 <span class="unit">ayaat</span></span>
 - [[tags/kibr#surah-17|Arrogance & Humility]] <span lang="ur">تکبر و عاجزی</span> <span class="count">5 <span class="unit">ayaat</span></span>
 - [[tags/quran_recitation#surah-17|Tilawah & Tadabbur]] <span lang="ur">تلاوت و تدبر</span> <span class="count">5 <span class="unit">ayaat</span></span>
+- [[tags/story_iblis#surah-17|Iblis]] <span lang="ur">ابلیس</span> <span class="count">5 <span class="unit">ayaat</span></span>
 - [[tags/adl#surah-17|Adl]] <span lang="ur">عدل</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/dhikr#surah-17|Dhikr & Tasbih]] <span lang="ur">ذکر و تسبیح</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/iman#surah-17|Iman]] <span lang="ur">ایمان</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/nature_signs#surah-17|Signs in Creation]] <span lang="ur">قدرت کی نشانیاں</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/shukr#surah-17|Shukr]] <span lang="ur">شکر</span> <span class="count">4 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-17|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-17|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/wealth#surah-17|Wealth & Spending]] <span lang="ur">مال و خرچ</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/knowledge#surah-17|Knowledge & Wisdom]] <span lang="ur">علم و حکمت</span> <span class="count">3 <span class="unit">ayaat</span></span>
@@ -347,23 +349,23 @@ The Night Journey · <span lang="ur">رات کا صفر</span>
 - [[17_61|61]] <span lang="ar" id="61"><span data-script="madani">وَإِذۡ قُلۡنَا لِلۡمَلَـٰٓئِكَةِ ٱسۡجُدُواْ لِأٓدَمَ فَسَجَدُوٓاْ إِلَّآ إِبۡلِيسَ قَالَ ءَأَسۡجُدُ لِمَنۡ خَلَقۡتَ طِينٗا</span><span data-script="indopak">وَاِذْ قُلْنَا لِلْمَلٰ࢜ىِٕكَةِ اسْجُدُوْا لِاٰدَمَ فَسَجَدُوْٓا اِلَّا͏ٓ اِبْلِيْسَؕ قَالَ ءَاَسْجُدُ لِمَنْ خَلَقْتَ طِيْنًا ۝٦١ۚ</span></span>
   <span lang="en">And [mention] when We said to the angles, "Prostrate to Adam," and they prostrated, except for Iblees. He said, "Should I prostrate to one You created from clay</span>
   <span lang="ur">اور یاد کرو جبکہ ہم نے ملائکہ سے کہا کہ آدمؑ کو سجدہ کرو، تو سب نے سجدہ کیا، مگر ابلیس نے نہ کیا ا س نے کہا "کیا میں اُس کو سجدہ کروں جسے تو نے مٹی سے بنایا ہے؟</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[17_62|62]] <span lang="ar" id="62"><span data-script="madani">قَالَ أَرَءَيۡتَكَ هَٰذَا ٱلَّذِي كَرَّمۡتَ عَلَيَّ لَئِنۡ أَخَّرۡتَنِ إِلَىٰ يَوۡمِ ٱلۡقِيَٰمَةِ لَأَحۡتَنِكَنَّ ذُرِّيَّتَهُۥٓ إِلَّا قَلِيلٗا</span><span data-script="indopak">قَالَ اَرَءَيْتَكَ هٰذَا الَّذِيْ كَرَّمْتَ عَلَيَّؗ لَىِٕنْ اَخَّرْتَنِ اِلٰي يَوْمِ الْقِيٰمَةِ لَاَحْتَنِكَنَّ ذُرِّيَّتَهٗٓ اِلَّا قَلِيْلًا ۝٦٢</span></span>
   <span lang="en">[Iblees] said, "Do You see this one whom You have honored above me? If You delay me until the Day of Resurrection, I will surely destroy his descendants, except for a few</span>
   <span lang="ur">پھر وہ بولا "دیکھ تو سہی، کیا یہ اس قابل تھا کہ تو نے اِسے مجھ پر فضیلت دی؟ اگر تو مجھے قیامت کے دن تک مہلت دے تو میں اس کی پوری نسل کی بیخ کنی کر ڈالوں، بس تھوڑے ہی لوگ مجھ سے بچ سکیں گے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]]
+  [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]]
 - [[17_63|63]] <span lang="ar" id="63"><span data-script="madani">قَالَ ٱذۡهَبۡ فَمَن تَبِعَكَ مِنۡهُمۡ فَإِنَّ جَهَنَّمَ جَزَآؤُكُمۡ جَزَآءٗ مَّوۡفُورٗا</span><span data-script="indopak">قَالَ اذْهَبْ فَمَنْ تَبِعَكَ مِنْهُمْ فَاِنَّ جَهَنَّمَ جَزَا࢜و͏ٔ͏ُكُمْ جَزَا࢜ءً مَّوْفُوْرًا ۝٦٣</span></span>
   <span lang="en">[Allah] said, "Go, for whoever of them follows you, indeed Hell will be the recompense of you - an ample recompense</span>
   <span lang="ur">اللہ تعالیٰ نے فرمایا "اچھا تو جا، ان میں سے جو بھی تیری پیروی کریں، تجھ سمیت اُن سب کے لیے جہنم ہی بھرپور جزا ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/jahannam|Jahannam]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/jahannam|Jahannam]]
 - [[17_64|64]] <span lang="ar" id="64"><span data-script="madani">وَٱسۡتَفۡزِزۡ مَنِ ٱسۡتَطَعۡتَ مِنۡهُم بِصَوۡتِكَ وَأَجۡلِبۡ عَلَيۡهِم بِخَيۡلِكَ وَرَجِلِكَ وَشَارِكۡهُمۡ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِ وَعِدۡهُمۡۚ وَمَا يَعِدُهُمُ ٱلشَّيۡطَٰنُ إِلَّا غُرُورًا</span><span data-script="indopak">وَاسْتَفْزِزْ مَنِ اسْتَطَعْتَ مِنْهُمْ بِصَوْتِكَ وَاَجْلِبْ عَلَيْهِمْ بِخَيْلِكَ وَرَجِلِكَ وَشَارِكْهُمْ فِي الْاَمْوَالِ وَالْاَوْلَادِ وَعِدْهُمْؕ وَمَا يَعِدُهُمُ الشَّيْطٰنُ اِلَّا غُرُوْرًا ۝٦٤</span></span>
   <span lang="en">And incite [to senselessness] whoever you can among them with your voice and assault them with your horses and foot soldiers and become a partner in their wealth and their children and promise them." But Satan does not promise them except delusion</span>
   <span lang="ur">تو جس جس کو اپنی دعوت سے پھسلا سکتا ہے پھسلا لے، ان پر اپنے سوار اور پیادے چڑھا لا، مال اور اولاد میں ان کے ساتھ ساجھا لگا، اور ان کو وعدوں کے جال میں پھانس اور شیطان کے وعدے ایک دھوکے کے سوا اور کچھ بھی نہیں</span>
-  [[tags/shaytan|Shaytan]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[17_65|65]] <span lang="ar" id="65"><span data-script="madani">إِنَّ عِبَادِي لَيۡسَ لَكَ عَلَيۡهِمۡ سُلۡطَٰنٞۚ وَكَفَىٰ بِرَبِّكَ وَكِيلٗا</span><span data-script="indopak">اِنَّ عِبَادِيْ لَيْسَ لَكَ عَلَيْهِمْ سُلْطٰنٌؕ وَكَفٰي بِرَبِّكَ وَكِيْلًا ۝٦٥</span></span>
   <span lang="en">Indeed, over My [believing] servants there is for you no authority. And sufficient is your Lord as Disposer of affairs</span>
   <span lang="ur">یقیناً میرے بندوں پر تجھے کوئی اقتدار حاصل نہ ہوگا، اور توکل کے لیے تیرا رب کافی ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/iman|Iman]] · [[tags/tawakkul|Tawakkul]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/iman|Iman]] · [[tags/tawakkul|Tawakkul]]
 - [[17_66|66]] <span lang="ar" id="66"><span data-script="madani">رَّبُّكُمُ ٱلَّذِي يُزۡجِي لَكُمُ ٱلۡفُلۡكَ فِي ٱلۡبَحۡرِ لِتَبۡتَغُواْ مِن فَضۡلِهِۦٓۚ إِنَّهُۥ كَانَ بِكُمۡ رَحِيمٗا</span><span data-script="indopak">رَبُّكُمُ الَّذِيْ يُزْجِيْ لَكُمُ الْفُلْكَ فِي الْبَحْرِ لِتَبْتَغُوْا مِنْ فَضْلِهٖؕ اِنَّهٗ كَانَ بِكُمْ رَحِيْمًا ۝٦٦</span></span>
   <span lang="en">It is your Lord who drives the ship for you through the sea that you may seek of His bounty. Indeed, He is ever, to you, Merciful</span>
   <span lang="ur">تمہارا (حقیقی) رب تو وہ ہے جو سمندر میں تمہاری کشتی چلاتا ہے تاکہ تم اس کا فضل تلا ش کرو حقیقت یہ ہے کہ وہ تمہارے حال پر نہایت مہربان ہے</span>
@@ -507,19 +509,19 @@ The Night Journey · <span lang="ur">رات کا صفر</span>
 - [[17_101|101]] <span lang="ar" id="101"><span data-script="madani">وَلَقَدۡ ءَاتَيۡنَا مُوسَىٰ تِسۡعَ ءَايَٰتِۭ بَيِّنَٰتٖۖ فَسۡـَٔلۡ بَنِيٓ إِسۡرَـٰٓءِيلَ إِذۡ جَآءَهُمۡ فَقَالَ لَهُۥ فِرۡعَوۡنُ إِنِّي لَأَظُنُّكَ يَٰمُوسَىٰ مَسۡحُورٗا</span><span data-script="indopak">وَلَقَدْ اٰتَيْنَا مُوْسٰي تِسْعَ اٰيٰتٍۭ بَيِّنٰتٍ فَسْـَٔلْ بَنِيْٓ اِسْرَا࢜ءِيْلَ اِذْ جَا࢜ءَهُمْ فَقَالَ لَهٗ فِرْعَوْنُ اِنِّيْ لَاَظُنُّكَ يٰمُوْسٰي مَسْحُوْرًا ۝١٠١</span></span>
   <span lang="en">And We had certainly given Moses nine evident signs, so ask the Children of Israel [about] when he came to them and Pharaoh said to him, "Indeed I think, O Moses, that you are affected by magic</span>
   <span lang="ur">ہم نے موسیٰؑ کو تو نشانیاں عطا کی تھیں جو صریح طور پر دکھائی دے رہی تھیں اب یہ تم خود بنی اسرائیل سے پوچھ لو کہ جب وہ سامنے آئیں تو فرعون نے یہی کہا تھا نا کہ "اے موسیٰؑ، میں سمجھتا ہوں کہ تو ضرور ایک سحر زدہ آدمی ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[17_102|102]] <span lang="ar" id="102"><span data-script="madani">قَالَ لَقَدۡ عَلِمۡتَ مَآ أَنزَلَ هَـٰٓؤُلَآءِ إِلَّا رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ بَصَآئِرَ وَإِنِّي لَأَظُنُّكَ يَٰفِرۡعَوۡنُ مَثۡبُورٗا</span><span data-script="indopak">قَالَ لَقَدْ عَلِمْتَ مَا͏ٓ اَنْزَلَ هٰٓو͏ٔ͏ُلَا࢜ءِ اِلَّا رَبُّ السَّمٰوٰتِ وَالْاَرْضِ بَصَا࢜ىِٕرَۚ وَاِنِّيْ لَاَظُنُّكَ يٰفِرْعَوْنُ مَثْبُوْرًا ۝١٠٢</span></span>
   <span lang="en">[Moses] said, "You have already known that none has sent down these [signs] except the Lord of the heavens and the earth as evidence, and indeed I think, O Pharaoh, that you are destroyed</span>
   <span lang="ur">موسیٰؑ نے اس کے جواب میں کہا "تو خوب جانتا ہے کہ یہ بصیرت افروز نشانیاں رب السماوات و الارض کے سوا کسی نے نازل نہیں کی ہیں، اور میرا خیال یہ ہے کہ اے فرعون، تو ضرور ایک شامت زدہ آدمی ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[17_103|103]] <span lang="ar" id="103"><span data-script="madani">فَأَرَادَ أَن يَسۡتَفِزَّهُم مِّنَ ٱلۡأَرۡضِ فَأَغۡرَقۡنَٰهُ وَمَن مَّعَهُۥ جَمِيعٗا</span><span data-script="indopak">فَاَرَادَ اَنْ يَّسْتَفِزَّهُمْ مِّنَ الْاَرْضِ فَاَغْرَقْنٰهُ وَمَنْ مَّعَهٗ جَمِيْعًا ۝١٠٣ۙ</span></span>
   <span lang="en">So he intended to drive them from the land, but We drowned him and those with him all together</span>
   <span lang="ur">آخرکار فرعون نے ارادہ کیا کہ موسیٰؑ اور بنی اسرائیل کو زمین سے اکھاڑ پھینکے، مگر ہم نے اس کو اوراس کے ساتھیوں کو اکٹھا غرق کر دیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[17_104|104]] <span lang="ar" id="104"><span data-script="madani">وَقُلۡنَا مِنۢ بَعۡدِهِۦ لِبَنِيٓ إِسۡرَـٰٓءِيلَ ٱسۡكُنُواْ ٱلۡأَرۡضَ فَإِذَا جَآءَ وَعۡدُ ٱلۡأٓخِرَةِ جِئۡنَا بِكُمۡ لَفِيفٗا</span><span data-script="indopak">وَّقُلْنَا مِنْۢ بَعْدِهٖ لِبَنِيْٓ اِسْرَا࢜ءِيْلَ اسْكُنُوا الْاَرْضَ فَاِذَا جَا࢜ءَ وَعْدُ الْاٰخِرَةِ جِي͏ٔ͏ْنَا بِكُمْ لَفِيْفًا ۝١٠٤ؕ</span></span>
   <span lang="en">And We said after Pharaoh to the Children of Israel, "Dwell in the land, and when there comes the promise of the Hereafter, We will bring you forth in [one] gathering</span>
   <span lang="ur">اور اس کے بعد بنی اسرائیل سے کہا کہ اب تم زمین میں بسو، پھر جب آخرت کے وعدے کا وقت آن پورا ہوگا تو ہم تم سب کو ایک ساتھ لا حاضر کریں گے</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[17_105|105]] <span lang="ar" id="105"><span data-script="madani">وَبِٱلۡحَقِّ أَنزَلۡنَٰهُ وَبِٱلۡحَقِّ نَزَلَۗ وَمَآ أَرۡسَلۡنَٰكَ إِلَّا مُبَشِّرٗا وَنَذِيرٗا</span><span data-script="indopak">وَبِالْحَقِّ اَنْزَلْنٰهُ وَبِالْحَقِّ نَزَلَؕ وَمَا͏ٓ اَرْسَلْنٰكَ اِلَّا مُبَشِّرًا وَّنَذِيْرًا ۝١٠٥ۘ</span></span>
   <span lang="en">And with the truth We have sent the Qur'an down, and with the truth it has descended. And We have not sent you, [O Muhammad], except as a bringer of good tidings and a warner</span>
   <span lang="ur">اس قرآن کو ہم نے حق کے ساتھ نازل کیا ہے اور حق ہی کے ساتھ یہ نازل ہوا ہے، اور اے محمدؐ، تمہیں ہم نے اِس کے سوا اور کسی کام کے لیے نہیں بھیجا کہ (جو مان لے اسے) بشارت دے دو اور (جو نہ مانے اُسے) متنبہ کر دو</span>

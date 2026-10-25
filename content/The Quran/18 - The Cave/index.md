@@ -17,11 +17,12 @@ The Cave · <span lang="ur">غار</span>
 
 > Surah 18 of 114 · Meccan · 110 ayaat · [[The Quran/17 - The Night Journey/index|← Al-Isra]] · [[The Quran/19 - Mary/index|Maryam →]]
 >
-> **Themes:** [[tags/story_musa#surah-18|Prophet Musa]] <span class="count">23</span> · [[tags/story_dhulqarnayn#surah-18|Dhul-Qarnayn]] <span class="count">17</span> · [[tags/story_ashab_al_kahf#surah-18|People of the Cave]] <span class="count">16</span> · [[tags/parables#surah-18|Parables & Amthal]] <span class="count">15</span> · [[tags/akhirah#surah-18|Akhirah & Judgment Day]] <span class="count">11</span> · [[tags/knowledge#surah-18|Knowledge & Wisdom]] <span class="count">11</span> · [[tags/kufr#surah-18|Kufr]] <span class="count">11</span> · [[tags/qadr#surah-18|Qadr]] <span class="count">9</span>
+> **Themes:** [[tags/story_khidr#surah-18|Musa and Khidr]] <span class="count">23</span> · [[tags/story_musa#surah-18|Prophet Musa]] <span class="count">23</span> · [[tags/story_dhulqarnayn#surah-18|Dhul-Qarnayn]] <span class="count">17</span> · [[tags/story_ashab_al_kahf#surah-18|People of the Cave]] <span class="count">16</span> · [[tags/parables#surah-18|Parables & Amthal]] <span class="count">15</span> · [[tags/akhirah#surah-18|Akhirah & Judgment Day]] <span class="count">11</span> · [[tags/knowledge#surah-18|Knowledge & Wisdom]] <span class="count">11</span> · [[tags/kufr#surah-18|Kufr]] <span class="count">11</span>
 
 <details class="surah-themes">
-<summary>All 66 themes in this surah</summary>
+<summary>All 68 themes in this surah</summary>
 
+- [[tags/story_khidr#surah-18|Musa and Khidr]] <span lang="ur">موسیٰ و خضر</span> <span class="count">23 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-18|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">23 <span class="unit">ayaat</span></span>
 - [[tags/story_dhulqarnayn#surah-18|Dhul-Qarnayn]] <span lang="ur">ذوالقرنین</span> <span class="count">17 <span class="unit">ayaat</span></span>
 - [[tags/story_ashab_al_kahf#surah-18|People of the Cave]] <span lang="ur">اصحاب کہف</span> <span class="count">16 <span class="unit">ayaat</span></span>
@@ -83,6 +84,7 @@ The Cave · <span lang="ur">غار</span>
 - [[tags/quran_recitation#surah-18|Tilawah & Tadabbur]] <span lang="ur">تلاوت و تدبر</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/speech_ethics#surah-18|Ethics of Speech]] <span lang="ur">زبان کے آداب</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_adam#surah-18|Prophet Adam]] <span lang="ur">آدم علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_iblis#surah-18|Iblis]] <span lang="ur">ابلیس</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_muhammad#surah-18|Prophet Muhammad ﷺ]] <span lang="ur">محمد ﷺ</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/taqwa#surah-18|Taqwa]] <span lang="ur">تقویٰ</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/tawbah#surah-18|Tawbah]] <span lang="ur">توبہ و استغفار</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -294,7 +296,7 @@ The Cave · <span lang="ur">غار</span>
 - [[18_50|50]] <span lang="ar" id="50"><span data-script="madani">وَإِذۡ قُلۡنَا لِلۡمَلَـٰٓئِكَةِ ٱسۡجُدُواْ لِأٓدَمَ فَسَجَدُوٓاْ إِلَّآ إِبۡلِيسَ كَانَ مِنَ ٱلۡجِنِّ فَفَسَقَ عَنۡ أَمۡرِ رَبِّهِۦٓۗ أَفَتَتَّخِذُونَهُۥ وَذُرِّيَّتَهُۥٓ أَوۡلِيَآءَ مِن دُونِي وَهُمۡ لَكُمۡ عَدُوُّۢۚ بِئۡسَ لِلظَّـٰلِمِينَ بَدَلٗا</span><span data-script="indopak">وَاِذْ قُلْنَا لِلْمَلٰ࢜ىِٕكَةِ اسْجُدُوْا لِاٰدَمَ فَسَجَدُوْٓا اِلَّا͏ٓ اِبْلِيْسَؕ كَانَ مِنَ الْجِنِّ فَفَسَقَ عَنْ اَمْرِ رَبِّهٖؕ اَفَتَتَّخِذُوْنَهٗ وَذُرِّيَّتَهٗٓ اَوْلِيَا࢜ءَ مِنْ دُوْنِيْ وَهُمْ لَكُمْ عَدُوٌّؕ بِي͏ٔ͏ْسَ لِلظّٰلِمِيْنَ بَدَلًا ۝٥٠</span></span>
   <span lang="en">And [mention] when We said to the angels, "Prostrate to Adam," and they prostrated, except for Iblees. He was of the jinn and departed from the command of his Lord. Then will you take him and his descendants as allies other than Me while they are enemies to you? Wretched it is for the wrongdoers as an exchange</span>
   <span lang="ur">یاد کرو، جب ہم نے فرشتوں سے کہا کہ آدمؑ کو سجدہ کرو تو انہوں نے سجدہ کیا مگر ابلیس نے نہ کیا وہ جنوں میں سے تھا اس لیے اپنے رب کے حکم کی اطاعت سے نکل گیا اب کیا تم مجھے چھوڑ کر اُس کو اور اس کی ذرّیّت کو اپنا سرپرست بناتے ہو حالانکہ وہ تمہارے دشمن ہیں؟ بڑا ہی برا بدل ہے جسے ظالم لوگ اختیار کر رہے ہیں</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/jinn|Jinn]] · [[tags/wala_bara|Alliances & Loyalty]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/jinn|Jinn]] · [[tags/wala_bara|Alliances & Loyalty]]
 - [[18_51|51]] <span lang="ar" id="51"><span data-script="madani">۞مَّآ أَشۡهَدتُّهُمۡ خَلۡقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلَا خَلۡقَ أَنفُسِهِمۡ وَمَا كُنتُ مُتَّخِذَ ٱلۡمُضِلِّينَ عَضُدٗا</span><span data-script="indopak">مَا͏ٓ اَشْهَدْتُّهُمْ خَلْقَ السَّمٰوٰتِ وَالْاَرْضِ وَلَا خَلْقَ اَنْفُسِهِمْࣕ وَمَا كُنْتُ مُتَّخِذَ الْمُضِلِّيْنَ عَضُدًا ۝٥١</span></span>
   <span lang="en">I did not make them witness to the creation of the heavens and the earth or to the creation of themselves, and I would not have taken the misguiders as assistants</span>
   <span lang="ur">میں نے آسمان و زمین پیدا کرتے وقت اُن کو نہیں بلایا تھا اور نہ خود اُن کی اپنی تخلیق میں انہیں شریک کیا تھا میرا یہ کام نہیں ہے کہ گمراہ کرنے والوں کو اپنا مدد گار بنایا کروں</span>
@@ -334,95 +336,95 @@ The Cave · <span lang="ur">غار</span>
 - [[18_60|60]] <span lang="ar" id="60"><span data-script="madani">وَإِذۡ قَالَ مُوسَىٰ لِفَتَىٰهُ لَآ أَبۡرَحُ حَتَّىٰٓ أَبۡلُغَ مَجۡمَعَ ٱلۡبَحۡرَيۡنِ أَوۡ أَمۡضِيَ حُقُبٗا</span><span data-script="indopak">وَاِذْ قَالَ مُوْسٰي لِفَتٰىهُ لَا͏ٓ اَبْرَحُ حَتّٰٓي اَبْلُغَ مَجْمَعَ الْبَحْرَيْنِ اَوْ اَمْضِيَ حُقُبًا ۝٦٠</span></span>
   <span lang="en">And [mention] when Moses said to his servant, "I will not cease [traveling] until I reach the junction of the two seas or continue for a long period</span>
   <span lang="ur">(ذرا اِن کو وہ قصہ سناؤ جو موسیٰؑ کو پیش آیا تھا) جبکہ موسیٰؑ نے اپنے خادم سے کہا تھا کہ "میں اپنا سفر ختم نہ کروں گا جب تک کہ دونوں دریاؤں کے سنگم پر نہ پہنچ جاؤں، ورنہ میں ایک زمانہ دراز تک چلتا ہی رہوں گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[18_61|61]] <span lang="ar" id="61"><span data-script="madani">فَلَمَّا بَلَغَا مَجۡمَعَ بَيۡنِهِمَا نَسِيَا حُوتَهُمَا فَٱتَّخَذَ سَبِيلَهُۥ فِي ٱلۡبَحۡرِ سَرَبٗا</span><span data-script="indopak">فَلَمَّا بَلَغَا مَجْمَعَ بَيْنِهِمَا نَسِيَا حُوْتَهُمَا فَاتَّخَذَ سَبِيْلَهٗ فِي الْبَحْرِ سَرَبًا ۝٦١</span></span>
   <span lang="en">But when they reached the junction between them, they forgot their fish, and it took its course into the sea, slipping away</span>
   <span lang="ur">پس جب وہ ان کے سنگم پر پہنچے تو اپنی مچھلی سے غافل ہو گئے اور وہ نکل کر اس طرح دریا میں چلی گئی جیسے کہ کوئی سرنگ لگی ہو</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]]
 - [[18_62|62]] <span lang="ar" id="62"><span data-script="madani">فَلَمَّا جَاوَزَا قَالَ لِفَتَىٰهُ ءَاتِنَا غَدَآءَنَا لَقَدۡ لَقِينَا مِن سَفَرِنَا هَٰذَا نَصَبٗا</span><span data-script="indopak">فَلَمَّا جَاوَزَا قَالَ لِفَتٰىهُ اٰتِنَا غَدَا࢜ءَنَاؗ لَقَدْ لَقِيْنَا مِنْ سَفَرِنَا هٰذَا نَصَبًا ۝٦٢</span></span>
   <span lang="en">So when they had passed beyond it, [Moses] said to his boy, "Bring us our morning meal. We have certainly suffered in this, our journey, [much] fatigue</span>
   <span lang="ur">آگے جا کر موسیٰؑ نے اپنے خادم سے کہا " لاؤ ہمارا ناشتہ، آج کے سفر میں تو ہم بری طرح تھک گئے ہیں</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]]
 - [[18_63|63]] <span lang="ar" id="63"><span data-script="madani">قَالَ أَرَءَيۡتَ إِذۡ أَوَيۡنَآ إِلَى ٱلصَّخۡرَةِ فَإِنِّي نَسِيتُ ٱلۡحُوتَ وَمَآ أَنسَىٰنِيهُ إِلَّا ٱلشَّيۡطَٰنُ أَنۡ أَذۡكُرَهُۥۚ وَٱتَّخَذَ سَبِيلَهُۥ فِي ٱلۡبَحۡرِ عَجَبٗا</span><span data-script="indopak">قَالَ اَرَءَيْتَ اِذْ اَوَيْنَا͏ٓ اِلَي الصَّخْرَةِ فَاِنِّيْ نَسِيْتُ الْحُوْتَؗ وَمَا͏ٓ اَنْسٰىنِيْهُ اِلَّا الشَّيْطٰنُ اَنْ اَذْكُرَهٗۚ وَاتَّخَذَ سَبِيْلَهٗ فِي الْبَحْرِࣗۖ عَجَبًا ۝٦٣</span></span>
   <span lang="en">He said, "Did you see when we retired to the rock? Indeed, I forgot [there] the fish. And none made me forget it except Satan - that I should mention it. And it took its course into the sea amazingly</span>
   <span lang="ur">خادم نے کہا "آپ نے دیکھا! یہ کیا ہوا؟ جب ہم اُس چٹان کے پاس ٹھیرے ہوئے تھے اُس وقت مجھے مچھلی کا خیال نہ رہا اور شیطان نے مجھ کو ایسا غافل کر دیا کہ میں اس کا ذکر (آپ سے کرنا) بھول گیا مچھلی تو عجیب طریقے سے نکل کر دریا میں چلی گئی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/shaytan|Shaytan]]
 - [[18_64|64]] <span lang="ar" id="64"><span data-script="madani">قَالَ ذَٰلِكَ مَا كُنَّا نَبۡغِۚ فَٱرۡتَدَّا عَلَىٰٓ ءَاثَارِهِمَا قَصَصٗا</span><span data-script="indopak">قَالَ ذٰلِكَ مَا كُنَّا نَبْغِࣗۖ فَارْتَدَّا عَلٰٓي اٰثَارِهِمَا قَصَصًا ۝٦٤ۙ</span></span>
   <span lang="en">[Moses] said, "That is what we were seeking." So they returned, following their footprints</span>
   <span lang="ur">موسیٰؑ نے کہا "اسی کی تو ہمیں تلاش تھی" چنانچہ وہ دونوں اپنے نقش قدم پر پھر واپس ہوئے</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]]
 - [[18_65|65]] <span lang="ar" id="65"><span data-script="madani">فَوَجَدَا عَبۡدٗا مِّنۡ عِبَادِنَآ ءَاتَيۡنَٰهُ رَحۡمَةٗ مِّنۡ عِندِنَا وَعَلَّمۡنَٰهُ مِن لَّدُنَّا عِلۡمٗا</span><span data-script="indopak">فَوَجَدَا عَبْدًا مِّنْ عِبَادِنَا͏ٓ اٰتَيْنٰهُ رَحْمَةً مِّنْ عِنْدِنَا وَعَلَّمْنٰهُ مِنْ لَّدُنَّا عِلْمًا ۝٦٥</span></span>
   <span lang="en">And they found a servant from among Our servants to whom we had given mercy from us and had taught him from Us a [certain] knowledge</span>
   <span lang="ur">اور وہاں انہوں نے ہمارے بندوں میں سے ایک بندے کو پایا جسے ہم نے اپنی رحمت سے نوازا تھا اور اپنی طرف سے ایک خاص علم عطا کیا تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/rahmah|Mercy & Forgiveness]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[18_66|66]] <span lang="ar" id="66"><span data-script="madani">قَالَ لَهُۥ مُوسَىٰ هَلۡ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمۡتَ رُشۡدٗا</span><span data-script="indopak">قَالَ لَهٗ مُوْسٰي هَلْ اَتَّبِعُكَ عَلٰٓي اَنْ تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْدًا ۝٦٦</span></span>
   <span lang="en">Moses said to him, "May I follow you on [the condition] that you teach me from what you have been taught of sound judgement</span>
   <span lang="ur">موسیٰؑ نے اس سے کہا "کیا میں آپ کے ساتھ رہ سکتا ہوں تاکہ آپ مجھے بھی اُس دانش کی تعلیم دیں جو آپ کوسکھائی گئی ہے؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/adab|Adab]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/adab|Adab]]
 - [[18_67|67]] <span lang="ar" id="67"><span data-script="madani">قَالَ إِنَّكَ لَن تَسۡتَطِيعَ مَعِيَ صَبۡرٗا</span><span data-script="indopak">قَالَ اِنَّكَ لَنْ تَسْتَطِيْعَ مَعِيَ صَبْرًا ۝٦٧</span></span>
   <span lang="en">He said, "Indeed, with me you will never be able to have patience</span>
   <span lang="ur">اس نے جواب دیا "آپ میرے ساتھ صبر نہیں کر سکتے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/sabr|Sabr]]
 - [[18_68|68]] <span lang="ar" id="68"><span data-script="madani">وَكَيۡفَ تَصۡبِرُ عَلَىٰ مَا لَمۡ تُحِطۡ بِهِۦ خُبۡرٗا</span><span data-script="indopak">وَكَيْفَ تَصْبِرُ عَلٰي مَا لَمْ تُحِطْ بِهٖ خُبْرًا ۝٦٨</span></span>
   <span lang="en">And how can you have patience for what you do not encompass in knowledge</span>
   <span lang="ur">اور جس چیز کی آپ کو خبر نہ ہو آخر آپ اس پر صبر کر بھی کیسے سکتے ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]] · [[tags/knowledge|Knowledge & Wisdom]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/sabr|Sabr]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[18_69|69]] <span lang="ar" id="69"><span data-script="madani">قَالَ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ صَابِرٗا وَلَآ أَعۡصِي لَكَ أَمۡرٗا</span><span data-script="indopak">قَالَ سَتَجِدُنِيْٓ اِنْ شَا࢜ءَ اللّٰهُ صَابِرًا وَّلَا͏ٓ اَعْصِيْ لَكَ اَمْرًا ۝٦٩</span></span>
   <span lang="en">[Moses] said, "You will find me, if Allah wills, patient, and I will not disobey you in [any] order</span>
   <span lang="ur">موسیٰؑ نے کہا "انشاءاللہ آپ مجھے صابر پائیں گے اور میں کسی معاملہ میں آپ کی نافرمانی نہ کروں گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/sabr|Sabr]]
 - [[18_70|70]] <span lang="ar" id="70"><span data-script="madani">قَالَ فَإِنِ ٱتَّبَعۡتَنِي فَلَا تَسۡـَٔلۡنِي عَن شَيۡءٍ حَتَّىٰٓ أُحۡدِثَ لَكَ مِنۡهُ ذِكۡرٗا</span><span data-script="indopak">قَالَ فَاِنِ اتَّبَعْتَنِيْ فَلَا تَسْـَٔلْنِيْ عَنْ شَيْءٍ حَتّٰٓي اُحْدِثَ لَكَ مِنْهُ ذِكْرًا ۝٧٠ࣖ</span></span>
   <span lang="en">He said, "Then if you follow me, do not ask me about anything until I make to you about it mention</span>
   <span lang="ur">اس نے کہا "اچھا، اگر آپ میرے ساتھ چلتے ہیں تو مجھ سے کوئی بات نہ پوچھیں جب تک کہ میں خود اس کا آپ سے ذکر نہ کروں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/adab|Adab]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/adab|Adab]]
 - [[18_71|71]] <span lang="ar" id="71"><span data-script="madani">فَٱنطَلَقَا حَتَّىٰٓ إِذَا رَكِبَا فِي ٱلسَّفِينَةِ خَرَقَهَاۖ قَالَ أَخَرَقۡتَهَا لِتُغۡرِقَ أَهۡلَهَا لَقَدۡ جِئۡتَ شَيۡـًٔا إِمۡرٗا</span><span data-script="indopak">فَانْطَلَقَاࣟ حَتّٰٓي اِذَا رَكِبَا فِي السَّفِيْنَةِ خَرَقَهَاؕ قَالَ اَخَرَقْتَهَا لِتُغْرِقَ اَهْلَهَاۚ لَقَدْ جِي͏ٔ͏ْتَ شَيْـًٔا اِمْرًا ۝٧١</span></span>
   <span lang="en">So they set out, until when they had embarked on the ship, al-Khidh r tore it open. [Moses] said, "Have you torn it open to drown its people? You have certainly done a grave thing</span>
   <span lang="ur">اب وہ دونوں روانہ ہوئے، یہاں تک کہ جب وہ ایک کشتی میں سوار ہو گئے تو اس شخص نے کشتی میں شگاف ڈال دیا موسیٰؑ نے کہا "آپ نے اس میں شگاف ڈال دیا تاکہ سب کشتی والوں کو ڈبو دیں؟ یہ تو آپ نے ایک سخت حرکت کر ڈالی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/qadr|Qadr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/qadr|Qadr]]
 - [[18_72|72]] <span lang="ar" id="72"><span data-script="madani">قَالَ أَلَمۡ أَقُلۡ إِنَّكَ لَن تَسۡتَطِيعَ مَعِيَ صَبۡرٗا</span><span data-script="indopak">قَالَ اَلَمْ اَقُلْ اِنَّكَ لَنْ تَسْتَطِيْعَ مَعِيَ صَبْرًا ۝٧٢</span></span>
   <span lang="en">[Al-Khidh r] said, "Did I not say that with me you would never be able to have patience</span>
   <span lang="ur">اس نے کہا "میں نے تم سے کہا نہ تھا کہ تم میرے ساتھ صبر نہیں کر سکتے؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/sabr|Sabr]]
 - [[18_73|73]] <span lang="ar" id="73"><span data-script="madani">قَالَ لَا تُؤَاخِذۡنِي بِمَا نَسِيتُ وَلَا تُرۡهِقۡنِي مِنۡ أَمۡرِي عُسۡرٗا</span><span data-script="indopak">قَالَ لَا تُو͏ٔ͏َاخِذْنِيْ بِمَا نَسِيْتُ وَلَا تُرْهِقْنِيْ مِنْ اَمْرِيْ عُسْرًا ۝٧٣</span></span>
   <span lang="en">[Moses] said, "Do not blame me for what I forgot and do not cover me in my matter with difficulty</span>
   <span lang="ur">موسیٰؑ نے کہا "بھول چوک پر مجھے نہ پکڑیے میرے معاملے میں آپ ذرا سختی سے کام نہ لیں</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]]
 - [[18_74|74]] <span lang="ar" id="74"><span data-script="madani">فَٱنطَلَقَا حَتَّىٰٓ إِذَا لَقِيَا غُلَٰمٗا فَقَتَلَهُۥ قَالَ أَقَتَلۡتَ نَفۡسٗا زَكِيَّةَۢ بِغَيۡرِ نَفۡسٖ لَّقَدۡ جِئۡتَ شَيۡـٔٗا نُّكۡرٗا</span><span data-script="indopak">فَانْطَلَقَاࣟ حَتّٰٓي اِذَا لَقِيَا غُلٰمًا فَقَتَلَهٗۙ قَالَ اَقَتَلْتَ نَفْسًا زَكِيَّةًۢ بِغَيْرِ نَفْسٍؕ لَقَدْ جِي͏ٔ͏ْتَ شَيْـًٔا نُّكْرًا ۝٧٤</span></span>
   <span lang="en">So they set out, until when they met a boy, al-Khidh r killed him. [Moses] said, "Have you killed a pure soul for other than [having killed] a soul? You have certainly done a deplorable thing</span>
   <span lang="ur">پھر وہ دونوں چلے، یہاں تک کہ ان کو ایک لڑکا ملا اور اس شخص نے اسے قتل کر دیا موسیٰؑ نے کہا "آپ نے ایک بے گناہ کی جان لے لی حالانکہ اُس نے کسی کا خون نہ کیا تھا؟ یہ کام تو آپ نے بہت ہی برا کیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/qadr|Qadr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/qadr|Qadr]]
 - [[18_75|75]] <span lang="ar" id="75"><span data-script="madani">۞قَالَ أَلَمۡ أَقُل لَّكَ إِنَّكَ لَن تَسۡتَطِيعَ مَعِيَ صَبۡرٗا</span><span data-script="indopak">قَالَ اَلَمْ اَقُلْ لَّكَ اِنَّكَ لَنْ تَسْتَطِيْعَ مَعِيَ صَبْرًا ۝٧٥</span></span>
   <span lang="en">[Al-Khidh r] said, "Did I not tell you that with me you would never be able to have patience</span>
   <span lang="ur">اُس نے کہا " میں نے تم سے کہا نہ تھا کہ تم میرے ساتھ صبر نہیں کر سکتے؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/sabr|Sabr]]
 - [[18_76|76]] <span lang="ar" id="76"><span data-script="madani">قَالَ إِن سَأَلۡتُكَ عَن شَيۡءِۭ بَعۡدَهَا فَلَا تُصَٰحِبۡنِيۖ قَدۡ بَلَغۡتَ مِن لَّدُنِّي عُذۡرٗا</span><span data-script="indopak">قَالَ اِنْ سَاَلْتُكَ عَنْ شَيْءٍۢ بَعْدَهَا فَلَا تُصٰحِبْنِيْۚ قَدْ بَلَغْتَ مِنْ لَّدُنِّيْ عُذْرًا ۝٧٦</span></span>
   <span lang="en">[Moses] said, "If I should ask you about anything after this, then do not keep me as a companion. You have obtained from me an excuse</span>
   <span lang="ur">موسیٰؑ نے کہا " اس کے بعد اگر میں آپ سے کچھ پوچھوں تو آپ مجھے ساتھ نہ رکھیں لیجیے، اب تو میری طرف سے آپ کو عذر مل گیا</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]]
 - [[18_77|77]] <span lang="ar" id="77"><span data-script="madani">فَٱنطَلَقَا حَتَّىٰٓ إِذَآ أَتَيَآ أَهۡلَ قَرۡيَةٍ ٱسۡتَطۡعَمَآ أَهۡلَهَا فَأَبَوۡاْ أَن يُضَيِّفُوهُمَا فَوَجَدَا فِيهَا جِدَارٗا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥۖ قَالَ لَوۡ شِئۡتَ لَتَّخَذۡتَ عَلَيۡهِ أَجۡرٗا</span><span data-script="indopak">فَانْطَلَقَاࣟ حَتّٰٓي اِذَا͏ٓ اَتَيَا͏ٓ اَهْلَ قَرْيَةِ اࣙسْتَطْعَمَا͏ٓ اَهْلَهَا فَاَبَوْا اَنْ يُّضَيِّفُوْهُمَا فَوَجَدَا فِيْهَا جِدَارًا يُّرِيْدُ اَنْ يَّنْقَضَّ فَاَقَامَهٗؕ قَالَ لَوْ شِي͏ٔ͏ْتَ لَتَّخَذْتَ عَلَيْهِ اَجْرًا ۝٧٧</span></span>
   <span lang="en">So they set out, until when they came to the people of a town, they asked its people for food, but they refused to offer them hospitality. And they found therein a wall about to collapse, so al-Khidh r restored it. [Moses] said, "If you wished, you could have taken for it a payment</span>
   <span lang="ur">پھر وہ آگے چلے یہاں تک کہ ایک بستی میں پہنچے اور وہاں کے لوگوں سے کھانا مانگا مگر انہوں نے ان دونوں کی ضیافت سے انکار کر دیا وہاں انہوں نے ایک دیوار دیکھی جوگرا چاہتی تھی اُس شخص نے اس دیوار کو پھر قائم کر دیا موسیٰؑ نے کہا " اگر آپ چاہتے تو اس کام کی اُجرت لے سکتے تھے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/ihsan|Ihsan]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/ihsan|Ihsan]]
 - [[18_78|78]] <span lang="ar" id="78"><span data-script="madani">قَالَ هَٰذَا فِرَاقُ بَيۡنِي وَبَيۡنِكَۚ سَأُنَبِّئُكَ بِتَأۡوِيلِ مَا لَمۡ تَسۡتَطِع عَّلَيۡهِ صَبۡرًا</span><span data-script="indopak">قَالَ هٰذَا فِرَاقُ بَيْنِيْ وَبَيْنِكَۚ سَاُنَبِّي͏ٔ͏ُكَ بِتَاْوِيْلِ مَا لَمْ تَسْتَطِعْ عَّلَيْهِ صَبْرًا ۝٧٨</span></span>
   <span lang="en">[Al-Khidh r] said, "This is parting between me and you. I will inform you of the interpretation of that about which you could not have patience</span>
   <span lang="ur">اُس نے کہا "بس میرا تمہارا ساتھ ختم ہوا اب میں تمہیں ان باتوں کی حقیقت بتاتا ہوں جن پر تم صبر نہ کر سکے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[18_79|79]] <span lang="ar" id="79"><span data-script="madani">أَمَّا ٱلسَّفِينَةُ فَكَانَتۡ لِمَسَٰكِينَ يَعۡمَلُونَ فِي ٱلۡبَحۡرِ فَأَرَدتُّ أَنۡ أَعِيبَهَا وَكَانَ وَرَآءَهُم مَّلِكٞ يَأۡخُذُ كُلَّ سَفِينَةٍ غَصۡبٗا</span><span data-script="indopak">اَمَّا السَّفِيْنَةُ فَكَانَتْ لِمَسٰكِيْنَ يَعْمَلُوْنَ فِي الْبَحْرِ فَاَرَدْتُّ اَنْ اَعِيْبَهَا وَكَانَ وَرَا࢜ءَهُمْ مَّلِكٌ يَّاْخُذُ كُلَّ سَفِيْنَةٍ غَصْبًا ۝٧٩</span></span>
   <span lang="en">As for the ship, it belonged to poor people working at sea. So I intended to cause defect in it as there was after them a king who seized every [good] ship by force</span>
   <span lang="ur">اُس کشتی کا معاملہ یہ ہے کہ وہ چند غریب آدمیوں کی تھی جو دریا میں محنت مزدوری کرتے تھے میں نے چاہا کہ اسے عیب دار کر دوں، کیونکہ آگے ایک ایسے بادشاہ کا علاقہ تھا جو ہر کشتی کو زبردستی چھین لیتا تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/qadr|Qadr]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/qadr|Qadr]] · [[tags/oppression|Oppression]]
 - [[18_80|80]] <span lang="ar" id="80"><span data-script="madani">وَأَمَّا ٱلۡغُلَٰمُ فَكَانَ أَبَوَاهُ مُؤۡمِنَيۡنِ فَخَشِينَآ أَن يُرۡهِقَهُمَا طُغۡيَٰنٗا وَكُفۡرٗا</span><span data-script="indopak">وَاَمَّا الْغُلٰمُ فَكَانَ اَبَوٰهُ مُو͏ٔ͏ْمِنَيْنِ فَخَشِيْنَا͏ٓ اَنْ يُّرْهِقَهُمَا طُغْيَانًا وَّكُفْرًا ۝٨٠ۚ</span></span>
   <span lang="en">And as for the boy, his parents were believers, and we feared that he would overburden them by transgression and disbelief</span>
   <span lang="ur">رہا وہ لڑکا، تو اس کے والدین مومن تھے، ہمیں اندیشہ ہوا کہ یہ لڑکا اپنی سرکشی اور کفر سے ان کو تنگ کرے گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/qadr|Qadr]] · [[tags/parents|Parents & Elders]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/qadr|Qadr]] · [[tags/parents|Parents & Elders]]
 - [[18_81|81]] <span lang="ar" id="81"><span data-script="madani">فَأَرَدۡنَآ أَن يُبۡدِلَهُمَا رَبُّهُمَا خَيۡرٗا مِّنۡهُ زَكَوٰةٗ وَأَقۡرَبَ رُحۡمٗا</span><span data-script="indopak">فَاَرَدْنَا͏ٓ اَنْ يُّبْدِلَهُمَا رَبُّهُمَا خَيْرًا مِّنْهُ زَكٰوةً وَّاَقْرَبَ رُحْمًا ۝٨١</span></span>
   <span lang="en">So we intended that their Lord should substitute for them one better than him in purity and nearer to mercy</span>
   <span lang="ur">اس لیے ہم نے چاہا کہ ان کا رب اس کے بدلے ان کو ایسی اولاد دے جو اخلاق میں بھی اس سے بہتر ہو اور جس سے صلہ رحمی بھی زیادہ متوقع ہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/qadr|Qadr]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/parents|Parents & Elders]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/qadr|Qadr]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/parents|Parents & Elders]]
 - [[18_82|82]] <span lang="ar" id="82"><span data-script="madani">وَأَمَّا ٱلۡجِدَارُ فَكَانَ لِغُلَٰمَيۡنِ يَتِيمَيۡنِ فِي ٱلۡمَدِينَةِ وَكَانَ تَحۡتَهُۥ كَنزٞ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحٗا فَأَرَادَ رَبُّكَ أَن يَبۡلُغَآ أَشُدَّهُمَا وَيَسۡتَخۡرِجَا كَنزَهُمَا رَحۡمَةٗ مِّن رَّبِّكَۚ وَمَا فَعَلۡتُهُۥ عَنۡ أَمۡرِيۚ ذَٰلِكَ تَأۡوِيلُ مَا لَمۡ تَسۡطِع عَّلَيۡهِ صَبۡرٗا</span><span data-script="indopak">وَاَمَّا الْجِدَارُ فَكَانَ لِغُلٰمَيْنِ يَتِيْمَيْنِ فِي الْمَدِيْنَةِ وَكَانَ تَحْتَهٗ كَنْزٌ لَّهُمَا وَكَانَ اَبُوْهُمَا صَالِحًاۚ فَاَرَادَ رَبُّكَ اَنْ يَّبْلُغَا͏ٓ اَشُدَّهُمَا وَيَسْتَخْرِجَا كَنْزَهُمَاࣗۖ رَحْمَةً مِّنْ رَّبِّكَۚ وَمَا فَعَلْتُهٗ عَنْ اَمْرِيْؕ ذٰلِكَ تَاْوِيْلُ مَا لَمْ تَسْطِعْ عَّلَيْهِ صَبْرًا ۝٨٢ؕࣖ</span></span>
   <span lang="en">And as for the wall, it belonged to two orphan boys in the city, and there was beneath it a treasure for them, and their father had been righteous. So your Lord intended that they reach maturity and extract their treasure, as a mercy from your Lord. And I did it not of my own accord. That is the interpretation of that about which you could not have patience</span>
   <span lang="ur">اور اس دیوار کا معاملہ یہ ہے کہ یہ دو یتیم لڑکوں کی ہے جو اس شہر میں رہتے ہیں اس دیوار کے نیچے اِن بچّوں کے لیے ایک خزانہ مدفون ہے اور ان کا باپ ایک نیک آدمی تھا اس لیے تمہارے رب نے چاہا کہ یہ دونوں بچّے بالغ ہوں اور اپنا خزانہ نکال لیں یہ تمہارے رب کی رحمت کی بنا پرکیا گیا ہے، میں نے کچھ اپنے اختیار سے نہیں کر دیا ہے یہ ہے حقیقت اُن باتوں کی جن پر تم صبر نہ کر سکے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/orphans|Orphans & the Vulnerable]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/qadr|Qadr]] · [[tags/parents|Parents & Elders]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/orphans|Orphans & the Vulnerable]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/qadr|Qadr]] · [[tags/parents|Parents & Elders]]
 - [[18_83|83]] <span lang="ar" id="83"><span data-script="madani">وَيَسۡـَٔلُونَكَ عَن ذِي ٱلۡقَرۡنَيۡنِۖ قُلۡ سَأَتۡلُواْ عَلَيۡكُم مِّنۡهُ ذِكۡرًا</span><span data-script="indopak">وَيَسْـَٔلُوْنَكَ عَنْ ذِي الْقَرْنَيْنِؕ قُلْ سَاَتْلُوْا عَلَيْكُمْ مِّنْهُ ذِكْرًا ۝٨٣ؕ</span></span>
   <span lang="en">And they ask you, [O Muhammad], about Dhul-Qarnayn. Say, "I will recite to you about him a report</span>
   <span lang="ur">اور اے محمدؐ، یہ لوگ تم سے ذوالقرنین کے بارے میں پوچھتے ہیں ان سے کہو، میں اس کا کچھ حال تم کو سناتا ہوں</span>

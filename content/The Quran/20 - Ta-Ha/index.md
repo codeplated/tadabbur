@@ -17,13 +17,15 @@ Ta-Ha · <span lang="ur">طٰہٰ</span>
 
 > Surah 20 of 114 · Meccan · 135 ayaat · [[The Quran/19 - Mary/index|← Maryam]] · [[The Quran/21 - The Prophets/index|Al-Anbya →]]
 >
-> **Themes:** [[tags/story_musa#surah-20|Prophet Musa]] <span class="count">76</span> · [[tags/akhirah#surah-20|Akhirah & Judgment Day]] <span class="count">18</span> · [[tags/story_harun#surah-20|Prophet Harun]] <span class="count">16</span> · [[tags/story_bani_israil#surah-20|Bani Israil]] <span class="count">10</span> · [[tags/story_adam#surah-20|Prophet Adam]] <span class="count">9</span> · [[tags/dhikr#surah-20|Dhikr & Tasbih]] <span class="count">8</span> · [[tags/dua#surah-20|Dua]] <span class="count">8</span> · [[tags/miracles#surah-20|Miracles]] <span class="count">8</span>
+> **Themes:** [[tags/story_musa#surah-20|Prophet Musa]] <span class="count">76</span> · [[tags/story_firawn#surah-20|Fir'awn (Pharaoh)]] <span class="count">43</span> · [[tags/akhirah#surah-20|Akhirah & Judgment Day]] <span class="count">18</span> · [[tags/story_golden_calf#surah-20|The Golden Calf]] <span class="count">16</span> · [[tags/story_harun#surah-20|Prophet Harun]] <span class="count">16</span> · [[tags/story_bani_israil#surah-20|Bani Israil]] <span class="count">10</span> · [[tags/story_adam#surah-20|Prophet Adam]] <span class="count">9</span> · [[tags/dhikr#surah-20|Dhikr & Tasbih]] <span class="count">8</span>
 
 <details class="surah-themes">
-<summary>All 67 themes in this surah</summary>
+<summary>All 70 themes in this surah</summary>
 
 - [[tags/story_musa#surah-20|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">76 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-20|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">43 <span class="unit">ayaat</span></span>
 - [[tags/akhirah#surah-20|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">18 <span class="unit">ayaat</span></span>
+- [[tags/story_golden_calf#surah-20|The Golden Calf]] <span lang="ur">سنہری بچھڑا</span> <span class="count">16 <span class="unit">ayaat</span></span>
 - [[tags/story_harun#surah-20|Prophet Harun]] <span lang="ur">ہارون علیہ السلام</span> <span class="count">16 <span class="unit">ayaat</span></span>
 - [[tags/story_bani_israil#surah-20|Bani Israil]] <span lang="ur">بنی اسرائیل</span> <span class="count">10 <span class="unit">ayaat</span></span>
 - [[tags/story_adam#surah-20|Prophet Adam]] <span lang="ur">آدم علیہ السلام</span> <span class="count">9 <span class="unit">ayaat</span></span>
@@ -39,6 +41,7 @@ Ta-Ha · <span lang="ur">طٰہٰ</span>
 - [[tags/iman#surah-20|Iman]] <span lang="ur">ایمان</span> <span class="count">6 <span class="unit">ayaat</span></span>
 - [[tags/knowledge#surah-20|Knowledge & Wisdom]] <span lang="ur">علم و حکمت</span> <span class="count">6 <span class="unit">ayaat</span></span>
 - [[tags/shirk#surah-20|Shirk]] <span lang="ur">شرک</span> <span class="count">6 <span class="unit">ayaat</span></span>
+- [[tags/story_iblis#surah-20|Iblis]] <span lang="ur">ابلیس</span> <span class="count">6 <span class="unit">ayaat</span></span>
 - [[tags/success_failure#surah-20|Success & Failure]] <span lang="ur">کامیابی و ناکامی</span> <span class="count">6 <span class="unit">ayaat</span></span>
 - [[tags/dawah#surah-20|Da'wah]] <span lang="ur">دعوت و تبلیغ</span> <span class="count">5 <span class="unit">ayaat</span></span>
 - [[tags/family#surah-20|Family & Kinship]] <span lang="ur">خاندان</span> <span class="count">5 <span class="unit">ayaat</span></span>
@@ -191,7 +194,7 @@ Ta-Ha · <span lang="ur">طٰہٰ</span>
 - [[20_24|24]] <span lang="ar" id="24"><span data-script="madani">ٱذۡهَبۡ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ</span><span data-script="indopak">اِذْهَبْ اِلٰي فِرْعَوْنَ اِنَّهٗ طَغٰي ۝٢٤ࣖ</span></span>
   <span lang="en">Go to Pharaoh. Indeed, he has transgressed</span>
   <span lang="ur">اب تو فرعون کے پاس جا، وہ سرکش ہو گیا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[20_25|25]] <span lang="ar" id="25"><span data-script="madani">قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي</span><span data-script="indopak">قَالَ رَبِّ اشْرَحْ لِيْ صَدْرِيْ ۝٢٥ۙ</span></span>
   <span lang="en">[Moses] said, "My Lord, expand for me my breast [with assurance]</span>
   <span lang="ur">موسیٰؑ نے عرض کیا " پروردگار، میرا سینہ کھول دے</span>
@@ -247,15 +250,15 @@ Ta-Ha · <span lang="ur">طٰہٰ</span>
 - [[20_38|38]] <span lang="ar" id="38"><span data-script="madani">إِذۡ أَوۡحَيۡنَآ إِلَىٰٓ أُمِّكَ مَا يُوحَىٰٓ</span><span data-script="indopak">اِذْ اَوْحَيْنَا͏ٓ اِلٰٓي اُمِّكَ مَا يُوْحٰٓي ۝٣٨ۙ</span></span>
   <span lang="en">When We inspired to your mother what We inspired</span>
   <span lang="ur">یاد کر وہ وقت جبکہ ہم نے تیری ماں کو اشارہ کیا ایسا اشارہ جو وحی کے ذریعہ سے ہی کیا جاتا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/parenting|Parenting & Children]] · [[tags/women|Women]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/parenting|Parenting & Children]] · [[tags/women|Women]]
 - [[20_39|39]] <span lang="ar" id="39"><span data-script="madani">أَنِ ٱقۡذِفِيهِ فِي ٱلتَّابُوتِ فَٱقۡذِفِيهِ فِي ٱلۡيَمِّ فَلۡيُلۡقِهِ ٱلۡيَمُّ بِٱلسَّاحِلِ يَأۡخُذۡهُ عَدُوّٞ لِّي وَعَدُوّٞ لَّهُۥۚ وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي وَلِتُصۡنَعَ عَلَىٰ عَيۡنِيٓ</span><span data-script="indopak">اَنِ اقْذِفِيْهِ فِي التَّابُوْتِ فَاقْذِفِيْهِ فِي الْيَمِّ فَلْيُلْقِهِ الْيَمُّ بِالسَّاحِلِ يَاْخُذْهُ عَدُوٌّ لِّيْ وَعَدُوٌّ لَّهٗؕ وَاَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّيْ࣢ۚ وَلِتُصْنَعَ عَلٰي عَيْنِيْ ۝٣٩ۘ</span></span>
   <span lang="en">[Saying], 'Cast him into the chest and cast it into the river, and the river will throw it onto the bank; there will take him an enemy to Me and an enemy to him.' And I bestowed upon you love from Me that you would be brought up under My eye</span>
   <span lang="ur">کہ اس بچے کو صندوق میں رکھ دے اور صندوق کو دریا میں چھوڑ دے دریا اسے ساحل پر پھینک دے گا اور اسے میرا دشمن اور اس بچے کا دشمن اٹھا لے گا میں نے اپنی طرف سے تجھ پر محبت طاری کر دی اور ایسا انتظام کیا کہ تو میری نگرانی میں پالا جائے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/love_of_allah|Love of Allah]] · [[tags/qadr|Qadr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/love_of_allah|Love of Allah]] · [[tags/qadr|Qadr]]
 - [[20_40|40]] <span lang="ar" id="40"><span data-script="madani">إِذۡ تَمۡشِيٓ أُخۡتُكَ فَتَقُولُ هَلۡ أَدُلُّكُمۡ عَلَىٰ مَن يَكۡفُلُهُۥۖ فَرَجَعۡنَٰكَ إِلَىٰٓ أُمِّكَ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَۚ وَقَتَلۡتَ نَفۡسٗا فَنَجَّيۡنَٰكَ مِنَ ٱلۡغَمِّ وَفَتَنَّـٰكَ فُتُونٗاۚ فَلَبِثۡتَ سِنِينَ فِيٓ أَهۡلِ مَدۡيَنَ ثُمَّ جِئۡتَ عَلَىٰ قَدَرٖ يَٰمُوسَىٰ</span><span data-script="indopak">اِذْ تَمْشِيْٓ اُخْتُكَ فَتَقُوْلُ هَلْ اَدُلُّكُمْ عَلٰي مَنْ يَّكْفُلُهٗؕ فَرَجَعْنٰكَ اِلٰٓي اُمِّكَ كَيْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ࣢ؕ وَقَتَلْتَ نَفْسًا فَنَجَّيْنٰكَ مِنَ الْغَمِّ وَفَتَنّٰكَ فُتُوْنًا࣢ࣞ فَلَبِثْتَ سِنِيْنَ فِيْٓ اَهْلِ مَدْيَنَ࣢ۙ ثُمَّ جِي͏ٔ͏ْتَ عَلٰي قَدَرٍ يّٰمُوْسٰي ۝٤٠</span></span>
   <span lang="en">[And We favored you] when your sister went and said, 'Shall I direct you to someone who will be responsible for him?' So We restored you to your mother that she might be content and not grieve. And you killed someone, but We saved you from retaliation and tried you with a [severe] trial. And you remained [some] years among the people of Madyan. Then you came [here] at the decreed time, O Moses</span>
   <span lang="ur">یاد کر جبکہ تیری بہن چل رہی تھی، پھر جا کر کہتی ہے، "میں تمہیں اُس کا پتہ دوں جو اِس بچے کی پرورش اچھی طرح کرے؟" اس طرح ہم نے تجھے پھر تیری ماں کے پاس پہنچا دیا تاکہ اُس کی آنکھ ٹھنڈی رہے اور وہ رنجیدہ نہ ہو اور (یہ بھی یاد کر کہ) تو نے ایک شخص کو قتل کر دیا تھا، ہم نے تجھے اِس پھندے سے نکالا اور تجھے مختلف آزمائشوں سے گزارا اور تو مَدیَن کے لوگوں میں کئی سال ٹھیرا رہا پھر اب ٹھیک اپنے وقت پر تو آ گیا ہے اے موسیٰؑ</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/parenting|Parenting & Children]] · [[tags/trial_test|Trials & Tests]] · [[tags/family|Family & Kinship]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/parenting|Parenting & Children]] · [[tags/trial_test|Trials & Tests]] · [[tags/family|Family & Kinship]]
 - [[20_41|41]] <span lang="ar" id="41"><span data-script="madani">وَٱصۡطَنَعۡتُكَ لِنَفۡسِي</span><span data-script="indopak">وَاصْطَنَعْتُكَ لِنَفْسِيْ ۝٤١ۚ</span></span>
   <span lang="en">And I produced you for Myself</span>
   <span lang="ur">میں نے تجھ کو اپنے کام کا بنا لیا ہے</span>
@@ -263,159 +266,159 @@ Ta-Ha · <span lang="ur">طٰہٰ</span>
 - [[20_42|42]] <span lang="ar" id="42"><span data-script="madani">ٱذۡهَبۡ أَنتَ وَأَخُوكَ بِـَٔايَٰتِي وَلَا تَنِيَا فِي ذِكۡرِي</span><span data-script="indopak">اِذْهَبْ اَنْتَ وَاَخُوْكَ بِاٰيٰتِيْ وَلَا تَنِيَا فِيْ ذِكْرِيْ ۝٤٢ۚ</span></span>
   <span lang="en">Go, you and your brother, with My signs and do not slacken in My remembrance</span>
   <span lang="ur">جا، تُو اور تیرا بھائی میری نشانیوں کے ساتھ ا ور دیکھو، تم میری یاد میں تقصیر نہ کرنا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/dawah|Da'wah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/dawah|Da'wah]]
 - [[20_43|43]] <span lang="ar" id="43"><span data-script="madani">ٱذۡهَبَآ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ</span><span data-script="indopak">اِذْهَبَا͏ٓ اِلٰي فِرْعَوْنَ اِنَّهٗ طَغٰي ۝٤٣ۚۖ</span></span>
   <span lang="en">Go, both of you, to Pharaoh. Indeed, he has transgressed</span>
   <span lang="ur">جاؤ تم دونوں فرعون کے پاس کہ وہ سرکش ہو گیا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[20_44|44]] <span lang="ar" id="44"><span data-script="madani">فَقُولَا لَهُۥ قَوۡلٗا لَّيِّنٗا لَّعَلَّهُۥ يَتَذَكَّرُ أَوۡ يَخۡشَىٰ</span><span data-script="indopak">فَقُوْلَا لَهٗ قَوْلًا لَّيِّنًا لَّعَلَّهٗ يَتَذَكَّرُ اَوْ يَخْشٰي ۝٤٤</span></span>
   <span lang="en">And speak to him with gentle speech that perhaps he may be reminded or fear [Allah]</span>
   <span lang="ur">اس سے نرمی کے ساتھ بات کرنا، شاید کہ وہ نصیحت قبول کرے یا ڈر جائے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/dawah|Da'wah]] · [[tags/speech_ethics|Ethics of Speech]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/speech_ethics|Ethics of Speech]]
 - [[20_45|45]] <span lang="ar" id="45"><span data-script="madani">قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفۡرُطَ عَلَيۡنَآ أَوۡ أَن يَطۡغَىٰ</span><span data-script="indopak">قَالَا رَبَّنَا͏ٓ اِنَّنَا نَخَافُ اَنْ يَّفْرُطَ عَلَيْنَا͏ٓ اَوْ اَنْ يَّطْغٰي ۝٤٥</span></span>
   <span lang="en">They said, "Our Lord, indeed we are afraid that he will hasten [punishment] against us or that he will transgress</span>
   <span lang="ur">دونوں نے عرض کیا " پروردگار، ہمیں اندیشہ ہے کہ وہ ہم پر زیادتی کرے گا یا پل پڑے گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[20_46|46]] <span lang="ar" id="46"><span data-script="madani">قَالَ لَا تَخَافَآۖ إِنَّنِي مَعَكُمَآ أَسۡمَعُ وَأَرَىٰ</span><span data-script="indopak">قَالَ لَا تَخَافَا͏ٓ اِنَّنِيْ مَعَكُمَا͏ٓ اَسْمَعُ وَاَرٰي ۝٤٦</span></span>
   <span lang="en">[Allah] said, "Fear not. Indeed, I am with you both; I hear and I see</span>
   <span lang="ur">فرمایا " ڈرو مت، میں تمہارے ساتھ ہوں، سب کچھ سُن رہا ہوں اور دیکھ رہا ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/tawakkul|Tawakkul]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[20_47|47]] <span lang="ar" id="47"><span data-script="madani">فَأۡتِيَاهُ فَقُولَآ إِنَّا رَسُولَا رَبِّكَ فَأَرۡسِلۡ مَعَنَا بَنِيٓ إِسۡرَـٰٓءِيلَ وَلَا تُعَذِّبۡهُمۡۖ قَدۡ جِئۡنَٰكَ بِـَٔايَةٖ مِّن رَّبِّكَۖ وَٱلسَّلَٰمُ عَلَىٰ مَنِ ٱتَّبَعَ ٱلۡهُدَىٰٓ</span><span data-script="indopak">فَاْتِيٰهُ فَقُوْلَا͏ٓ اِنَّا رَسُوْلَا رَبِّكَ فَاَرْسِلْ مَعَنَا بَنِيْٓ اِسْرَا࢜ءِيْلَ࣢ۙ وَلَا تُعَذِّبْهُمْؕ قَدْ جِي͏ٔ͏ْنٰكَ بِاٰيَةٍ مِّنْ رَّبِّكَؕ وَالسَّلٰمُ عَلٰي مَنِ اتَّبَعَ الْهُدٰي ۝٤٧</span></span>
   <span lang="en">So go to him and say, 'Indeed, we are messengers of your Lord, so send with us the Children of Israel and do not torment them. We have come to you with a sign from your Lord. And peace will be upon he who follows the guidance</span>
   <span lang="ur">جاؤ اس کے پاس اور کہو کہ ہم تیرے رب کے فرستادے ہیں، بنی اسرائیل کو ہمارے ساتھ جانے کے لیے چھوڑ دے اور ان کو تکلیف نہ دے ہم تیرے پاس تیرے رب کی نشانی لے کر آئے ہیں اور سلامتی ہے اُس کے لیے جو راہِ راست کی پیروی کرے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/dawah|Da'wah]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/dawah|Da'wah]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_48|48]] <span lang="ar" id="48"><span data-script="madani">إِنَّا قَدۡ أُوحِيَ إِلَيۡنَآ أَنَّ ٱلۡعَذَابَ عَلَىٰ مَن كَذَّبَ وَتَوَلَّىٰ</span><span data-script="indopak">اِنَّا قَدْ اُوْحِيَ اِلَيْنَا͏ٓ اَنَّ الْعَذَابَ عَلٰي مَنْ كَذَّبَ وَتَوَلّٰي ۝٤٨</span></span>
   <span lang="en">Indeed, it has been revealed to us that the punishment will be upon whoever denies and turns away</span>
   <span lang="ur">ہم کو وحی سے بتایا گیا ہے کہ عذاب ہے اُس کے لیے جو جھُٹلائے اور منہ موڑے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/warnings|Warnings]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/warnings|Warnings]]
 - [[20_49|49]] <span lang="ar" id="49"><span data-script="madani">قَالَ فَمَن رَّبُّكُمَا يَٰمُوسَىٰ</span><span data-script="indopak">قَالَ فَمَنْ رَّبُّكُمَا يٰمُوْسٰي ۝٤٩</span></span>
   <span lang="en">[Pharaoh] said, "So who is the Lord of you two, O Moses</span>
   <span lang="ur">فرعون نے کہا " اچھا، تو پھر تم دونوں کا رب کون ہے اے موسیٰؑ؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_50|50]] <span lang="ar" id="50"><span data-script="madani">قَالَ رَبُّنَا ٱلَّذِيٓ أَعۡطَىٰ كُلَّ شَيۡءٍ خَلۡقَهُۥ ثُمَّ هَدَىٰ</span><span data-script="indopak">قَالَ رَبُّنَا الَّذِيْٓ اَعْطٰي كُلَّ شَيْءٍ خَلْقَهٗ ثُمَّ هَدٰي ۝٥٠</span></span>
   <span lang="en">He said, "Our Lord is He who gave each thing its form and then guided [it]</span>
   <span lang="ur">موسیٰؑ نے جواب دیا "ہمارا رب وہ ہے جس نے ہر چیز کو اُس کی ساخت بخشی، پھر اس کو راستہ بتایا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawheed|Tawheed]] · [[tags/hidayah|Guidance]] · [[tags/nature_signs|Signs in Creation]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawheed|Tawheed]] · [[tags/hidayah|Guidance]] · [[tags/nature_signs|Signs in Creation]]
 - [[20_51|51]] <span lang="ar" id="51"><span data-script="madani">قَالَ فَمَا بَالُ ٱلۡقُرُونِ ٱلۡأُولَىٰ</span><span data-script="indopak">قَالَ فَمَا بَالُ الْقُرُوْنِ الْاُوْلٰي ۝٥١</span></span>
   <span lang="en">[Pharaoh] said, "Then what is the case of the former generations</span>
   <span lang="ur">فرعون بولا "اور پہلے جو نسلیں گزر چکی ہیں ان کی پھر کیا حالت تھی؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[20_52|52]] <span lang="ar" id="52"><span data-script="madani">قَالَ عِلۡمُهَا عِندَ رَبِّي فِي كِتَٰبٖۖ لَّا يَضِلُّ رَبِّي وَلَا يَنسَى</span><span data-script="indopak">قَالَ عِلْمُهَا عِنْدَ رَبِّيْ فِيْ كِتٰبٍۚ لَا يَضِلُّ رَبِّيْ وَلَا يَنْسَي ۝٥٢ؗ</span></span>
   <span lang="en">[Moses] said, "The knowledge thereof is with my Lord in a record. My Lord neither errs nor forgets</span>
   <span lang="ur">موسیٰؑ نے کہا "اُس کا علم میرے رب کے پاس ایک نوشتے میں محفوظ ہے میرا رب نہ چُوکتا ہے نہ بھُولتا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/asma_ul_husna|Asma ul Husna]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/asma_ul_husna|Asma ul Husna]]
 - [[20_53|53]] <span lang="ar" id="53"><span data-script="madani">ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ مَهۡدٗا وَسَلَكَ لَكُمۡ فِيهَا سُبُلٗا وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجۡنَا بِهِۦٓ أَزۡوَٰجٗا مِّن نَّبَاتٖ شَتَّىٰ</span><span data-script="indopak">الَّذِيْ جَعَلَ لَكُمُ الْاَرْضَ مَهْدًا وَّسَلَكَ لَكُمْ فِيْهَا سُبُلًا وَّاَنْزَلَ مِنَ السَّمَا࢜ءِ مَا࢜ءًؕ فَاَخْرَجْنَا بِهٖٓ اَزْوَاجًا مِّنْ نَّبَاتٍ شَتّٰي ۝٥٣</span></span>
   <span lang="en">[It is He] who has made for you the earth as a bed [spread out] and inserted therein for you roadways and sent down from the sky, rain and produced thereby categories of various plants</span>
   <span lang="ur">وہی جس نے تمہارے لیے زمین کا فرش بچھایا، اور اُس میں تمہارے چلنے کو راستے بنائے، اور اوپر سے پانی برسایا، پھر اُس کے ذریعہ سے مختلف اقسام کی پیداوار نکالی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/nature_signs|Signs in Creation]] · [[tags/rizq|Rizq]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/nature_signs|Signs in Creation]] · [[tags/rizq|Rizq]]
 - [[20_54|54]] <span lang="ar" id="54"><span data-script="madani">كُلُواْ وَٱرۡعَوۡاْ أَنۡعَٰمَكُمۡۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّأُوْلِي ٱلنُّهَىٰ</span><span data-script="indopak">كُلُوْا وَارْعَوْا اَنْعَامَكُمْؕ اِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّاُولِي النُّهٰي ۝٥٤ࣖ</span></span>
   <span lang="en">Eat [therefrom] and pasture your livestock. Indeed, in that are signs for those of intelligence</span>
   <span lang="ur">کھاؤ اور اپنے جانوروں کو بھی چَراؤ یقیناً اِس میں بہت سی نشانیاں ہیں عقل رکھنے والوں کے لیے</span>
-  [[tags/nature_signs|Signs in Creation]] · [[tags/animals|Animals]] · [[tags/knowledge|Knowledge & Wisdom]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/nature_signs|Signs in Creation]] · [[tags/animals|Animals]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[20_55|55]] <span lang="ar" id="55"><span data-script="madani">۞مِنۡهَا خَلَقۡنَٰكُمۡ وَفِيهَا نُعِيدُكُمۡ وَمِنۡهَا نُخۡرِجُكُمۡ تَارَةً أُخۡرَىٰ</span><span data-script="indopak">مِنْهَا خَلَقْنٰكُمْ وَفِيْهَا نُعِيْدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً اُخْرٰي ۝٥٥</span></span>
   <span lang="en">From the earth We created you, and into it We will return you, and from it We will extract you another time</span>
   <span lang="ur">اِسی زمین سے ہم نے تم کو پیدا کیا ہے، اِسی میں ہم تمہیں واپس لے جائیں گے اور اسی سے تم کو دوبارہ نکالیں گے</span>
-  [[tags/human_creation|Creation of Mankind]] · [[tags/death_reminder|Death & the Grave]] · [[tags/resurrection|Resurrection]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/human_creation|Creation of Mankind]] · [[tags/death_reminder|Death & the Grave]] · [[tags/resurrection|Resurrection]]
 - [[20_56|56]] <span lang="ar" id="56"><span data-script="madani">وَلَقَدۡ أَرَيۡنَٰهُ ءَايَٰتِنَا كُلَّهَا فَكَذَّبَ وَأَبَىٰ</span><span data-script="indopak">وَلَقَدْ اَرَيْنٰهُ اٰيٰتِنَا كُلَّهَا فَكَذَّبَ وَاَبٰي ۝٥٦</span></span>
   <span lang="en">And We certainly showed Pharaoh Our signs - all of them - but he denied and refused</span>
   <span lang="ur">ہم نے فرعون کو اپنی سب ہی نشانیاں دکھائیں مگر وہ جھٹلائے چلا گیا اور نہ مانا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]] · [[tags/kibr|Arrogance & Humility]]
 - [[20_57|57]] <span lang="ar" id="57"><span data-script="madani">قَالَ أَجِئۡتَنَا لِتُخۡرِجَنَا مِنۡ أَرۡضِنَا بِسِحۡرِكَ يَٰمُوسَىٰ</span><span data-script="indopak">قَالَ اَجِي͏ٔ͏ْتَنَا لِتُخْرِجَنَا مِنْ اَرْضِنَا بِسِحْرِكَ يٰمُوْسٰي ۝٥٧</span></span>
   <span lang="en">He said, "Have you come to us to drive us out of our land with your magic, O Moses</span>
   <span lang="ur">کہنے لگا "اے موسیٰؑ، کیا تو ہمارے پاس اس لیے آیا ہے کہ اپنے جادو کے زور سے ہم کو ہمارے ملک سے نکال باہر کرے؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_58|58]] <span lang="ar" id="58"><span data-script="madani">فَلَنَأۡتِيَنَّكَ بِسِحۡرٖ مِّثۡلِهِۦ فَٱجۡعَلۡ بَيۡنَنَا وَبَيۡنَكَ مَوۡعِدٗا لَّا نُخۡلِفُهُۥ نَحۡنُ وَلَآ أَنتَ مَكَانٗا سُوٗى</span><span data-script="indopak">فَلَنَاْتِيَنَّكَ بِسِحْرٍ مِّثْلِهٖ فَاجْعَلْ بَيْنَنَا وَبَيْنَكَ مَوْعِدًا لَّا نُخْلِفُهٗ نَحْنُ وَلَا͏ٓ اَنْتَ مَكَانًا سُوًي ۝٥٨</span></span>
   <span lang="en">Then we will surely bring you magic like it, so make between us and you an appointment, which we will not fail to keep and neither will you, in a place assigned</span>
   <span lang="ur">اچھا، ہم بھی تیرے مقابلے میں ویساہی جادو لاتے ہیں طے کر لے کب اور کہاں مقابلہ کرنا ہے نہ ہم اِس قرارداد سے پھریں گے نہ تو پھریو کھُلے میدان میں سامنے آ جا</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_59|59]] <span lang="ar" id="59"><span data-script="madani">قَالَ مَوۡعِدُكُمۡ يَوۡمُ ٱلزِّينَةِ وَأَن يُحۡشَرَ ٱلنَّاسُ ضُحٗى</span><span data-script="indopak">قَالَ مَوْعِدُكُمْ يَوْمُ الزِّيْنَةِ وَاَنْ يُّحْشَرَ النَّاسُ ضُحًي ۝٥٩</span></span>
   <span lang="en">[Moses] said, "Your appointment is on the day of the festival when the people assemble at mid-morning</span>
   <span lang="ur">موسیٰؑ نے کہا "جشن کا دن طے ہوا، ا ور دن چڑھے لوگ جمع ہوں</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_60|60]] <span lang="ar" id="60"><span data-script="madani">فَتَوَلَّىٰ فِرۡعَوۡنُ فَجَمَعَ كَيۡدَهُۥ ثُمَّ أَتَىٰ</span><span data-script="indopak">فَتَوَلّٰي فِرْعَوْنُ فَجَمَعَ كَيْدَهٗ ثُمَّ اَتٰي ۝٦٠</span></span>
   <span lang="en">So Pharaoh went away, put together his plan, and then came [to Moses]</span>
   <span lang="ur">فرعون نے پلٹ کر اپنے سارے ہتھکنڈے جمع کیے اور مقابلے میں آ گیا</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_61|61]] <span lang="ar" id="61"><span data-script="madani">قَالَ لَهُم مُّوسَىٰ وَيۡلَكُمۡ لَا تَفۡتَرُواْ عَلَى ٱللَّهِ كَذِبٗا فَيُسۡحِتَكُم بِعَذَابٖۖ وَقَدۡ خَابَ مَنِ ٱفۡتَرَىٰ</span><span data-script="indopak">قَالَ لَهُمْ مُّوْسٰي وَيْلَكُمْ لَا تَفْتَرُوْا عَلَي اللّٰهِ كَذِبًا فَيُسْحِتَكُمْ بِعَذَابٍۚ وَقَدْ خَابَ مَنِ افْتَرٰي ۝٦١</span></span>
   <span lang="en">Moses said to the magicians summoned by Pharaoh, "Woe to you! Do not invent a lie against Allah or He will exterminate you with a punishment; and he has failed who invents [such falsehood]</span>
   <span lang="ur">موسیٰؑ نے (عین موقع پر گروہ مقابل کو مخاطب کر کے) کہا "شامت کے مارو، نہ جھُوٹی تہمتیں باندھو اللہ پر، ورنہ وہ ایک سخت عذاب سے تمہارا ستیاناس کر دے گا جھوٹ جس نے بھی گھڑا وہ نامراد ہوا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/sidq|Sidq]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]] · [[tags/sidq|Sidq]] · [[tags/success_failure|Success & Failure]]
 - [[20_62|62]] <span lang="ar" id="62"><span data-script="madani">فَتَنَٰزَعُوٓاْ أَمۡرَهُم بَيۡنَهُمۡ وَأَسَرُّواْ ٱلنَّجۡوَىٰ</span><span data-script="indopak">فَتَنَازَعُوْٓا اَمْرَهُمْ بَيْنَهُمْ وَاَسَرُّوا النَّجْوٰي ۝٦٢</span></span>
   <span lang="en">So they disputed over their affair among themselves and concealed their private conversation</span>
   <span lang="ur">یہ سُن کر اُن کے درمیان اختلاف رائے ہو گیا اور وہ چپکے چپکے باہم مشورہ کرنے لگے</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_63|63]] <span lang="ar" id="63"><span data-script="madani">قَالُوٓاْ إِنۡ هَٰذَٰنِ لَسَٰحِرَٰنِ يُرِيدَانِ أَن يُخۡرِجَاكُم مِّنۡ أَرۡضِكُم بِسِحۡرِهِمَا وَيَذۡهَبَا بِطَرِيقَتِكُمُ ٱلۡمُثۡلَىٰ</span><span data-script="indopak">قَالُوْٓا اِنْ هٰذٰىنِ لَسٰحِرٰنِ يُرِيْدٰنِ اَنْ يُّخْرِجٰكُمْ مِّنْ اَرْضِكُمْ بِسِحْرِهِمَا وَيَذْهَبَا بِطَرِيْقَتِكُمُ الْمُثْلٰي ۝٦٣</span></span>
   <span lang="en">They said, "Indeed, these are two magicians who want to drive you out of your land with their magic and do away with your most exemplary way</span>
   <span lang="ur">آخر کار کچھ لوگو ں نے کہا کہ "یہ دونوں تو محض جادوگر ہیں اِن کا مقصد یہ ہے کہ اپنے جادو کے زور سے تم کو تمہاری زمین سے بے دخل کر دیں اور تمہارے مثالی طریق زندگی کا خاتمہ کر دیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_64|64]] <span lang="ar" id="64"><span data-script="madani">فَأَجۡمِعُواْ كَيۡدَكُمۡ ثُمَّ ٱئۡتُواْ صَفّٗاۚ وَقَدۡ أَفۡلَحَ ٱلۡيَوۡمَ مَنِ ٱسۡتَعۡلَىٰ</span><span data-script="indopak">فَاَجْمِعُوْا كَيْدَكُمْ ثُمَّ اي͏ٔ͏ْتُوْا صَفًّاۚ وَقَدْ اَفْلَحَ الْيَوْمَ مَنِ اسْتَعْلٰي ۝٦٤</span></span>
   <span lang="en">So resolve upon your plan and then come [forward] in line. And he has succeeded today who overcomes</span>
   <span lang="ur">اپنی ساری تدبیریں آج اکٹھی کر لو اور اَیکا کر کے میدان میں آؤبس یہ سمجھ لو کہ آج جو غالب رہا وہی جیت گیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/success_failure|Success & Failure]]
 - [[20_65|65]] <span lang="ar" id="65"><span data-script="madani">قَالُواْ يَٰمُوسَىٰٓ إِمَّآ أَن تُلۡقِيَ وَإِمَّآ أَن نَّكُونَ أَوَّلَ مَنۡ أَلۡقَىٰ</span><span data-script="indopak">قَالُوْا يٰمُوْسٰٓي اِمَّا͏ٓ اَنْ تُلْقِيَ وَاِمَّا͏ٓ اَنْ نَّكُوْنَ اَوَّلَ مَنْ اَلْقٰي ۝٦٥</span></span>
   <span lang="en">They said, "O Moses, either you throw or we will be the first to throw</span>
   <span lang="ur">جادوگر بولے "موسیٰؑ، تم پھینکتے ہو یا پہلے ہم پھینکیں؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_66|66]] <span lang="ar" id="66"><span data-script="madani">قَالَ بَلۡ أَلۡقُواْۖ فَإِذَا حِبَالُهُمۡ وَعِصِيُّهُمۡ يُخَيَّلُ إِلَيۡهِ مِن سِحۡرِهِمۡ أَنَّهَا تَسۡعَىٰ</span><span data-script="indopak">قَالَ بَلْ اَلْقُوْاۚ فَاِذَا حِبَالُهُمْ وَعِصِيُّهُمْ يُخَيَّلُ اِلَيْهِ مِنْ سِحْرِهِمْ اَنَّهَا تَسْعٰي ۝٦٦</span></span>
   <span lang="en">He said, "Rather, you throw." And suddenly their ropes and staffs seemed to him from their magic that they were moving [like snakes]</span>
   <span lang="ur">موسیٰؑ نے کہا "نہیں، تم ہی پھینکو" یکایک اُن کی رسّیاں اور اُن کی لاٹھیاں اُن کے جادو کے زور سے موسیٰؑ کو دَوڑتی ہوئی محسوس ہونے لگیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shaytan|Shaytan]]
 - [[20_67|67]] <span lang="ar" id="67"><span data-script="madani">فَأَوۡجَسَ فِي نَفۡسِهِۦ خِيفَةٗ مُّوسَىٰ</span><span data-script="indopak">فَاَوْجَسَ فِيْ نَفْسِهٖ خِيْفَةً مُّوْسٰي ۝٦٧</span></span>
   <span lang="en">And he sensed within himself apprehension, did Moses</span>
   <span lang="ur">اور موسیٰؑ اپنے دل میں ڈر گیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[20_68|68]] <span lang="ar" id="68"><span data-script="madani">قُلۡنَا لَا تَخَفۡ إِنَّكَ أَنتَ ٱلۡأَعۡلَىٰ</span><span data-script="indopak">قُلْنَا لَا تَخَفْ اِنَّكَ اَنْتَ الْاَعْلٰي ۝٦٨</span></span>
   <span lang="en">Allah said, "Fear not. Indeed, it is you who are superior</span>
   <span lang="ur">ہم نے کہا "مت ڈر، تو ہی غالب رہے گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawakkul|Tawakkul]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]]
 - [[20_69|69]] <span lang="ar" id="69"><span data-script="madani">وَأَلۡقِ مَا فِي يَمِينِكَ تَلۡقَفۡ مَا صَنَعُوٓاْۖ إِنَّمَا صَنَعُواْ كَيۡدُ سَٰحِرٖۖ وَلَا يُفۡلِحُ ٱلسَّاحِرُ حَيۡثُ أَتَىٰ</span><span data-script="indopak">وَاَلْقِ مَا فِيْ يَمِيْنِكَ تَلْقَفْ مَا صَنَعُوْاؕ اِنَّمَا صَنَعُوْا كَيْدُ سٰحِرٍؕ وَلَا يُفْلِحُ السَّاحِرُ حَيْثُ اَتٰي ۝٦٩</span></span>
   <span lang="en">And throw what is in your right hand; it will swallow up what they have crafted. What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is</span>
   <span lang="ur">پھینک جو کچھ تیرے ہاتھ میں ہے، ابھی اِن کی ساری بناوٹی چیزوں کو نگلے جاتا ہے یہ جو کچھ بنا کر لائے ہیں یہ تو جادوگر کا فریب ہے، اور جادوگر کبھی کامیاب نہیں ہو سکتا، خواہ کسی شان سے وہ آئے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]] · [[tags/success_failure|Success & Failure]]
 - [[20_70|70]] <span lang="ar" id="70"><span data-script="madani">فَأُلۡقِيَ ٱلسَّحَرَةُ سُجَّدٗا قَالُوٓاْ ءَامَنَّا بِرَبِّ هَٰرُونَ وَمُوسَىٰ</span><span data-script="indopak">فَاُلْقِيَ السَّحَرَةُ سُجَّدًا قَالُوْٓا اٰمَنَّا بِرَبِّ هٰرُوْنَ وَمُوْسٰي ۝٧٠</span></span>
   <span lang="en">So the magicians fell down in prostration. They said, "We have believed in the Lord of Aaron and Moses</span>
   <span lang="ur">آخر کو یہی ہُوا کہ سارے جادوگر سجدے میں گرا دیے گئے اور پکار اٹھے "مان لیا ہم نے ہارونؑ اور موسیٰؑ کے رب کو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/iman|Iman]] · [[tags/salah|Salah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]] · [[tags/salah|Salah]]
 - [[20_71|71]] <span lang="ar" id="71"><span data-script="madani">قَالَ ءَامَنتُمۡ لَهُۥ قَبۡلَ أَنۡ ءَاذَنَ لَكُمۡۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِي عَلَّمَكُمُ ٱلسِّحۡرَۖ فَلَأُقَطِّعَنَّ أَيۡدِيَكُمۡ وَأَرۡجُلَكُم مِّنۡ خِلَٰفٖ وَلَأُصَلِّبَنَّكُمۡ فِي جُذُوعِ ٱلنَّخۡلِ وَلَتَعۡلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابٗا وَأَبۡقَىٰ</span><span data-script="indopak">قَالَ اٰمَنْتُمْ لَهٗ قَبْلَ اَنْ اٰذَنَ لَكُمْؕ اِنَّهٗ لَكَبِيْرُكُمُ الَّذِيْ عَلَّمَكُمُ السِّحْرَۚ فَلَاُقَطِّعَنَّ اَيْدِيَكُمْ وَاَرْجُلَكُمْ مِّنْ خِلَافٍ وَّلَاُوصَلِّبَنَّكُمْ فِيْ جُذُوْعِ النَّخْلِؗ وَلَتَعْلَمُنَّ اَيُّنَا͏ٓ اَشَدُّ عَذَابًا وَّاَبْقٰي ۝٧١</span></span>
   <span lang="en">[Pharaoh] said, "You believed him before I gave you permission. Indeed, he is your leader who has taught you magic. So I will surely cut off your hands and your feet on opposite sides, and I will crucify you on the trunks of palm trees, and you will surely know which of us is more severe in [giving] punishment and more enduring</span>
   <span lang="ur">فرعون نے کہا " تم ایمان لے آئے قبل اس کے کہ میں تمہیں اس کی اجازت دیتا؟ معلوم ہو گیا کہ یہ تمہارا گرو ہے جس نے تمہیں جادوگری سکھائی تھی اچھا، اب میں تمہارے ہاتھ پاؤں مخالف سمتوں سے کٹواتا ہوں اور کھجور کے تنوں پر تم کو سُولی دیتا ہوں پھر تمہیں پتہ چل جائے گا کہ ہم دونوں میں سے کس کا عذاب زیادہ سخت اور دیر پا ہے" (یعنی میں تمہیں زیادہ سخت سزا دے سکتا ہوں یا موسیٰؑ)</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]]
 - [[20_72|72]] <span lang="ar" id="72"><span data-script="madani">قَالُواْ لَن نُّؤۡثِرَكَ عَلَىٰ مَا جَآءَنَا مِنَ ٱلۡبَيِّنَٰتِ وَٱلَّذِي فَطَرَنَاۖ فَٱقۡضِ مَآ أَنتَ قَاضٍۖ إِنَّمَا تَقۡضِي هَٰذِهِ ٱلۡحَيَوٰةَ ٱلدُّنۡيَآ</span><span data-script="indopak">قَالُوْا لَنْ نُّو͏ٔ͏ْثِرَكَ عَلٰي مَا جَا࢜ءَنَا مِنَ الْبَيِّنٰتِ وَالَّذِيْ فَطَرَنَا فَاقْضِ مَا͏ٓ اَنْتَ قَاضٍؕ اِنَّمَا تَقْضِيْ هٰذِهِ الْحَيٰوةَ الدُّنْيَا ۝٧٢ؕ</span></span>
   <span lang="en">They said, "Never will we prefer you over what has come to us of clear proofs and [over] He who created us. So decree whatever you are to decree. You can only decree for this worldly life</span>
   <span lang="ur">جادوگروں نے جواب دیا "قسم ہے اُس ذات کی جس نے ہمیں پیدا کیا ہے، یہ ہرگز نہیں ہو سکتا کہ ہم روشن نشانیاں سامنے آ جانے کے بعد بھی (صداقت پر) تجھے ترجیح دیں، تُو جو کچھ کرنا چاہے کر لے تو زیادہ سے زیادہ بس اِسی دُنیا کی زندگی کا فیصلہ کر سکتا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]] · [[tags/dunya|Dunya]] · [[tags/sabr|Sabr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]] · [[tags/dunya|Dunya]] · [[tags/sabr|Sabr]]
 - [[20_73|73]] <span lang="ar" id="73"><span data-script="madani">إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغۡفِرَ لَنَا خَطَٰيَٰنَا وَمَآ أَكۡرَهۡتَنَا عَلَيۡهِ مِنَ ٱلسِّحۡرِۗ وَٱللَّهُ خَيۡرٞ وَأَبۡقَىٰٓ</span><span data-script="indopak">اِنَّا͏ٓ اٰمَنَّا بِرَبِّنَا لِيَغْفِرَ لَنَا خَطٰيٰنَا وَمَا͏ٓ اَكْرَهْتَنَا عَلَيْهِ مِنَ السِّحْرِؕ وَاللّٰهُ خَيْرٌ وَّاَبْقٰي ۝٧٣</span></span>
   <span lang="en">Indeed, we have believed in our Lord that He may forgive us our sins and what you compelled us [to do] of magic. And Allah is better and more enduring</span>
   <span lang="ur">ہم تو اپنے رب پر ایمان لے آئے تاکہ وہ ہماری خطائیں معاف کر دے اور اس جادوگری سے، جس پر تو نے ہمیں مجبور کیا تھا، درگزر فرمائے اللہ ہی اچھا ہے اور وہی باقی رہنے والا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]] · [[tags/tawbah|Tawbah]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]] · [[tags/tawbah|Tawbah]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[20_74|74]] <span lang="ar" id="74"><span data-script="madani">إِنَّهُۥ مَن يَأۡتِ رَبَّهُۥ مُجۡرِمٗا فَإِنَّ لَهُۥ جَهَنَّمَ لَا يَمُوتُ فِيهَا وَلَا يَحۡيَىٰ</span><span data-script="indopak">اِنَّهٗ مَنْ يَّاْتِ رَبَّهٗ مُجْرِمًا فَاِنَّ لَهٗ جَهَنَّمَؕ لَا يَمُوْتُ فِيْهَا وَلَا يَحْيٰي ۝٧٤</span></span>
   <span lang="en">Indeed, whoever comes to his Lord as a criminal - indeed, for him is Hell; he will neither die therein nor live</span>
   <span lang="ur">حقیقت یہ ہے کہ جو مجرم بن کر اپنے رب کے حضور حاضر ہوگا اُس کے لیے جہنم ہے جس میں وہ نہ جیے گا نہ مرے گا</span>
-  [[tags/jahannam|Jahannam]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/jahannam|Jahannam]]
 - [[20_75|75]] <span lang="ar" id="75"><span data-script="madani">وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّـٰلِحَٰتِ فَأُوْلَـٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ</span><span data-script="indopak">وَمَنْ يَّاْتِهٖ مُو͏ٔ͏ْمِنًا قَدْ عَمِلَ الصّٰلِحٰتِ فَاُولٰ࢜ىِٕكَ لَهُمُ الدَّرَجٰتُ الْعُلٰي ۝٧٥ۙ</span></span>
   <span lang="en">But whoever comes to Him as a believer having done righteous deeds - for those will be the highest degrees [in position]</span>
   <span lang="ur">اور جو اس کے حضور مومن کی حیثیت سے حاضر ہو گا، جس نے نیک عمل کیے ہوں گے، ایسے سب لوگوں کے لیے بلند درجے ہیں</span>
-  [[tags/iman|Iman]] · [[tags/jannah|Jannah]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/iman|Iman]] · [[tags/jannah|Jannah]]
 - [[20_76|76]] <span lang="ar" id="76"><span data-script="madani">جَنَّـٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ</span><span data-script="indopak">جَنّٰتُ عَدْنٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَاؕ وَذٰلِكَ جَزٰ࢜و͏ٔ͏ُا مَنْ تَزَكّٰي ۝٧٦ࣖ</span></span>
   <span lang="en">Gardens of perpetual residence beneath which rivers flow, wherein they abide eternally. And that is the reward of one who purifies himself</span>
   <span lang="ur">سدا بہار باغ ہیں جن کے نیچے نہریں بہہ رہی ہوں گی، ان میں وہ ہمیشہ رہیں گے یہ جزا ہے اُس شخص کی جو پاکیزگی اختیار کرے</span>
-  [[tags/jannah|Jannah]] · [[tags/tazkiyah|Tazkiyah]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/jannah|Jannah]] · [[tags/tazkiyah|Tazkiyah]]
 - [[20_77|77]] <span lang="ar" id="77"><span data-script="madani">وَلَقَدۡ أَوۡحَيۡنَآ إِلَىٰ مُوسَىٰٓ أَنۡ أَسۡرِ بِعِبَادِي فَٱضۡرِبۡ لَهُمۡ طَرِيقٗا فِي ٱلۡبَحۡرِ يَبَسٗا لَّا تَخَٰفُ دَرَكٗا وَلَا تَخۡشَىٰ</span><span data-script="indopak">وَلَقَدْ اَوْحَيْنَا͏ٓ اِلٰي مُوْسٰٓي࣢ۙ اَنْ اَسْرِ بِعِبَادِيْ فَاضْرِبْ لَهُمْ طَرِيْقًا فِي الْبَحْرِ يَبَسًاۙ لَّا تَخٰفُ دَرَكًا وَّلَا تَخْشٰي ۝٧٧</span></span>
   <span lang="en">And We had inspired to Moses, "Travel by night with My servants and strike for them a dry path through the sea; you will not fear being overtaken [by Pharaoh] nor be afraid [of drowning]</span>
   <span lang="ur">ہم نے موسیٰؑ پر وحی کی کہ اب راتوں رات میرے بندوں کو لے کر چل پڑ، اور اُن کے لیے سمندر میں سے سُوکھی سڑک بنا لے، تجھے کسی کے تعاقب کا ذرا خوف نہ ہو اور نہ (سمندر کے بیچ سے گزرتے ہوئے) ڈر لگے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[20_78|78]] <span lang="ar" id="78"><span data-script="madani">فَأَتۡبَعَهُمۡ فِرۡعَوۡنُ بِجُنُودِهِۦ فَغَشِيَهُم مِّنَ ٱلۡيَمِّ مَا غَشِيَهُمۡ</span><span data-script="indopak">فَاَتْبَعَهُمْ فِرْعَوْنُ بِجُنُوْدِهٖ فَغَشِيَهُمْ مِّنَ الْيَمِّ مَا غَشِيَهُمْ ۝٧٨ؕ</span></span>
   <span lang="en">So Pharaoh pursued them with his soldiers, and there covered them from the sea that which covered them</span>
   <span lang="ur">پیچھے سے فرعون اپنے لشکر لے کر پہنچا اور پھر سمندر اُن پر چھا گیا جیسا کہ چھا جانے کا حق تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[20_79|79]] <span lang="ar" id="79"><span data-script="madani">وَأَضَلَّ فِرۡعَوۡنُ قَوۡمَهُۥ وَمَا هَدَىٰ</span><span data-script="indopak">وَاَضَلَّ فِرْعَوْنُ قَوْمَهٗ وَمَا هَدٰي ۝٧٩</span></span>
   <span lang="en">And Pharaoh led his people astray and did not guide [them]</span>
   <span lang="ur">فرعون نے اپنی قوم کو گمراہ ہی کیا تھا، کوئی صحیح رہنمائی نہیں کی تھی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/hidayah|Guidance]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/leadership|Leadership & Authority]] · [[tags/hidayah|Guidance]]
 - [[20_80|80]] <span lang="ar" id="80"><span data-script="madani">يَٰبَنِيٓ إِسۡرَـٰٓءِيلَ قَدۡ أَنجَيۡنَٰكُم مِّنۡ عَدُوِّكُمۡ وَوَٰعَدۡنَٰكُمۡ جَانِبَ ٱلطُّورِ ٱلۡأَيۡمَنَ وَنَزَّلۡنَا عَلَيۡكُمُ ٱلۡمَنَّ وَٱلسَّلۡوَىٰ</span><span data-script="indopak">يٰبَنِيْٓ اِسْرَا࢜ءِيْلَ قَدْ اَنْجَيْنٰكُمْ مِّنْ عَدُوِّكُمْ وَوٰعَدْنٰكُمْ جَانِبَ الطُّوْرِ الْاَيْمَنَ وَنَزَّلْنَا عَلَيْكُمُ الْمَنَّ وَالسَّلْوٰي ۝٨٠</span></span>
   <span lang="en">O Children of Israel, We delivered you from your enemy, and We made an appointment with you at the right side of the mount, and We sent down to you manna and quails</span>
   <span lang="ur">اے بنی اسرائیل، ہم نے تم کو تمہارے دشمن سے نجات دی، اور طور کے دائیں جانب تمہاری حاضری کے لیے وقت مقرر کیا اور تم پر من و سلویٰ اتارا</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]] · [[tags/rizq|Rizq]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shukr|Shukr]] · [[tags/rizq|Rizq]]
 - [[20_81|81]] <span lang="ar" id="81"><span data-script="madani">كُلُواْ مِن طَيِّبَٰتِ مَا رَزَقۡنَٰكُمۡ وَلَا تَطۡغَوۡاْ فِيهِ فَيَحِلَّ عَلَيۡكُمۡ غَضَبِيۖ وَمَن يَحۡلِلۡ عَلَيۡهِ غَضَبِي فَقَدۡ هَوَىٰ</span><span data-script="indopak">كُلُوْا مِنْ طَيِّبٰتِ مَا رَزَقْنٰكُمْ وَلَا تَطْغَوْا فِيْهِ فَيَحِلَّ عَلَيْكُمْ غَضَبِيْۚ وَمَنْ يَّحْلِلْ عَلَيْهِ غَضَبِيْ فَقَدْ هَوٰي ۝٨١</span></span>
   <span lang="en">[Saying], "Eat from the good things with which We have provided you and do not transgress [or oppress others] therein, lest My anger should descend upon you. And he upon whom My anger descends has certainly fallen</span>
   <span lang="ur">کھاؤ ہمارا دیا ہوا پاک رزق اور اسے کھا کر سرکشی نہ کرو، ورنہ تم پر میرا غضب ٹوٹ پڑے گا اور جس پر میرا غضب ٹوٹا وہ پھر گر کر ہی رہا</span>
@@ -427,67 +430,67 @@ Ta-Ha · <span lang="ur">طٰہٰ</span>
 - [[20_83|83]] <span lang="ar" id="83"><span data-script="madani">۞وَمَآ أَعۡجَلَكَ عَن قَوۡمِكَ يَٰمُوسَىٰ</span><span data-script="indopak">وَمَا͏ٓ اَعْجَلَكَ عَنْ قَوْمِكَ يٰمُوْسٰي ۝٨٣</span></span>
   <span lang="en">[Allah] said, "And what made you hasten from your people, O Moses</span>
   <span lang="ur">اور کیا چیز تمہیں اپنی قوم سے پہلے لے آئی موسیٰؑ؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]]
 - [[20_84|84]] <span lang="ar" id="84"><span data-script="madani">قَالَ هُمۡ أُوْلَآءِ عَلَىٰٓ أَثَرِي وَعَجِلۡتُ إِلَيۡكَ رَبِّ لِتَرۡضَىٰ</span><span data-script="indopak">قَالَ هُمْ اُولَا࢜ءِ عَلٰٓي اَثَرِيْ وَعَجِلْتُ اِلَيْكَ رَبِّ لِتَرْضٰي ۝٨٤</span></span>
   <span lang="en">He said, "They are close upon my tracks, and I hastened to You, my Lord, that You be pleased</span>
   <span lang="ur">اُس نے عرض کیا " وہ بس میرے پیچھے آ ہی رہے ہیں میں جلدی کر کے تیرے حضور آ گیا ہوں اے میرے رب، تاکہ تو مجھ سے خوش ہو جائے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/ikhlas|Ikhlas]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/ikhlas|Ikhlas]]
 - [[20_85|85]] <span lang="ar" id="85"><span data-script="madani">قَالَ فَإِنَّا قَدۡ فَتَنَّا قَوۡمَكَ مِنۢ بَعۡدِكَ وَأَضَلَّهُمُ ٱلسَّامِرِيُّ</span><span data-script="indopak">قَالَ فَاِنَّا قَدْ فَتَنَّا قَوْمَكَ مِنْۢ بَعْدِكَ وَاَضَلَّهُمُ السَّامِرِيُّ ۝٨٥</span></span>
   <span lang="en">[Allah] said, "But indeed, We have tried your people after you [departed], and the Samiri has led them astray</span>
   <span lang="ur">فرمایا "اچھا، تو سنو، ہم نے تمہارے پیچھے تمہاری قوم کو آزمائش میں ڈال دیا اور سامری نے انہیں گمراہ کر ڈالا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]] · [[tags/shirk|Shirk]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/trial_test|Trials & Tests]] · [[tags/shirk|Shirk]]
 - [[20_86|86]] <span lang="ar" id="86"><span data-script="madani">فَرَجَعَ مُوسَىٰٓ إِلَىٰ قَوۡمِهِۦ غَضۡبَٰنَ أَسِفٗاۚ قَالَ يَٰقَوۡمِ أَلَمۡ يَعِدۡكُمۡ رَبُّكُمۡ وَعۡدًا حَسَنًاۚ أَفَطَالَ عَلَيۡكُمُ ٱلۡعَهۡدُ أَمۡ أَرَدتُّمۡ أَن يَحِلَّ عَلَيۡكُمۡ غَضَبٞ مِّن رَّبِّكُمۡ فَأَخۡلَفۡتُم مَّوۡعِدِي</span><span data-script="indopak">فَرَجَعَ مُوْسٰٓي اِلٰي قَوْمِهٖ غَضْبَانَ اَسِفًا࣢ۚ قَالَ يٰقَوْمِ اَلَمْ يَعِدْكُمْ رَبُّكُمْ وَعْدًا حَسَنًا࣢ؕ اَفَطَالَ عَلَيْكُمُ الْعَهْدُ اَمْ اَرَدْتُّمْ اَنْ يَّحِلَّ عَلَيْكُمْ غَضَبٌ مِّنْ رَّبِّكُمْ فَاَخْلَفْتُمْ مَّوْعِدِيْ ۝٨٦</span></span>
   <span lang="en">So Moses returned to his people, angry and grieved. He said, "O my people, did your Lord not make you a good promise? Then, was the time [of its fulfillment] too long for you, or did you wish that wrath from your Lord descend upon you, so you broke your promise [of obedience] to me</span>
   <span lang="ur">موسیٰؑ سخت غصّے اور رنج کی حالت میں اپنی قوم کی طرف پلٹا جا کر اُس نے کہا "اے میری قوم کے لوگو، کیا تمہارے رب نے تم سے اچھے وعدے نہیں کیے تھے؟ کیا تمہیں دن لگ گئے ہیں؟ یا تم اپنے رب کا غضب ہی اپنے اوپر لانا چاہتے تھے کہ تم نے مجھ سے وعدہ خلافی کی؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/grief_loss|Grief & Loss]] · [[tags/amanah|Amanah & Promises]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/grief_loss|Grief & Loss]] · [[tags/amanah|Amanah & Promises]]
 - [[20_87|87]] <span lang="ar" id="87"><span data-script="madani">قَالُواْ مَآ أَخۡلَفۡنَا مَوۡعِدَكَ بِمَلۡكِنَا وَلَٰكِنَّا حُمِّلۡنَآ أَوۡزَارٗا مِّن زِينَةِ ٱلۡقَوۡمِ فَقَذَفۡنَٰهَا فَكَذَٰلِكَ أَلۡقَى ٱلسَّامِرِيُّ</span><span data-script="indopak">قَالُوْا مَا͏ٓ اَخْلَفْنَا مَوْعِدَكَ بِمَلْكِنَا وَلٰكِنَّا حُمِّلْنَا͏ٓ اَوْزَارًا مِّنْ زِيْنَةِ الْقَوْمِ فَقَذَفْنٰهَا فَكَذٰلِكَ اَلْقَي السَّامِرِيُّ ۝٨٧ۙ</span></span>
   <span lang="en">They said, "We did not break our promise to you by our will, but we were made to carry burdens from the ornaments of the people [of Pharaoh], so we threw them [into the fire], and thus did the Samiri throw</span>
   <span lang="ur">انہوں نے جواب دیا "ہم نے آپ سے وعدہ خلافی کچھ اپنے اختیار سے نہیں کی، معاملہ یہ ہُوا کہ لوگوں کے زیورات کے بوجھ سے ہم لَد گئے تھے اور ہم نے بس اُن کو پھینک دیا تھا" پھر اس طرح سامری نے بھی کچھ ڈالا</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[20_88|88]] <span lang="ar" id="88"><span data-script="madani">فَأَخۡرَجَ لَهُمۡ عِجۡلٗا جَسَدٗا لَّهُۥ خُوَارٞ فَقَالُواْ هَٰذَآ إِلَٰهُكُمۡ وَإِلَٰهُ مُوسَىٰ فَنَسِيَ</span><span data-script="indopak">فَاَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَّهٗ خُوَارٌ فَقَالُوْا هٰذَا͏ٓ اِلٰهُكُمْ وَاِلٰهُ مُوْسٰي࣢ فَنَسِيَ ۝٨٨ؕ</span></span>
   <span lang="en">And he extracted for them [the statue of] a calf which had a lowing sound, and they said, "This is your god and the god of Moses, but he forgot</span>
   <span lang="ur">اور ان کے لیے ایک بچھڑے کی مورت بنا کر نکال لایا جس میں سے بیل کی سی آواز نکلتی تھی لوگ پکار اٹھے "یہی ہے تمہارا خدا اور موسیٰؑ کا خدا، موسیٰؑ اسے بھول گیا</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[20_89|89]] <span lang="ar" id="89"><span data-script="madani">أَفَلَا يَرَوۡنَ أَلَّا يَرۡجِعُ إِلَيۡهِمۡ قَوۡلٗا وَلَا يَمۡلِكُ لَهُمۡ ضَرّٗا وَلَا نَفۡعٗا</span><span data-script="indopak">اَفَلَا يَرَوْنَ اَلَّا يَرْجِعُ اِلَيْهِمْ قَوْلًا࣢ۙ وَّلَا يَمْلِكُ لَهُمْ ضَرًّا وَّلَا نَفْعًا ۝٨٩ࣖ</span></span>
   <span lang="en">Did they not see that it could not return to them any speech and that it did not possess for them any harm or benefit</span>
   <span lang="ur">کیا وہ نہ دیکھتے تھے کہ نہ وہ اُن کی بات کا جواب دیتا ہے اور نہ ان کے نفع و نقصان کا کچھ اختیار رکھتا ہے؟</span>
-  [[tags/shirk|Shirk]] · [[tags/tawheed|Tawheed]]
+  [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]] · [[tags/tawheed|Tawheed]]
 - [[20_90|90]] <span lang="ar" id="90"><span data-script="madani">وَلَقَدۡ قَالَ لَهُمۡ هَٰرُونُ مِن قَبۡلُ يَٰقَوۡمِ إِنَّمَا فُتِنتُم بِهِۦۖ وَإِنَّ رَبَّكُمُ ٱلرَّحۡمَٰنُ فَٱتَّبِعُونِي وَأَطِيعُوٓاْ أَمۡرِي</span><span data-script="indopak">وَلَقَدْ قَالَ لَهُمْ هٰرُوْنُ مِنْ قَبْلُ يٰقَوْمِ اِنَّمَا فُتِنْتُمْ بِهٖۚ وَاِنَّ رَبَّكُمُ الرَّحْمٰنُ فَاتَّبِعُوْنِيْ وَاَطِيْعُوْٓا اَمْرِيْ ۝٩٠</span></span>
   <span lang="en">And Aaron had already told them before [the return of Moses], "O my people, you are only being tested by it, and indeed, your Lord is the Most Merciful, so follow me and obey my order</span>
   <span lang="ur">ہارونؑ (موسیٰؑ کے آنے سے) پہلے ہی ان سے کہہ چکا تھا کہ "لوگو، تم اِس کی وجہ سے فتنے میں پڑ گئے ہو، تمہارا رب تو رحمٰن ہے، پس تم میری پیروی کرو اور میری بات مانو</span>
-  [[tags/story_harun|Prophet Harun]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]] · [[tags/dawah|Da'wah]]
+  [[tags/story_harun|Prophet Harun]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/trial_test|Trials & Tests]] · [[tags/dawah|Da'wah]]
 - [[20_91|91]] <span lang="ar" id="91"><span data-script="madani">قَالُواْ لَن نَّبۡرَحَ عَلَيۡهِ عَٰكِفِينَ حَتَّىٰ يَرۡجِعَ إِلَيۡنَا مُوسَىٰ</span><span data-script="indopak">قَالُوْا لَنْ نَّبْرَحَ عَلَيْهِ عٰكِفِيْنَ حَتّٰي يَرْجِعَ اِلَيْنَا مُوْسٰي ۝٩١</span></span>
   <span lang="en">They said, "We will never cease being devoted to the calf until Moses returns to us</span>
   <span lang="ur">مگر اُنہوں نے اس سے کہہ دیا کہ "ہم تو اسی کی پرستش کرتے رہیں گے جب تک کہ موسیٰؑ واپس نہ آ جائے</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]]
 - [[20_92|92]] <span lang="ar" id="92"><span data-script="madani">قَالَ يَٰهَٰرُونُ مَا مَنَعَكَ إِذۡ رَأَيۡتَهُمۡ ضَلُّوٓاْ</span><span data-script="indopak">قَالَ يٰهٰرُوْنُ مَا مَنَعَكَ اِذْ رَاَيْتَهُمْ ضَلُّوْٓا ۝٩٢ۙ</span></span>
   <span lang="en">[Moses] said, "O Aaron, what prevented you, when you saw them going astray</span>
   <span lang="ur">موسیٰؑ (قوم کو ڈانٹنے کے بعد ہارونؑ کی طرف پلٹا اور) بولا "ہارونؑ، تم نے جب دیکھا تھا کہ یہ گمراہ ہو رہے ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_golden_calf|The Golden Calf]]
 - [[20_93|93]] <span lang="ar" id="93"><span data-script="madani">أَلَّا تَتَّبِعَنِۖ أَفَعَصَيۡتَ أَمۡرِي</span><span data-script="indopak">اَلَّا تَتَّبِعَنِؕ اَفَعَصَيْتَ اَمْرِيْ ۝٩٣</span></span>
   <span lang="en">From following me? Then have you disobeyed my order</span>
   <span lang="ur">تو کس چیز نے تمہارا ہاتھ پکڑا تھا کہ میرے طریقے پر عمل نہ کرو؟ کیا تم نے میرے حکم کی خلاف ورزی کی؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_golden_calf|The Golden Calf]]
 - [[20_94|94]] <span lang="ar" id="94"><span data-script="madani">قَالَ يَبۡنَؤُمَّ لَا تَأۡخُذۡ بِلِحۡيَتِي وَلَا بِرَأۡسِيٓۖ إِنِّي خَشِيتُ أَن تَقُولَ فَرَّقۡتَ بَيۡنَ بَنِيٓ إِسۡرَـٰٓءِيلَ وَلَمۡ تَرۡقُبۡ قَوۡلِي</span><span data-script="indopak">قَالَ يَبْنَو͏ٔ͏ُمَّ لَا تَاْخُذْ بِلِحْيَتِيْ وَلَا بِرَاْسِيْۚ اِنِّيْ خَشِيْتُ اَنْ تَقُوْلَ فَرَّقْتَ بَيْنَ بَنِيْٓ اِسْرَا࢜ءِيْلَ وَلَمْ تَرْقُبْ قَوْلِيْ ۝٩٤</span></span>
   <span lang="en">[Aaron] said, "O son of my mother, do not seize [me] by my beard or by my head. Indeed, I feared that you would say, 'You caused division among the Children of Israel, and you did not observe [or await] my word</span>
   <span lang="ur">ہارونؑ نے جواب دیا "اے میری ماں کے بیٹے، میری داڑھی نہ پکڑ، نہ میرے سر کے بال کھینچ، مجھے اِس بات کا ڈر تھا کہ تو آ کر کہے گا تم نے بنی اسرائیل میں پھوٹ ڈال دی اور میری بات کا پاس نہ کیا</span>
-  [[tags/story_harun|Prophet Harun]] · [[tags/story_musa|Prophet Musa]] · [[tags/community|Ummah & Brotherhood]] · [[tags/family|Family & Kinship]]
+  [[tags/story_harun|Prophet Harun]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/community|Ummah & Brotherhood]] · [[tags/family|Family & Kinship]]
 - [[20_95|95]] <span lang="ar" id="95"><span data-script="madani">قَالَ فَمَا خَطۡبُكَ يَٰسَٰمِرِيُّ</span><span data-script="indopak">قَالَ فَمَا خَطْبُكَ يٰسَامِرِيُّ ۝٩٥</span></span>
   <span lang="en">[Moses] said, "And what is your case, O Samiri</span>
   <span lang="ur">موسیٰؑ نے کہا "اور سامری، تیرا کیا معاملہ ہے؟</span>
-  [[tags/story_musa|Prophet Musa]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]]
 - [[20_96|96]] <span lang="ar" id="96"><span data-script="madani">قَالَ بَصُرۡتُ بِمَا لَمۡ يَبۡصُرُواْ بِهِۦ فَقَبَضۡتُ قَبۡضَةٗ مِّنۡ أَثَرِ ٱلرَّسُولِ فَنَبَذۡتُهَا وَكَذَٰلِكَ سَوَّلَتۡ لِي نَفۡسِي</span><span data-script="indopak">قَالَ بَصُرْتُ بِمَا لَمْ يَبْصُرُوْا بِهٖ فَقَبَضْتُ قَبْضَةً مِّنْ اَثَرِ الرَّسُوْلِ فَنَبَذْتُهَا وَكَذٰلِكَ سَوَّلَتْ لِيْ نَفْسِيْ ۝٩٦</span></span>
   <span lang="en">He said, "I saw what they did not see, so I took a handful [of dust] from the track of the messenger and threw it, and thus did my soul entice me</span>
   <span lang="ur">اس نے جواب دیا "میں نے وہ چیز دیکھی جو اِن لوگوں کو نظر نہ آئی، پس میں نے رسُول کے نقش قدم سے ایک مٹھی اٹھا لی اور اُس کو ڈال دیا میرے نفس نے مجھے کچھ ایسا ہی سجھایا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tazkiyah|Tazkiyah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/tazkiyah|Tazkiyah]]
 - [[20_97|97]] <span lang="ar" id="97"><span data-script="madani">قَالَ فَٱذۡهَبۡ فَإِنَّ لَكَ فِي ٱلۡحَيَوٰةِ أَن تَقُولَ لَا مِسَاسَۖ وَإِنَّ لَكَ مَوۡعِدٗا لَّن تُخۡلَفَهُۥۖ وَٱنظُرۡ إِلَىٰٓ إِلَٰهِكَ ٱلَّذِي ظَلۡتَ عَلَيۡهِ عَاكِفٗاۖ لَّنُحَرِّقَنَّهُۥ ثُمَّ لَنَنسِفَنَّهُۥ فِي ٱلۡيَمِّ نَسۡفًا</span><span data-script="indopak">قَالَ فَاذْهَبْ فَاِنَّ لَكَ فِي الْحَيٰوةِ اَنْ تَقُوْلَ لَا مِسَاسَࣕ وَاِنَّ لَكَ مَوْعِدًا لَّنْ تُخْلَفَهٗۚ وَانْظُرْ اِلٰٓي اِلٰهِكَ الَّذِيْ ظَلْتَ عَلَيْهِ عَاكِفًاؕ لَنُحَرِّقَنَّهٗ ثُمَّ لَنَنْسِفَنَّهٗ فِي الْيَمِّ نَسْفًا ۝٩٧</span></span>
   <span lang="en">[Moses] said, "Then go. And indeed, it is [decreed] for you in [this] life to say, 'No contact.' And indeed, you have an appointment [in the Hereafter] you will not fail to keep. And look at your 'god' to which you remained devoted. We will surely burn it and blow it into the sea with a blast</span>
   <span lang="ur">موسیٰؑ نے کہا " اچھا تو جا، اب زندگی بھر تجھے یہی پکارتے رہنا ہے کہ مجھے نہ چھونا اور تیرے لیے بازپُرس کا ایک وقت مقرر ہے جو تجھ سے ہرگز نہ ٹلے گا اور دیکھ اپنے اِس خدا کو جس پر تو ریجھا ہُوا تھا، اب ہم اسے جلا ڈالیں گے اور ریزہ ریزہ کر کے دریا میں بہا دیں گے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]] · [[tags/warnings|Warnings]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]] · [[tags/warnings|Warnings]]
 - [[20_98|98]] <span lang="ar" id="98"><span data-script="madani">إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۚ وَسِعَ كُلَّ شَيۡءٍ عِلۡمٗا</span><span data-script="indopak">اِنَّمَا͏ٓ اِلٰهُكُمُ اللّٰهُ الَّذِيْ لَا͏ٓ اِلٰهَ اِلَّا هُوَؕ وَسِعَ كُلَّ شَيْءٍ عِلْمًا ۝٩٨</span></span>
   <span lang="en">Your god is only Allah, except for whom there is no deity. He has encompassed all things in knowledge</span>
   <span lang="ur">لوگو، تمہارا خدا تو بس ایک ہی اللہ ہے جس کے سوا کوئی اور خدا نہیں ہے، ہر چیز پر اُس کا علم حاوی ہے</span>
-  [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]]
+  [[tags/story_golden_calf|The Golden Calf]] · [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[20_99|99]] <span lang="ar" id="99"><span data-script="madani">كَذَٰلِكَ نَقُصُّ عَلَيۡكَ مِنۡ أَنۢبَآءِ مَا قَدۡ سَبَقَۚ وَقَدۡ ءَاتَيۡنَٰكَ مِن لَّدُنَّا ذِكۡرٗا</span><span data-script="indopak">كَذٰلِكَ نَقُصُّ عَلَيْكَ مِنْ اَنۢ͏ْبَا࢜ءِ مَا قَدْ سَبَقَۚ وَقَدْ اٰتَيْنٰكَ مِنْ لَّدُنَّا ذِكْرًا ۝٩٩ۖۚ</span></span>
   <span lang="en">Thus, [O Muhammad], We relate to you from the news of what has preceded. And We have certainly given you from Us the Qur'an</span>
   <span lang="ur">اے محمدؐ، ا س طرح ہم پچھلے گزرے ہوئے حالات کی خبریں تم کو سُناتے ہیں، اور ہم نے خاص اپنے ہاں سے تم کو ایک "ذکر"(درسِ نصیحت) عطا کیا ہے</span>
@@ -559,27 +562,27 @@ Ta-Ha · <span lang="ur">طٰہٰ</span>
 - [[20_116|116]] <span lang="ar" id="116"><span data-script="madani">وَإِذۡ قُلۡنَا لِلۡمَلَـٰٓئِكَةِ ٱسۡجُدُواْ لِأٓدَمَ فَسَجَدُوٓاْ إِلَّآ إِبۡلِيسَ أَبَىٰ</span><span data-script="indopak">وَاِذْ قُلْنَا لِلْمَلٰ࢜ىِٕكَةِ اسْجُدُوْا لِاٰدَمَ فَسَجَدُوْٓا اِلَّا͏ٓ اِبْلِيْسَؕ اَبٰي ۝١١٦</span></span>
   <span lang="en">And [mention] when We said to the angels, "Prostrate to Adam," and they prostrated, except Iblees; he refused</span>
   <span lang="ur">یاد کرو وہ وقت جبکہ ہم نے فرشتوں سے کہا تھا کہ آدمؑ کو سجدہ کرو وہ سب تو سجدہ کر گئے، مگر ایک ابلیس تھا کہ انکار کر بیٹھا</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]]
 - [[20_117|117]] <span lang="ar" id="117"><span data-script="madani">فَقُلۡنَا يَـٰٓـَٔادَمُ إِنَّ هَٰذَا عَدُوّٞ لَّكَ وَلِزَوۡجِكَ فَلَا يُخۡرِجَنَّكُمَا مِنَ ٱلۡجَنَّةِ فَتَشۡقَىٰٓ</span><span data-script="indopak">فَقُلْنَا يٰٓاٰدَمُ اِنَّ هٰذَا عَدُوٌّ لَّكَ وَلِزَوْجِكَ فَلَا يُخْرِجَنَّكُمَا مِنَ الْجَنَّةِ فَتَشْقٰي ۝١١٧</span></span>
   <span lang="en">So We said, "O Adam, indeed this is an enemy to you and to your wife. Then let him not remove you from Paradise so you would suffer</span>
   <span lang="ur">اس پر ہم نے آدمؑ سے کہا کہ "دیکھو، یہ تمہارا اور تمہاری بیوی کا دشمن ہے، ایسا نہ ہو کہ یہ تمہیں جنت سے نکلوا دے اور تم مصیبت میں پڑ جاؤ</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/jannah|Jannah]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/jannah|Jannah]]
 - [[20_118|118]] <span lang="ar" id="118"><span data-script="madani">إِنَّ لَكَ أَلَّا تَجُوعَ فِيهَا وَلَا تَعۡرَىٰ</span><span data-script="indopak">اِنَّ لَكَ اَلَّا تَجُوْعَ فِيْهَا وَلَا تَعْرٰي ۝١١٨ۙ</span></span>
   <span lang="en">Indeed, it is [promised] for you not to be hungry therein or be unclothed</span>
   <span lang="ur">یہاں تو تمہیں یہ آسائشیں حاصل ہیں کہ نہ بھوکے ننگے رہتے ہو</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/jannah|Jannah]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/jannah|Jannah]]
 - [[20_119|119]] <span lang="ar" id="119"><span data-script="madani">وَأَنَّكَ لَا تَظۡمَؤُاْ فِيهَا وَلَا تَضۡحَىٰ</span><span data-script="indopak">وَاَنَّكَ لَا تَظْمَو͏ٔ͏ُا فِيْهَا وَلَا تَضْحٰي ۝١١٩</span></span>
   <span lang="en">And indeed, you will not be thirsty therein or be hot from the sun</span>
   <span lang="ur">نہ پیاس اور دھوپ تمہیں ستاتی ہے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/jannah|Jannah]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/jannah|Jannah]]
 - [[20_120|120]] <span lang="ar" id="120"><span data-script="madani">فَوَسۡوَسَ إِلَيۡهِ ٱلشَّيۡطَٰنُ قَالَ يَـٰٓـَٔادَمُ هَلۡ أَدُلُّكَ عَلَىٰ شَجَرَةِ ٱلۡخُلۡدِ وَمُلۡكٖ لَّا يَبۡلَىٰ</span><span data-script="indopak">فَوَسْوَسَ اِلَيْهِ الشَّيْطٰنُ قَالَ يٰٓاٰدَمُ هَلْ اَدُلُّكَ عَلٰي شَجَرَةِ الْخُلْدِ وَمُلْكٍ لَّا يَبْلٰي ۝١٢٠</span></span>
   <span lang="en">Then Satan whispered to him; he said, "O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate</span>
   <span lang="ur">لیکن شیطان نے اس کو پھُسلایا کہنے لگا "آدم، بتاؤں تمہیں وہ درخت جس سے ابدی زندگی اور لازوال سلطنت حاصل ہوتی ہے؟</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[20_121|121]] <span lang="ar" id="121"><span data-script="madani">فَأَكَلَا مِنۡهَا فَبَدَتۡ لَهُمَا سَوۡءَٰتُهُمَا وَطَفِقَا يَخۡصِفَانِ عَلَيۡهِمَا مِن وَرَقِ ٱلۡجَنَّةِۚ وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ</span><span data-script="indopak">فَاَكَلَا مِنْهَا فَبَدَتْ لَهُمَا سَوْاٰتُهُمَا وَطَفِقَا يَخْصِفٰنِ عَلَيْهِمَا مِنْ وَّرَقِ الْجَنَّةِؗ وَعَصٰٓي اٰدَمُ رَبَّهٗ فَغَوٰي ۝١٢١ࣕۖ</span></span>
   <span lang="en">And Adam and his wife ate of it, and their private parts became apparent to them, and they began to fasten over themselves from the leaves of Paradise. And Adam disobeyed his Lord and erred</span>
   <span lang="ur">آخرکار وہ دونوں (میاں بیوی) اُس درخت کا پھل کھا گئے نتیجہ یہ ہُوا کہ فوراً ہی ان کے ستر ایک دوسرے کے آگے کھُل گئے اور لگے دونوں اپنے آپ کو جنّت کے پتّوں سے ڈھانکنے آدمؑ نے اپنے رب کی نافرمانی کی اور راہِ راست سے بھٹک گیا</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/haya|Haya]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/haya|Haya]] · [[tags/trial_test|Trials & Tests]]
 - [[20_122|122]] <span lang="ar" id="122"><span data-script="madani">ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ</span><span data-script="indopak">ثُمَّ اجْتَبٰهُ رَبُّهٗ فَتَابَ عَلَيْهِ وَهَدٰي ۝١٢٢</span></span>
   <span lang="en">Then his Lord chose him and turned to him in forgiveness and guided [him]</span>
   <span lang="ur">پھر اُس کے رب نے اُسے برگزیدہ کیا اور اس کی توبہ قبول کر لی اور اسے ہدایت بخشی</span>

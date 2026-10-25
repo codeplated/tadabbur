@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 قوم عاد
 
-> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Arabia, pre-Ibrahim · [[#Mentioned in Quran|35 ayaat in 18 surahs]]
+> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Arabia, pre-Ibrahim · [[#Mentioned in Quran|68 ayaat in 18 surahs]]
 >
 > **Also known as:** Aad
 >
@@ -54,14 +54,24 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
 
 ## Mentioned in Quran
 
-**Named** in 23 ayaat: the Arabic names the people of Aad. **Not named** in 12 ayaat: the ayah is about the people of Aad, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 23 ayaat: the Arabic names the people of Aad. **Not named** in 45 ayaat: the ayah is about the people of Aad, but the name is not in the Arabic (the English sometimes adds it).
 
-### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">4 <span class="unit">ayaat</span></span>
+### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[7_65|7:65]] <span class="named">Named</span> <span lang="en">And to the 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. Then will you not fear Him</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawheed|Tawheed]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
+- [[7_66|7:66]] <span lang="en">Said the eminent ones who disbelieved among his people, "Indeed, we see you in foolishness, and indeed, we think you are of the liars</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
+- [[7_67|7:67]] <span lang="en">[Hud] said, "O my people, there is not foolishness in me, but I am a messenger from the Lord of the worlds</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/prophethood|Prophethood]]
+- [[7_68|7:68]] <span lang="en">I convey to you the messages of my Lord, and I am to you a trustworthy adviser</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/dawah|Da'wah]] · [[tags/amanah|Amanah & Promises]]
 - [[7_69|7:69]] <span lang="en">Then do you wonder that there has come to you a reminder from your Lord through a man from among you, that he may warn you? And remember when He made you successors after the people of Noah and increased you in stature extensively. So remember the favors of Allah that you might succeed</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/shukr|Shukr]] · [[tags/prophethood|Prophethood]] · [[tags/success_failure|Success & Failure]]
+- [[7_70|7:70]] <span lang="en">They said, "Have you come to us that we should worship Allah alone and leave what our fathers have worshipped? Then bring us what you promise us, if you should be of the truthful</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/shirk|Shirk]] · [[tags/tawheed|Tawheed]]
+- [[7_71|7:71]] <span lang="en">[Hud] said, "Already have defilement and anger fallen upon you from your Lord. Do you dispute with me concerning [mere] names you have named them, you and your fathers, for which Allah has not sent down any authority? Then wait; indeed, I am with you among those who wait</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/shirk|Shirk]]
 - [[7_72|7:72]] <span lang="en">So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[7_74|7:74]] <span class="named">Named</span> <span lang="en">And remember when He made you successors after the 'Aad and settled you in the land, [and] you take for yourselves palaces from its plains and carve from the mountains, homes. Then remember the favors of Allah and do not commit abuse on the earth, spreading corruption</span>
@@ -72,10 +82,24 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
 - [[9_70|9:70]] <span class="named">Named</span> <span lang="en">Has there not reached them the news of those before them - the people of Noah and [the tribes of] 'Aad and Thamud and the people of Abraham and the companions of Madyan and the towns overturned? Their messengers came to them with clear proofs. And Allah would never have wronged them, but they were wronging themselves</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/prophethood|Prophethood]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">4 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[11_50|11:50]] <span class="named">Named</span> <span lang="en">And to 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. You are not but inventors [of falsehood]</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawheed|Tawheed]]
+- [[11_51|11:51]] <span lang="en">O my people, I do not ask you for it any reward. My reward is only from the one who created me. Then will you not reason</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/ikhlas|Ikhlas]] · [[tags/dawah|Da'wah]]
+- [[11_52|11:52]] <span lang="en">And O my people, ask forgiveness of your Lord and then repent to Him. He will send [rain from] the sky upon you in showers and increase you in strength [added] to your strength. And do not turn away, [being] criminals</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/tawbah|Tawbah]] · [[tags/rizq|Rizq]]
+- [[11_53|11:53]] <span lang="en">They said, "O Hud, you have not brought us clear evidence, and we are not ones to leave our gods on your say-so. Nor are we believers in you</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]] · [[tags/shirk|Shirk]]
+- [[11_54|11:54]] <span lang="en">We only say that some of our gods have possessed you with evil." He said, "Indeed, I call Allah to witness, and witness [yourselves] that I am free from whatever you associate with Allah</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/shirk|Shirk]]
+- [[11_55|11:55]] <span lang="en">Other than Him. So plot against me all together; then do not give me respite</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/tawakkul|Tawakkul]]
+- [[11_56|11:56]] <span lang="en">Indeed, I have relied upon Allah, my Lord and your Lord. There is no creature but that He holds its forelock. Indeed, my Lord is on a path [that is] straight</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/tawakkul|Tawakkul]] · [[tags/qadr|Qadr]]
+- [[11_57|11:57]] <span lang="en">But if they turn away, [say], "I have already conveyed that with which I was sent to you. My Lord will give succession to a people other than you, and you will not harm Him at all. Indeed my Lord is, over all things, Guardian</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/dawah|Da'wah]]
 - [[11_58|11:58]] <span lang="en">And when Our command came, We saved Hud and those who believed with him, by mercy from Us; and We saved them from a harsh punishment</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[11_59|11:59]] <span class="named">Named</span> <span lang="en">And that was 'Aad, who rejected the signs of their Lord and disobeyed His messengers and followed the order of every obstinate tyrant</span>
@@ -98,10 +122,42 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
 - [[25_38|25:38]] <span class="named">Named</span> <span lang="en">And [We destroyed] 'Aad and Thamud and the companions of the well and many generations between them</span>
   [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">17 <span class="unit">ayaat</span></span>
 
 - [[26_123|26:123]] <span class="named">Named</span> <span lang="en">Aad denied the messengers</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]]
+- [[26_124|26:124]] <span lang="en">When their brother Hud said to them, "Will you not fear Allah</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/taqwa|Taqwa]]
+- [[26_125|26:125]] <span lang="en">Indeed, I am to you a trustworthy messenger</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/amanah|Amanah & Promises]] · [[tags/prophethood|Prophethood]]
+- [[26_126|26:126]] <span lang="en">So fear Allah and obey me</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/taqwa|Taqwa]]
+- [[26_127|26:127]] <span lang="en">And I do not ask you for it any payment. My payment is only from the Lord of the worlds</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/ikhlas|Ikhlas]]
+- [[26_128|26:128]] <span lang="en">Do you construct on every elevation a sign, amusing yourselves</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/dunya|Dunya]]
+- [[26_129|26:129]] <span lang="en">And take for yourselves palaces and fortresses that you might abide eternally</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/dunya|Dunya]] · [[tags/death_reminder|Death & the Grave]]
+- [[26_130|26:130]] <span lang="en">And when you strike, you strike as tyrants</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/oppression|Oppression]]
+- [[26_131|26:131]] <span lang="en">So fear Allah and obey me</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/taqwa|Taqwa]]
+- [[26_132|26:132]] <span lang="en">And fear He who provided you with that which you know</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/taqwa|Taqwa]] · [[tags/shukr|Shukr]]
+- [[26_133|26:133]] <span lang="en">Provided you with grazing livestock and children</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/animals|Animals]] · [[tags/rizq|Rizq]]
+- [[26_134|26:134]] <span lang="en">And gardens and springs</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/rizq|Rizq]]
+- [[26_135|26:135]] <span lang="en">Indeed, I fear for you the punishment of a terrible day</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/warnings|Warnings]]
+- [[26_136|26:136]] <span lang="en">They said, "It is all the same to us whether you advise or are not of the advisors</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/kibr|Arrogance & Humility]]
+- [[26_137|26:137]] <span lang="en">This is not but the custom of the former peoples</span>
+  [[tags/story_hud|Prophet Hud]]
+- [[26_138|26:138]] <span lang="en">And we are not to be punished</span>
+  [[tags/story_hud|Prophet Hud]]
+- [[26_139|26:139]] <span lang="en">And they denied him, so We destroyed them. Indeed in that is a sign, but most of them were not to be believers</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -111,12 +167,12 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[38_12|38:12]] <span class="named">Named</span> <span lang="en">The people of Noah denied before them, and [the tribe of] 'Aad and Pharaoh, the owner of stakes</span>
-  [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[40_31|40:31]] <span class="named">Named</span> <span lang="en">Like the custom of the people of Noah and of 'Aad and Thamud and those after them. And Allah wants no injustice for [His] servants</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
 
 ### <span class="num">41</span> Explained in Detail <span lang="ar">فصلت</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
@@ -127,21 +183,31 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
 - [[41_16|41:16]] <span lang="en">So We sent upon them a screaming wind during days of misfortune to make them taste the punishment of disgrace in the worldly life; but the punishment of the Hereafter is more disgracing, and they will not be helped</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 
-### <span class="num">46</span> The Wind-Curved Sandhills <span lang="ar">الأحقاف</span> <span class="count">2 <span class="unit">ayaat</span></span>
+### <span class="num">46</span> The Wind-Curved Sandhills <span lang="ar">الأحقاف</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[46_21|46:21]] <span class="named">Named</span> <span lang="en">And mention, [O Muhammad], the brother of 'Aad, when he warned his people in the [region of] al-Ahqaf - and warners had already passed on before him and after him - [saying], "Do not worship except Allah. Indeed, I fear for you the punishment of a terrible day</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/dawah|Da'wah]] · [[tags/warnings|Warnings]]
+- [[46_22|46:22]] <span lang="en">They said, "Have you come to delude us away from our gods? Then bring us what you promise us, if you should be of the truthful</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]] · [[tags/shirk|Shirk]]
+- [[46_23|46:23]] <span lang="en">He said, "Knowledge [of its time] is only with Allah, and I convey to you that with which I was sent; but I see you [to be] a people behaving ignorantly</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/dawah|Da'wah]]
+- [[46_24|46:24]] <span lang="en">And when they saw it as a cloud approaching their valleys, they said, "This is a cloud bringing us rain!" Rather, it is that for which you were impatient: a wind, within it a painful punishment</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/nature_signs|Signs in Creation]]
 - [[46_25|46:25]] <span lang="en">Destroying everything by command of its Lord. And they became so that nothing was seen [of them] except their dwellings. Thus do We recompense the criminal people</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
+- [[46_26|46:26]] <span lang="en">And We had certainly established them in such as We have not established you, and We made for them hearing and vision and hearts. But their hearing and vision and hearts availed them not from anything [of the punishment] when they were [continually] rejecting the signs of Allah; and they were enveloped by what they used to ridicule</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/shukr|Shukr]] · [[tags/kufr|Kufr]]
 
 ### <span class="num">50</span> The Letter "Qaf" <span lang="ar">ق</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[50_13|50:13]] <span class="named">Named</span> <span lang="en">And 'Aad and Pharaoh and the brothers of Lot</span>
-  [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[51_41|51:41]] <span class="named">Named</span> <span lang="en">And in 'Aad [was a sign], when We sent against them the barren wind</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+- [[51_42|51:42]] <span lang="en">It left nothing of what it came upon but that it made it like disintegrated ruins</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">53</span> The Star <span lang="ar">النجم</span> <span class="count">1 <span class="unit">ayah</span></span>

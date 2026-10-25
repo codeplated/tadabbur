@@ -20,7 +20,7 @@ Sheba · <span lang="ur">سبا</span>
 > **Themes:** [[tags/akhirah#surah-34|Akhirah & Judgment Day]] <span class="count">14</span> · [[tags/kufr#surah-34|Kufr]] <span class="count">10</span> · [[tags/history_lessons#surah-34|Lessons from History]] <span class="count">8</span> · [[tags/revelation#surah-34|Revelation]] <span class="count">7</span> · [[tags/knowledge#surah-34|Knowledge & Wisdom]] <span class="count">6</span> · [[tags/rizq#surah-34|Rizq]] <span class="count">5</span> · [[tags/shirk#surah-34|Shirk]] <span class="count">5</span> · [[tags/shukr#surah-34|Shukr]] <span class="count">5</span>
 
 <details class="surah-themes">
-<summary>All 44 themes in this surah</summary>
+<summary>All 45 themes in this surah</summary>
 
 - [[tags/akhirah#surah-34|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">14 <span class="unit">ayaat</span></span>
 - [[tags/kufr#surah-34|Kufr]] <span lang="ur">کفر</span> <span class="count">10 <span class="unit">ayaat</span></span>
@@ -51,6 +51,7 @@ Sheba · <span lang="ur">سبا</span>
 - [[tags/resurrection#surah-34|Resurrection]] <span lang="ur">بعث بعد الموت</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/shaytan#surah-34|Shaytan]] <span lang="ur">شیطان</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/story_dawud#surah-34|Prophet Dawud]] <span lang="ur">داؤد علیہ السلام</span> <span class="count">2 <span class="unit">ayaat</span></span>
+- [[tags/story_iblis#surah-34|Iblis]] <span lang="ur">ابلیس</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/work_ethics#surah-34|Work & Effort]] <span lang="ur">محنت</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/adl#surah-34|Adl]] <span lang="ur">عدل</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/death_reminder#surah-34|Death & the Grave]] <span lang="ur">موت و برزخ</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -152,11 +153,11 @@ Sheba · <span lang="ur">سبا</span>
 - [[34_20|20]] <span lang="ar" id="20"><span data-script="madani">وَلَقَدۡ صَدَّقَ عَلَيۡهِمۡ إِبۡلِيسُ ظَنَّهُۥ فَٱتَّبَعُوهُ إِلَّا فَرِيقٗا مِّنَ ٱلۡمُؤۡمِنِينَ</span><span data-script="indopak">وَلَقَدْ صَدَّقَ عَلَيْهِمْ اِبْلِيْسُ ظَنَّهٗ فَاتَّبَعُوْهُ اِلَّا فَرِيْقًا مِّنَ الْمُو͏ٔ͏ْمِنِيْنَ ۝٢٠</span></span>
   <span lang="en">And Iblees had already confirmed through them his assumption, so they followed him, except for a party of believers</span>
   <span lang="ur">اُن کے معاملہ میں ابلیس نے اپنا گمان صحیح پایا اور انہوں نے اُسی کی پیروی کی، بجز ایک تھوڑے سے گروہ کے جو مومن تھا</span>
-  [[tags/shaytan|Shaytan]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/history_lessons|Lessons from History]]
 - [[34_21|21]] <span lang="ar" id="21"><span data-script="madani">وَمَا كَانَ لَهُۥ عَلَيۡهِم مِّن سُلۡطَٰنٍ إِلَّا لِنَعۡلَمَ مَن يُؤۡمِنُ بِٱلۡأٓخِرَةِ مِمَّنۡ هُوَ مِنۡهَا فِي شَكّٖۗ وَرَبُّكَ عَلَىٰ كُلِّ شَيۡءٍ حَفِيظٞ</span><span data-script="indopak">وَمَا كَانَ لَهٗ عَلَيْهِمْ مِّنْ سُلْطٰنٍ اِلَّا لِنَعْلَمَ مَنْ يُّو͏ٔ͏ْمِنُ بِالْاٰخِرَةِ مِمَّنْ هُوَ مِنْهَا فِيْ شَكٍّؕ وَرَبُّكَ عَلٰي كُلِّ شَيْءٍ حَفِيْظٌ ۝٢١ࣖ</span></span>
   <span lang="en">And he had over them no authority except [it was decreed] that We might make evident who believes in the Hereafter from who is thereof in doubt. And your Lord, over all things, is Guardian</span>
   <span lang="ur">ابلیس کو اُن پر کوئی اقتدار حاصل نہ تھا مگر جو کچھ ہوا وہ اس لیے ہوا کہ ہم یہ دیکھنا چاہتے تھے کہ کون آخرت کا ماننے والا ہے اور کون اس کی طرف سے شک میں پڑا ہوا ہے تیرا رب ہر چیز پر نگران ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/trial_test|Trials & Tests]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/trial_test|Trials & Tests]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[34_22|22]] <span lang="ar" id="22"><span data-script="madani">قُلِ ٱدۡعُواْ ٱلَّذِينَ زَعَمۡتُم مِّن دُونِ ٱللَّهِ لَا يَمۡلِكُونَ مِثۡقَالَ ذَرَّةٖ فِي ٱلسَّمَٰوَٰتِ وَلَا فِي ٱلۡأَرۡضِ وَمَا لَهُمۡ فِيهِمَا مِن شِرۡكٖ وَمَا لَهُۥ مِنۡهُم مِّن ظَهِيرٖ</span><span data-script="indopak">قُلِ ادْعُوا الَّذِيْنَ زَعَمْتُمْ مِّنْ دُوْنِ اللّٰهِۚ لَا يَمْلِكُوْنَ مِثْقَالَ ذَرَّةٍ فِي السَّمٰوٰتِ وَلَا فِي الْاَرْضِ وَمَا لَهُمْ فِيْهِمَا مِنْ شِرْكٍ وَّمَا لَهٗ مِنْهُمْ مِّنْ ظَهِيْرٍ ۝٢٢</span></span>
   <span lang="en">Say, [O Muhammad], "Invoke those you claim [as deities] besides Allah." They do not possess an atom's weight [of ability] in the heavens or on the earth, and they do not have therein any partnership [with Him], nor is there for Him from among them any assistant</span>
   <span lang="ur">(اے نبیؐ، اِن مشرکین سے) کہو کہ پکار دیکھو اپنے اُن معبودوں کو جنہیں تم اللہ کے سوا اپنا معبود سمجھے بیٹھے ہو وہ نہ آسمانوں میں کسی ذرہ برابر چیز کے مالک ہیں نہ زمین میں وہ آسمان و زمین کی ملکیت میں شریک بھی نہیں ہیں ان میں سے کوئی اللہ کا مدد گار بھی نہیں ہے</span>

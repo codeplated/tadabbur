@@ -62,7 +62,7 @@ You are a temporary custodian of your wealth, time, and talents — Al-Warith is
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[7_128|7:128]] <span lang="en">Said Moses to his people, "Seek help through Allah and be patient. Indeed, the earth belongs to Allah. He causes to inherit it whom He wills of His servants. And the [best] outcome is for the righteous</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]] · [[tags/tawakkul|Tawakkul]] · [[tags/taqwa|Taqwa]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/sabr|Sabr]] · [[tags/tawakkul|Tawakkul]] · [[tags/taqwa|Taqwa]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">1 <span class="unit">ayah</span></span>
 

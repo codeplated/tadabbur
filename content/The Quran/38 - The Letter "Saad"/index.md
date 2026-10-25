@@ -17,11 +17,12 @@ The Letter "Saad" · <span lang="ur">صٓ</span>
 
 > Surah 38 of 114 · Meccan · 88 ayaat · [[The Quran/37 - Those who set the Ranks/index|← As-Saffat]] · [[The Quran/39 - The Troops/index|Az-Zumar →]]
 >
-> **Themes:** [[tags/shaytan#surah-38|Shaytan]] <span class="count">14</span> · [[tags/jahannam#surah-38|Jahannam]] <span class="count">11</span> · [[tags/story_dawud#surah-38|Prophet Dawud]] <span class="count">11</span> · [[tags/story_sulayman#surah-38|Prophet Sulayman]] <span class="count">11</span> · [[tags/kufr#surah-38|Kufr]] <span class="count">9</span> · [[tags/story_adam#surah-38|Prophet Adam]] <span class="count">8</span> · [[tags/revelation#surah-38|Revelation]] <span class="count">7</span> · [[tags/akhirah#surah-38|Akhirah & Judgment Day]] <span class="count">6</span>
+> **Themes:** [[tags/story_iblis#surah-38|Iblis]] <span class="count">15</span> · [[tags/shaytan#surah-38|Shaytan]] <span class="count">14</span> · [[tags/jahannam#surah-38|Jahannam]] <span class="count">11</span> · [[tags/story_dawud#surah-38|Prophet Dawud]] <span class="count">11</span> · [[tags/story_sulayman#surah-38|Prophet Sulayman]] <span class="count">11</span> · [[tags/kufr#surah-38|Kufr]] <span class="count">9</span> · [[tags/story_adam#surah-38|Prophet Adam]] <span class="count">8</span> · [[tags/revelation#surah-38|Revelation]] <span class="count">7</span>
 
 <details class="surah-themes">
-<summary>All 59 themes in this surah</summary>
+<summary>All 61 themes in this surah</summary>
 
+- [[tags/story_iblis#surah-38|Iblis]] <span lang="ur">ابلیس</span> <span class="count">15 <span class="unit">ayaat</span></span>
 - [[tags/shaytan#surah-38|Shaytan]] <span lang="ur">شیطان</span> <span class="count">14 <span class="unit">ayaat</span></span>
 - [[tags/jahannam#surah-38|Jahannam]] <span lang="ur">جہنم</span> <span class="count">11 <span class="unit">ayaat</span></span>
 - [[tags/story_dawud#surah-38|Prophet Dawud]] <span lang="ur">داؤد علیہ السلام</span> <span class="count">11 <span class="unit">ayaat</span></span>
@@ -75,6 +76,7 @@ The Letter "Saad" · <span lang="ur">صٓ</span>
 - [[tags/sidq#surah-38|Sidq]] <span lang="ur">صدق</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_alyasa#surah-38|Prophet Al-Yasa]] <span lang="ur">الیسع علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_dhulkifl#surah-38|Prophet Dhul-Kifl]] <span lang="ur">ذوالکفل علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_firawn#surah-38|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_ibrahim#surah-38|Prophet Ibrahim]] <span lang="ur">ابراہیم علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_ishaq#surah-38|Prophet Ishaq]] <span lang="ur">اسحاق علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_ismail#surah-38|Prophet Ismail]] <span lang="ur">اسماعیل علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -135,7 +137,7 @@ The Letter "Saad" · <span lang="ur">صٓ</span>
 - [[38_12|12]] <span lang="ar" id="12"><span data-script="madani">كَذَّبَتۡ قَبۡلَهُمۡ قَوۡمُ نُوحٖ وَعَادٞ وَفِرۡعَوۡنُ ذُو ٱلۡأَوۡتَادِ</span><span data-script="indopak">كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوْحٍ وَّعَادٌ وَّفِرْعَوْنُ ذُو الْاَوْتَادِ ۝١٢ۙ</span></span>
   <span lang="en">The people of Noah denied before them, and [the tribe of] 'Aad and Pharaoh, the owner of stakes</span>
   <span lang="ur">اِن سے پہلے نوحؑ کی قوم، اور عاد، اور میخوں والا فرعون</span>
-  [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[38_13|13]] <span lang="ar" id="13"><span data-script="madani">وَثَمُودُ وَقَوۡمُ لُوطٖ وَأَصۡحَٰبُ لۡـَٔيۡكَةِۚ أُوْلَـٰٓئِكَ ٱلۡأَحۡزَابُ</span><span data-script="indopak">وَثَمُوْدُ وَقَوْمُ لُوْطٍ وَّاَصْحٰبُ لْـَٔيْكَةِؕ اُولٰ࢜ىِٕكَ الْاَحْزَابُ ۝١٣</span></span>
   <span lang="en">And [the tribe of] Thamud and the people of Lot and the companions of the thicket. Those are the companies</span>
   <span lang="ur">اور ثمود، اور قوم لوط، اور اَیکہ والے جھٹلا چکے ہیں جتھے وہ تھے</span>
@@ -371,63 +373,63 @@ The Letter "Saad" · <span lang="ur">صٓ</span>
 - [[38_71|71]] <span lang="ar" id="71"><span data-script="madani">إِذۡ قَالَ رَبُّكَ لِلۡمَلَـٰٓئِكَةِ إِنِّي خَٰلِقُۢ بَشَرٗا مِّن طِينٖ</span><span data-script="indopak">اِذْ قَالَ رَبُّكَ لِلْمَلٰ࢜ىِٕكَةِ اِنِّيْ خَالِقٌۢ بَشَرًا مِّنْ طِيْنٍ ۝٧١</span></span>
   <span lang="en">[So mention] when your Lord said to the angels, "Indeed, I am going to create a human being from clay</span>
   <span lang="ur">جب تیرے رب نے فرشتوں سے کہا "میں مٹی سے ایک بشر بنانے والا ہوں</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
 - [[38_72|72]] <span lang="ar" id="72"><span data-script="madani">فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ</span><span data-script="indopak">فَاِذَا سَوَّيْتُهٗ وَنَفَخْتُ فِيْهِ مِنْ رُّوْحِيْ فَقَعُوْا لَهٗ سٰجِدِيْنَ ۝٧٢</span></span>
   <span lang="en">So when I have proportioned him and breathed into him of My [created] soul, then fall down to him in prostration</span>
   <span lang="ur">پھر جب میں اسے پوری طرح بنا دوں اور اس میں اپنی روح پھونک دوں تو تم اس کے آگے سجدے میں گر جاؤ</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
 - [[38_73|73]] <span lang="ar" id="73"><span data-script="madani">فَسَجَدَ ٱلۡمَلَـٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ</span><span data-script="indopak">فَسَجَدَ الْمَلٰ࢜ىِٕكَةُ كُلُّهُمْ اَجْمَعُوْنَ ۝٧٣ۙ</span></span>
   <span lang="en">So the angels prostrated - all of them entirely</span>
   <span lang="ur">اس حکم کے مطابق فرشتے سب کے سب سجدے میں گر گئے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]]
 - [[38_74|74]] <span lang="ar" id="74"><span data-script="madani">إِلَّآ إِبۡلِيسَ ٱسۡتَكۡبَرَ وَكَانَ مِنَ ٱلۡكَٰفِرِينَ</span><span data-script="indopak">اِلَّا͏ٓ اِبْلِيْسَؕ اِسْتَكْبَرَ وَكَانَ مِنَ الْكٰفِرِيْنَ ۝٧٤</span></span>
   <span lang="en">Except Iblees; he was arrogant and became among the disbelievers</span>
   <span lang="ur">مگر ابلیس نے اپنی بڑائی کا گھمنڈ کیا اور وہ کافروں میں سے ہو گیا</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[38_75|75]] <span lang="ar" id="75"><span data-script="madani">قَالَ يَـٰٓإِبۡلِيسُ مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ أَسۡتَكۡبَرۡتَ أَمۡ كُنتَ مِنَ ٱلۡعَالِينَ</span><span data-script="indopak">قَالَ يٰٓاِبْلِيْسُ مَا مَنَعَكَ اَنْ تَسْجُدَ لِمَا خَلَقْتُ بِيَدَيَّؕ اَسْتَكْبَرْتَ اَمْ كُنْتَ مِنَ الْعَالِيْنَ ۝٧٥</span></span>
   <span lang="en">[Allah] said, "O Iblees, what prevented you from prostrating to that which I created with My hands? Were you arrogant [then], or were you [already] among the haughty</span>
   <span lang="ur">رب نے فرمایا "اے ابلیس، تجھے کیا چیز اُس کو سجدہ کرنے سے مانع ہوئی جسے میں نے اپنے دونوں ہاتھوں سے بنایا ہے؟ تو بڑا بن رہا ہے یا تو ہے ہی کچھ اونچے درجے کی ہستیوں میں سے؟</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[38_76|76]] <span lang="ar" id="76"><span data-script="madani">قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ</span><span data-script="indopak">قَالَ اَنَا خَيْرٌ مِّنْهُؕ خَلَقْتَنِيْ مِنْ نَّارٍ وَّخَلَقْتَهٗ مِنْ طِيْنٍ ۝٧٦</span></span>
   <span lang="en">He said, "I am better than him. You created me from fire and created him from clay</span>
   <span lang="ur">اُس نے جواب دیا "میں اُس سے بہتر ہوں، آپ نے مجھ کو آگ سے پیدا کیا ہے اور اس کو مٹی سے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[38_77|77]] <span lang="ar" id="77"><span data-script="madani">قَالَ فَٱخۡرُجۡ مِنۡهَا فَإِنَّكَ رَجِيمٞ</span><span data-script="indopak">قَالَ فَاخْرُجْ مِنْهَا فَاِنَّكَ رَجِيْمٌ ۝٧٧ۚۖ</span></span>
   <span lang="en">[Allah] said, "Then get out of Paradise, for indeed, you are expelled</span>
   <span lang="ur">فرمایا "اچھا تو یہاں سے نکل جا، تو مردود ہے</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[38_78|78]] <span lang="ar" id="78"><span data-script="madani">وَإِنَّ عَلَيۡكَ لَعۡنَتِيٓ إِلَىٰ يَوۡمِ ٱلدِّينِ</span><span data-script="indopak">وَّاِنَّ عَلَيْكَ لَعْنَتِيْٓ اِلٰي يَوْمِ الدِّيْنِ ۝٧٨</span></span>
   <span lang="en">And indeed, upon you is My curse until the Day of Recompense</span>
   <span lang="ur">اور تیرے اوپر یوم الجزاء تک میری لعنت ہے</span>
-  [[tags/shaytan|Shaytan]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[38_79|79]] <span lang="ar" id="79"><span data-script="madani">قَالَ رَبِّ فَأَنظِرۡنِيٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ</span><span data-script="indopak">قَالَ رَبِّ فَاَنْظِرْنِيْٓ اِلٰي يَوْمِ يُبْعَثُوْنَ ۝٧٩</span></span>
   <span lang="en">He said, "My Lord, then reprieve me until the Day they are resurrected</span>
   <span lang="ur">وہ بولا "ا ے میرے رب، یہ بات ہے تو پھر مجھے اُس وقت تک کے لیے مہلت دے دے جب یہ لوگ دوبارہ اٹھائے جائیں گے</span>
-  [[tags/shaytan|Shaytan]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[38_80|80]] <span lang="ar" id="80"><span data-script="madani">قَالَ فَإِنَّكَ مِنَ ٱلۡمُنظَرِينَ</span><span data-script="indopak">قَالَ فَاِنَّكَ مِنَ الْمُنْظَرِيْنَ ۝٨٠ۙ</span></span>
   <span lang="en">[Allah] said, "So indeed, you are of those reprieved</span>
   <span lang="ur">فرمایا، "اچھا، تجھے اُس روز تک کی مہلت ہے</span>
-  [[tags/shaytan|Shaytan]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]]
 - [[38_81|81]] <span lang="ar" id="81"><span data-script="madani">إِلَىٰ يَوۡمِ ٱلۡوَقۡتِ ٱلۡمَعۡلُومِ</span><span data-script="indopak">اِلٰي يَوْمِ الْوَقْتِ الْمَعْلُوْمِ ۝٨١</span></span>
   <span lang="en">Until the Day of the time well-known</span>
   <span lang="ur">جس کا وقت مجھے معلوم ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[38_82|82]] <span lang="ar" id="82"><span data-script="madani">قَالَ فَبِعِزَّتِكَ لَأُغۡوِيَنَّهُمۡ أَجۡمَعِينَ</span><span data-script="indopak">قَالَ فَبِعِزَّتِكَ لَاُغْوِيَنَّهُمْ اَجْمَعِيْنَ ۝٨٢ۙ</span></span>
   <span lang="en">[Iblees] said, "By your might, I will surely mislead them all</span>
   <span lang="ur">اس نے کہا "تیری عزت کی قسم، میں اِن سب لوگو ں کو بہکا کر رہوں گا</span>
-  [[tags/shaytan|Shaytan]] · [[tags/hidayah|Guidance]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/hidayah|Guidance]]
 - [[38_83|83]] <span lang="ar" id="83"><span data-script="madani">إِلَّا عِبَادَكَ مِنۡهُمُ ٱلۡمُخۡلَصِينَ</span><span data-script="indopak">اِلَّا عِبَادَكَ مِنْهُمُ الْمُخْلَصِيْنَ ۝٨٣</span></span>
   <span lang="en">Except, among them, Your chosen servants</span>
   <span lang="ur">بجز تیرے اُن بندوں کے جنہیں تو نے خالص کر لیا ہے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/ikhlas|Ikhlas]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/ikhlas|Ikhlas]]
 - [[38_84|84]] <span lang="ar" id="84"><span data-script="madani">قَالَ فَٱلۡحَقُّ وَٱلۡحَقَّ أَقُولُ</span><span data-script="indopak">قَالَ فَالْحَقُّؗ وَالْحَقَّ اَقُوْلُ ۝٨٤ۚ</span></span>
   <span lang="en">[Allah] said, "The truth [is My oath], and the truth I say</span>
   <span lang="ur">فرمایا "تو حق یہ ہے، اور میں حق ہی کہا کرتا ہوں</span>
-  [[tags/shaytan|Shaytan]] · [[tags/sidq|Sidq]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/sidq|Sidq]]
 - [[38_85|85]] <span lang="ar" id="85"><span data-script="madani">لَأَمۡلَأَنَّ جَهَنَّمَ مِنكَ وَمِمَّن تَبِعَكَ مِنۡهُمۡ أَجۡمَعِينَ</span><span data-script="indopak">لَاَمْلَـَٔنَّ جَهَنَّمَ مِنْكَ وَمِمَّنْ تَبِعَكَ مِنْهُمْ اَجْمَعِيْنَ ۝٨٥</span></span>
   <span lang="en">[That] I will surely fill Hell with you and those of them that follow you all together</span>
   <span lang="ur">کہ میں جہنم کو تجھ سے اور اُن سب لوگوں سے بھر دوں گا جو اِن انسانوں میں سے تیری پیروی کریں گے</span>
-  [[tags/shaytan|Shaytan]] · [[tags/jahannam|Jahannam]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/jahannam|Jahannam]]
 - [[38_86|86]] <span lang="ar" id="86"><span data-script="madani">قُلۡ مَآ أَسۡـَٔلُكُمۡ عَلَيۡهِ مِنۡ أَجۡرٖ وَمَآ أَنَا۠ مِنَ ٱلۡمُتَكَلِّفِينَ</span><span data-script="indopak">قُلْ مَا͏ٓ اَسْـَٔلُكُمْ عَلَيْهِ مِنْ اَجْرٍ وَّمَا͏ٓ اَنَا مِنَ الْمُتَكَلِّفِيْنَ ۝٨٦</span></span>
   <span lang="en">Say, [O Muhammad], "I do not ask you for the Qur'an any payment, and I am not of the pretentious</span>
   <span lang="ur">(اے نبیؐ) اِن سے کہہ دو کہ میں اس تبلیغ پر تم سے کوئی اجر نہیں مانگتا، اور نہ میں بناوٹی لوگوں میں سے ہوں</span>

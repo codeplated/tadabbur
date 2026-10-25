@@ -20,7 +20,7 @@ The Moon · <span lang="ur">چاند</span>
 > **Themes:** [[tags/kufr#surah-54|Kufr]] <span class="count">12</span> · [[tags/history_lessons#surah-54|Lessons from History]] <span class="count">11</span> · [[tags/warnings#surah-54|Warnings]] <span class="count">11</span> · [[tags/story_salih#surah-54|Prophet Salih]] <span class="count">9</span> · [[tags/akhirah#surah-54|Akhirah & Judgment Day]] <span class="count">7</span> · [[tags/qadr#surah-54|Qadr]] <span class="count">7</span> · [[tags/story_lut#surah-54|Prophet Lut]] <span class="count">7</span> · [[tags/story_nuh#surah-54|Prophet Nuh]] <span class="count">7</span>
 
 <details class="surah-themes">
-<summary>All 40 themes in this surah</summary>
+<summary>All 41 themes in this surah</summary>
 
 - [[tags/kufr#surah-54|Kufr]] <span lang="ur">کفر</span> <span class="count">12 <span class="unit">ayaat</span></span>
 - [[tags/history_lessons#surah-54|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">11 <span class="unit">ayaat</span></span>
@@ -42,6 +42,7 @@ The Moon · <span lang="ur">چاند</span>
 - [[tags/nature_signs#surah-54|Signs in Creation]] <span lang="ur">قدرت کی نشانیاں</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/rahmah#surah-54|Mercy & Forgiveness]] <span lang="ur">رحمت و مغفرت</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/resurrection#surah-54|Resurrection]] <span lang="ur">بعث بعد الموت</span> <span class="count">2 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-54|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-54|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">2 <span class="unit">ayaat</span></span>
 - [[tags/adab#surah-54|Adab]] <span lang="ur">آداب</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/adl#surah-54|Adl]] <span lang="ur">عدل</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -232,11 +233,11 @@ The Moon · <span lang="ur">چاند</span>
 - [[54_41|41]] <span lang="ar" id="41"><span data-script="madani">وَلَقَدۡ جَآءَ ءَالَ فِرۡعَوۡنَ ٱلنُّذُرُ</span><span data-script="indopak">وَلَقَدْ جَا࢜ءَ اٰلَ فِرْعَوْنَ النُّذُرُ ۝٤١ۚ</span></span>
   <span lang="en">And there certainly came to the people of Pharaoh warning</span>
   <span lang="ur">اور آل فرعون کے پاس بھی تنبیہات آئی تھیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/warnings|Warnings]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/warnings|Warnings]]
 - [[54_42|42]] <span lang="ar" id="42"><span data-script="madani">كَذَّبُواْ بِـَٔايَٰتِنَا كُلِّهَا فَأَخَذۡنَٰهُمۡ أَخۡذَ عَزِيزٖ مُّقۡتَدِرٍ</span><span data-script="indopak">كَذَّبُوْا بِاٰيٰتِنَا كُلِّهَا فَاَخَذْنٰهُمْ اَخْذَ عَزِيْزٍ مُّقْتَدِرٍ ۝٤٢</span></span>
   <span lang="en">They denied Our signs, all of them, so We seized them with a seizure of one Exalted in Might and Perfect in Ability</span>
   <span lang="ur">مگر انہوں نے ہماری ساری نشانیوں کو جھٹلا دیا آخر کو ہم نے انہیں پکڑا جس طرح کوئی زبردست قدرت والا پکڑتا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
 - [[54_43|43]] <span lang="ar" id="43"><span data-script="madani">أَكُفَّارُكُمۡ خَيۡرٞ مِّنۡ أُوْلَـٰٓئِكُمۡ أَمۡ لَكُم بَرَآءَةٞ فِي ٱلزُّبُرِ</span><span data-script="indopak">اَكُفَّارُكُمْ خَيْرٌ مِّنْ اُولٰ࢜ىِٕكُمْ اَمْ لَكُمْ بَرَا࢜ءَةٌ فِي الزُّبُرِ ۝٤٣ۚ</span></span>
   <span lang="en">Are your disbelievers better than those [former ones], or have you immunity in the scripture</span>
   <span lang="ur">کیا تمہارے کفار کچھ اُن لوگوں سے بہتر ہیں؟ یا آسمانی کتابوں میں تمہارے لیے کوئی معافی لکھی ہوئی ہے؟</span>

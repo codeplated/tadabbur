@@ -17,14 +17,15 @@ The Ornaments of Gold · <span lang="ur">سونے کی چمک</span>
 
 > Surah 43 of 114 · Meccan · 89 ayaat · [[The Quran/42 - The Consultation/index|← Ash-Shuraa]] · [[The Quran/44 - The Smoke/index|Ad-Dukhan →]]
 >
-> **Themes:** [[tags/shirk#surah-43|Shirk]] <span class="count">15</span> · [[tags/kufr#surah-43|Kufr]] <span class="count">13</span> · [[tags/hidayah#surah-43|Guidance]] <span class="count">12</span> · [[tags/story_musa#surah-43|Prophet Musa]] <span class="count">11</span> · [[tags/akhirah#surah-43|Akhirah & Judgment Day]] <span class="count">10</span> · [[tags/tawheed#surah-43|Tawheed]] <span class="count">10</span> · [[tags/revelation#surah-43|Revelation]] <span class="count">9</span> · [[tags/knowledge#surah-43|Knowledge & Wisdom]] <span class="count">8</span>
+> **Themes:** [[tags/shirk#surah-43|Shirk]] <span class="count">15</span> · [[tags/kufr#surah-43|Kufr]] <span class="count">13</span> · [[tags/hidayah#surah-43|Guidance]] <span class="count">12</span> · [[tags/story_firawn#surah-43|Fir'awn (Pharaoh)]] <span class="count">11</span> · [[tags/story_musa#surah-43|Prophet Musa]] <span class="count">11</span> · [[tags/akhirah#surah-43|Akhirah & Judgment Day]] <span class="count">10</span> · [[tags/tawheed#surah-43|Tawheed]] <span class="count">10</span> · [[tags/revelation#surah-43|Revelation]] <span class="count">9</span>
 
 <details class="surah-themes">
-<summary>All 59 themes in this surah</summary>
+<summary>All 60 themes in this surah</summary>
 
 - [[tags/shirk#surah-43|Shirk]] <span lang="ur">شرک</span> <span class="count">15 <span class="unit">ayaat</span></span>
 - [[tags/kufr#surah-43|Kufr]] <span lang="ur">کفر</span> <span class="count">13 <span class="unit">ayaat</span></span>
 - [[tags/hidayah#surah-43|Guidance]] <span lang="ur">ہدایت و ضلالت</span> <span class="count">12 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-43|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">11 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-43|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">11 <span class="unit">ayaat</span></span>
 - [[tags/akhirah#surah-43|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">10 <span class="unit">ayaat</span></span>
 - [[tags/tawheed#surah-43|Tawheed]] <span lang="ur">توحید</span> <span class="count">10 <span class="unit">ayaat</span></span>
@@ -271,47 +272,47 @@ The Ornaments of Gold · <span lang="ur">سونے کی چمک</span>
 - [[43_46|46]] <span lang="ar" id="46"><span data-script="madani">وَلَقَدۡ أَرۡسَلۡنَا مُوسَىٰ بِـَٔايَٰتِنَآ إِلَىٰ فِرۡعَوۡنَ وَمَلَإِيْهِۦ فَقَالَ إِنِّي رَسُولُ رَبِّ ٱلۡعَٰلَمِينَ</span><span data-script="indopak">وَلَقَدْ اَرْسَلْنَا مُوْسٰي بِاٰيٰتِنَا͏ٓ اِلٰي فِرْعَوْنَ وَمَلَا۟ىِٕهٖ فَقَالَ اِنِّيْ رَسُوْلُ رَبِّ الْعٰلَمِيْنَ ۝٤٦</span></span>
   <span lang="en">And certainly did We send Moses with Our signs to Pharaoh and his establishment, and he said, "Indeed, I am the messenger of the Lord of the worlds</span>
   <span lang="ur">ہم نے موسیٰؑ کو اپنی نشانیوں کے ساتھ فرعون اور اُس کے اعیان سلطنت کے پاس بھیجا، اور اس نے جا کر کہا کہ میں رب العالمین کا رسول ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/prophethood|Prophethood]]
 - [[43_47|47]] <span lang="ar" id="47"><span data-script="madani">فَلَمَّا جَآءَهُم بِـَٔايَٰتِنَآ إِذَا هُم مِّنۡهَا يَضۡحَكُونَ</span><span data-script="indopak">فَلَمَّا جَا࢜ءَهُمْ بِاٰيٰتِنَا͏ٓ اِذَا هُمْ مِّنْهَا يَضْحَكُوْنَ ۝٤٧</span></span>
   <span lang="en">But when he brought them Our signs, at once they laughed at them</span>
   <span lang="ur">پھر جب اُس نے ہماری نشانیاں ان کے سامنے پیش کیں تو وہ ٹھٹھے مارنے لگے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/speech_ethics|Ethics of Speech]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]] · [[tags/speech_ethics|Ethics of Speech]]
 - [[43_48|48]] <span lang="ar" id="48"><span data-script="madani">وَمَا نُرِيهِم مِّنۡ ءَايَةٍ إِلَّا هِيَ أَكۡبَرُ مِنۡ أُخۡتِهَاۖ وَأَخَذۡنَٰهُم بِٱلۡعَذَابِ لَعَلَّهُمۡ يَرۡجِعُونَ</span><span data-script="indopak">وَمَا نُرِيْهِمْ مِّنْ اٰيَةٍ اِلَّا هِيَ اَكْبَرُ مِنْ اُخْتِهَاؗ وَاَخَذْنٰهُمْ بِالْعَذَابِ لَعَلَّهُمْ يَرْجِعُوْنَ ۝٤٨</span></span>
   <span lang="en">And We showed them not a sign except that it was greater than its sister, and We seized them with affliction that perhaps they might return [to faith]</span>
   <span lang="ur">ہم ایک پر ایک ایسی نشانی اُن کو دکھاتے چلے گئے جو پہلی سے بڑھ چڑھ کر تھی، اور ہم نے اُن کو عذاب میں دھر لیا تاکہ وہ اپنی روش سے باز آئیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/trial_test|Trials & Tests]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]] · [[tags/trial_test|Trials & Tests]]
 - [[43_49|49]] <span lang="ar" id="49"><span data-script="madani">وَقَالُواْ يَـٰٓأَيُّهَ ٱلسَّاحِرُ ٱدۡعُ لَنَا رَبَّكَ بِمَا عَهِدَ عِندَكَ إِنَّنَا لَمُهۡتَدُونَ</span><span data-script="indopak">وَقَالُوْا يٰٓاَيُّهَ السّٰحِرُ ادْعُ لَنَا رَبَّكَ بِمَا عَهِدَ عِنْدَكَۚ اِنَّنَا لَمُهْتَدُوْنَ ۝٤٩</span></span>
   <span lang="en">And they said [to Moses], "O magician, invoke for us your Lord by what He has promised you. Indeed, we will be guided</span>
   <span lang="ur">ہر عذاب کے موقع پر وہ کہتے، اے ساحر، اپنے رب کی طرف سے جو منصب تجھے حاصل ہے اُس کی بنا پر ہمارے لیے اُس سے دعا کر، ہم ضرور راہ راست پر آ جائیں گے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/kufr|Kufr]]
 - [[43_50|50]] <span lang="ar" id="50"><span data-script="madani">فَلَمَّا كَشَفۡنَا عَنۡهُمُ ٱلۡعَذَابَ إِذَا هُمۡ يَنكُثُونَ</span><span data-script="indopak">فَلَمَّا كَشَفْنَا عَنْهُمُ الْعَذَابَ اِذَا هُمْ يَنْكُثُوْنَ ۝٥٠</span></span>
   <span lang="en">But when We removed from them the affliction, at once they broke their word</span>
   <span lang="ur">مگر جوں ہی کہ ہم ان پر سے عذاب ہٹا دیتے وہ اپنی بات سے پھر جاتے تھے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/amanah|Amanah & Promises]] · [[tags/kufr|Kufr]]
 - [[43_51|51]] <span lang="ar" id="51"><span data-script="madani">وَنَادَىٰ فِرۡعَوۡنُ فِي قَوۡمِهِۦ قَالَ يَٰقَوۡمِ أَلَيۡسَ لِي مُلۡكُ مِصۡرَ وَهَٰذِهِ ٱلۡأَنۡهَٰرُ تَجۡرِي مِن تَحۡتِيٓۚ أَفَلَا تُبۡصِرُونَ</span><span data-script="indopak">وَنَادٰي فِرْعَوْنُ فِيْ قَوْمِهٖ قَالَ يٰقَوْمِ اَلَيْسَ لِيْ مُلْكُ مِصْرَ وَهٰذِهِ الْاَنْهٰرُ تَجْرِيْ مِنْ تَحْتِيْۚ اَفَلَا تُبْصِرُوْنَ ۝٥١ؕ</span></span>
   <span lang="en">And Pharaoh called out among his people; he said, "O my people, does not the kingdom of Egypt belong to me, and these rivers flowing beneath me; then do you not see</span>
   <span lang="ur">ایک روز فرعون نے اپنی قوم کے درمیان پکار کر کہا، "لوگو، کیا مصر کی بادشاہی میری نہیں ہے، اور یہ نہریں میرے نیچے نہیں بہہ رہی ہیں؟ کیا تم لوگوں کو نظر نہیں آتا؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/leadership|Leadership & Authority]] · [[tags/dunya|Dunya]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/leadership|Leadership & Authority]] · [[tags/dunya|Dunya]]
 - [[43_52|52]] <span lang="ar" id="52"><span data-script="madani">أَمۡ أَنَا۠ خَيۡرٞ مِّنۡ هَٰذَا ٱلَّذِي هُوَ مَهِينٞ وَلَا يَكَادُ يُبِينُ</span><span data-script="indopak">اَمْ اَنَا خَيْرٌ مِّنْ هٰذَا الَّذِيْ هُوَ مَهِيْنٌ࣢ۙ وَّلَا يَكَادُ يُبِيْنُ ۝٥٢</span></span>
   <span lang="en">Or am I [not] better than this one who is insignificant and hardly makes himself clear</span>
   <span lang="ur">میں بہتر ہوں یا یہ شخص جو ذلیل و حقیر ہے اور اپنی بات بھی کھول کر بیان نہیں کر سکتا؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/speech_ethics|Ethics of Speech]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/speech_ethics|Ethics of Speech]]
 - [[43_53|53]] <span lang="ar" id="53"><span data-script="madani">فَلَوۡلَآ أُلۡقِيَ عَلَيۡهِ أَسۡوِرَةٞ مِّن ذَهَبٍ أَوۡ جَآءَ مَعَهُ ٱلۡمَلَـٰٓئِكَةُ مُقۡتَرِنِينَ</span><span data-script="indopak">فَلَوْلَا͏ٓ اُلْقِيَ عَلَيْهِ اَسْوِرَةٌ مِّنْ ذَهَبٍ اَوْ جَا࢜ءَ مَعَهُ الْمَلٰ࢜ىِٕكَةُ مُقْتَرِنِيْنَ ۝٥٣</span></span>
   <span lang="en">Then why have there not been placed upon him bracelets of gold or come with him the angels in conjunction</span>
   <span lang="ur">کیوں نہ اس پر سونے کے کنگن اتارے گئے؟ یا فرشتوں کا ایک دستہ اس کی اردلی میں نہ آیا؟</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/wealth|Wealth & Spending]] · [[tags/angels|Angels]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/wealth|Wealth & Spending]] · [[tags/angels|Angels]]
 - [[43_54|54]] <span lang="ar" id="54"><span data-script="madani">فَٱسۡتَخَفَّ قَوۡمَهُۥ فَأَطَاعُوهُۚ إِنَّهُمۡ كَانُواْ قَوۡمٗا فَٰسِقِينَ</span><span data-script="indopak">فَاسْتَخَفَّ قَوْمَهٗ فَاَطَاعُوْهُؕ اِنَّهُمْ كَانُوْا قَوْمًا فٰسِقِيْنَ ۝٥٤</span></span>
   <span lang="en">So he bluffed his people, and they obeyed him. Indeed, they were [themselves] a people defiantly disobedient [of Allah]</span>
   <span lang="ur">اُس نے اپنی قوم کو ہلکا سمجھا اور انہوں نے اس کی اطاعت کی، در حقیقت وہ تھے ہی فاسق لوگ</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/leadership|Leadership & Authority]] · [[tags/kufr|Kufr]]
 - [[43_55|55]] <span lang="ar" id="55"><span data-script="madani">فَلَمَّآ ءَاسَفُونَا ٱنتَقَمۡنَا مِنۡهُمۡ فَأَغۡرَقۡنَٰهُمۡ أَجۡمَعِينَ</span><span data-script="indopak">فَلَمَّا͏ٓ اٰسَفُوْنَا انْتَقَمْنَا مِنْهُمْ فَاَغْرَقْنٰهُمْ اَجْمَعِيْنَ ۝٥٥ۙ</span></span>
   <span lang="en">And when they angered Us, We took retribution from them and drowned them all</span>
   <span lang="ur">آخر کار جب انہوں نے ہمیں غضب ناک کر دیا تو ہم نے ان سے انتقام لیا اور ان کو اکٹھا غرق کر دیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[43_56|56]] <span lang="ar" id="56"><span data-script="madani">فَجَعَلۡنَٰهُمۡ سَلَفٗا وَمَثَلٗا لِّلۡأٓخِرِينَ</span><span data-script="indopak">فَجَعَلْنٰهُمْ سَلَفًا وَّمَثَلًا لِّلْاٰخِرِيْنَ ۝٥٦ࣖ</span></span>
   <span lang="en">And We made them a precedent and an example for the later peoples</span>
   <span lang="ur">اور بعد والوں کے لیے پیش رو اور نمونہ عبرت بنا کر رکھ دیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/parables|Parables & Amthal]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/parables|Parables & Amthal]]
 - [[43_57|57]] <span lang="ar" id="57"><span data-script="madani">۞وَلَمَّا ضُرِبَ ٱبۡنُ مَرۡيَمَ مَثَلًا إِذَا قَوۡمُكَ مِنۡهُ يَصِدُّونَ</span><span data-script="indopak">وَلَمَّا ضُرِبَ ابْنُ مَرْيَمَ مَثَلًا اِذَا قَوْمُكَ مِنْهُ يَصِدُّوْنَ ۝٥٧</span></span>
   <span lang="en">And when the son of Mary was presented as an example, immediately your people laughed aloud</span>
   <span lang="ur">اور جونہی کہ ابن مریم کی مثال دی گئی، تمہاری قوم کے لوگوں نے اس پر غل مچا دیا</span>

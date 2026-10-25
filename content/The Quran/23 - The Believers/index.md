@@ -20,7 +20,7 @@ The Believers · <span lang="ur">مومنین</span>
 > **Themes:** [[tags/kufr#surah-23|Kufr]] <span class="count">18</span> · [[tags/tawheed#surah-23|Tawheed]] <span class="count">13</span> · [[tags/dua#surah-23|Dua]] <span class="count">12</span> · [[tags/akhirah#surah-23|Akhirah & Judgment Day]] <span class="count">11</span> · [[tags/iman#surah-23|Iman]] <span class="count">10</span> · [[tags/resurrection#surah-23|Resurrection]] <span class="count">9</span> · [[tags/history_lessons#surah-23|Lessons from History]] <span class="count">7</span> · [[tags/nature_signs#surah-23|Signs in Creation]] <span class="count">7</span>
 
 <details class="surah-themes">
-<summary>All 66 themes in this surah</summary>
+<summary>All 67 themes in this surah</summary>
 
 - [[tags/kufr#surah-23|Kufr]] <span lang="ur">کفر</span> <span class="count">18 <span class="unit">ayaat</span></span>
 - [[tags/tawheed#surah-23|Tawheed]] <span lang="ur">توحید</span> <span class="count">13 <span class="unit">ayaat</span></span>
@@ -44,6 +44,7 @@ The Believers · <span lang="ur">مومنین</span>
 - [[tags/story_musa#surah-23|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">5 <span class="unit">ayaat</span></span>
 - [[tags/death_reminder#surah-23|Death & the Grave]] <span lang="ur">موت و برزخ</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/human_creation#surah-23|Creation of Mankind]] <span lang="ur">تخلیقِ انسان</span> <span class="count">4 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-23|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/story_muhammad#surah-23|Prophet Muhammad ﷺ]] <span lang="ur">محمد ﷺ</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/time#surah-23|Time]] <span lang="ur">وقت</span> <span class="count">4 <span class="unit">ayaat</span></span>
 - [[tags/trial_test#surah-23|Trials & Tests]] <span lang="ur">آزمائش</span> <span class="count">4 <span class="unit">ayaat</span></span>
@@ -274,19 +275,19 @@ The Believers · <span lang="ur">مومنین</span>
 - [[23_45|45]] <span lang="ar" id="45"><span data-script="madani">ثُمَّ أَرۡسَلۡنَا مُوسَىٰ وَأَخَاهُ هَٰرُونَ بِـَٔايَٰتِنَا وَسُلۡطَٰنٖ مُّبِينٍ</span><span data-script="indopak">ثُمَّ اَرْسَلْنَا مُوْسٰي وَاَخَاهُ هٰرُوْنَ࣢ۙ بِاٰيٰتِنَا وَسُلْطٰنٍ مُّبِيْنٍ ۝٤٥ۙ</span></span>
   <span lang="en">Then We sent Moses and his brother Aaron with Our signs and a clear authority</span>
   <span lang="ur">پھر ہم نے موسیٰؑ اور اس کے بھائی ہارونؑ کو اپنی نشانیوں اور کھلی سند کے ساتھ فرعون اور اس کے اعیان سلطنت کی طرف بھیجا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[23_46|46]] <span lang="ar" id="46"><span data-script="madani">إِلَىٰ فِرۡعَوۡنَ وَمَلَإِيْهِۦ فَٱسۡتَكۡبَرُواْ وَكَانُواْ قَوۡمًا عَالِينَ</span><span data-script="indopak">اِلٰي فِرْعَوْنَ وَمَلَا۟ىِٕهٖ فَاسْتَكْبَرُوْا وَكَانُوْا قَوْمًا عَالِيْنَ ۝٤٦ۚ</span></span>
   <span lang="en">To Pharaoh and his establishment, but they were arrogant and were a haughty people</span>
   <span lang="ur">مگر انہوں نے تکبر کیا اور بڑی دوں کی لی</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]]
 - [[23_47|47]] <span lang="ar" id="47"><span data-script="madani">فَقَالُوٓاْ أَنُؤۡمِنُ لِبَشَرَيۡنِ مِثۡلِنَا وَقَوۡمُهُمَا لَنَا عَٰبِدُونَ</span><span data-script="indopak">فَقَالُوْٓا اَنُو͏ٔ͏ْمِنُ لِبَشَرَيْنِ مِثْلِنَا وَقَوْمُهُمَا لَنَا عٰبِدُوْنَ ۝٤٧ۚ</span></span>
   <span lang="en">They said, "Should we believe two men like ourselves while their people are for us in servitude</span>
   <span lang="ur">کہنے لگے "کیا ہم اپنے ہی جیسے دو آدمیوں پر ایمان لے آئیں؟ اور آدمی بھی وہ جن کی قوم ہماری بندی ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
 - [[23_48|48]] <span lang="ar" id="48"><span data-script="madani">فَكَذَّبُوهُمَا فَكَانُواْ مِنَ ٱلۡمُهۡلَكِينَ</span><span data-script="indopak">فَكَذَّبُوْهُمَا فَكَانُوْا مِنَ الْمُهْلَكِيْنَ ۝٤٨</span></span>
   <span lang="en">So they denied them and were of those destroyed</span>
   <span lang="ur">پس انہوں نے دونوں کو جھٹلا دیا اور ہلاک ہونے والوں میں جا ملے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[23_49|49]] <span lang="ar" id="49"><span data-script="madani">وَلَقَدۡ ءَاتَيۡنَا مُوسَى ٱلۡكِتَٰبَ لَعَلَّهُمۡ يَهۡتَدُونَ</span><span data-script="indopak">وَلَقَدْ اٰتَيْنَا مُوْسَي الْكِتٰبَ لَعَلَّهُمْ يَهْتَدُوْنَ ۝٤٩</span></span>
   <span lang="en">And We certainly gave Moses the Scripture that perhaps they would be guided</span>
   <span lang="ur">اور موسٰیؑ کو ہم نے کتاب عطا فرمائی تاکہ لوگ اس سے رہنمائی حاصل کریں</span>

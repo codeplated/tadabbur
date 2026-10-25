@@ -77,7 +77,7 @@ The sin you keep committing and repenting from — Al-Ghaffar does not tire of y
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[40_42|40:42]] <span lang="en">You invite me to disbelieve in Allah and associate with Him that of which I have no knowledge, and I invite you to the Exalted in Might, the Perpetual Forgiver</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]] · [[tags/dawah|Da'wah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/shirk|Shirk]] · [[tags/dawah|Da'wah]]
 
 ### <span class="num">71</span> Noah <span lang="ar">نوح</span> <span class="count">1 <span class="unit">ayah</span></span>
 

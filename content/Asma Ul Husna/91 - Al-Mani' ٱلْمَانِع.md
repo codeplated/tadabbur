@@ -77,7 +77,7 @@ What did not come to you — the job, the relationship, the thing you wanted —
 ### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[17_65|17:65]] <span lang="en">Indeed, over My [believing] servants there is for you no authority. And sufficient is your Lord as Disposer of affairs</span>
-  [[tags/shaytan|Shaytan]] · [[tags/iman|Iman]] · [[tags/tawakkul|Tawakkul]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/iman|Iman]] · [[tags/tawakkul|Tawakkul]]
 
 <!-- GENERATED:END -->
 ## Study Notes

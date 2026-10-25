@@ -62,7 +62,7 @@ Prophet and king of Israel. Killed the giant Jalut (Goliath) as a young man. Tau
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[2_251|2:251]] <span class="named">Named</span> <span lang="en">So they defeated them by permission of Allah, and David killed Goliath, and Allah gave him the kingship and prophethood and taught him from that which He willed. And if it were not for Allah checking [some] people by means of others, the earth would have been corrupted, but Allah is full of bounty to the worlds</span>
-  [[tags/story_dawud|Prophet Dawud]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/environment|Earth & Corruption]]
+  [[tags/story_dawud|Prophet Dawud]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/environment|Earth & Corruption]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 

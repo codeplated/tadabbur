@@ -17,11 +17,12 @@ The Smoke · <span lang="ur">دھواں</span>
 
 > Surah 44 of 114 · Meccan · 59 ayaat · [[The Quran/43 - The Ornaments of Gold/index|← Az-Zukhruf]] · [[The Quran/45 - The Crouching/index|Al-Jathiyah →]]
 >
-> **Themes:** [[tags/kufr#surah-44|Kufr]] <span class="count">9</span> · [[tags/story_musa#surah-44|Prophet Musa]] <span class="count">9</span> · [[tags/jahannam#surah-44|Jahannam]] <span class="count">8</span> · [[tags/history_lessons#surah-44|Lessons from History]] <span class="count">7</span> · [[tags/jannah#surah-44|Jannah]] <span class="count">7</span> · [[tags/warnings#surah-44|Warnings]] <span class="count">7</span> · [[tags/akhirah#surah-44|Akhirah & Judgment Day]] <span class="count">6</span> · [[tags/story_bani_israil#surah-44|Bani Israil]] <span class="count">5</span>
+> **Themes:** [[tags/story_firawn#surah-44|Fir'awn (Pharaoh)]] <span class="count">15</span> · [[tags/kufr#surah-44|Kufr]] <span class="count">9</span> · [[tags/story_musa#surah-44|Prophet Musa]] <span class="count">9</span> · [[tags/jahannam#surah-44|Jahannam]] <span class="count">8</span> · [[tags/history_lessons#surah-44|Lessons from History]] <span class="count">7</span> · [[tags/jannah#surah-44|Jannah]] <span class="count">7</span> · [[tags/warnings#surah-44|Warnings]] <span class="count">7</span> · [[tags/akhirah#surah-44|Akhirah & Judgment Day]] <span class="count">6</span>
 
 <details class="surah-themes">
-<summary>All 41 themes in this surah</summary>
+<summary>All 42 themes in this surah</summary>
 
+- [[tags/story_firawn#surah-44|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">15 <span class="unit">ayaat</span></span>
 - [[tags/kufr#surah-44|Kufr]] <span lang="ur">کفر</span> <span class="count">9 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-44|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">9 <span class="unit">ayaat</span></span>
 - [[tags/jahannam#surah-44|Jahannam]] <span lang="ur">جہنم</span> <span class="count">8 <span class="unit">ayaat</span></span>
@@ -137,63 +138,63 @@ The Smoke · <span lang="ur">دھواں</span>
 - [[44_17|17]] <span lang="ar" id="17"><span data-script="madani">۞وَلَقَدۡ فَتَنَّا قَبۡلَهُمۡ قَوۡمَ فِرۡعَوۡنَ وَجَآءَهُمۡ رَسُولٞ كَرِيمٌ</span><span data-script="indopak">وَلَقَدْ فَتَنَّا قَبْلَهُمْ قَوْمَ فِرْعَوْنَ وَجَا࢜ءَهُمْ رَسُوْلٌ كَرِيْمٌ ۝١٧ۙ</span></span>
   <span lang="en">And We had already tried before them the people of Pharaoh, and there came to them a noble messenger</span>
   <span lang="ur">ہم اِن سے پہلے فرعون کی قوم کو اِسی آزمائش میں ڈال چکے ہیں اُن کے پاس ایک نہایت شریف رسول آیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/trial_test|Trials & Tests]] · [[tags/prophethood|Prophethood]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/trial_test|Trials & Tests]] · [[tags/prophethood|Prophethood]]
 - [[44_18|18]] <span lang="ar" id="18"><span data-script="madani">أَنۡ أَدُّوٓاْ إِلَيَّ عِبَادَ ٱللَّهِۖ إِنِّي لَكُمۡ رَسُولٌ أَمِينٞ</span><span data-script="indopak">اَنْ اَدُّوْٓا اِلَيَّ عِبَادَ اللّٰهِؕ اِنِّيْ لَكُمْ رَسُوْلٌ اَمِيْنٌ ۝١٨ۙ</span></span>
   <span lang="en">[Saying], "Render to me the servants of Allah. Indeed, I am to you a trustworthy messenger</span>
   <span lang="ur">اور اس نے کہا "اللہ کے بندوں کو میرے حوالے کرو، میں تمہارے لیے ایک امانت دار رسول ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_bani_israil|Bani Israil]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 - [[44_19|19]] <span lang="ar" id="19"><span data-script="madani">وَأَن لَّا تَعۡلُواْ عَلَى ٱللَّهِۖ إِنِّيٓ ءَاتِيكُم بِسُلۡطَٰنٖ مُّبِينٖ</span><span data-script="indopak">وَّاَنْ لَّا تَعْلُوْا عَلَي اللّٰهِؕ اِنِّيْٓ اٰتِيْكُمْ بِسُلْطٰنٍ مُّبِيْنٍ ۝١٩ۚ</span></span>
   <span lang="en">And [saying], "Be not haughty with Allah. Indeed, I have come to you with clear authority</span>
   <span lang="ur">اللہ کے مقابلے میں سرکشی نہ کرو میں تمہارے سامنے (اپنی ماموریت کی) صریح سند پیش کرتا ہوں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/miracles|Miracles]]
 - [[44_20|20]] <span lang="ar" id="20"><span data-script="madani">وَإِنِّي عُذۡتُ بِرَبِّي وَرَبِّكُمۡ أَن تَرۡجُمُونِ</span><span data-script="indopak">وَاِنِّيْ عُذْتُ بِرَبِّيْ وَرَبِّكُمْ اَنْ تَرْجُمُوْنِ ۝٢٠ؗ</span></span>
   <span lang="en">And indeed, I have sought refuge in my Lord and your Lord, lest you stone me</span>
   <span lang="ur">اور میں اپنے رب اور تمہارے رب کی پناہ لے چکا ہوں اِس سے کہ تم مجھ پر حملہ آور ہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/tawakkul|Tawakkul]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]] · [[tags/tawakkul|Tawakkul]]
 - [[44_21|21]] <span lang="ar" id="21"><span data-script="madani">وَإِن لَّمۡ تُؤۡمِنُواْ لِي فَٱعۡتَزِلُونِ</span><span data-script="indopak">وَاِنْ لَّمْ تُو͏ٔ͏ْمِنُوْا لِيْ فَاعْتَزِلُوْنِ ۝٢١</span></span>
   <span lang="en">But if you do not believe me, then leave me alone</span>
   <span lang="ur">اگر تم میری بات نہیں مانتے تو مجھ پر ہاتھ ڈالنے سے باز رہو</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dawah|Da'wah]]
 - [[44_22|22]] <span lang="ar" id="22"><span data-script="madani">فَدَعَا رَبَّهُۥٓ أَنَّ هَـٰٓؤُلَآءِ قَوۡمٞ مُّجۡرِمُونَ</span><span data-script="indopak">فَدَعَا رَبَّهٗٓ اَنَّ هٰٓو͏ٔ͏ُلَا࢜ءِ قَوْمٌ مُّجْرِمُوْنَ ۝٢٢</span></span>
   <span lang="en">And [finally] he called to his Lord that these were a criminal people</span>
   <span lang="ur">آخرکار اُس نے اپنے رب کو پکارا کہ یہ لوگ مجرم ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/dua|Dua]]
 - [[44_23|23]] <span lang="ar" id="23"><span data-script="madani">فَأَسۡرِ بِعِبَادِي لَيۡلًا إِنَّكُم مُّتَّبَعُونَ</span><span data-script="indopak">فَاَسْرِ بِعِبَادِيْ لَيْلًا اِنَّكُمْ مُّتَّبَعُوْنَ ۝٢٣ۙ</span></span>
   <span lang="en">[Allah said], "Then set out with My servants by night. Indeed, you are to be pursued</span>
   <span lang="ur">(جواب دیا گیا) اچھا تو راتوں رات میرے بندوں کو لے کر چل پڑ تم لوگوں کا پیچھا کیا جائے گا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/qadr|Qadr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/qadr|Qadr]]
 - [[44_24|24]] <span lang="ar" id="24"><span data-script="madani">وَٱتۡرُكِ ٱلۡبَحۡرَ رَهۡوًاۖ إِنَّهُمۡ جُندٞ مُّغۡرَقُونَ</span><span data-script="indopak">وَاتْرُكِ الْبَحْرَ رَهْوًاؕ اِنَّهُمْ جُنْدٌ مُّغْرَقُوْنَ ۝٢٤</span></span>
   <span lang="en">And leave the sea in stillness. Indeed, they are an army to be drowned</span>
   <span lang="ur">سمندر کو اُس کے حال پر کھلا چھوڑ دے یہ سارا لشکر غرق ہونے والا ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
 - [[44_25|25]] <span lang="ar" id="25"><span data-script="madani">كَمۡ تَرَكُواْ مِن جَنَّـٰتٖ وَعُيُونٖ</span><span data-script="indopak">كَمْ تَرَكُوْا مِنْ جَنّٰتٍ وَّعُيُوْنٍ ۝٢٥ۙ</span></span>
   <span lang="en">How much they left behind of gardens and springs</span>
   <span lang="ur">کتنے ہی باغ اور چشمے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/dunya|Dunya]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/dunya|Dunya]]
 - [[44_26|26]] <span lang="ar" id="26"><span data-script="madani">وَزُرُوعٖ وَمَقَامٖ كَرِيمٖ</span><span data-script="indopak">وَّزُرُوْعٍ وَّمَقَامٍ كَرِيْمٍ ۝٢٦ۙ</span></span>
   <span lang="en">And crops and noble sites</span>
   <span lang="ur">اور کھیت اور شاندار محل تھے جو وہ چھوڑ گئے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/dunya|Dunya]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/dunya|Dunya]]
 - [[44_27|27]] <span lang="ar" id="27"><span data-script="madani">وَنَعۡمَةٖ كَانُواْ فِيهَا فَٰكِهِينَ</span><span data-script="indopak">وَّنَعْمَةٍ كَانُوْا فِيْهَا فٰكِهِيْنَ ۝٢٧ۙ</span></span>
   <span lang="en">And comfort wherein they were amused</span>
   <span lang="ur">کتنے ہی عیش کے سر و سامان، جن میں وہ مزے کر رہے تھے اُن کے پیچھے دھرے رہ گئے</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/dunya|Dunya]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/dunya|Dunya]]
 - [[44_28|28]] <span lang="ar" id="28"><span data-script="madani">كَذَٰلِكَۖ وَأَوۡرَثۡنَٰهَا قَوۡمًا ءَاخَرِينَ</span><span data-script="indopak">كَذٰلِكَࣞ وَاَوْرَثْنٰهَا قَوْمًا اٰخَرِيْنَ ۝٢٨</span></span>
   <span lang="en">Thus. And We caused to inherit it another people</span>
   <span lang="ur">یہ ہوا اُن کا انجام، اور ہم نے دوسروں کو اِن چیزوں کا وارث بنا دیا</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
 - [[44_29|29]] <span lang="ar" id="29"><span data-script="madani">فَمَا بَكَتۡ عَلَيۡهِمُ ٱلسَّمَآءُ وَٱلۡأَرۡضُ وَمَا كَانُواْ مُنظَرِينَ</span><span data-script="indopak">فَمَا بَكَتْ عَلَيْهِمُ السَّمَا࢜ءُ وَالْاَرْضُ وَمَا كَانُوْا مُنْظَرِيْنَ ۝٢٩ࣖ</span></span>
   <span lang="en">And the heaven and earth wept not for them, nor were they reprieved</span>
   <span lang="ur">پھر نہ آسمان اُن پر رویا نہ زمین، اور ذرا سی مہلت بھی ان کو نہ دی گئی</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 - [[44_30|30]] <span lang="ar" id="30"><span data-script="madani">وَلَقَدۡ نَجَّيۡنَا بَنِيٓ إِسۡرَـٰٓءِيلَ مِنَ ٱلۡعَذَابِ ٱلۡمُهِينِ</span><span data-script="indopak">وَلَقَدْ نَجَّيْنَا بَنِيْٓ اِسْرَا࢜ءِيْلَ مِنَ الْعَذَابِ الْمُهِيْنِ ۝٣٠ۙ</span></span>
   <span lang="en">And We certainly saved the Children of Israel from the humiliating torment</span>
   <span lang="ur">اِس طرح بنی اسرائیل کو ہم نے سخت ذلت کے عذاب</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/rahmah|Mercy & Forgiveness]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[44_31|31]] <span lang="ar" id="31"><span data-script="madani">مِن فِرۡعَوۡنَۚ إِنَّهُۥ كَانَ عَالِيٗا مِّنَ ٱلۡمُسۡرِفِينَ</span><span data-script="indopak">مِنْ فِرْعَوْنَؕ اِنَّهٗ كَانَ عَالِيًا مِّنَ الْمُسْرِفِيْنَ ۝٣١</span></span>
   <span lang="en">From Pharaoh. Indeed, he was a haughty one among the transgressors</span>
   <span lang="ur">فرعون سے نجات دی جو حد سے گزر جانے والوں میں فی الواقع بڑے اونچے درجے کا آدمی تھا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
 - [[44_32|32]] <span lang="ar" id="32"><span data-script="madani">وَلَقَدِ ٱخۡتَرۡنَٰهُمۡ عَلَىٰ عِلۡمٍ عَلَى ٱلۡعَٰلَمِينَ</span><span data-script="indopak">وَلَقَدِ اخْتَرْنٰهُمْ عَلٰي عِلْمٍ عَلَي الْعٰلَمِيْنَ ۝٣٢ۚ</span></span>
   <span lang="en">And We certainly chose them by knowledge over [all] the worlds</span>
   <span lang="ur">اور اُن کی حالت جانتے ہوئے، اُن کو دنیا کی دوسری قوموں پر ترجیح دی</span>

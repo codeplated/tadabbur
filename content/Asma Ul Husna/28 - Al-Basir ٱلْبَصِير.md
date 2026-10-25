@@ -86,12 +86,12 @@ Every good deed done in private, every sacrifice no one saw, every hurt endured 
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[20_46|20:46]] <span lang="en">[Allah] said, "Fear not. Indeed, I am with you both; I hear and I see</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/tawakkul|Tawakkul]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[40_44|40:44]] <span lang="en">And you will remember what I [now] say to you, and I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/tawakkul|Tawakkul]] · [[tags/tawheed|Tawheed]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/tawakkul|Tawakkul]] · [[tags/tawheed|Tawheed]]
 
 <!-- GENERATED:END -->
 ## Study Notes

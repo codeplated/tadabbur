@@ -76,7 +76,7 @@ Loneliness is the disease of the modern age. Al-Wali is the answer — a real, a
 - [[4_45|4:45]] <span lang="en">And Allah is most knowing of your enemies; and sufficient is Allah as an ally, and sufficient is Allah as a helper</span>
   [[tags/wala_bara|Alliances & Loyalty]] · [[tags/tawakkul|Tawakkul]]
 - [[4_119|4:119]] <span lang="en">And I will mislead them, and I will arouse in them [sinful] desires, and I will command them so they will slit the ears of cattle, and I will command them so they will change the creation of Allah." And whoever takes Satan as an ally instead of Allah has certainly sustained a clear loss</span>
-  [[tags/shaytan|Shaytan]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 

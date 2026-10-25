@@ -221,7 +221,7 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 ### <span class="num">85</span> The Mansions of the Stars <span lang="ar">البروج</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[85_18|85:18]] <span lang="en">[Those of] Pharaoh and Thamud</span>
-  [[tags/history_lessons|Lessons from History]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_salih|Prophet Salih]]
+  [[tags/history_lessons|Lessons from History]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_salih|Prophet Salih]] · [[tags/story_firawn|Fir'awn (Pharaoh)]]
 
 ### <span class="num">89</span> The Dawn <span lang="ar">الفجر</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -20,7 +20,7 @@ The Winnowing Winds · <span lang="ur">بکھیرنے والیاں</span>
 > **Themes:** [[tags/history_lessons#surah-51|Lessons from History]] <span class="count">11</span> · [[tags/nature_signs#surah-51|Signs in Creation]] <span class="count">10</span> · [[tags/kufr#surah-51|Kufr]] <span class="count">9</span> · [[tags/oaths#surah-51|Divine Oaths]] <span class="count">6</span> · [[tags/story_ibrahim#surah-51|Prophet Ibrahim]] <span class="count">6</span> · [[tags/story_lut#surah-51|Prophet Lut]] <span class="count">6</span> · [[tags/akhirah#surah-51|Akhirah & Judgment Day]] <span class="count">5</span> · [[tags/angels#surah-51|Angels]] <span class="count">5</span>
 
 <details class="surah-themes">
-<summary>All 54 themes in this surah</summary>
+<summary>All 55 themes in this surah</summary>
 
 - [[tags/history_lessons#surah-51|Lessons from History]] <span lang="ur">تاریخ کے سبق</span> <span class="count">11 <span class="unit">ayaat</span></span>
 - [[tags/nature_signs#surah-51|Signs in Creation]] <span lang="ur">قدرت کی نشانیاں</span> <span class="count">10 <span class="unit">ayaat</span></span>
@@ -37,6 +37,7 @@ The Winnowing Winds · <span lang="ur">بکھیرنے والیاں</span>
 - [[tags/ihsan#surah-51|Ihsan]] <span lang="ur">احسان</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/qadr#surah-51|Qadr]] <span lang="ur">تقدیر</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/rizq#surah-51|Rizq]] <span lang="ur">رزق</span> <span class="count">3 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-51|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/story_ishaq#surah-51|Prophet Ishaq]] <span lang="ur">اسحاق علیہ السلام</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/story_musa#surah-51|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/story_salih#surah-51|Prophet Salih]] <span lang="ur">صالح علیہ السلام</span> <span class="count">3 <span class="unit">ayaat</span></span>
@@ -234,15 +235,15 @@ The Winnowing Winds · <span lang="ur">بکھیرنے والیاں</span>
 - [[51_38|38]] <span lang="ar" id="38"><span data-script="madani">وَفِي مُوسَىٰٓ إِذۡ أَرۡسَلۡنَٰهُ إِلَىٰ فِرۡعَوۡنَ بِسُلۡطَٰنٖ مُّبِينٖ</span><span data-script="indopak">وَفِيْ مُوْسٰٓي اِذْ اَرْسَلْنٰهُ اِلٰي فِرْعَوْنَ بِسُلْطٰنٍ مُّبِيْنٍ ۝٣٨</span></span>
   <span lang="en">And in Moses [was a sign], when We sent him to Pharaoh with clear authority</span>
   <span lang="ur">اور (تمہارے لیے نشانی ہے) موسیٰؑ کے قصے میں جب ہم نے اُسے صریح سند کے ساتھ فرعون کے پاس بھیجا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[51_39|39]] <span lang="ar" id="39"><span data-script="madani">فَتَوَلَّىٰ بِرُكۡنِهِۦ وَقَالَ سَٰحِرٌ أَوۡ مَجۡنُونٞ</span><span data-script="indopak">فَتَوَلّٰي بِرُكْنِهٖ وَقَالَ سٰحِرٌ اَوْ مَجْنُوْنٌ ۝٣٩</span></span>
   <span lang="en">But he turned away with his supporters and said," A magician or a madman</span>
   <span lang="ur">تو وہ اپنے بل بوتے پر اکڑ گیا اور بولا یہ جادوگر ہے یا مجنوں ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
 - [[51_40|40]] <span lang="ar" id="40"><span data-script="madani">فَأَخَذۡنَٰهُ وَجُنُودَهُۥ فَنَبَذۡنَٰهُمۡ فِي ٱلۡيَمِّ وَهُوَ مُلِيمٞ</span><span data-script="indopak">فَاَخَذْنٰهُ وَجُنُوْدَهٗ فَنَبَذْنٰهُمْ فِي الْيَمِّ وَهُوَ مُلِيْمٌ ۝٤٠ؕ</span></span>
   <span lang="en">So We took him and his soldiers and cast them into the sea, and he was blameworthy</span>
   <span lang="ur">آخر کار ہم نے اُسے اور اس کے لشکروں کو پکڑا اور سب کو سمندر میں پھینک دیا اور وہ ملامت زدہ ہو کر رہ گیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[51_41|41]] <span lang="ar" id="41"><span data-script="madani">وَفِي عَادٍ إِذۡ أَرۡسَلۡنَا عَلَيۡهِمُ ٱلرِّيحَ ٱلۡعَقِيمَ</span><span data-script="indopak">وَفِيْ عَادٍ اِذْ اَرْسَلْنَا عَلَيْهِمُ الرِّيْحَ الْعَقِيْمَ ۝٤١ۚ</span></span>
   <span lang="en">And in 'Aad [was a sign], when We sent against them the barren wind</span>
   <span lang="ur">اور (تمہارے لیے نشانی ہے) عاد میں، جبکہ ہم نے ان پر ایک ایسی بے خیر ہوا بھیج دی</span>

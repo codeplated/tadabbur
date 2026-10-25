@@ -20,7 +20,7 @@ The Letter "Qaf" · <span lang="ur">قٓ</span>
 > **Themes:** [[tags/akhirah#surah-50|Akhirah & Judgment Day]] <span class="count">10</span> · [[tags/resurrection#surah-50|Resurrection]] <span class="count">10</span> · [[tags/nature_signs#surah-50|Signs in Creation]] <span class="count">7</span> · [[tags/jannah#surah-50|Jannah]] <span class="count">5</span> · [[tags/kufr#surah-50|Kufr]] <span class="count">5</span> · [[tags/angels#surah-50|Angels]] <span class="count">4</span> · [[tags/history_lessons#surah-50|Lessons from History]] <span class="count">4</span> · [[tags/jahannam#surah-50|Jahannam]] <span class="count">4</span>
 
 <details class="surah-themes">
-<summary>All 39 themes in this surah</summary>
+<summary>All 40 themes in this surah</summary>
 
 - [[tags/akhirah#surah-50|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">10 <span class="unit">ayaat</span></span>
 - [[tags/resurrection#surah-50|Resurrection]] <span lang="ur">بعث بعد الموت</span> <span class="count">10 <span class="unit">ayaat</span></span>
@@ -60,6 +60,7 @@ The Letter "Qaf" · <span lang="ur">قٓ</span>
 - [[tags/shaytan#surah-50|Shaytan]] <span lang="ur">شیطان</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/shirk#surah-50|Shirk]] <span lang="ur">شرک</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/speech_ethics#surah-50|Ethics of Speech]] <span lang="ur">زبان کے آداب</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_firawn#surah-50|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_muhammad#surah-50|Prophet Muhammad ﷺ]] <span lang="ur">محمد ﷺ</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 </details>
@@ -119,7 +120,7 @@ The Letter "Qaf" · <span lang="ur">قٓ</span>
 - [[50_13|13]] <span lang="ar" id="13"><span data-script="madani">وَعَادٞ وَفِرۡعَوۡنُ وَإِخۡوَٰنُ لُوطٖ</span><span data-script="indopak">وَعَادٌ وَّفِرْعَوْنُ وَاِخْوَانُ لُوْطٍ ۝١٣ۙ</span></span>
   <span lang="en">And 'Aad and Pharaoh and the brothers of Lot</span>
   <span lang="ur">اور عاد، اور فرعون، اور لوطؑ کے بھائی</span>
-  [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 - [[50_14|14]] <span lang="ar" id="14"><span data-script="madani">وَأَصۡحَٰبُ ٱلۡأَيۡكَةِ وَقَوۡمُ تُبَّعٖۚ كُلّٞ كَذَّبَ ٱلرُّسُلَ فَحَقَّ وَعِيدِ</span><span data-script="indopak">وَّاَصْحٰبُ الْاَيْكَةِ وَقَوْمُ تُبَّعٍؕ كُلٌّ كَذَّبَ الرُّسُلَ فَحَقَّ وَعِيْدِ ۝١٤</span></span>
   <span lang="en">And the companions of the thicket and the people of Tubba'. All denied the messengers, so My threat was justly fulfilled</span>
   <span lang="ur">اور ایکہ والے، اور تبع کی قوم کے لوگ بھی جھٹلا چکے ہیں ہر ایک نے رسولوں کو جھٹلایا، اور آخر کار میری وعید اُن پر چسپاں ہو گئی</span>

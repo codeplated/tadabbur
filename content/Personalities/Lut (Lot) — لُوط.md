@@ -252,7 +252,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 ### <span class="num">50</span> The Letter "Qaf" <span lang="ar">ق</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[50_13|50:13]] <span class="named">Named</span> <span lang="en">And 'Aad and Pharaoh and the brothers of Lot</span>
-  [[tags/history_lessons|Lessons from History]]
+  [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
@@ -301,7 +301,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 ### <span class="num">69</span> The Reality <span lang="ar">الحاقة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[69_9|69:9]] <span lang="en">And there came Pharaoh and those before him and the overturned cities with sin</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_lut|Prophet Lut]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 
 <!-- GENERATED:END -->
 ## Study Notes

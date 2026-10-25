@@ -70,7 +70,7 @@ When you feel like you have no resources to work with, Al-Khaliq creates from no
 ### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[15_28|15:28]] <span lang="en">And [mention, O Muhammad], when your Lord said to the angels, "I will create a human being out of clay from an altered black mud</span>
-  [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
+  [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
 
 ### <span class="num">23</span> The Believers <span lang="ar">المؤمنون</span> <span class="count">1 <span class="unit">ayah</span></span>
 

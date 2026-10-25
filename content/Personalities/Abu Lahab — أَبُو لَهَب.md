@@ -4,7 +4,7 @@ name: "Abu Lahab / أَبُو لَهَب / ابو لہب"
 type: Person
 path: Deviated Path
 era: "Before Islam, Makkah, died 624 CE"
-tags: ["story_muhammad", "kufr", "family", "wealth", "jahannam"]
+tags: ["story_muhammad", "story_abu_lahab", "kufr", "family", "wealth", "jahannam"]
 cssclasses: [profile]
 ---
 <!-- GENERATED:START -->
@@ -16,7 +16,7 @@ cssclasses: [profile]
 >
 > **Also known as:** Abd al-Uzza ibn Abd al-Muttalib, Father of Flame
 >
-> **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/wealth|Wealth & Spending]] · [[tags/jahannam|Jahannam]]
+> **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/wealth|Wealth & Spending]] · [[tags/jahannam|Jahannam]]
 
 ---
 
@@ -61,15 +61,15 @@ Uncle of the Prophet ﷺ (son of Abd al-Muttalib, making him a blood relative). 
 ### <span class="num">111</span> The Palm Fiber <span lang="ar">المسد</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[111_1|111:1]] <span class="named">Named</span> <span lang="en">May the hands of Abu Lahab be ruined, and ruined is he</span>
-  [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/warnings|Warnings]] · [[tags/success_failure|Success & Failure]]
+  [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/warnings|Warnings]] · [[tags/success_failure|Success & Failure]]
 - [[111_2|111:2]] <span lang="en">His wealth will not avail him or that which he gained</span>
-  [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]] · [[tags/kufr|Kufr]]
+  [[tags/story_abu_lahab|Abu Lahab]] · [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]] · [[tags/kufr|Kufr]]
 - [[111_3|111:3]] <span lang="en">He will [enter to] burn in a Fire of [blazing] flame</span>
-  [[tags/jahannam|Jahannam]] · [[tags/kufr|Kufr]]
+  [[tags/story_abu_lahab|Abu Lahab]] · [[tags/jahannam|Jahannam]] · [[tags/kufr|Kufr]]
 - [[111_4|111:4]] <span lang="en">And his wife [as well] - the carrier of firewood</span>
-  [[tags/women|Women]] · [[tags/kufr|Kufr]] · [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
+  [[tags/story_abu_lahab|Abu Lahab]] · [[tags/women|Women]] · [[tags/kufr|Kufr]] · [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
 - [[111_5|111:5]] <span lang="en">Around her neck is a rope of [twisted] fiber</span>
-  [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
+  [[tags/story_abu_lahab|Abu Lahab]] · [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
 
 <!-- GENERATED:END -->
 ## Study Notes

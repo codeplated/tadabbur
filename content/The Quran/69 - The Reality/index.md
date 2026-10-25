@@ -20,7 +20,7 @@ The Reality · <span lang="ur">حق ہونے والی</span>
 > **Themes:** [[tags/akhirah#surah-69|Akhirah & Judgment Day]] <span class="count">18</span> · [[tags/revelation#surah-69|Revelation]] <span class="count">10</span> · [[tags/jahannam#surah-69|Jahannam]] <span class="count">9</span> · [[tags/kufr#surah-69|Kufr]] <span class="count">9</span> · [[tags/history_lessons#surah-69|Lessons from History]] <span class="count">7</span> · [[tags/jannah#surah-69|Jannah]] <span class="count">5</span> · [[tags/nature_signs#surah-69|Signs in Creation]] <span class="count">4</span> · [[tags/story_hud#surah-69|Prophet Hud]] <span class="count">4</span>
 
 <details class="surah-themes">
-<summary>All 38 themes in this surah</summary>
+<summary>All 39 themes in this surah</summary>
 
 - [[tags/akhirah#surah-69|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">18 <span class="unit">ayaat</span></span>
 - [[tags/revelation#surah-69|Revelation]] <span lang="ur">وحی و کتب</span> <span class="count">10 <span class="unit">ayaat</span></span>
@@ -53,6 +53,7 @@ The Reality · <span lang="ur">حق ہونے والی</span>
 - [[tags/sabr#surah-69|Sabr]] <span lang="ur">صبر</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/social_justice#surah-69|Social Justice]] <span lang="ur">سماجی انصاف</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/speech_ethics#surah-69|Ethics of Speech]] <span lang="ur">زبان کے آداب</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_firawn#surah-69|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_lut#surah-69|Prophet Lut]] <span lang="ur">لوط علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_muhammad#surah-69|Prophet Muhammad ﷺ]] <span lang="ur">محمد ﷺ</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/story_musa#surah-69|Prophet Musa]] <span lang="ur">موسیٰ علیہ السلام</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -102,7 +103,7 @@ The Reality · <span lang="ur">حق ہونے والی</span>
 - [[69_9|9]] <span lang="ar" id="9"><span data-script="madani">وَجَآءَ فِرۡعَوۡنُ وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَٰتُ بِٱلۡخَاطِئَةِ</span><span data-script="indopak">وَجَا࢜ءَ فِرْعَوْنُ وَمَنْ قَبْلَهٗ وَالْمُو͏ٔ͏ْتَفِكٰتُ بِالْخَاطِي͏ٔ͏َةِ ۝٩ۚ</span></span>
   <span lang="en">And there came Pharaoh and those before him and the overturned cities with sin</span>
   <span lang="ur">اور اِسی خطائے عظیم کا ارتکاب فرعون اور اُس سے پہلے کے لوگوں نے اور تل پٹ ہو جانے والی بستیوں نے کیا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_lut|Prophet Lut]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 - [[69_10|10]] <span lang="ar" id="10"><span data-script="madani">فَعَصَوۡاْ رَسُولَ رَبِّهِمۡ فَأَخَذَهُمۡ أَخۡذَةٗ رَّابِيَةً</span><span data-script="indopak">فَعَصَوْا رَسُوْلَ رَبِّهِمْ فَاَخَذَهُمْ اَخْذَةً رَّابِيَةً ۝١٠</span></span>
   <span lang="en">And they disobeyed the messenger of their Lord, so He seized them with a seizure exceeding [in severity]</span>
   <span lang="ur">ان سب نے اپنے رب کے رسول کی بات نہ مانی تو اُس نے اُن کو بڑی سختی کے ساتھ پکڑا</span>

@@ -20,7 +20,7 @@ The Bee · <span lang="ur">شہد کی مکھی</span>
 > **Themes:** [[tags/shirk#surah-16|Shirk]] <span class="count">21</span> · [[tags/nature_signs#surah-16|Signs in Creation]] <span class="count">19</span> · [[tags/akhirah#surah-16|Akhirah & Judgment Day]] <span class="count">17</span> · [[tags/kufr#surah-16|Kufr]] <span class="count">16</span> · [[tags/shukr#surah-16|Shukr]] <span class="count">14</span> · [[tags/hidayah#surah-16|Guidance]] <span class="count">13</span> · [[tags/knowledge#surah-16|Knowledge & Wisdom]] <span class="count">11</span> · [[tags/rizq#surah-16|Rizq]] <span class="count">11</span>
 
 <details class="surah-themes">
-<summary>All 72 themes in this surah</summary>
+<summary>All 73 themes in this surah</summary>
 
 - [[tags/shirk#surah-16|Shirk]] <span lang="ur">شرک</span> <span class="count">21 <span class="unit">ayaat</span></span>
 - [[tags/nature_signs#surah-16|Signs in Creation]] <span lang="ur">قدرت کی نشانیاں</span> <span class="count">19 <span class="unit">ayaat</span></span>
@@ -90,6 +90,7 @@ The Bee · <span lang="ur">شہد کی مکھی</span>
 - [[tags/quran_recitation#surah-16|Tilawah & Tadabbur]] <span lang="ur">تلاوت و تدبر</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/sajdah_tilawah#surah-16|Sajdah Ayaat]] <span lang="ur">آیاتِ سجدہ</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/speech_ethics#surah-16|Ethics of Speech]] <span lang="ur">زبان کے آداب</span> <span class="count">1 <span class="unit">ayah</span></span>
+- [[tags/story_ashab_al_sabt#surah-16|People of the Sabbath]] <span lang="ur">اصحاب السبت</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/tawbah#surah-16|Tawbah]] <span lang="ur">توبہ و استغفار</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/tazkiyah#surah-16|Tazkiyah]] <span lang="ur">تزکیۂ نفس</span> <span class="count">1 <span class="unit">ayah</span></span>
 - [[tags/trial_test#surah-16|Trials & Tests]] <span lang="ur">آزمائش</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -596,7 +597,7 @@ The Bee · <span lang="ur">شہد کی مکھی</span>
 - [[16_124|124]] <span lang="ar" id="124"><span data-script="madani">إِنَّمَا جُعِلَ ٱلسَّبۡتُ عَلَى ٱلَّذِينَ ٱخۡتَلَفُواْ فِيهِۚ وَإِنَّ رَبَّكَ لَيَحۡكُمُ بَيۡنَهُمۡ يَوۡمَ ٱلۡقِيَٰمَةِ فِيمَا كَانُواْ فِيهِ يَخۡتَلِفُونَ</span><span data-script="indopak">اِنَّمَا جُعِلَ السَّبْتُ عَلَي الَّذِيْنَ اخْتَلَفُوْا فِيْهِؕ وَاِنَّ رَبَّكَ لَيَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيٰمَةِ فِيْمَا كَانُوْا فِيْهِ يَخْتَلِفُوْنَ ۝١٢٤</span></span>
   <span lang="en">The sabbath was only appointed for those who differed over it. And indeed, your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ</span>
   <span lang="ur">رہا سبت، تو وہ ہم نے اُن لوگوں پر مسلط کیا تھا جنہوں نے اس کے احکام میں اختلاف کیا، اور یقیناً تیرا رب قیامت کے روز ان سب باتوں کا فیصلہ کر دے گا جن میں وہ اختلاف کرتے رہے ہیں</span>
-  [[tags/story_bani_israil|Bani Israil]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[16_125|125]] <span lang="ar" id="125"><span data-script="madani">ٱدۡعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلۡحِكۡمَةِ وَٱلۡمَوۡعِظَةِ ٱلۡحَسَنَةِۖ وَجَٰدِلۡهُم بِٱلَّتِي هِيَ أَحۡسَنُۚ إِنَّ رَبَّكَ هُوَ أَعۡلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعۡلَمُ بِٱلۡمُهۡتَدِينَ</span><span data-script="indopak">اُدْعُ اِلٰي سَبِيْلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتِيْ هِيَ اَحْسَنُؕ اِنَّ رَبَّكَ هُوَ اَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيْلِهٖ وَهُوَ اَعْلَمُ بِالْمُهْتَدِيْنَ ۝١٢٥</span></span>
   <span lang="en">Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best. Indeed, your Lord is most knowing of who has strayed from His way, and He is most knowing of who is [rightly] guided</span>
   <span lang="ur">اے نبیؐ، اپنے رب کے راستے کی طرف دعوت دو حکمت اور عمدہ نصیحت کے ساتھ، اور لوگوں سے مباحثہ کرو ایسے طریقہ پر جو بہترین ہو تمہارا رب ہی زیادہ بہتر جانتا ہے کہ کون اس کی راہ سے بھٹکا ہوا ہے اور کون راہ راست پر ہے</span>

@@ -701,6 +701,57 @@ article.home {
       white-space: nowrap;
     }
   }
+
+  // Personalities: each figure has two numbers, the ayaat that name them and
+  // those about them that do not, as the switch on their page has them. They
+  // stand in two columns under one heading, Named and Not named, which says
+  // once what every row's numbers are. Each number keeps its words for a
+  // screen reader and with styles off; the heading is only seen.
+  li > ul:has(.not-named) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    column-gap: 0.6rem;
+
+    &::before,
+    &::after {
+      grid-row: 1;
+      padding: 0.1rem 0 0.15rem;
+      color: var(--home-faded);
+      font-size: 0.72rem;
+      font-weight: 600;
+      line-height: 1.3;
+      text-align: right;
+    }
+
+    &::before {
+      content: "Named" / "";
+      grid-column: 2;
+    }
+
+    &::after {
+      content: "Not named" / "";
+      grid-column: 3;
+    }
+
+    > li {
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: subgrid;
+    }
+
+    .count {
+      text-align: right;
+    }
+
+    .unit {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
 }
 
 // ── Listing pages: Themes, Personalities, Asma Ul Husna ─────────────────────

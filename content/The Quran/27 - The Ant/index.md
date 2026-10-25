@@ -17,12 +17,13 @@ The Ant · <span lang="ur">چیونٹی</span>
 
 > Surah 27 of 114 · Meccan · 93 ayaat · [[The Quran/26 - The Poets/index|← Ash-Shu'ara]] · [[The Quran/28 - The Stories/index|Al-Qasas →]]
 >
-> **Themes:** [[tags/story_sulayman#surah-27|Prophet Sulayman]] <span class="count">30</span> · [[tags/akhirah#surah-27|Akhirah & Judgment Day]] <span class="count">14</span> · [[tags/tawheed#surah-27|Tawheed]] <span class="count">11</span> · [[tags/knowledge#surah-27|Knowledge & Wisdom]] <span class="count">9</span> · [[tags/kufr#surah-27|Kufr]] <span class="count">9</span> · [[tags/story_salih#surah-27|Prophet Salih]] <span class="count">9</span> · [[tags/hidayah#surah-27|Guidance]] <span class="count">8</span> · [[tags/iman#surah-27|Iman]] <span class="count">8</span>
+> **Themes:** [[tags/story_sulayman#surah-27|Prophet Sulayman]] <span class="count">30</span> · [[tags/story_bilqis#surah-27|The Queen of Saba]] <span class="count">25</span> · [[tags/akhirah#surah-27|Akhirah & Judgment Day]] <span class="count">14</span> · [[tags/tawheed#surah-27|Tawheed]] <span class="count">11</span> · [[tags/knowledge#surah-27|Knowledge & Wisdom]] <span class="count">9</span> · [[tags/kufr#surah-27|Kufr]] <span class="count">9</span> · [[tags/story_salih#surah-27|Prophet Salih]] <span class="count">9</span> · [[tags/hidayah#surah-27|Guidance]] <span class="count">8</span>
 
 <details class="surah-themes">
-<summary>All 64 themes in this surah</summary>
+<summary>All 66 themes in this surah</summary>
 
 - [[tags/story_sulayman#surah-27|Prophet Sulayman]] <span lang="ur">سلیمان علیہ السلام</span> <span class="count">30 <span class="unit">ayaat</span></span>
+- [[tags/story_bilqis#surah-27|The Queen of Saba]] <span lang="ur">ملکۂ سبا</span> <span class="count">25 <span class="unit">ayaat</span></span>
 - [[tags/akhirah#surah-27|Akhirah & Judgment Day]] <span lang="ur">آخرت و یوم الحساب</span> <span class="count">14 <span class="unit">ayaat</span></span>
 - [[tags/tawheed#surah-27|Tawheed]] <span lang="ur">توحید</span> <span class="count">11 <span class="unit">ayaat</span></span>
 - [[tags/knowledge#surah-27|Knowledge & Wisdom]] <span lang="ur">علم و حکمت</span> <span class="count">9 <span class="unit">ayaat</span></span>
@@ -49,6 +50,7 @@ The Ant · <span lang="ur">چیونٹی</span>
 - [[tags/dhikr#surah-27|Dhikr & Tasbih]] <span lang="ur">ذکر و تسبیح</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/jinn#surah-27|Jinn]] <span lang="ur">جنات</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/miracles#surah-27|Miracles]] <span lang="ur">معجزات</span> <span class="count">3 <span class="unit">ayaat</span></span>
+- [[tags/story_firawn#surah-27|Fir'awn (Pharaoh)]] <span lang="ur">فرعون</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/story_muhammad#surah-27|Prophet Muhammad ﷺ]] <span lang="ur">محمد ﷺ</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/taqwa#surah-27|Taqwa]] <span lang="ur">تقویٰ</span> <span class="count">3 <span class="unit">ayaat</span></span>
 - [[tags/tawbah#surah-27|Tawbah]] <span lang="ur">توبہ و استغفار</span> <span class="count">3 <span class="unit">ayaat</span></span>
@@ -140,15 +142,15 @@ The Ant · <span lang="ur">چیونٹی</span>
 - [[27_12|12]] <span lang="ar" id="12"><span data-script="madani">وَأَدۡخِلۡ يَدَكَ فِي جَيۡبِكَ تَخۡرُجۡ بَيۡضَآءَ مِنۡ غَيۡرِ سُوٓءٖۖ فِي تِسۡعِ ءَايَٰتٍ إِلَىٰ فِرۡعَوۡنَ وَقَوۡمِهِۦٓۚ إِنَّهُمۡ كَانُواْ قَوۡمٗا فَٰسِقِينَ</span><span data-script="indopak">وَاَدْخِلْ يَدَكَ فِيْ جَيْبِكَ تَخْرُجْ بَيْضَا࢜ءَ مِنْ غَيْرِ سُوْ࢜ءٍࣞ فِيْ تِسْعِ اٰيٰتٍ اِلٰي فِرْعَوْنَ وَقَوْمِهٖؕ اِنَّهُمْ كَانُوْا قَوْمًا فٰسِقِيْنَ ۝١٢</span></span>
   <span lang="en">And put your hand into the opening of your garment [at the breast]; it will come out white without disease. [These are] among the nine signs [you will take] to Pharaoh and his people. Indeed, they have been a people defiantly disobedient</span>
   <span lang="ur">اور ذرا اپنا ہاتھ اپنے گریبان میں تو ڈالو چمکتا ہوا نکلے گا بغیر کسی تکلیف کے یہ (دو نشانیاں) نو نشانیوں میں سے ہیں فرعون اور اس کی قوم کی طرف (لے جانے کے لیے)، وہ بڑے بد کردار لوگ ہیں</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/miracles|Miracles]]
 - [[27_13|13]] <span lang="ar" id="13"><span data-script="madani">فَلَمَّا جَآءَتۡهُمۡ ءَايَٰتُنَا مُبۡصِرَةٗ قَالُواْ هَٰذَا سِحۡرٞ مُّبِينٞ</span><span data-script="indopak">فَلَمَّا جَا࢜ءَتْهُمْ اٰيٰتُنَا مُبْصِرَةً قَالُوْا هٰذَا سِحْرٌ مُّبِيْنٌ ۝١٣ۚ</span></span>
   <span lang="en">But when there came to them Our visible signs, they said, "This is obvious magic</span>
   <span lang="ur">مگر جب ہماری کھلی کھلی نشانیاں اُن لوگوں کے سامنے آئیں تو انہوں نے کہا یہ تو کھلا جادو ہے</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kufr|Kufr]]
 - [[27_14|14]] <span lang="ar" id="14"><span data-script="madani">وَجَحَدُواْ بِهَا وَٱسۡتَيۡقَنَتۡهَآ أَنفُسُهُمۡ ظُلۡمٗا وَعُلُوّٗاۚ فَٱنظُرۡ كَيۡفَ كَانَ عَٰقِبَةُ ٱلۡمُفۡسِدِينَ</span><span data-script="indopak">وَجَحَدُوْا بِهَا وَاسْتَيْقَنَتْهَا͏ٓ اَنْفُسُهُمْ ظُلْمًا وَّعُلُوًّاؕ فَانْظُرْ كَيْفَ كَانَ عَاقِبَةُ الْمُفْسِدِيْنَ ۝١٤ࣖ</span></span>
   <span lang="en">And they rejected them, while their [inner] selves were convinced thereof, out of injustice and haughtiness. So see how was the end of the corrupters</span>
   <span lang="ur">انہوں نے سراسر ظلم اور غرور کی راہ سے ان نشانیوں کا انکار کیا حالانکہ دل ان کے قائل ہو چکے تھے اب دیکھ لو کہ ان مفسدوں کا انجام کیسا ہوا</span>
-  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]] · [[tags/kufr|Kufr]]
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]] · [[tags/kufr|Kufr]]
 - [[27_15|15]] <span lang="ar" id="15"><span data-script="madani">وَلَقَدۡ ءَاتَيۡنَا دَاوُۥدَ وَسُلَيۡمَٰنَ عِلۡمٗاۖ وَقَالَا ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي فَضَّلَنَا عَلَىٰ كَثِيرٖ مِّنۡ عِبَادِهِ ٱلۡمُؤۡمِنِينَ</span><span data-script="indopak">وَلَقَدْ اٰتَيْنَا دَاوٗدَ وَسُلَيْمٰنَ عِلْمًاۚ وَقَالَا الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰي كَثِيْرٍ مِّنْ عِبَادِهِ الْمُو͏ٔ͏ْمِنِيْنَ ۝١٥</span></span>
   <span lang="en">And We had certainly given to David and Solomon knowledge, and they said, "Praise [is due] to Allah, who has favored us over many of His believing servants</span>
   <span lang="ur">(دوسری طرف) ہم نے داؤدؑ و سلیمانؑ کو علم عطا کیا اور انہوں نے کہا کہ شکر ہے اُس خدا کا جس نے ہم کو اپنے بہت سے مومن بندوں پر فضیلت عطا کی</span>
@@ -172,103 +174,103 @@ The Ant · <span lang="ur">چیونٹی</span>
 - [[27_20|20]] <span lang="ar" id="20"><span data-script="madani">وَتَفَقَّدَ ٱلطَّيۡرَ فَقَالَ مَالِيَ لَآ أَرَى ٱلۡهُدۡهُدَ أَمۡ كَانَ مِنَ ٱلۡغَآئِبِينَ</span><span data-script="indopak">وَتَفَقَّدَ الطَّيْرَ فَقَالَ مَا لِيَ لَا͏ٓ اَرَي الْهُدْهُدَؗۖ اَمْ كَانَ مِنَ الْغَا࢜ىِٕبِيْنَ ۝٢٠</span></span>
   <span lang="en">And he took attendance of the birds and said, "Why do I not see the hoopoe - or is he among the absent</span>
   <span lang="ur">(ایک اور موقع پر) سلیمانؑ نے پرندوں کا جائزہ لیا اور کہا “کیا بات ہے کہ میں فلاں ہُد ہُد کو نہیں دیکھ رہا ہوں کیا وہ کہیں غائب ہو گیا ہے؟</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/animals|Animals]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/animals|Animals]] · [[tags/leadership|Leadership & Authority]]
 - [[27_21|21]] <span lang="ar" id="21"><span data-script="madani">لَأُعَذِّبَنَّهُۥ عَذَابٗا شَدِيدًا أَوۡ لَأَاْذۡبَحَنَّهُۥٓ أَوۡ لَيَأۡتِيَنِّي بِسُلۡطَٰنٖ مُّبِينٖ</span><span data-script="indopak">لَاُعَذِّبَنَّهٗ عَذَابًا شَدِيْدًا اَوْ لَاَاذْبَحَنَّهٗٓ اَوْ لَيَاْتِيَنِّيْ بِسُلْطٰنٍ مُّبِيْنٍ ۝٢١</span></span>
   <span lang="en">I will surely punish him with a severe punishment or slaughter him unless he brings me clear authorization</span>
   <span lang="ur">میں اسے سخت سزا دوں گا، یا ذبح کر دوں گا، ورنہ اسے میرے سامنے معقول وجہ پیش کرنی ہو گی</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/leadership|Leadership & Authority]] · [[tags/adl|Adl]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/leadership|Leadership & Authority]] · [[tags/adl|Adl]]
 - [[27_22|22]] <span lang="ar" id="22"><span data-script="madani">فَمَكَثَ غَيۡرَ بَعِيدٖ فَقَالَ أَحَطتُ بِمَا لَمۡ تُحِطۡ بِهِۦ وَجِئۡتُكَ مِن سَبَإِۭ بِنَبَإٖ يَقِينٍ</span><span data-script="indopak">فَمَكَثَ غَيْرَ بَعِيْدٍ فَقَالَ اَحَطْتُّ بِمَا لَمْ تُحِطْ بِهٖ وَجِي͏ٔ͏ْتُكَ مِنْ سَبَاٍۭ بِنَبَاٍ يَّقِيْنٍ ۝٢٢</span></span>
   <span lang="en">But the hoopoe stayed not long and said, "I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news</span>
   <span lang="ur">کچھ زیادہ دیر نہ گزری تھی کہ اُس نے آ کر کہا "“میں نے وہ معلومات حاصل کی ہیں جو آپ کے علم میں نہیں ہیں میں سَبا کے متعلق یقینی اطلاع لے کر آیا ہوں</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/animals|Animals]] · [[tags/knowledge|Knowledge & Wisdom]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/animals|Animals]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[27_23|23]] <span lang="ar" id="23"><span data-script="madani">إِنِّي وَجَدتُّ ٱمۡرَأَةٗ تَمۡلِكُهُمۡ وَأُوتِيَتۡ مِن كُلِّ شَيۡءٖ وَلَهَا عَرۡشٌ عَظِيمٞ</span><span data-script="indopak">اِنِّيْ وَجَدْتُّ امْرَاَةً تَمْلِكُهُمْ وَاُوْتِيَتْ مِنْ كُلِّ شَيْءٍ وَّلَهَا عَرْشٌ عَظِيْمٌ ۝٢٣</span></span>
   <span lang="en">Indeed, I found [there] a woman ruling them, and she has been given of all things, and she has a great throne</span>
   <span lang="ur">میں نے وہاں ایک عورت دیکھی جو اس قوم کی حکمران ہے اُس کو ہر طرح کا ساز و سامان بخشا گیا ہے اور اس کا تخت بڑا عظیم الشان ہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/women|Women]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/women|Women]] · [[tags/leadership|Leadership & Authority]]
 - [[27_24|24]] <span lang="ar" id="24"><span data-script="madani">وَجَدتُّهَا وَقَوۡمَهَا يَسۡجُدُونَ لِلشَّمۡسِ مِن دُونِ ٱللَّهِ وَزَيَّنَ لَهُمُ ٱلشَّيۡطَٰنُ أَعۡمَٰلَهُمۡ فَصَدَّهُمۡ عَنِ ٱلسَّبِيلِ فَهُمۡ لَا يَهۡتَدُونَ</span><span data-script="indopak">وَجَدْتُّهَا وَقَوْمَهَا يَسْجُدُوْنَ لِلشَّمْسِ مِنْ دُوْنِ اللّٰهِ وَزَيَّنَ لَهُمُ الشَّيْطٰنُ اَعْمَالَهُمْ فَصَدَّهُمْ عَنِ السَّبِيْلِ فَهُمْ لَا يَهْتَدُوْنَ ۝٢٤ۙ</span></span>
   <span lang="en">I found her and her people prostrating to the sun instead of Allah, and Satan has made their deeds pleasing to them and averted them from [His] way, so they are not guided</span>
   <span lang="ur">میں نے دیکھا ہے کہ وہ اور اس کی قوم اللہ کے بجائے سورج کے آگے سجدہ کرتی ہے" شیطان نے ان کے اعمال ان کے لیے خوشنما بنا دیے اور انہیں شاہراہ سے روک دیا، اس وجہ سے وہ یہ سیدھا راستہ نہیں پاتے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/shirk|Shirk]] · [[tags/shaytan|Shaytan]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/shirk|Shirk]] · [[tags/shaytan|Shaytan]]
 - [[27_25|25]] <span lang="ar" id="25"><span data-script="madani">أَلَّاۤ يَسۡجُدُواْۤ لِلَّهِ ٱلَّذِي يُخۡرِجُ ٱلۡخَبۡءَ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَيَعۡلَمُ مَا تُخۡفُونَ وَمَا تُعۡلِنُونَ</span><span data-script="indopak">اَلَّا يَسْجُدُوْا لِلّٰهِ الَّذِيْ يُخْرِجُ الْخَبْءَ فِي السَّمٰوٰتِ وَالْاَرْضِ وَيَعْلَمُ مَا تُخْفُوْنَ وَمَا تُعْلِنُوْنَ ۝٢٥</span></span>
   <span lang="en">[And] so they do not prostrate to Allah, who brings forth what is hidden within the heavens and the earth and knows what you conceal and what you declare</span>
   <span lang="ur">کہ اُس خدا کو سجدہ کریں جو آسمانوں اور زمین کی پوشیدہ چیزیں نکالتا ہے اور وہ سب کچھ جانتا ہے جسے تم لوگ چھپاتے ہو اور ظاہر کرتے ہو</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[27_26|26]] <span lang="ar" id="26"><span data-script="madani">ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ۩</span><span data-script="indopak">اَللّٰهُ لَا͏ٓ اِلٰهَ اِلَّا هُوَ رَبُّ الْعَرْشِ الْعَظِيْمِ ۝٢٦ࣛ</span></span>
   <span lang="en">Allah - there is no deity except Him, Lord of the Great Throne</span>
   <span lang="ur">اللہ کہ جس کے سوا کوئی مستحقِ عبادت نہیں، جو عرش عظیم کا مالک ہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/sajdah_tilawah|Sajdah Ayaat]] · [[tags/tawheed|Tawheed]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/sajdah_tilawah|Sajdah Ayaat]] · [[tags/tawheed|Tawheed]]
 - [[27_27|27]] <span lang="ar" id="27"><span data-script="madani">۞قَالَ سَنَنظُرُ أَصَدَقۡتَ أَمۡ كُنتَ مِنَ ٱلۡكَٰذِبِينَ</span><span data-script="indopak">قَالَ سَنَنْظُرُ اَصَدَقْتَ اَمْ كُنْتَ مِنَ الْكٰذِبِيْنَ ۝٢٧</span></span>
   <span lang="en">[Solomon] said, "We will see whether you were truthful or were of the liars</span>
   <span lang="ur">سلیمانؑ نے کہا "ابھی ہم دیکھے لیتے ہیں کہ تو نے سچ کہا ہے یا تو جھوٹ بولنے والوں میں سے ہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/sidq|Sidq]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/sidq|Sidq]]
 - [[27_28|28]] <span lang="ar" id="28"><span data-script="madani">ٱذۡهَب بِّكِتَٰبِي هَٰذَا فَأَلۡقِهۡ إِلَيۡهِمۡ ثُمَّ تَوَلَّ عَنۡهُمۡ فَٱنظُرۡ مَاذَا يَرۡجِعُونَ</span><span data-script="indopak">اِذْهَبْ بِّكِتٰبِيْ هٰذَا فَاَلْقِهْ اِلَيْهِمْ ثُمَّ تَوَلَّ عَنْهُمْ فَانْظُرْ مَاذَا يَرْجِعُوْنَ ۝٢٨</span></span>
   <span lang="en">Take this letter of mine and deliver it to them. Then leave them and see what [answer] they will return</span>
   <span lang="ur">میرا یہ خط لے جا اور اسے ان لوگوں کی طرف ڈال دے، پھر الگ ہٹ کر دیکھ کہ وہ کیا رد عمل ظاہر کرتے ہیں</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dawah|Da'wah]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/dawah|Da'wah]]
 - [[27_29|29]] <span lang="ar" id="29"><span data-script="madani">قَالَتۡ يَـٰٓأَيُّهَا ٱلۡمَلَؤُاْ إِنِّيٓ أُلۡقِيَ إِلَيَّ كِتَٰبٞ كَرِيمٌ</span><span data-script="indopak">قَالَتْ يٰٓاَيُّهَا الْمَلَو͏ٔ͏ُا اِنِّيْٓ اُلْقِيَ اِلَيَّ كِتٰبٌ كَرِيْمٌ ۝٢٩</span></span>
   <span lang="en">She said, "O eminent ones, indeed, to me has been delivered a noble letter</span>
   <span lang="ur">ملکہ بولی "اے اہلِ دربار، میری طرف ایک بڑا اہم خط پھینکا گیا ہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/women|Women]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/women|Women]]
 - [[27_30|30]] <span lang="ar" id="30"><span data-script="madani">إِنَّهُۥ مِن سُلَيۡمَٰنَ وَإِنَّهُۥ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">اِنَّهٗ مِنْ سُلَيْمٰنَ وَاِنَّهٗ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝٣٠ۙ</span></span>
   <span lang="en">Indeed, it is from Solomon, and indeed, it reads: 'In the name of Allah, the Entirely Merciful, the Especially Merciful</span>
   <span lang="ur">وہ سلیمانؑ کی جانب سے ہے اور اللہ رحمٰن و رحیم کے نام سے شروع کیا گیا ہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dawah|Da'wah]] · [[tags/rahmah|Mercy & Forgiveness]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/dawah|Da'wah]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[27_31|31]] <span lang="ar" id="31"><span data-script="madani">أَلَّا تَعۡلُواْ عَلَيَّ وَأۡتُونِي مُسۡلِمِينَ</span><span data-script="indopak">اَلَّا تَعْلُوْا عَلَيَّ وَاْتُوْنِيْ مُسْلِمِيْنَ ۝٣١ࣖ</span></span>
   <span lang="en">Be not haughty with me but come to me in submission [as Muslims]</span>
   <span lang="ur">مضمون یہ ہے کہ “میرے مقابلے میں سرکشی نہ کرو اور مسلم ہو کر میرے پاس حاضر ہو جاؤ</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dawah|Da'wah]] · [[tags/kibr|Arrogance & Humility]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/dawah|Da'wah]] · [[tags/kibr|Arrogance & Humility]]
 - [[27_32|32]] <span lang="ar" id="32"><span data-script="madani">قَالَتۡ يَـٰٓأَيُّهَا ٱلۡمَلَؤُاْ أَفۡتُونِي فِيٓ أَمۡرِي مَا كُنتُ قَاطِعَةً أَمۡرًا حَتَّىٰ تَشۡهَدُونِ</span><span data-script="indopak">قَالَتْ يٰٓاَيُّهَا الْمَلَو͏ٔ͏ُا اَفْتُوْنِيْ فِيْٓ اَمْرِيْۚ مَا كُنْتُ قَاطِعَةً اَمْرًا حَتّٰي تَشْهَدُوْنِ ۝٣٢</span></span>
   <span lang="en">She said, "O eminent ones, advise me in my affair. I would not decide a matter until you witness [for] me</span>
   <span lang="ur">(خط سُنا کر) ملکہ نے کہا "“اے سردارانِ قوم میرے اس معاملے میں مجھے مشورہ دو، میں کسی معاملہ کا فیصلہ تمہارے بغیر نہیں کرتی ہوں</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/shura|Shura]] · [[tags/women|Women]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/shura|Shura]] · [[tags/women|Women]] · [[tags/leadership|Leadership & Authority]]
 - [[27_33|33]] <span lang="ar" id="33"><span data-script="madani">قَالُواْ نَحۡنُ أُوْلُواْ قُوَّةٖ وَأُوْلُواْ بَأۡسٖ شَدِيدٖ وَٱلۡأَمۡرُ إِلَيۡكِ فَٱنظُرِي مَاذَا تَأۡمُرِينَ</span><span data-script="indopak">قَالُوْا نَحْنُ اُولُوْا قُوَّةٍ وَّاُولُوْا بَاْسٍ شَدِيْدٍ࣢ۙ وَّالْاَمْرُ اِلَيْكِ فَانْظُرِيْ مَاذَا تَاْمُرِيْنَ ۝٣٣</span></span>
   <span lang="en">They said, "We are men of strength and of great military might, but the command is yours, so see what you will command</span>
   <span lang="ur">اُنہوں نے جواب دیا "ہم طاقت ور اور لڑنے والے لوگ ہیں آگے فیصلہ آپ کے ہاتھ میں ہے آپ خود دیکھ لیں کہ آپ کو کیا حکم دینا ہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/shura|Shura]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/shura|Shura]] · [[tags/leadership|Leadership & Authority]]
 - [[27_34|34]] <span lang="ar" id="34"><span data-script="madani">قَالَتۡ إِنَّ ٱلۡمُلُوكَ إِذَا دَخَلُواْ قَرۡيَةً أَفۡسَدُوهَا وَجَعَلُوٓاْ أَعِزَّةَ أَهۡلِهَآ أَذِلَّةٗۚ وَكَذَٰلِكَ يَفۡعَلُونَ</span><span data-script="indopak">قَالَتْ اِنَّ الْمُلُوْكَ اِذَا دَخَلُوْا قَرْيَةً اَفْسَدُوْهَا وَجَعَلُوْٓا اَعِزَّةَ اَهْلِهَا͏ٓ اَذِلَّةًۚ وَكَذٰلِكَ يَفْعَلُوْنَ ۝٣٤</span></span>
   <span lang="en">She said, "Indeed kings - when they enter a city, they ruin it and render the honored of its people humbled. And thus do they do</span>
   <span lang="ur">ملکہ نے کہا کہ "بادشاہ جب کسی مُلک میں گھس آتے ہیں تو اسے خراب اور اس کے عزت والوں کو ذلیل کر دیتے ہیں یہی کچھ وہ کیا کرتے ہیں</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/leadership|Leadership & Authority]] · [[tags/oppression|Oppression]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/leadership|Leadership & Authority]] · [[tags/oppression|Oppression]]
 - [[27_35|35]] <span lang="ar" id="35"><span data-script="madani">وَإِنِّي مُرۡسِلَةٌ إِلَيۡهِم بِهَدِيَّةٖ فَنَاظِرَةُۢ بِمَ يَرۡجِعُ ٱلۡمُرۡسَلُونَ</span><span data-script="indopak">وَاِنِّيْ مُرْسِلَةٌ اِلَيْهِمْ بِهَدِيَّةٍ فَنٰظِرَةٌۢ بِمَ يَرْجِعُ الْمُرْسَلُوْنَ ۝٣٥</span></span>
   <span lang="en">But indeed, I will send to them a gift and see with what [reply] the messengers will return</span>
   <span lang="ur">میں اِن لوگوں کی طرف ایک ہدیہ بھیجتی ہوں، پھر دیکھتی ہوں کہ میرے ایلچی کیا جواب لے کر پلٹتے ہیں</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/leadership|Leadership & Authority]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/leadership|Leadership & Authority]]
 - [[27_36|36]] <span lang="ar" id="36"><span data-script="madani">فَلَمَّا جَآءَ سُلَيۡمَٰنَ قَالَ أَتُمِدُّونَنِ بِمَالٖ فَمَآ ءَاتَىٰنِۦَ ٱللَّهُ خَيۡرٞ مِّمَّآ ءَاتَىٰكُمۚ بَلۡ أَنتُم بِهَدِيَّتِكُمۡ تَفۡرَحُونَ</span><span data-script="indopak">فَلَمَّا جَا࢜ءَ سُلَيْمٰنَ قَالَ اَتُمِدُّوْنَنِ بِمَالٍؗ فَمَا͏ٓ اٰتٰىنِۦَ اللّٰهُ خَيْرٌ مِّمَّا͏ٓ اٰتٰىكُمْۚ بَلْ اَنْتُمْ بِهَدِيَّتِكُمْ تَفْرَحُوْنَ ۝٣٦</span></span>
   <span lang="en">So when they came to Solomon, he said, "Do you provide me with wealth? But what Allah has given me is better than what He has given you. Rather, it is you who rejoice in your gift</span>
   <span lang="ur">جب وہ (ملکہ کا سفیر) سلیمانؑ کے ہاں پہنچا تو اس نے کہا "کیا تم لوگ مال سے میری مدد کرنا چاہتے ہو؟ جو کچھ خدا نے مجھے دے رکھا ہے وہ اس سے بہت زیادہ ہے جو تمہیں دیا ہے تمہارا ہدیہ تمہی کو مبارک رہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]]
 - [[27_37|37]] <span lang="ar" id="37"><span data-script="madani">ٱرۡجِعۡ إِلَيۡهِمۡ فَلَنَأۡتِيَنَّهُم بِجُنُودٖ لَّا قِبَلَ لَهُم بِهَا وَلَنُخۡرِجَنَّهُم مِّنۡهَآ أَذِلَّةٗ وَهُمۡ صَٰغِرُونَ</span><span data-script="indopak">اِرْجِعْ اِلَيْهِمْ فَلَنَاْتِيَنَّهُمْ بِجُنُوْدٍ لَّا قِبَلَ لَهُمْ بِهَا وَلَنُخْرِجَنَّهُمْ مِّنْهَا͏ٓ اَذِلَّةً وَّهُمْ صٰغِرُوْنَ ۝٣٧</span></span>
   <span lang="en">Return to them, for we will surely come to them with soldiers that they will be powerless to encounter, and we will surely expel them therefrom in humiliation, and they will be debased</span>
   <span lang="ur">(اے سفیر) واپس جا اپنے بھیجنے والوں کی طرف ہم ان پر ایسے لشکر لے کر آئیں گے جن کا مقابلہ وہ نہ کر سکیں گے اور ہم انہیں ایسی ذلت کے ساتھ وہاں سے نکالیں گے کہ وہ خوار ہو کر رہ جائیں گے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/conflict|War, Ethics & Peace]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/conflict|War, Ethics & Peace]]
 - [[27_38|38]] <span lang="ar" id="38"><span data-script="madani">قَالَ يَـٰٓأَيُّهَا ٱلۡمَلَؤُاْ أَيُّكُمۡ يَأۡتِينِي بِعَرۡشِهَا قَبۡلَ أَن يَأۡتُونِي مُسۡلِمِينَ</span><span data-script="indopak">قَالَ يٰٓاَيُّهَا الْمَلَو͏ٔ͏ُا اَيُّكُمْ يَاْتِيْنِيْ بِعَرْشِهَا قَبْلَ اَنْ يَّاْتُوْنِيْ مُسْلِمِيْنَ ۝٣٨</span></span>
   <span lang="en">[Solomon] said, "O assembly [of jinn], which of you will bring me her throne before they come to me in submission</span>
   <span lang="ur">سلیمانؑ نے کہا "“اے اہل دربار، تم میں سے کون اس کا تخت میرے پاس لاتا ہے قبل اس کے کہ وہ لوگ مطیع ہو کر میرے پاس حاضر ہوں؟</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/jinn|Jinn]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/jinn|Jinn]]
 - [[27_39|39]] <span lang="ar" id="39"><span data-script="madani">قَالَ عِفۡرِيتٞ مِّنَ ٱلۡجِنِّ أَنَا۠ ءَاتِيكَ بِهِۦ قَبۡلَ أَن تَقُومَ مِن مَّقَامِكَۖ وَإِنِّي عَلَيۡهِ لَقَوِيٌّ أَمِينٞ</span><span data-script="indopak">قَالَ عِفْرِيْتٌ مِّنَ الْجِنِّ اَنَا اٰتِيْكَ بِهٖ قَبْلَ اَنْ تَقُوْمَ مِنْ مَّقَامِكَۚ وَاِنِّيْ عَلَيْهِ لَقَوِيٌّ اَمِيْنٌ ۝٣٩</span></span>
   <span lang="en">A powerful one from among the jinn said, "I will bring it to you before you rise from your place, and indeed, I am for this [task] strong and trustworthy</span>
   <span lang="ur">جنوں میں سے ایک قوی ہیکل نے عرض کیا "میں اسے حاضر کر دوں گا قبل اس کے کہ آپ اپنی جگہ سے اٹھیں میں اس کی طاقت رکھتا ہوں اور امانتدار ہوں</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/jinn|Jinn]] · [[tags/amanah|Amanah & Promises]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/jinn|Jinn]] · [[tags/amanah|Amanah & Promises]]
 - [[27_40|40]] <span lang="ar" id="40"><span data-script="madani">قَالَ ٱلَّذِي عِندَهُۥ عِلۡمٞ مِّنَ ٱلۡكِتَٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبۡلَ أَن يَرۡتَدَّ إِلَيۡكَ طَرۡفُكَۚ فَلَمَّا رَءَاهُ مُسۡتَقِرًّا عِندَهُۥ قَالَ هَٰذَا مِن فَضۡلِ رَبِّي لِيَبۡلُوَنِيٓ ءَأَشۡكُرُ أَمۡ أَكۡفُرُۖ وَمَن شَكَرَ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ رَبِّي غَنِيّٞ كَرِيمٞ</span><span data-script="indopak">قَالَ الَّذِيْ عِنْدَهٗ عِلْمٌ مِّنَ الْكِتٰبِ اَنَا اٰتِيْكَ بِهٖ قَبْلَ اَنْ يَّرْتَدَّ اِلَيْكَ طَرْفُكَؕ فَلَمَّا رَاٰهُ مُسْتَقِرًّا عِنْدَهٗ قَالَ هٰذَا مِنْ فَضْلِ رَبِّيْࣞۖ لِيَبْلُوَنِيْٓ ءَاَشْكُرُ اَمْ اَكْفُرُؕ وَمَنْ شَكَرَ فَاِنَّمَا يَشْكُرُ لِنَفْسِهٖۚ وَمَنْ كَفَرَ فَاِنَّ رَبِّيْ غَنِيٌّ كَرِيْمٌ ۝٤٠</span></span>
   <span lang="en">Said one who had knowledge from the Scripture, "I will bring it to you before your glance returns to you." And when [Solomon] saw it placed before him, he said, "This is from the favor of my Lord to test me whether I will be grateful or ungrateful. And whoever is grateful - his gratitude is only for [the benefit of] himself. And whoever is ungrateful - then indeed, my Lord is Free of need and Generous</span>
   <span lang="ur">جس شخص کے پاس کتاب کا علم تھا وہ بولا "میں آپ کی پلک جھپکنے سے پہلے اسے لائے دیتا ہوں" جونہی کہ سلیمانؑ نے وہ تخت اپنے پاس رکھا ہوا دیکھا، وہ پکار اٹھا "یہ میرے رب کا فضل ہے تاکہ وہ مجھے آزمائے کہ میں شکر کرتا ہوں یا کافر نعمت بن جاتا ہوں اور جو کوئی شکر کرتا ہے اس کا شکر اس کے اپنے ہی لیے مفید ہے، ورنہ کوئی ناشکری کرے تو میرا رب بے نیاز اور اپنی ذات میں آپ بزرگ ہے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/shukr|Shukr]] · [[tags/trial_test|Trials & Tests]] · [[tags/miracles|Miracles]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/shukr|Shukr]] · [[tags/trial_test|Trials & Tests]] · [[tags/miracles|Miracles]]
 - [[27_41|41]] <span lang="ar" id="41"><span data-script="madani">قَالَ نَكِّرُواْ لَهَا عَرۡشَهَا نَنظُرۡ أَتَهۡتَدِيٓ أَمۡ تَكُونُ مِنَ ٱلَّذِينَ لَا يَهۡتَدُونَ</span><span data-script="indopak">قَالَ نَكِّرُوْا لَهَا عَرْشَهَا نَنْظُرْ اَتَهْتَدِيْٓ اَمْ تَكُوْنُ مِنَ الَّذِيْنَ لَا يَهْتَدُوْنَ ۝٤١</span></span>
   <span lang="en">He said, "Disguise for her her throne; we will see whether she will be guided [to truth] or will be of those who is not guided</span>
   <span lang="ur">سلیمانؑ نے کہا "انجان طریقے سے اس کا تخت اس کے سامنے رکھ دو، دیکھیں وہ صحیح بات تک پہنچتی ہے یا اُن لوگوں میں سے ہے جو راہِ راست نہیں پاتے</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/hidayah|Guidance]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/hidayah|Guidance]]
 - [[27_42|42]] <span lang="ar" id="42"><span data-script="madani">فَلَمَّا جَآءَتۡ قِيلَ أَهَٰكَذَا عَرۡشُكِۖ قَالَتۡ كَأَنَّهُۥ هُوَۚ وَأُوتِينَا ٱلۡعِلۡمَ مِن قَبۡلِهَا وَكُنَّا مُسۡلِمِينَ</span><span data-script="indopak">فَلَمَّا جَا࢜ءَتْ قِيْلَ اَهٰكَذَا عَرْشُكِؕ قَالَتْ كَاَنَّهٗ هُوَۚ وَاُوْتِيْنَا الْعِلْمَ مِنْ قَبْلِهَا وَكُنَّا مُسْلِمِيْنَ ۝٤٢</span></span>
   <span lang="en">So when she arrived, it was said [to her], "Is your throne like this?" She said, "[It is] as though it was it." [Solomon said], "And we were given knowledge before her, and we have been Muslims [in submission to Allah]</span>
   <span lang="ur">ملکہ جب حاضر ہوئی تو اس سے کہا گیا کیا تیرا تخت ایسا ہی ہے؟ وہ کہنے لگی "یہ تو گویا وہی ہے ہم تو پہلے ہی جان گئے تھے اور ہم نے سرِ اطاعت جھکا دیا تھا (یا ہم مسلم ہو چکے تھے)</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/iman|Iman]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/iman|Iman]]
 - [[27_43|43]] <span lang="ar" id="43"><span data-script="madani">وَصَدَّهَا مَا كَانَت تَّعۡبُدُ مِن دُونِ ٱللَّهِۖ إِنَّهَا كَانَتۡ مِن قَوۡمٖ كَٰفِرِينَ</span><span data-script="indopak">وَصَدَّهَا مَا كَانَتْ تَّعْبُدُ مِنْ دُوْنِ اللّٰهِؕ اِنَّهَا كَانَتْ مِنْ قَوْمٍ كٰفِرِيْنَ ۝٤٣</span></span>
   <span lang="en">And that which she was worshipping other than Allah had averted her [from submission to Him]. Indeed, she was from a disbelieving people</span>
   <span lang="ur">اُس کو (ایمان لانے سے) جس چیز نے روک رکھا تھا وہ اُن معبودوں کی عبادت تھی جنہیں وہ اللہ کے سوا پوجتی تھی، کیونکہ وہ ایک کافر قوم سے تھی</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/shirk|Shirk]] · [[tags/women|Women]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/shirk|Shirk]] · [[tags/women|Women]]
 - [[27_44|44]] <span lang="ar" id="44"><span data-script="madani">قِيلَ لَهَا ٱدۡخُلِي ٱلصَّرۡحَۖ فَلَمَّا رَأَتۡهُ حَسِبَتۡهُ لُجَّةٗ وَكَشَفَتۡ عَن سَاقَيۡهَاۚ قَالَ إِنَّهُۥ صَرۡحٞ مُّمَرَّدٞ مِّن قَوَارِيرَۗ قَالَتۡ رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي وَأَسۡلَمۡتُ مَعَ سُلَيۡمَٰنَ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ</span><span data-script="indopak">قِيْلَ لَهَا ادْخُلِي الصَّرْحَۚ فَلَمَّا رَاَتْهُ حَسِبَتْهُ لُجَّةً وَّكَشَفَتْ عَنْ سَاقَيْهَاؕ قَالَ اِنَّهٗ صَرْحٌ مُّمَرَّدٌ مِّنْ قَوَارِيْرَ࣢ؕ قَالَتْ رَبِّ اِنِّيْ ظَلَمْتُ نَفْسِيْ وَاَسْلَمْتُ مَعَ سُلَيْمٰنَ لِلّٰهِ رَبِّ الْعٰلَمِيْنَ ۝٤٤ࣖ</span></span>
   <span lang="en">She was told, "Enter the palace." But when she saw it, she thought it was a body of water and uncovered her shins [to wade through]. He said, "Indeed, it is a palace [whose floor is] made smooth with glass." She said, "My Lord, indeed I have wronged myself, and I submit with Solomon to Allah, Lord of the worlds</span>
   <span lang="ur">اس سے کہا گیا کہ محل میں داخل ہو اس نے جو دیکھا تو سمجھی کہ پانی کا حوض ہے اور اترنے کے لیے اس نے اپنے پائنچے اٹھا لیے سلیمانؑ نے کہا یہ شیشے کا چکنا فرش ہے اس پر وہ پکار اٹھی "اے میرے رب، (آج تک) میں اپنے نفس پر بڑا ظلم کرتی رہی، اور اب میں نے سلیمانؑ کے ساتھ اللہ رب العالمین کی اطاعت قبول کر لی</span>
-  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/women|Women]] · [[tags/tawbah|Tawbah]] · [[tags/iman|Iman]]
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/women|Women]] · [[tags/tawbah|Tawbah]] · [[tags/iman|Iman]]
 - [[27_45|45]] <span lang="ar" id="45"><span data-script="madani">وَلَقَدۡ أَرۡسَلۡنَآ إِلَىٰ ثَمُودَ أَخَاهُمۡ صَٰلِحًا أَنِ ٱعۡبُدُواْ ٱللَّهَ فَإِذَا هُمۡ فَرِيقَانِ يَخۡتَصِمُونَ</span><span data-script="indopak">وَلَقَدْ اَرْسَلْنَا͏ٓ اِلٰي ثَمُوْدَ اَخَاهُمْ صٰلِحًا اَنِ اعْبُدُوا اللّٰهَ فَاِذَا هُمْ فَرِيْقٰنِ يَخْتَصِمُوْنَ ۝٤٥</span></span>
   <span lang="en">And We had certainly sent to Thamud their brother Salih, [saying], "Worship Allah," and at once they were two parties conflicting</span>
   <span lang="ur">اور ثمود کی طرف ہم نے اُن کے بھائی صالح کو (یہ پیغام دے کر) بھیجا کہ اللہ کی بندگی کرو، تو یکایک وہ دو متخاصم فریق بن گئے</span>

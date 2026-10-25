@@ -72,7 +72,7 @@ Your good deeds are preserved — not one moment of sincerity is lost. And the p
 ### <span class="num">34</span> Sheba <span lang="ar">سبإ</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[34_21|34:21]] <span lang="en">And he had over them no authority except [it was decreed] that We might make evident who believes in the Hereafter from who is thereof in doubt. And your Lord, over all things, is Guardian</span>
-  [[tags/shaytan|Shaytan]] · [[tags/trial_test|Trials & Tests]] · [[tags/akhirah|Akhirah & Judgment Day]]
+  [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/trial_test|Trials & Tests]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 ### <span class="num">41</span> Explained in Detail <span lang="ar">فصلت</span> <span class="count">1 <span class="unit">ayah</span></span>
 
