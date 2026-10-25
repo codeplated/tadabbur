@@ -53,7 +53,7 @@ Mentioned in 2:102 in the context of correcting the falsehood that Sulayman prac
 
 ## Mentioned in Quran
 
-This ayah names Harut and Marut in the Arabic.
+This ayah names Harut and Marut in the Arabic, as Harut once and Marut once.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -61,7 +61,7 @@ Born without a father to Maryam bint Imran — a miracle. Spoke in the cradle (1
 
 ## Mentioned in Quran
 
-**Named** in 31 ayaat: the Arabic names Isa. **Not named** in 36 ayaat: the ayah is about Isa, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 31 ayaat: the Arabic names Isa, as Isa 25 times and al-Masih 11 times. **Not named** in 36 ayaat: the ayah is about Isa, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 

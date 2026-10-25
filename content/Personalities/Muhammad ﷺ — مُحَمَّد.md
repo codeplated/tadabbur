@@ -60,7 +60,7 @@ The final prophet and messenger of Allah. Born in Makkah, the city of Ibrahim. N
 
 ## Mentioned in Quran
 
-**Named** in 5 ayaat: the Arabic names Muhammad ﷺ. **Not named** in 277 ayaat: the ayah is about Muhammad ﷺ, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 5 ayaat: the Arabic names Muhammad ﷺ, as Muhammad 4 times and Ahmad once. **Not named** in 277 ayaat: the ayah is about Muhammad ﷺ, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">6 <span class="unit">ayaat</span></span>
 

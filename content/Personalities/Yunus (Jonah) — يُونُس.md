@@ -56,7 +56,7 @@ Sent to the people of Nineveh. Left them in frustration before receiving permiss
 
 ## Mentioned in Quran
 
-**Named** in 6 ayaat: the Arabic names Yunus. **Not named** in 12 ayaat: the ayah is about Yunus, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 6 ayaat: the Arabic names Yunus, as Yunus 4 times, Dhun-Nun once and Sahib al-Hut once. **Not named** in 12 ayaat: the ayah is about Yunus, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 

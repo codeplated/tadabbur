@@ -52,7 +52,7 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
-**Named** in 3 ayaat: the Arabic names Ilyas. **Not named** in 8 ayaat: the ayah is about Ilyas, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 3 ayaat: the Arabic names Ilyas, as Ilyas twice and Il-Yasin once. **Not named** in 8 ayaat: the ayah is about Ilyas, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 

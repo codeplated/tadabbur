@@ -55,7 +55,7 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
 
 ## Mentioned in Quran
 
-**Named** in 12 ayaat: the Arabic names the people of Lut. **Not named** in 78 ayaat: the ayah is about the people of Lut, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 12 ayaat: the Arabic names the people of Lut, as the people of Lut 7 times, the family of Lut 4 times and the brothers of Lut once. **Not named** in 78 ayaat: the ayah is about the people of Lut, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
