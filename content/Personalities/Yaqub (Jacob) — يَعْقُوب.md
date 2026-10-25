@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 یعقوب علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Patriarch era, Canaan · [[#Mentioned in Quran|43 ayaat in 10 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Patriarch era, Canaan · [[#Mentioned in Quran|46 ayaat in 10 surahs]]
 >
 > **Also known as:** Jacob, Israel, Abu Yusuf
 >
@@ -59,7 +59,7 @@ Son of Ishaq, father of twelve sons including Yusuf. Warned Yusuf not to tell hi
 
 ## Mentioned in Quran
 
-**Named** in 15 ayaat: the Arabic names Yaqub. **Not named** in 28 ayaat: the ayah is about Yaqub, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 16 ayaat: the Arabic names Yaqub. **Not named** in 30 ayaat: the ayah is about Yaqub, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
@@ -72,10 +72,12 @@ Son of Ishaq, father of twelve sons including Yusuf. Warned Yusuf not to tell hi
 - [[2_140|2:140]] <span class="named">Named</span> <span lang="en">Or do you say that Abraham and Ishmael and Isaac and Jacob and the Descendants were Jews or Christians? Say, "Are you more knowing or is Allah?" And who is more unjust than one who conceals a testimony he has from Allah? And Allah is not unaware of what you do</span>
   [[tags/ahl_al_kitab|People of the Book]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/sidq|Sidq]]
 
-### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[3_84|3:84]] <span class="named">Named</span> <span lang="en">Say, "We have believed in Allah and in what was revealed to us and what was revealed to Abraham, Ishmael, Isaac, Jacob, and the Descendants, and in what was given to Moses and Jesus and to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [submitting] to Him</span>
   [[tags/iman|Iman]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]]
+- [[3_93|3:93]] <span lang="en">All food was lawful to the Children of Israel except what Israel had made unlawful to himself before the Torah was revealed. Say, [O Muhammad], "So bring the Torah and recite it, if you should be truthful</span>
+  [[tags/food_halal|Halal & Haram Food]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/story_yaqub|Prophet Yaqub]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -92,7 +94,7 @@ Son of Ishaq, father of twelve sons including Yusuf. Warned Yusuf not to tell hi
 - [[11_71|11:71]] <span class="named">Named</span> <span lang="en">And his Wife was standing, and she smiled. Then We gave her good tidings of Isaac and after Isaac, Jacob</span>
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/women|Women]]
 
-### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">30 <span class="unit">ayaat</span></span>
+### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">32 <span class="unit">ayaat</span></span>
 
 - [[12_4|12:4]] <span lang="en">[Of these stories mention] when Joseph said to his father, "O my father, indeed I have seen [in a dream] eleven stars and the sun and the moon; I saw them prostrating to me</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]]
@@ -118,6 +120,8 @@ Son of Ishaq, father of twelve sons including Yusuf. Warned Yusuf not to tell hi
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
 - [[12_18|12:18]] <span lang="en">And they brought upon his shirt false blood. [Jacob] said, "Rather, your souls have enticed you to something, so patience is most fitting. And Allah is the one sought for help against that which you describe</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/sabr|Sabr]] · [[tags/tawakkul|Tawakkul]] · [[tags/grief_loss|Grief & Loss]]
+- [[12_38|12:38]] <span class="named">Named</span> <span lang="en">And I have followed the religion of my fathers, Abraham, Isaac and Jacob. And it was not for us to associate anything with Allah. That is from the favor of Allah upon us and upon the people, but most of the people are not grateful</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawheed|Tawheed]] · [[tags/shukr|Shukr]] · [[tags/prophethood|Prophethood]]
 - [[12_63|12:63]] <span lang="en">So when they returned to their father, they said, "O our father, [further] measure has been denied to us, so send with us our brother [that] we will be given measure. And indeed, we will be his guardians</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]]
 - [[12_64|12:64]] <span lang="en">He said, "Should I entrust you with him except [under coercion] as I entrusted you with his brother before? But Allah is the best guardian, and He is the most merciful of the merciful</span>
@@ -144,6 +148,8 @@ Son of Ishaq, father of twelve sons including Yusuf. Warned Yusuf not to tell hi
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/miracles|Miracles]] · [[tags/family|Family & Kinship]]
 - [[12_94|12:94]] <span lang="en">And when the caravan departed [from Egypt], their father said, "Indeed, I find the smell of Joseph [and would say that he was alive] if you did not think me weakened in mind</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/miracles|Miracles]]
+- [[12_95|12:95]] <span lang="en">They said, "By Allah, indeed you are in your [same] old error</span>
+  [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]]
 - [[12_96|12:96]] <span lang="en">And when the bearer of good tidings arrived, he cast it over his face, and he returned [once again] seeing. He said, "Did I not tell you that I know from Allah that which you do not know</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/miracles|Miracles]] · [[tags/glad_tidings|Glad Tidings]]
 - [[12_97|12:97]] <span lang="en">They said, "O our father, ask for us forgiveness of our sins; indeed, we have been sinners</span>

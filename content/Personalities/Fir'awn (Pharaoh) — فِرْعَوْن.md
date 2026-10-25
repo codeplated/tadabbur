@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 فرعون
 
-> [[Personalities/index#People|Person]] · Deviated Path · Egypt, time of Musa · [[#Mentioned in Quran|129 ayaat in 27 surahs]]
+> [[Personalities/index#People|Person]] · Deviated Path · Egypt, time of Musa · [[#Mentioned in Quran|130 ayaat in 27 surahs]]
 >
 > **Also known as:** Pharaoh, Ramesses II (by some historians)
 >
@@ -61,7 +61,7 @@ The ultimate symbol of tyranny in the Quran. Claimed to be the highest lord ('An
 
 ## Mentioned in Quran
 
-**Named** in 66 ayaat: the Arabic names Fir'awn. **Not named** in 63 ayaat: the ayah is about Fir'awn, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 67 ayaat: the Arabic names Fir'awn. **Not named** in 63 ayaat: the ayah is about Fir'awn, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
@@ -75,7 +75,7 @@ The ultimate symbol of tyranny in the Quran. Claimed to be the highest lord ('An
 - [[3_11|3:11]] <span class="named">Named</span> <span lang="en">[Theirs is] like the custom of the people of Pharaoh and those before them. They denied Our signs, so Allah seized them for their sins. And Allah is severe in penalty</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]] · [[tags/warnings|Warnings]]
 
-### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">17 <span class="unit">ayaat</span></span>
+### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
 - [[7_103|7:103]] <span class="named">Named</span> <span lang="en">Then We sent after them Moses with Our signs to Pharaoh and his establishment, but they were unjust toward them. So see how was the end of the corrupters</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
@@ -111,6 +111,8 @@ The ultimate symbol of tyranny in the Quran. Claimed to be the highest lord ('An
   [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 - [[7_137|7:137]] <span class="named">Named</span> <span lang="en">And We caused the people who had been oppressed to inherit the eastern regions of the land and the western ones, which We had blessed. And the good word of your Lord was fulfilled for the Children of Israel because of what they had patiently endured. And We destroyed [all] that Pharaoh and his people were producing and what they had been building</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/sabr|Sabr]] · [[tags/oppression|Oppression]]
+- [[7_141|7:141]] <span class="named">Named</span> <span lang="en">And [recall, O Children of Israel], when We saved you from the people of Pharaoh, [who were] afflicting you with the worst torment - killing your sons and keeping your women alive. And in that was a great trial from your Lord</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
 
 ### <span class="num">8</span> The Spoils of War <span lang="ar">الأنفال</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 اہل مدین
 
-> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Midian (northwest Arabia) · [[#Mentioned in Quran|10 ayaat in 6 surahs]]
+> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Midian (northwest Arabia) · [[#Mentioned in Quran|12 ayaat in 7 surahs]]
 >
 > **Also known as:** Midianites
 >
@@ -54,7 +54,7 @@ The people of Midian who cheated in weights and measures and engaged in highway 
 
 ## Mentioned in Quran
 
-**Named** in 8 ayaat: the Arabic names the people of Midian. **Not named** in 2 ayaat: the ayah is about the people of Midian, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 10 ayaat: the Arabic names the people of Midian. **Not named** in 2 ayaat: the ayah is about the people of Midian, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
@@ -75,17 +75,24 @@ The people of Midian who cheated in weights and measures and engaged in highway 
 - [[11_95|11:95]] <span class="named">Named</span> <span lang="en">As if they had never prospered therein. Then, away with Madyan as Thamud was taken away</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]
 
+### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[20_40|20:40]] <span class="named">Named</span> <span lang="en">[And We favored you] when your sister went and said, 'Shall I direct you to someone who will be responsible for him?' So We restored you to your mother that she might be content and not grieve. And you killed someone, but We saved you from retaliation and tried you with a [severe] trial. And you remained [some] years among the people of Madyan. Then you came [here] at the decreed time, O Moses</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/parenting|Parenting & Children]] · [[tags/trial_test|Trials & Tests]] · [[tags/family|Family & Kinship]]
+
 ### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[22_44|22:44]] <span class="named">Named</span> <span lang="en">And the inhabitants of Madyan. And Moses was denied, so I prolonged enjoyment for the disbelievers; then I seized them, and how [terrible] was My reproach</span>
   [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">2 <span class="unit">ayaat</span></span>
+### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
 - [[28_22|28:22]] <span class="named">Named</span> <span lang="en">And when he directed himself toward Madyan, he said, "Perhaps my Lord will guide me to the sound way</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/hidayah|Guidance]]
 - [[28_23|28:23]] <span class="named">Named</span> <span lang="en">And when he came to the well of Madyan, he found there a crowd of people watering [their flocks], and he found aside from them two women driving back [their flocks]. He said, "What is your circumstance?" They said, "We do not water until the shepherds dispatch [their flocks]; and our father is an old man</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/women|Women]] · [[tags/ihsan|Ihsan]]
+- [[28_45|28:45]] <span class="named">Named</span> <span lang="en">But We produced [many] generations [after Moses], and prolonged was their duration. And you were not a resident among the people of Madyan, reciting to them Our verses, but We were senders [of this message]</span>
+  [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/revelation|Revelation]]
 
 ### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

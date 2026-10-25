@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 ذوالقرنین
 
-> [[Personalities/index#People|Person]] · Straight Path · Ancient history, identity debated · [[#Mentioned in Quran|17 ayaat in 1 surah]]
+> [[Personalities/index#People|Person]] · Straight Path · Ancient history, identity debated · [[#Mentioned in Quran|18 ayaat in 2 surahs]]
 >
 > **Also known as:** The Two-Horned One, Alexander (debated), Cyrus the Great (debated)
 >
@@ -55,7 +55,7 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
-**Named** in 1 ayah: the Arabic names Dhul-Qarnayn. **Not named** in 16 ayaat: the ayah is about Dhul-Qarnayn, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 1 ayah: the Arabic names Dhul-Qarnayn. **Not named** in 17 ayaat: the ayah is about Dhul-Qarnayn, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">17 <span class="unit">ayaat</span></span>
 
@@ -93,6 +93,11 @@ _No connections recorded._
   [[tags/story_dhulqarnayn|Dhul-Qarnayn]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/shukr|Shukr]]
 - [[18_99|18:99]] <span lang="en">And We will leave them that day surging over each other, and [then] the Horn will be blown, and We will assemble them in [one] assembly</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/resurrection|Resurrection]] · [[tags/story_dhulqarnayn|Dhul-Qarnayn]]
+
+### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[21_96|21:96]] <span lang="en">Until when [the dam of] Gog and Magog has been opened and they, from every elevation, descend</span>
+  [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/story_dhulqarnayn|Dhul-Qarnayn]]
 
 <!-- GENERATED:END -->
 ## Study Notes

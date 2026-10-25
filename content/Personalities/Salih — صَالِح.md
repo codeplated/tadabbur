@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 صالح علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Arabia, sent to the people of Thamud · [[#Mentioned in Quran|56 ayaat in 6 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Arabia, sent to the people of Thamud · [[#Mentioned in Quran|72 ayaat in 14 surahs]]
 >
 > **Themes:** [[tags/story_salih|Prophet Salih]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
 
@@ -53,7 +53,7 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 
 ## Mentioned in Quran
 
-**Named** in 8 ayaat: the Arabic names Salih. **Not named** in 48 ayaat: the ayah is about Salih, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 9 ayaat: the Arabic names Salih. **Not named** in 63 ayaat: the ayah is about Salih, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
@@ -72,7 +72,7 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 - [[7_79|7:79]] <span lang="en">And he turned away from them and said, "O my people, I had certainly conveyed to you the message of my Lord and advised you, but you do not like advisors</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/dawah|Da'wah]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">8 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[11_61|11:61]] <span class="named">Named</span> <span lang="en">And to Thamud [We sent] their brother Salih. He said, "O my people, worship Allah; you have no deity other than Him. He has produced you from the earth and settled you in it, so ask forgiveness of Him and then repent to Him. Indeed, my Lord is near and responsive</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/tawheed|Tawheed]] · [[tags/tawbah|Tawbah]] · [[tags/human_creation|Creation of Mankind]] · [[tags/dua|Dua]]
@@ -90,6 +90,26 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
 - [[11_68|11:68]] <span lang="en">As if they had never prospered therein. Unquestionably, Thamud denied their Lord; then, away with Thamud</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+- [[11_89|11:89]] <span class="named">Named</span> <span lang="en">And O my people, let not [your] dissension from me cause you to be struck by that similar to what struck the people of Noah or the people of Hud or the people of Salih. And the people of Lot are not from you far away</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
+
+### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">5 <span class="unit">ayaat</span></span>
+
+- [[15_80|15:80]] <span lang="en">And certainly did the companions of Thamud deny the messengers</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/kufr|Kufr]]
+- [[15_81|15:81]] <span lang="en">And We gave them Our signs, but from them they were turning away</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/kufr|Kufr]]
+- [[15_82|15:82]] <span lang="en">And they used to carve from the mountains, houses, feeling secure</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/dunya|Dunya]]
+- [[15_83|15:83]] <span lang="en">But the shriek seized them at early morning</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+- [[15_84|15:84]] <span lang="en">So nothing availed them [from] what they used to earn</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[17_59|17:59]] <span lang="en">And nothing has prevented Us from sending signs except that the former peoples denied them. And We gave Thamud the she-camel as a visible sign, but they wronged her. And We send not the signs except as a warning</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/miracles|Miracles]] · [[tags/warnings|Warnings]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
@@ -151,6 +171,25 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 - [[27_53|27:53]] <span lang="en">And We saved those who believed and used to fear Allah</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/iman|Iman]] · [[tags/taqwa|Taqwa]]
 
+### <span class="num">41</span> Explained in Detail <span lang="ar">فصلت</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[41_17|41:17]] <span lang="en">And as for Thamud, We guided them, but they preferred blindness over guidance, so the thunderbolt of humiliating punishment seized them for what they used to earn</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/hidayah|Guidance]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">3 <span class="unit">ayaat</span></span>
+
+- [[51_43|51:43]] <span lang="en">And in Thamud, when it was said to them, "Enjoy yourselves for a time</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+- [[51_44|51:44]] <span lang="en">But they were insolent toward the command of their Lord, so the thunderbolt seized them while they were looking on</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/kibr|Arrogance & Humility]] · [[tags/history_lessons|Lessons from History]]
+- [[51_45|51:45]] <span lang="en">And they were unable to arise, nor could they defend themselves</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">53</span> The Star <span lang="ar">النجم</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[53_51|53:51]] <span lang="en">And Thamud - and He did not spare [them]</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+
 ### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[54_23|54:23]] <span lang="en">Thamud denied the warning</span>
@@ -170,6 +209,23 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 - [[54_30|54:30]] <span lang="en">And how [severe] were My punishment and warning</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/warnings|Warnings]]
 - [[54_31|54:31]] <span lang="en">Indeed, We sent upon them one blast from the sky, and they became like the dry twig fragments of an [animal] pen</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">69</span> The Reality <span lang="ar">الحاقة</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[69_4|69:4]] <span lang="en">Thamud and 'Aad denied the Striking Calamity</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/story_hud|Prophet Hud]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/kufr|Kufr]]
+- [[69_5|69:5]] <span lang="en">So as for Thamud, they were destroyed by the overpowering [blast]</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">85</span> The Mansions of the Stars <span lang="ar">البروج</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[85_18|85:18]] <span lang="en">[Those of] Pharaoh and Thamud</span>
+  [[tags/history_lessons|Lessons from History]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_salih|Prophet Salih]]
+
+### <span class="num">89</span> The Dawn <span lang="ar">الفجر</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[89_9|89:9]] <span lang="en">And [with] Thamud, who carved out the rocks in the valley</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">91</span> The Sun <span lang="ar">الشمس</span> <span class="count">5 <span class="unit">ayaat</span></span>

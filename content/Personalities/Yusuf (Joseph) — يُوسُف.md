@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 یوسف علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Patriarch era, Canaan and Egypt · [[#Mentioned in Quran|100 ayaat in 3 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Patriarch era, Canaan and Egypt · [[#Mentioned in Quran|102 ayaat in 3 surahs]]
 >
 > **Also known as:** Joseph, Ahsanul Qasas (Best of Stories)
 >
@@ -61,15 +61,17 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
 
 ## Mentioned in Quran
 
-**Named** in 26 ayaat: the Arabic names Yusuf. **Not named** in 74 ayaat: the ayah is about Yusuf, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 26 ayaat: the Arabic names Yusuf. **Not named** in 76 ayaat: the ayah is about Yusuf, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[6_84|6:84]] <span class="named">Named</span> <span lang="en">And We gave to Abraham, Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good</span>
   [[tags/prophethood|Prophethood]] · [[tags/hidayah|Guidance]] · [[tags/ihsan|Ihsan]]
 
-### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">98 <span class="unit">ayaat</span></span>
+### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">100 <span class="unit">ayaat</span></span>
 
+- [[12_3|12:3]] <span lang="en">We relate to you, [O Muhammad], the best of stories in what We have revealed to you of this Qur'an although you were, before it, among the unaware</span>
+  [[tags/revelation|Revelation]] · [[tags/story_yusuf|Prophet Yusuf]]
 - [[12_4|12:4]] <span class="named">Named</span> <span lang="en">[Of these stories mention] when Joseph said to his father, "O my father, indeed I have seen [in a dream] eleven stars and the sun and the moon; I saw them prostrating to me</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]]
 - [[12_5|12:5]] <span lang="en">He said, "O my son, do not relate your vision to your brothers or they will contrive against you a plan. Indeed Satan, to man, is a manifest enemy</span>
@@ -266,6 +268,8 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/parents|Parents & Elders]] · [[tags/shaytan|Shaytan]] · [[tags/qadr|Qadr]] · [[tags/shukr|Shukr]]
 - [[12_101|12:101]] <span lang="en">My Lord, You have given me [something] of sovereignty and taught me of the interpretation of dreams. Creator of the heavens and earth, You are my protector in this world and in the Hereafter. Cause me to die a Muslim and join me with the righteous</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/dua|Dua]] · [[tags/shukr|Shukr]] · [[tags/death_reminder|Death & the Grave]]
+- [[12_102|12:102]] <span lang="en">That is from the news of the unseen which We reveal, [O Muhammad], to you. And you were not with them when they put together their plan while they conspired</span>
+  [[tags/revelation|Revelation]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_yusuf|Prophet Yusuf]]
 
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">1 <span class="unit">ayah</span></span>
 

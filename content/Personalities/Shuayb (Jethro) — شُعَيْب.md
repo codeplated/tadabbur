@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 شعیب علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Midian and Aykah, time overlapping with Musa · [[#Mentioned in Quran|39 ayaat in 6 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Midian and Aykah, time overlapping with Musa · [[#Mentioned in Quran|41 ayaat in 6 surahs]]
 >
 > **Also known as:** Jethro, Father-in-law of Musa
 >
@@ -55,9 +55,9 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
 
 ## Mentioned in Quran
 
-**Named** in 10 ayaat: the Arabic names Shuayb. **Not named** in 29 ayaat: the ayah is about Shuayb, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 10 ayaat: the Arabic names Shuayb. **Not named** in 31 ayaat: the ayah is about Shuayb, but the name is not in the Arabic (the English sometimes adds it).
 
-### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">8 <span class="unit">ayaat</span></span>
+### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[7_85|7:85]] <span class="named">Named</span> <span lang="en">And to [the people of] Madyan [We sent] their brother Shu'ayb. He said, "O my people, worship Allah; you have no deity other than Him. There has come to you clear evidence from your Lord. So fulfill the measure and weight and do not deprive people of their due and cause not corruption upon the earth after its reformation. That is better for you, if you should be believers</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawheed|Tawheed]] · [[tags/trade|Trade & Business]] · [[tags/environment|Earth & Corruption]]
@@ -75,6 +75,8 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]
 - [[7_92|7:92]] <span class="named">Named</span> <span lang="en">Those who denied Shu'ayb - it was as though they had never resided there. Those who denied Shu'ayb - it was they who were the losers</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/success_failure|Success & Failure]]
+- [[7_93|7:93]] <span lang="en">And he turned away from them and said, "O my people, I had certainly conveyed to you the messages of my Lord and advised you, so how could I grieve for a disbelieving people</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/dawah|Da'wah]] · [[tags/grief_loss|Grief & Loss]]
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">12 <span class="unit">ayaat</span></span>
 
@@ -103,10 +105,12 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
 - [[11_95|11:95]] <span lang="en">As if they had never prospered therein. Then, away with Madyan as Thamud was taken away</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[15_78|15:78]] <span lang="en">And the companions of the thicket were [also] wrongdoers</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/oppression|Oppression]]
+- [[15_79|15:79]] <span lang="en">So We took retribution from them, and indeed, both [cities] are on a clear highway</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">1 <span class="unit">ayah</span></span>
 

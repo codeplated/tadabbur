@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 داؤد علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Palestine, approximately 1000 BCE · [[#Mentioned in Quran|23 ayaat in 9 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Palestine, approximately 1000 BCE · [[#Mentioned in Quran|25 ayaat in 9 surahs]]
 >
 > **Also known as:** David, Khalifah of the earth (38:26)
 >
@@ -57,7 +57,7 @@ Prophet and king of Israel. Killed the giant Jalut (Goliath) as a young man. Tau
 
 ## Mentioned in Quran
 
-**Named** in 15 ayaat: the Arabic names Dawud. **Not named** in 8 ayaat: the ayah is about Dawud, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 16 ayaat: the Arabic names Dawud. **Not named** in 9 ayaat: the ayah is about Dawud, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -84,7 +84,7 @@ Prophet and king of Israel. Killed the giant Jalut (Goliath) as a young man. Tau
 - [[17_55|17:55]] <span class="named">Named</span> <span lang="en">And your Lord is most knowing of whoever is in the heavens and the earth. And We have made some of the prophets exceed others [in various ways], and to David We gave the book [of Psalms]</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/revelation|Revelation]]
 
-### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">3 <span class="unit">ayaat</span></span>
+### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
 - [[21_78|21:78]] <span class="named">Named</span> <span lang="en">And [mention] David and Solomon, when they judged concerning the field - when the sheep of a people overran it [at night], and We were witness to their judgement</span>
   [[tags/story_dawud|Prophet Dawud]] · [[tags/story_sulayman|Prophet Sulayman]] · [[tags/adl|Adl]] · [[tags/animals|Animals]]
@@ -92,6 +92,8 @@ Prophet and king of Israel. Killed the giant Jalut (Goliath) as a young man. Tau
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/nature_signs|Signs in Creation]]
 - [[21_80|21:80]] <span lang="en">And We taught him the fashioning of coats of armor to protect you from your [enemy in] battle. So will you then be grateful</span>
   [[tags/story_dawud|Prophet Dawud]] · [[tags/work_ethics|Work & Effort]] · [[tags/shukr|Shukr]]
+- [[21_105|21:105]] <span lang="en">And We have already written in the book [of Psalms] after the [previous] mention that the land [of Paradise] is inherited by My righteous servants</span>
+  [[tags/revelation|Revelation]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/story_dawud|Prophet Dawud]]
 
 ### <span class="num">27</span> The Ant <span lang="ar">النمل</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
@@ -109,7 +111,7 @@ Prophet and king of Israel. Killed the giant Jalut (Goliath) as a young man. Tau
 - [[34_13|34:13]] <span class="named">Named</span> <span lang="en">They made for him what he willed of elevated chambers, statues, bowls like reservoirs, and stationary kettles. [We said], "Work, O family of David, in gratitude." And few of My servants are grateful</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/jinn|Jinn]] · [[tags/shukr|Shukr]] · [[tags/work_ethics|Work & Effort]]
 
-### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">10 <span class="unit">ayaat</span></span>
+### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[38_17|38:17]] <span class="named">Named</span> <span lang="en">Be patient over what they say and remember Our servant, David, the possessor of strength; indeed, he was one who repeatedly turned back [to Allah]</span>
   [[tags/story_dawud|Prophet Dawud]] · [[tags/sabr|Sabr]] · [[tags/tawbah|Tawbah]]
@@ -131,6 +133,8 @@ Prophet and king of Israel. Killed the giant Jalut (Goliath) as a young man. Tau
   [[tags/story_dawud|Prophet Dawud]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[38_26|38:26]] <span class="named">Named</span> <span lang="en">[We said], "O David, indeed We have made you a successor upon the earth, so judge between the people in truth and do not follow [your own] desire, as it will lead you astray from the way of Allah." Indeed, those who go astray from the way of Allah will have a severe punishment for having forgotten the Day of Account</span>
   [[tags/story_dawud|Prophet Dawud]] · [[tags/leadership|Leadership & Authority]] · [[tags/adl|Adl]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/akhirah|Akhirah & Judgment Day]]
+- [[38_30|38:30]] <span class="named">Named</span> <span lang="en">And to David We gave Solomon. An excellent servant, indeed he was one repeatedly turning back [to Allah]</span>
+  [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/tawbah|Tawbah]]
 
 <!-- GENERATED:END -->
 ## Study Notes

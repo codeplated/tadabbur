@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 قوم عاد
 
-> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Arabia, pre-Ibrahim · [[#Mentioned in Quran|33 ayaat in 18 surahs]]
+> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Arabia, pre-Ibrahim · [[#Mentioned in Quran|35 ayaat in 18 surahs]]
 >
 > **Also known as:** Aad
 >
@@ -54,9 +54,9 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
 
 ## Mentioned in Quran
 
-**Named** in 21 ayaat: the Arabic names the people of Aad. **Not named** in 12 ayaat: the ayah is about the people of Aad, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 23 ayaat: the Arabic names the people of Aad. **Not named** in 12 ayaat: the ayah is about the people of Aad, but the name is not in the Arabic (the English sometimes adds it).
 
-### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">3 <span class="unit">ayaat</span></span>
+### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
 - [[7_65|7:65]] <span class="named">Named</span> <span lang="en">And to the 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. Then will you not fear Him</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawheed|Tawheed]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
@@ -64,18 +64,22 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
   [[tags/story_hud|Prophet Hud]] · [[tags/shukr|Shukr]] · [[tags/prophethood|Prophethood]] · [[tags/success_failure|Success & Failure]]
 - [[7_72|7:72]] <span lang="en">So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/rahmah|Mercy & Forgiveness]]
+- [[7_74|7:74]] <span class="named">Named</span> <span lang="en">And remember when He made you successors after the 'Aad and settled you in the land, [and] you take for yourselves palaces from its plains and carve from the mountains, homes. Then remember the favors of Allah and do not commit abuse on the earth, spreading corruption</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/shukr|Shukr]] · [[tags/environment|Earth & Corruption]]
 
 ### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[9_70|9:70]] <span class="named">Named</span> <span lang="en">Has there not reached them the news of those before them - the people of Noah and [the tribes of] 'Aad and Thamud and the people of Abraham and the companions of Madyan and the towns overturned? Their messengers came to them with clear proofs. And Allah would never have wronged them, but they were wronging themselves</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/prophethood|Prophethood]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">3 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
 - [[11_50|11:50]] <span class="named">Named</span> <span lang="en">And to 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. You are not but inventors [of falsehood]</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawheed|Tawheed]]
 - [[11_58|11:58]] <span lang="en">And when Our command came, We saved Hud and those who believed with him, by mercy from Us; and We saved them from a harsh punishment</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/rahmah|Mercy & Forgiveness]]
+- [[11_59|11:59]] <span class="named">Named</span> <span lang="en">And that was 'Aad, who rejected the signs of their Lord and disobeyed His messengers and followed the order of every obstinate tyrant</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]] · [[tags/oppression|Oppression]]
 - [[11_60|11:60]] <span class="named">Named</span> <span lang="en">And they were [therefore] followed in this world with a curse and [as well] on the Day of Resurrection. Unquestionably, 'Aad denied their Lord; then away with 'Aad, the people of Hud</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
 

@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 اسماعیل علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Time of Ibrahim, ancient Makkah · [[#Mentioned in Quran|18 ayaat in 9 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Time of Ibrahim, ancient Makkah · [[#Mentioned in Quran|21 ayaat in 9 surahs]]
 >
 > **Also known as:** Ishmael, Dhbihullah (the one to be sacrificed)
 >
@@ -57,14 +57,16 @@ Son of Ibrahim and Hajar, left as an infant in the barren valley of Makkah. The 
 
 ## Mentioned in Quran
 
-**Named** in 12 ayaat: the Arabic names Ismail. **Not named** in 6 ayaat: the ayah is about Ismail, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 12 ayaat: the Arabic names Ismail. **Not named** in 9 ayaat: the ayah is about Ismail, but the name is not in the Arabic (the English sometimes adds it).
 
-### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">5 <span class="unit">ayaat</span></span>
+### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[2_125|2:125]] <span class="named">Named</span> <span lang="en">And [mention] when We made the House a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], "Purify My House for those who perform Tawaf and those who are staying [there] for worship and those who bow and prostrate [in prayer]</span>
   [[tags/kaaba|Kaaba & Qiblah]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/salah|Salah]] · [[tags/hajj|Hajj & Umrah]] · [[tags/taharah|Taharah]]
 - [[2_127|2:127]] <span class="named">Named</span> <span lang="en">And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], "Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/dua|Dua]]
+- [[2_128|2:128]] <span lang="en">Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/dua|Dua]] · [[tags/hajj|Hajj & Umrah]] · [[tags/tawbah|Tawbah]]
 - [[2_133|2:133]] <span class="named">Named</span> <span lang="en">Or were you witnesses when death approached Jacob, when he said to his sons, "What will you worship after me?" They said, "We will worship your God and the God of your fathers, Abraham and Ishmael and Isaac - one God. And we are Muslims [in submission] to Him</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/parenting|Parenting & Children]] · [[tags/tawheed|Tawheed]] · [[tags/death_reminder|Death & the Grave]]
 - [[2_136|2:136]] <span class="named">Named</span> <span lang="en">Say, [O believers], "We have believed in Allah and what has been revealed to us and what has been revealed to Abraham and Ishmael and Isaac and Jacob and the Descendants and what was given to Moses and Jesus and what was given to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [in submission] to Him</span>
@@ -87,8 +89,10 @@ Son of Ibrahim and Hajar, left as an infant in the barren valley of Makkah. The 
 - [[6_86|6:86]] <span class="named">Named</span> <span lang="en">And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds</span>
   [[tags/prophethood|Prophethood]]
 
-### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
+- [[14_37|14:37]] <span lang="en">Our Lord, I have settled some of my descendants in an uncultivated valley near Your sacred House, our Lord, that they may establish prayer. So make hearts among the people incline toward them and provide for them from the fruits that they might be grateful</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/dua|Dua]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/salah|Salah]] · [[tags/rizq|Rizq]]
 - [[14_39|14:39]] <span class="named">Named</span> <span lang="en">Praise to Allah, who has granted to me in old age Ishmael and Isaac. Indeed, my Lord is the Hearer of supplication</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/story_ishaq|Prophet Ishaq]] · [[tags/shukr|Shukr]] · [[tags/dua|Dua]]
 
@@ -104,7 +108,7 @@ Son of Ibrahim and Hajar, left as an infant in the barren valley of Makkah. The 
 - [[21_85|21:85]] <span class="named">Named</span> <span lang="en">And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient</span>
   [[tags/story_ismail|Prophet Ismail]] · [[tags/story_idris|Prophet Idris]] · [[tags/story_dhulkifl|Prophet Dhul-Kifl]] · [[tags/sabr|Sabr]]
 
-### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">5 <span class="unit">ayaat</span></span>
+### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[37_101|37:101]] <span lang="en">So We gave him good tidings of a forbearing boy</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/hilm|Hilm & Afw]]
@@ -112,6 +116,8 @@ Son of Ibrahim and Hajar, left as an infant in the barren valley of Makkah. The 
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/trial_test|Trials & Tests]] · [[tags/sabr|Sabr]] · [[tags/parenting|Parenting & Children]]
 - [[37_103|37:103]] <span lang="en">And when they had both submitted and he put him down upon his forehead</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/trial_test|Trials & Tests]] · [[tags/iman|Iman]]
+- [[37_104|37:104]] <span lang="en">We called to him, "O Abraham</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]]
 - [[37_107|37:107]] <span lang="en">And We ransomed him with a great sacrifice</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ismail|Prophet Ismail]] · [[tags/hajj|Hajj & Umrah]]
 - [[37_108|37:108]] <span lang="en">And We left for him [favorable mention] among later generations</span>

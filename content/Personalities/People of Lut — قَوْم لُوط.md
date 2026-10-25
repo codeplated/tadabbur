@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 قوم لوط
 
-> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Time of Ibrahim and Lut · [[#Mentioned in Quran|27 ayaat in 11 surahs]]
+> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Time of Ibrahim and Lut · [[#Mentioned in Quran|34 ayaat in 13 surahs]]
 >
 > **Also known as:** Sodom and Gomorrah, Mu'tafikaat
 >
@@ -55,7 +55,7 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
 
 ## Mentioned in Quran
 
-**Named** in 5 ayaat: the Arabic names the people of Lut. **Not named** in 22 ayaat: the ayah is about the people of Lut, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 12 ayaat: the Arabic names the people of Lut. **Not named** in 22 ayaat: the ayah is about the people of Lut, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
@@ -75,8 +75,12 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
 - [[9_70|9:70]] <span lang="en">Has there not reached them the news of those before them - the people of Noah and [the tribes of] 'Aad and Thamud and the people of Abraham and the companions of Madyan and the towns overturned? Their messengers came to them with clear proofs. And Allah would never have wronged them, but they were wronging themselves</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/prophethood|Prophethood]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">4 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
+- [[11_70|11:70]] <span class="named">Named</span> <span lang="en">But when he saw their hands not reaching for it, he distrusted them and felt from them apprehension. They said, "Fear not. We have been sent to the people of Lot</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]] · [[tags/story_lut|Prophet Lut]]
+- [[11_74|11:74]] <span class="named">Named</span> <span lang="en">And when the fright had left Abraham and the good tidings had reached him, he began to argue with Us concerning the people of Lot</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_lut|Prophet Lut]]
 - [[11_77|11:77]] <span lang="en">And when Our messengers, [the angels], came to Lot, he was anguished for them and felt for them great discomfort and said, "This is a trying day</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[11_78|11:78]] <span lang="en">And his people came hastening to him, and before [this] they had been doing evil deeds. He said, "O my people, these are my daughters; they are purer for you. So fear Allah and do not disgrace me concerning my guests. Is there not among you a man of reason</span>
@@ -85,9 +89,15 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
 - [[11_83|11:83]] <span lang="en">Marked from your Lord. And Allah 's punishment is not from the wrongdoers [very] far</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/warnings|Warnings]]
+- [[11_89|11:89]] <span class="named">Named</span> <span lang="en">And O my people, let not [your] dissension from me cause you to be struck by that similar to what struck the people of Noah or the people of Hud or the people of Salih. And the people of Lot are not from you far away</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 
-### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">3 <span class="unit">ayaat</span></span>
+### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
+- [[15_59|15:59]] <span class="named">Named</span> <span lang="en">Except the family of Lot; indeed, we will save them all</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/family|Family & Kinship]]
+- [[15_61|15:61]] <span class="named">Named</span> <span lang="en">And when the messengers came to the family of Lot</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]]
 - [[15_67|15:67]] <span lang="en">And the people of the city came rejoicing</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
 - [[15_68|15:68]] <span lang="en">[Lot] said, "Indeed, these are my guests, so do not shame me</span>
@@ -124,6 +134,16 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]] · [[tags/oppression|Oppression]]
 - [[29_35|29:35]] <span lang="en">And We have certainly left of it a sign as clear evidence for a people who use reason</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/knowledge|Knowledge & Wisdom]]
+
+### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[38_13|38:13]] <span class="named">Named</span> <span lang="en">And [the tribe of] Thamud and the people of Lot and the companions of the thicket. Those are the companies</span>
+  [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">50</span> The Letter "Qaf" <span lang="ar">ق</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[50_13|50:13]] <span class="named">Named</span> <span lang="en">And 'Aad and Pharaoh and the brothers of Lot</span>
+  [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

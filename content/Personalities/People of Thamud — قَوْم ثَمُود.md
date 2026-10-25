@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 قوم ثمود
 
-> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Arabia, post-Hud era · [[#Mentioned in Quran|35 ayaat in 21 surahs]]
+> [[Personalities/index#Groups and Nations|Group / Nation]] · Deviated Path · Ancient Arabia, post-Hud era · [[#Mentioned in Quran|36 ayaat in 21 surahs]]
 >
 > **Also known as:** Thamud
 >
@@ -54,7 +54,7 @@ A people who carved homes in the mountains. Given the she-camel as a miracle and
 
 ## Mentioned in Quran
 
-**Named** in 24 ayaat: the Arabic names the people of Thamud. **Not named** in 11 ayaat: the ayah is about the people of Thamud, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 25 ayaat: the Arabic names the people of Thamud. **Not named** in 11 ayaat: the ayah is about the people of Thamud, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
@@ -72,12 +72,14 @@ A people who carved homes in the mountains. Given the she-camel as a miracle and
 - [[9_70|9:70]] <span class="named">Named</span> <span lang="en">Has there not reached them the news of those before them - the people of Noah and [the tribes of] 'Aad and Thamud and the people of Abraham and the companions of Madyan and the towns overturned? Their messengers came to them with clear proofs. And Allah would never have wronged them, but they were wronging themselves</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/prophethood|Prophethood]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">2 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
 - [[11_61|11:61]] <span class="named">Named</span> <span lang="en">And to Thamud [We sent] their brother Salih. He said, "O my people, worship Allah; you have no deity other than Him. He has produced you from the earth and settled you in it, so ask forgiveness of Him and then repent to Him. Indeed, my Lord is near and responsive</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/tawheed|Tawheed]] · [[tags/tawbah|Tawbah]] · [[tags/human_creation|Creation of Mankind]] · [[tags/dua|Dua]]
 - [[11_68|11:68]] <span class="named">Named</span> <span lang="en">As if they had never prospered therein. Unquestionably, Thamud denied their Lord; then, away with Thamud</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
+- [[11_95|11:95]] <span class="named">Named</span> <span lang="en">As if they had never prospered therein. Then, away with Madyan as Thamud was taken away</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">1 <span class="unit">ayah</span></span>
 

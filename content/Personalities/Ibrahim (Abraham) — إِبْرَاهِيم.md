@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 ابراہیم علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Approximately 2000 BCE, Mesopotamia and Arabia · [[#Mentioned in Quran|169 ayaat in 25 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Approximately 2000 BCE, Mesopotamia and Arabia · [[#Mentioned in Quran|184 ayaat in 25 surahs]]
 >
 > **Also known as:** Abraham, Khalilullah (Friend of Allah), Abu al-Anbiya (Father of Prophets)
 >
@@ -63,7 +63,7 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
 
 ## Mentioned in Quran
 
-**Named** in 58 ayaat: the Arabic names Ibrahim. **Not named** in 111 ayaat: the ayah is about Ibrahim, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 63 ayaat: the Arabic names Ibrahim. **Not named** in 121 ayaat: the ayah is about Ibrahim, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">15 <span class="unit">ayaat</span></span>
 
@@ -98,7 +98,7 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
 - [[2_260|2:260]] <span class="named">Named</span> <span lang="en">And [mention] when Abraham said, "My Lord, show me how You give life to the dead." [Allah] said, "Have you not believed?" He said, "Yes, but [I ask] only that my heart may be satisfied." [Allah] said, "Take four birds and commit them to yourself. Then [after slaughtering them] put on each hill a portion of them; then call them - they will come [flying] to you in haste. And know that Allah is Exalted in Might and Wise</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/resurrection|Resurrection]] · [[tags/iman|Iman]] · [[tags/miracles|Miracles]]
 
-### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">6 <span class="unit">ayaat</span></span>
+### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
 - [[3_33|3:33]] <span class="named">Named</span> <span lang="en">Indeed, Allah chose Adam and Noah and the family of Abraham and the family of 'Imran over the worlds</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_maryam|Maryam]] · [[tags/family|Family & Kinship]]
@@ -112,6 +112,8 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
   [[tags/iman|Iman]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]]
 - [[3_95|3:95]] <span class="named">Named</span> <span lang="en">Say, "Allah has told the truth. So follow the religion of Abraham, inclining toward truth; and he was not of the polytheists</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/tawheed|Tawheed]] · [[tags/commands|Direct Commands]]
+- [[3_97|3:97]] <span class="named">Named</span> <span lang="en">In it are clear signs [such as] the standing place of Abraham. And whoever enters it shall be safe. And [due] to Allah from the people is a pilgrimage to the House - for whoever is able to find thereto a way. But whoever disbelieves - then indeed, Allah is free from need of the worlds</span>
+  [[tags/hajj|Hajj & Umrah]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/commands|Direct Commands]] · [[tags/story_ibrahim|Prophet Ibrahim]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
@@ -145,8 +147,10 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
 - [[6_161|6:161]] <span class="named">Named</span> <span lang="en">Say, "Indeed, my Lord has guided me to a straight path - a correct religion - the way of Abraham, inclining toward truth. And he was not among those who associated others with Allah</span>
   [[tags/hidayah|Guidance]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/tawheed|Tawheed]]
 
-### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
+- [[9_70|9:70]] <span class="named">Named</span> <span lang="en">Has there not reached them the news of those before them - the people of Noah and [the tribes of] 'Aad and Thamud and the people of Abraham and the companions of Madyan and the towns overturned? Their messengers came to them with clear proofs. And Allah would never have wronged them, but they were wronging themselves</span>
+  [[tags/history_lessons|Lessons from History]] · [[tags/prophethood|Prophethood]]
 - [[9_114|9:114]] <span class="named">Named</span> <span lang="en">And the request of forgiveness of Abraham for his father was only because of a promise he had made to him. But when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him. Indeed was Abraham compassionate and patient</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/parents|Parents & Elders]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/hilm|Hilm & Afw]]
 
@@ -223,7 +227,7 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
 - [[16_123|16:123]] <span class="named">Named</span> <span lang="en">Then We revealed to you, [O Muhammad], to follow the religion of Abraham, inclining toward truth; and he was not of those who associate with Allah</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/tawheed|Tawheed]]
 
-### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">9 <span class="unit">ayaat</span></span>
+### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[19_41|19:41]] <span class="named">Named</span> <span lang="en">And mention in the Book [the story of] Abraham. Indeed, he was a man of truth and a prophet</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/sidq|Sidq]] · [[tags/prophethood|Prophethood]]
@@ -243,8 +247,12 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/dua|Dua]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/success_failure|Success & Failure]]
 - [[19_49|19:49]] <span lang="en">So when he had left them and those they worshipped other than Allah, We gave him Isaac and Jacob, and each [of them] We made a prophet</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/prophethood|Prophethood]]
+- [[19_50|19:50]] <span lang="en">And We gave them of Our mercy, and we made for them a reputation of high honor</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/rahmah|Mercy & Forgiveness]]
+- [[19_58|19:58]] <span class="named">Named</span> <span lang="en">Those were the ones upon whom Allah bestowed favor from among the prophets of the descendants of Adam and of those We carried [in the ship] with Noah, and of the descendants of Abraham and Israel, and of those whom We guided and chose. When the verses of the Most Merciful were recited to them, they fell in prostration and weeping</span>
+  [[tags/sajdah_tilawah|Sajdah Ayaat]] · [[tags/prophethood|Prophethood]] · [[tags/quran_recitation|Tilawah & Tadabbur]]
 
-### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">21 <span class="unit">ayaat</span></span>
+### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">22 <span class="unit">ayaat</span></span>
 
 - [[21_51|21:51]] <span class="named">Named</span> <span lang="en">And We had certainly given Abraham his sound judgement before, and We were of him well-Knowing</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/knowledge|Knowledge & Wisdom]]
@@ -288,11 +296,17 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/history_lessons|Lessons from History]] · [[tags/success_failure|Success & Failure]]
 - [[21_71|21:71]] <span lang="en">And We delivered him and Lot to the land which We had blessed for the worlds</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_lut|Prophet Lut]]
+- [[21_72|21:72]] <span lang="en">And We gave him Isaac and Jacob in addition, and all [of them] We made righteous</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_yaqub|Prophet Yaqub]]
 
-### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">2 <span class="unit">ayaat</span></span>
+### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
 - [[22_26|22:26]] <span class="named">Named</span> <span lang="en">And [mention, O Muhammad], when We designated for Abraham the site of the House, [saying], "Do not associate anything with Me and purify My House for those who perform Tawaf and those who stand [in prayer] and those who bow and prostrate</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/tawheed|Tawheed]] · [[tags/taharah|Taharah]] · [[tags/hajj|Hajj & Umrah]]
+- [[22_27|22:27]] <span lang="en">And proclaim to the people the Hajj [pilgrimage]; they will come to you on foot and on every lean camel; they will come from every distant pass</span>
+  [[tags/hajj|Hajj & Umrah]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/commands|Direct Commands]]
+- [[22_43|22:43]] <span class="named">Named</span> <span lang="en">And the people of Abraham and the people of Lot</span>
+  [[tags/history_lessons|Lessons from History]]
 - [[22_78|22:78]] <span class="named">Named</span> <span lang="en">And strive for Allah with the striving due to Him. He has chosen you and has not placed upon you in the religion any difficulty. [It is] the religion of your father, Abraham. Allah named you "Muslims" before [in former scriptures] and in this [revelation] that the Messenger may be a witness over you and you may be witnesses over the people. So establish prayer and give zakah and hold fast to Allah. He is your protector; and excellent is the protector, and excellent is the helper</span>
   [[tags/conflict|War, Ethics & Peace]] · [[tags/tawakkul|Tawakkul]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/salah|Salah]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/commands|Direct Commands]] · [[tags/jihad|Jihad & Striving]]
 
@@ -341,7 +355,7 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
 - [[26_89|26:89]] <span lang="en">But only one who comes to Allah with a sound heart</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tazkiyah|Tazkiyah]]
 
-### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">6 <span class="unit">ayaat</span></span>
+### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[29_16|29:16]] <span class="named">Named</span> <span lang="en">And [We sent] Abraham, when he said to his people, "Worship Allah and fear Him. That is best for you, if you should know</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/tawheed|Tawheed]] · [[tags/taqwa|Taqwa]]
@@ -349,19 +363,25 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/shirk|Shirk]] · [[tags/rizq|Rizq]] · [[tags/shukr|Shukr]]
 - [[29_18|29:18]] <span lang="en">And if you [people] deny [the message] - already nations before you have denied. And there is not upon the Messenger except [the duty of] clear notification</span>
   [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
+- [[29_24|29:24]] <span lang="en">And the answer of Abraham's people was not but that they said, "Kill him or burn him," but Allah saved him from the fire. Indeed in that are signs for a people who believe</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/miracles|Miracles]] · [[tags/oppression|Oppression]]
 - [[29_25|29:25]] <span lang="en">And [Abraham] said, "You have only taken, other than Allah, idols as [a bond of] affection among you in worldly life. Then on the Day of Resurrection you will deny one another and curse one another, and your refuge will be the Fire, and you will not have any helpers</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/shirk|Shirk]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/community|Ummah & Brotherhood]]
 - [[29_26|29:26]] <span lang="en">And Lot believed him. [Abraham] said, "Indeed, I will emigrate to [the service of] my Lord. Indeed, He is the Exalted in Might, the Wise</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/hijrah|Hijrah]] · [[tags/iman|Iman]]
 - [[29_27|29:27]] <span lang="en">And We gave to Him Isaac and Jacob and placed in his descendants prophethood and scripture. And We gave him his reward in this world, and indeed, he is in the Hereafter among the righteous</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/prophethood|Prophethood]]
+- [[29_31|29:31]] <span class="named">Named</span> <span lang="en">And when Our messengers came to Abraham with the good tidings, they said, "Indeed, we will destroy the people of that Lot's city. Indeed, its people have been wrongdoers</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]] · [[tags/story_lut|Prophet Lut]]
+- [[29_32|29:32]] <span lang="en">[Abraham] said, "Indeed, within it is Lot." They said, "We are more knowing of who is within it. We will surely save him and his family, except his wife. She is to be of those who remain behind</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]]
 
 ### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[33_7|33:7]] <span class="named">Named</span> <span lang="en">And [mention, O Muhammad], when We took from the prophets their covenant and from you and from Noah and Abraham and Moses and Jesus, the son of Mary; and We took from them a solemn covenant</span>
   [[tags/prophethood|Prophethood]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
 
-### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">29 <span class="unit">ayaat</span></span>
+### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">31 <span class="unit">ayaat</span></span>
 
 - [[37_83|37:83]] <span class="named">Named</span> <span lang="en">And indeed, among his kind was Abraham</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_nuh|Prophet Nuh]]
@@ -421,6 +441,10 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/ihsan|Ihsan]]
 - [[37_111|37:111]] <span lang="en">Indeed, he was of Our believing servants</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/iman|Iman]]
+- [[37_112|37:112]] <span lang="en">And We gave him good tidings of Isaac, a prophet from among the righteous</span>
+  [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/prophethood|Prophethood]]
+- [[37_113|37:113]] <span lang="en">And We blessed him and Isaac. But among their descendants is the doer of good and the clearly unjust to himself</span>
+  [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/ihsan|Ihsan]] · [[tags/oppression|Oppression]]
 
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -441,7 +465,7 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
 - [[43_28|43:28]] <span lang="en">And he made it a word remaining among his descendants that they might return [to it]</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/tawheed|Tawheed]] · [[tags/family|Family & Kinship]]
 
-### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">7 <span class="unit">ayaat</span></span>
+### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
 - [[51_24|51:24]] <span class="named">Named</span> <span lang="en">Has there reached you the story of the honored guests of Abraham</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]] · [[tags/adab|Adab]]
@@ -457,6 +481,8 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/women|Women]] · [[tags/miracles|Miracles]]
 - [[51_30|51:30]] <span lang="en">They said, "Thus has said your Lord; indeed, He is the Wise, the Knowing</span>
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/qadr|Qadr]] · [[tags/asma_ul_husna|Asma ul Husna]]
+- [[51_31|51:31]] <span lang="en">[Abraham] said, "Then what is your business [here], O messengers</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]]
 
 ### <span class="num">53</span> The Star <span lang="ar">النجم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -468,10 +494,14 @@ Born in Ur (Iraq), raised in a polytheist family where his father Azar carved id
 - [[57_26|57:26]] <span class="named">Named</span> <span lang="en">And We have already sent Noah and Abraham and placed in their descendants prophethood and scripture; and among them is he who is guided, but many of them are defiantly disobedient</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]]
 
-### <span class="num">60</span> She that is to be examined <span lang="ar">الممتحنة</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">60</span> She that is to be examined <span lang="ar">الممتحنة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
 - [[60_4|60:4]] <span class="named">Named</span> <span lang="en">There has already been for you an excellent pattern in Abraham and those with him, when they said to their people, "Indeed, we are disassociated from you and from whatever you worship other than Allah. We have denied you, and there has appeared between us and you animosity and hatred forever until you believe in Allah alone" except for the saying of Abraham to his father, "I will surely ask forgiveness for you, but I have not [power to do] for you anything against Allah. Our Lord, upon You we have relied, and to You we have returned, and to You is the destination</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/dua|Dua]] · [[tags/tawakkul|Tawakkul]] · [[tags/shirk|Shirk]]
+- [[60_5|60:5]] <span lang="en">Our Lord, make us not [objects of] torment for the disbelievers and forgive us, our Lord. Indeed, it is You who is the Exalted in Might, the Wise</span>
+  [[tags/dua|Dua]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/trial_test|Trials & Tests]] · [[tags/tawbah|Tawbah]]
+- [[60_6|60:6]] <span lang="en">There has certainly been for you in them an excellent pattern for anyone whose hope is in Allah and the Last Day. And whoever turns away - then indeed, Allah is the Free of need, the Praiseworthy</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/hope_raja|Hope & Raja]] · [[tags/iman|Iman]]
 
 ### <span class="num">87</span> The Most High <span lang="ar">الأعلى</span> <span class="count">1 <span class="unit">ayah</span></span>
 

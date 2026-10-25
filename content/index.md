@@ -17,9 +17,9 @@ The whole Quran, ayah by ayah: recitation, translation and tafsir for each one, 
     - [[20 - Al-Alim ٱلْعَلِيم|Al-Alim]] <span class="count">157 <span class="unit">times</span></span>
     - [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur]] <span class="count">91 <span class="unit">times</span></span>
 - [[Personalities/index|Personalities]] <small>The 79 prophets, angels, jinn, companions, people and nations the Quran speaks about. Filter by name, or arrange by type, path, A–Z or most ayaat.</small>
-    - [[Musa (Moses) — مُوسَى|Musa (Moses)]] <span class="count">367 <span class="unit">ayaat</span></span>
-    - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham)]] <span class="count">169 <span class="unit">ayaat</span></span>
-    - [[Maryam (Mary) — مَرْيَم|Maryam (Mary)]] <span class="count">32 <span class="unit">ayaat</span></span>
+    - [[Musa (Moses) — مُوسَى|Musa (Moses)]] <span class="count">442 <span class="unit">ayaat</span></span>
+    - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham)]] <span class="count">184 <span class="unit">ayaat</span></span>
+    - [[Maryam (Mary) — مَرْيَم|Maryam (Mary)]] <span class="count">47 <span class="unit">ayaat</span></span>
 
 **Tadabbur** (تدبّر) means reflecting deeply on the Quran: reading it slowly, pondering its meaning and taking its lessons to heart. It is the kind of reading the Quran itself asks of us:
 

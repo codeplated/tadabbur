@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 الیاس علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Levant · [[#Mentioned in Quran|9 ayaat in 2 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Levant · [[#Mentioned in Quran|11 ayaat in 2 surahs]]
 >
 > **Also known as:** Elijah
 >
@@ -52,14 +52,14 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
-**Named** in 3 ayaat: the Arabic names Ilyas. **Not named** in 6 ayaat: the ayah is about Ilyas, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 3 ayaat: the Arabic names Ilyas. **Not named** in 8 ayaat: the ayah is about Ilyas, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[6_85|6:85]] <span class="named">Named</span> <span lang="en">And Zechariah and John and Jesus and Elias - and all were of the righteous</span>
   [[tags/prophethood|Prophethood]]
 
-### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">8 <span class="unit">ayaat</span></span>
+### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">10 <span class="unit">ayaat</span></span>
 
 - [[37_123|37:123]] <span class="named">Named</span> <span lang="en">And indeed, Elias was from among the messengers</span>
   [[tags/story_ilyas|Prophet Ilyas]] · [[tags/prophethood|Prophethood]]
@@ -77,6 +77,10 @@ _No connections recorded._
   [[tags/story_ilyas|Prophet Ilyas]]
 - [[37_130|37:130]] <span class="named">Named</span> <span lang="en">Peace upon Elias</span>
   [[tags/story_ilyas|Prophet Ilyas]]
+- [[37_131|37:131]] <span lang="en">Indeed, We thus reward the doers of good</span>
+  [[tags/story_ilyas|Prophet Ilyas]] · [[tags/ihsan|Ihsan]]
+- [[37_132|37:132]] <span lang="en">Indeed, he was of Our believing servants</span>
+  [[tags/story_ilyas|Prophet Ilyas]] · [[tags/iman|Iman]]
 
 <!-- GENERATED:END -->
 ## Study Notes

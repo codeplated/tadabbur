@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 لوط علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Time of Ibrahim; the cities of Sodom and Gomorrah · [[#Mentioned in Quran|78 ayaat in 12 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Time of Ibrahim; the cities of Sodom and Gomorrah · [[#Mentioned in Quran|95 ayaat in 18 surahs]]
 >
 > **Also known as:** Lot
 >
@@ -57,7 +57,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ## Mentioned in Quran
 
-**Named** in 24 ayaat: the Arabic names Lut. **Not named** in 54 ayaat: the ayah is about Lut, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 27 ayaat: the Arabic names Lut. **Not named** in 68 ayaat: the ayah is about Lut, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -77,7 +77,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 - [[7_84|7:84]] <span lang="en">And We rained upon them a rain [of stones]. Then see how was the end of the criminals</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">13 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">14 <span class="unit">ayaat</span></span>
 
 - [[11_69|11:69]] <span lang="en">And certainly did Our messengers come to Abraham with good tidings; they said, "Peace." He said, "Peace," and did not delay in bringing [them] a roasted calf</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]] · [[tags/adab|Adab]] · [[tags/glad_tidings|Glad Tidings]]
@@ -105,8 +105,10 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
 - [[11_83|11:83]] <span lang="en">Marked from your Lord. And Allah 's punishment is not from the wrongdoers [very] far</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/warnings|Warnings]]
+- [[11_89|11:89]] <span class="named">Named</span> <span lang="en">And O my people, let not [your] dissension from me cause you to be struck by that similar to what struck the people of Noah or the people of Hud or the people of Salih. And the people of Lot are not from you far away</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 
-### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">16 <span class="unit">ayaat</span></span>
+### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
 - [[15_57|15:57]] <span lang="en">[Abraham] said, "Then what is your business [here], O messengers</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]]
@@ -140,6 +142,10 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_lut|Prophet Lut]] · [[tags/marriage|Marriage & Nikah]]
 - [[15_72|15:72]] <span lang="en">By your life, [O Muhammad], indeed they were, in their intoxication, wandering blindly</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/oaths|Divine Oaths]]
+- [[15_73|15:73]] <span lang="en">So the shriek seized them at sunrise</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
+- [[15_74|15:74]] <span lang="en">And We made the highest part [of the city] its lowest and rained upon them stones of hard clay</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
@@ -154,6 +160,11 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 - [[22_43|22:43]] <span class="named">Named</span> <span lang="en">And the people of Abraham and the people of Lot</span>
   [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">25</span> The Criterion <span lang="ar">الفرقان</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[25_40|25:40]] <span lang="en">And they have already come upon the town which was showered with a rain of evil. So have they not seen it? But they are not expecting resurrection</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/resurrection|Resurrection]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">14 <span class="unit">ayaat</span></span>
 
@@ -233,7 +244,39 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 - [[37_137|37:137]] <span lang="en">And indeed, you pass by them in the morning</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">5 <span class="unit">ayaat</span></span>
+### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[38_13|38:13]] <span class="named">Named</span> <span lang="en">And [the tribe of] Thamud and the people of Lot and the companions of the thicket. Those are the companies</span>
+  [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">50</span> The Letter "Qaf" <span lang="ar">ق</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[50_13|50:13]] <span class="named">Named</span> <span lang="en">And 'Aad and Pharaoh and the brothers of Lot</span>
+  [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">6 <span class="unit">ayaat</span></span>
+
+- [[51_32|51:32]] <span lang="en">They said, "Indeed, we have been sent to a people of criminals</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]]
+- [[51_33|51:33]] <span lang="en">To send down upon them stones of clay</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
+- [[51_34|51:34]] <span lang="en">Marked in the presence of your Lord for the transgressors</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
+- [[51_35|51:35]] <span lang="en">So We brought out whoever was in the cities of the believers</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/iman|Iman]] · [[tags/rahmah|Mercy & Forgiveness]]
+- [[51_36|51:36]] <span lang="en">And We found not within them other than a [single] house of Muslims</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/iman|Iman]]
+- [[51_37|51:37]] <span lang="en">And We left therein a sign for those who fear the painful punishment</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/taqwa|Taqwa]]
+
+### <span class="num">53</span> The Star <span lang="ar">النجم</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[53_53|53:53]] <span lang="en">And the overturned towns He hurled down</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
+- [[53_54|53:54]] <span lang="en">And covered them by that which He covered</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
 - [[54_33|54:33]] <span class="named">Named</span> <span lang="en">The people of Lot denied the warning</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/kufr|Kufr]]
@@ -245,11 +288,20 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_lut|Prophet Lut]] · [[tags/warnings|Warnings]]
 - [[54_37|54:37]] <span lang="en">And they had demanded from him his guests, but We obliterated their eyes, [saying], "Taste My punishment and warning</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]] · [[tags/adab|Adab]] · [[tags/miracles|Miracles]]
+- [[54_38|54:38]] <span lang="en">And there came upon them by morning an abiding punishment</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
+- [[54_39|54:39]] <span lang="en">So taste My punishment and warning</span>
+  [[tags/story_lut|Prophet Lut]] · [[tags/warnings|Warnings]]
 
 ### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[66_10|66:10]] <span class="named">Named</span> <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/amanah|Amanah & Promises]] · [[tags/family|Family & Kinship]]
+
+### <span class="num">69</span> The Reality <span lang="ar">الحاقة</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[69_9|69:9]] <span lang="en">And there came Pharaoh and those before him and the overturned cities with sin</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
 
 <!-- GENERATED:END -->
 ## Study Notes

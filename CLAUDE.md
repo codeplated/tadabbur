@@ -217,7 +217,11 @@ some are not, `profilePage.inline.ts` puts a switch above the ayaat, "Show:
 All 367, Named 123, Not named 244", in a thin frame with that line under it as
 its key; the surah headings, their counts, the surah list and the select
 follow it, and `?ayaat=named` or `?ayaat=not-named` keeps it in the address.
-Which words count as the name is the generator's `named_as` field.
+Which words count as the name is the generator's `named_as` field. A person's
+page lists every ayah that names them anywhere in the Quran and every ayah of
+their own story theme, as well as their hand-made list, so none is left out
+(owner's choice, 2026-10-25): Muhammad's page went from 5 ayaat to 282, Musa's
+from 367 to 442.
 
 What this site expects from the generator:
 

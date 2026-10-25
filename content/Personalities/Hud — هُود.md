@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 ہود علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Arabia, sent to the people of Aad · [[#Mentioned in Quran|43 ayaat in 4 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Ancient Arabia, sent to the people of Aad · [[#Mentioned in Quran|59 ayaat in 10 surahs]]
 >
 > **Themes:** [[tags/story_hud|Prophet Hud]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
 
@@ -52,7 +52,7 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
 
 ## Mentioned in Quran
 
-**Named** in 6 ayaat: the Arabic names Hud. **Not named** in 37 ayaat: the ayah is about Hud, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 7 ayaat: the Arabic names Hud. **Not named** in 52 ayaat: the ayah is about Hud, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
@@ -73,7 +73,7 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
 - [[7_72|7:72]] <span lang="en">So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/rahmah|Mercy & Forgiveness]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">11 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">12 <span class="unit">ayaat</span></span>
 
 - [[11_50|11:50]] <span class="named">Named</span> <span lang="en">And to 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. You are not but inventors [of falsehood]</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawheed|Tawheed]]
@@ -97,6 +97,8 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
   [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]] · [[tags/oppression|Oppression]]
 - [[11_60|11:60]] <span class="named">Named</span> <span lang="en">And they were [therefore] followed in this world with a curse and [as well] on the Day of Resurrection. Unquestionably, 'Aad denied their Lord; then away with 'Aad, the people of Hud</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+- [[11_89|11:89]] <span class="named">Named</span> <span lang="en">And O my people, let not [your] dissension from me cause you to be struck by that similar to what struck the people of Noah or the people of Hud or the people of Salih. And the people of Lot are not from you far away</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
@@ -137,6 +139,13 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
 - [[26_140|26:140]] <span lang="en">And indeed, your Lord - He is the Exalted in Might, the Merciful</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]]
 
+### <span class="num">41</span> Explained in Detail <span lang="ar">فصلت</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[41_15|41:15]] <span lang="en">As for 'Aad, they were arrogant upon the earth without right and said, "Who is greater than us in strength?" Did they not consider that Allah who created them was greater than them in strength? But they were rejecting Our signs</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/kibr|Arrogance & Humility]] · [[tags/history_lessons|Lessons from History]]
+- [[41_16|41:16]] <span lang="en">So We sent upon them a screaming wind during days of misfortune to make them taste the punishment of disgrace in the worldly life; but the punishment of the Hereafter is more disgracing, and they will not be helped</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
+
 ### <span class="num">46</span> The Wind-Curved Sandhills <span lang="ar">الأحقاف</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[46_21|46:21]] <span lang="en">And mention, [O Muhammad], the brother of 'Aad, when he warned his people in the [region of] al-Ahqaf - and warners had already passed on before him and after him - [saying], "Do not worship except Allah. Indeed, I fear for you the punishment of a terrible day</span>
@@ -151,6 +160,47 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 - [[46_26|46:26]] <span lang="en">And We had certainly established them in such as We have not established you, and We made for them hearing and vision and hearts. But their hearing and vision and hearts availed them not from anything [of the punishment] when they were [continually] rejecting the signs of Allah; and they were enveloped by what they used to ridicule</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/shukr|Shukr]] · [[tags/kufr|Kufr]]
+
+### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[51_41|51:41]] <span lang="en">And in 'Aad [was a sign], when We sent against them the barren wind</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+- [[51_42|51:42]] <span lang="en">It left nothing of what it came upon but that it made it like disintegrated ruins</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">53</span> The Star <span lang="ar">النجم</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[53_50|53:50]] <span lang="en">And that He destroyed the first [people of] 'Aad</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">3 <span class="unit">ayaat</span></span>
+
+- [[54_18|54:18]] <span lang="en">Aad denied; and how [severe] were My punishment and warning</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]] · [[tags/warnings|Warnings]]
+- [[54_19|54:19]] <span lang="en">Indeed, We sent upon them a screaming wind on a day of continuous misfortune</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+- [[54_20|54:20]] <span lang="en">Extracting the people as if they were trunks of palm trees uprooted</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">69</span> The Reality <span lang="ar">الحاقة</span> <span class="count">4 <span class="unit">ayaat</span></span>
+
+- [[69_4|69:4]] <span lang="en">Thamud and 'Aad denied the Striking Calamity</span>
+  [[tags/story_salih|Prophet Salih]] · [[tags/story_hud|Prophet Hud]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/kufr|Kufr]]
+- [[69_6|69:6]] <span lang="en">And as for 'Aad, they were destroyed by a screaming, violent wind</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+- [[69_7|69:7]] <span lang="en">Which Allah imposed upon them for seven nights and eight days in succession, so you would see the people therein fallen as if they were hollow trunks of palm trees</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]] · [[tags/nature_signs|Signs in Creation]]
+- [[69_8|69:8]] <span lang="en">Then do you see of them any remains</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">89</span> The Dawn <span lang="ar">الفجر</span> <span class="count">3 <span class="unit">ayaat</span></span>
+
+- [[89_6|89:6]] <span lang="en">Have you not considered how your Lord dealt with 'Aad</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+- [[89_7|89:7]] <span lang="en">[With] Iram - who had lofty pillars</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
+- [[89_8|89:8]] <span lang="en">The likes of whom had never been created in the land</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
 
 <!-- GENERATED:END -->
 ## Study Notes

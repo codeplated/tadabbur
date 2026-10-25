@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 نوح علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Early human history, pre-Ibrahim · [[#Mentioned in Quran|96 ayaat in 26 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Early human history, pre-Ibrahim · [[#Mentioned in Quran|131 ayaat in 30 surahs]]
 >
 > **Also known as:** Noah, Shaykhul Anbiya (Elder of Prophets)
 >
@@ -58,7 +58,7 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 
 ## Mentioned in Quran
 
-**Named** in 37 ayaat: the Arabic names Nuh. **Not named** in 59 ayaat: the ayah is about Nuh, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 43 ayaat: the Arabic names Nuh. **Not named** in 88 ayaat: the ayah is about Nuh, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -75,7 +75,7 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 - [[6_84|6:84]] <span class="named">Named</span> <span lang="en">And We gave to Abraham, Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good</span>
   [[tags/prophethood|Prophethood]] · [[tags/hidayah|Guidance]] · [[tags/ihsan|Ihsan]]
 
-### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">6 <span class="unit">ayaat</span></span>
+### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
 - [[7_59|7:59]] <span class="named">Named</span> <span lang="en">We had certainly sent Noah to his people, and he said, "O my people, worship Allah; you have no deity other than Him. Indeed, I fear for you the punishment of a tremendous Day</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/tawheed|Tawheed]] · [[tags/dawah|Da'wah]]
@@ -89,6 +89,8 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
   [[tags/story_nuh|Prophet Nuh]] · [[tags/prophethood|Prophethood]] · [[tags/taqwa|Taqwa]]
 - [[7_64|7:64]] <span lang="en">But they denied him, so We saved him and those who were with him in the ship. And We drowned those who denied Our signs. Indeed, they were a blind people</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/history_lessons|Lessons from History]]
+- [[7_69|7:69]] <span class="named">Named</span> <span lang="en">Then do you wonder that there has come to you a reminder from your Lord through a man from among you, that he may warn you? And remember when He made you successors after the people of Noah and increased you in stature extensively. So remember the favors of Allah that you might succeed</span>
+  [[tags/story_hud|Prophet Hud]] · [[tags/shukr|Shukr]] · [[tags/prophethood|Prophethood]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -104,7 +106,7 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 - [[10_73|10:73]] <span lang="en">And they denied him, so We saved him and those with him in the ship and made them successors, and We drowned those who denied Our signs. Then see how was the end of those who were warned</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">24 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">25 <span class="unit">ayaat</span></span>
 
 - [[11_25|11:25]] <span class="named">Named</span> <span lang="en">And We had certainly sent Noah to his people, [saying], "Indeed, I am to you a clear warner</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/dawah|Da'wah]]
@@ -154,6 +156,8 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
   [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]] · [[tags/tawbah|Tawbah]] · [[tags/success_failure|Success & Failure]]
 - [[11_48|11:48]] <span class="named">Named</span> <span lang="en">It was said, "O Noah, disembark in security from Us and blessings upon you and upon nations [descending] from those with you. But other nations [of them] We will grant enjoyment; then there will touch them from Us a painful punishment</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/glad_tidings|Glad Tidings]]
+- [[11_89|11:89]] <span class="named">Named</span> <span lang="en">And O my people, let not [your] dissension from me cause you to be struck by that similar to what struck the people of Noah or the people of Hud or the people of Salih. And the people of Lot are not from you far away</span>
+  [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 
 ### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -200,6 +204,11 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
   [[tags/story_nuh|Prophet Nuh]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/shukr|Shukr]]
 - [[23_29|23:29]] <span lang="en">And say, 'My Lord, let me land at a blessed landing place, and You are the best to accommodate [us]</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]]
+
+### <span class="num">25</span> The Criterion <span lang="ar">الفرقان</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[25_37|25:37]] <span class="named">Named</span> <span lang="en">And the people of Noah - when they denied the messengers, We drowned them, and We made them for mankind a sign. And We have prepared for the wrongdoers a painful punishment</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
@@ -252,7 +261,12 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 - [[33_7|33:7]] <span class="named">Named</span> <span lang="en">And [mention, O Muhammad], when We took from the prophets their covenant and from you and from Noah and Abraham and Moses and Jesus, the son of Mary; and We took from them a solemn covenant</span>
   [[tags/prophethood|Prophethood]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
 
-### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">8 <span class="unit">ayaat</span></span>
+### <span class="num">36</span> Ya Sin <span lang="ar">يس</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[36_41|36:41]] <span lang="en">And a sign for them is that We carried their forefathers in a laden ship</span>
+  [[tags/nature_signs|Signs in Creation]] · [[tags/story_nuh|Prophet Nuh]]
+
+### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[37_75|37:75]] <span class="named">Named</span> <span lang="en">And Noah had certainly called Us, and [We are] the best of responders</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]]
@@ -270,6 +284,8 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
   [[tags/story_nuh|Prophet Nuh]] · [[tags/iman|Iman]]
 - [[37_82|37:82]] <span lang="en">Then We drowned the disbelievers</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/history_lessons|Lessons from History]]
+- [[37_83|37:83]] <span lang="en">And indeed, among his kind was Abraham</span>
+  [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_nuh|Prophet Nuh]]
 
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -287,6 +303,11 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 
 - [[42_13|42:13]] <span class="named">Named</span> <span lang="en">He has ordained for you of religion what He enjoined upon Noah and that which We have revealed to you, [O Muhammad], and what We enjoined upon Abraham and Moses and Jesus - to establish the religion and not be divided therein. Difficult for those who associate others with Allah is that to which you invite them. Allah chooses for Himself whom He wills and guides to Himself whoever turns back [to Him]</span>
   [[tags/revelation|Revelation]] · [[tags/prophethood|Prophethood]] · [[tags/community|Ummah & Brotherhood]] · [[tags/hidayah|Guidance]]
+
+### <span class="num">50</span> The Letter "Qaf" <span lang="ar">ق</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[50_12|50:12]] <span class="named">Named</span> <span lang="en">The people of Noah denied before them, and the companions of the well and Thamud</span>
+  [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -325,10 +346,71 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 - [[66_10|66:10]] <span class="named">Named</span> <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/amanah|Amanah & Promises]] · [[tags/family|Family & Kinship]]
 
-### <span class="num">71</span> Noah <span lang="ar">نوح</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">69</span> The Reality <span lang="ar">الحاقة</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[69_11|69:11]] <span lang="en">Indeed, when the water overflowed, We carried your ancestors in the sailing ship</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/history_lessons|Lessons from History]] · [[tags/rahmah|Mercy & Forgiveness]]
+- [[69_12|69:12]] <span lang="en">That We might make it for you a reminder and [that] a conscious ear would be conscious of it</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/knowledge|Knowledge & Wisdom]]
+
+### <span class="num">71</span> Noah <span lang="ar">نوح</span> <span class="count">28 <span class="unit">ayaat</span></span>
 
 - [[71_1|71:1]] <span class="named">Named</span> <span lang="en">Indeed, We sent Noah to his people, [saying], "Warn your people before there comes to them a painful punishment</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/dawah|Da'wah]] · [[tags/warnings|Warnings]]
+- [[71_2|71:2]] <span lang="en">He said, "O my people, indeed I am to you a clear warner</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dawah|Da'wah]]
+- [[71_3|71:3]] <span lang="en">[Saying], 'Worship Allah, fear Him and obey me</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/tawheed|Tawheed]] · [[tags/taqwa|Taqwa]] · [[tags/dawah|Da'wah]]
+- [[71_4|71:4]] <span lang="en">Allah will forgive you of your sins and delay you for a specified term. Indeed, the time [set by] Allah, when it comes, will not be delayed, if you only knew</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/tawbah|Tawbah]] · [[tags/qadr|Qadr]] · [[tags/death_reminder|Death & the Grave]]
+- [[71_5|71:5]] <span lang="en">He said, "My Lord, indeed I invited my people [to truth] night and day</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]] · [[tags/dawah|Da'wah]] · [[tags/sabr|Sabr]]
+- [[71_6|71:6]] <span lang="en">But my invitation increased them not except in flight</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dawah|Da'wah]] · [[tags/kufr|Kufr]]
+- [[71_7|71:7]] <span lang="en">And indeed, every time I invited them that You may forgive them, they put their fingers in their ears, covered themselves with their garments, persisted, and were arrogant with [great] arrogance</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/kibr|Arrogance & Humility]] · [[tags/tawbah|Tawbah]] · [[tags/kufr|Kufr]]
+- [[71_8|71:8]] <span lang="en">Then I invited them publicly</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dawah|Da'wah]]
+- [[71_9|71:9]] <span lang="en">Then I announced to them and [also] confided to them secretly</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dawah|Da'wah]]
+- [[71_10|71:10]] <span lang="en">And said, 'Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/dawah|Da'wah]]
+- [[71_11|71:11]] <span lang="en">He will send [rain from] the sky upon you in [continuing] showers</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/tawbah|Tawbah]] · [[tags/rizq|Rizq]] · [[tags/nature_signs|Signs in Creation]]
+- [[71_12|71:12]] <span lang="en">And give you increase in wealth and children and provide for you gardens and provide for you rivers</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/tawbah|Tawbah]] · [[tags/rizq|Rizq]] · [[tags/parenting|Parenting & Children]]
+- [[71_13|71:13]] <span lang="en">What is [the matter] with you that you do not attribute to Allah [due] grandeur</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/kibr|Arrogance & Humility]] · [[tags/tawheed|Tawheed]]
+- [[71_14|71:14]] <span lang="en">While He has created you in stages</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/human_creation|Creation of Mankind]]
+- [[71_15|71:15]] <span lang="en">Do you not consider how Allah has created seven heavens in layers</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/nature_signs|Signs in Creation]]
+- [[71_16|71:16]] <span lang="en">And made the moon therein a [reflected] light and made the sun a burning lamp</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/nature_signs|Signs in Creation]]
+- [[71_17|71:17]] <span lang="en">And Allah has caused you to grow from the earth a [progressive] growth</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/human_creation|Creation of Mankind]] · [[tags/nature_signs|Signs in Creation]]
+- [[71_18|71:18]] <span lang="en">Then He will return you into it and extract you [another] extraction</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/death_reminder|Death & the Grave]] · [[tags/resurrection|Resurrection]]
+- [[71_19|71:19]] <span lang="en">And Allah has made for you the earth an expanse</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/nature_signs|Signs in Creation]]
+- [[71_20|71:20]] <span lang="en">That you may follow therein roads of passage</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/nature_signs|Signs in Creation]]
+- [[71_21|71:21]] <span class="named">Named</span> <span lang="en">Noah said, "My Lord, indeed they have disobeyed me and followed him whose wealth and children will not increase him except in loss</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]] · [[tags/wealth|Wealth & Spending]] · [[tags/kufr|Kufr]] · [[tags/success_failure|Success & Failure]]
+- [[71_22|71:22]] <span lang="en">And they conspired an immense conspiracy</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/kufr|Kufr]] · [[tags/leadership|Leadership & Authority]]
+- [[71_23|71:23]] <span lang="en">And said, 'Never leave your gods and never leave Wadd or Suwa' or Yaghuth and Ya'uq and Nasr</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/shirk|Shirk]] · [[tags/history_lessons|Lessons from History]]
+- [[71_24|71:24]] <span lang="en">And already they have misled many. And, [my Lord], do not increase the wrongdoers except in error</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/shirk|Shirk]] · [[tags/dua|Dua]] · [[tags/hidayah|Guidance]]
+- [[71_25|71:25]] <span lang="en">Because of their sins they were drowned and put into the Fire, and they found not for themselves besides Allah [any] helpers</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/history_lessons|Lessons from History]] · [[tags/jahannam|Jahannam]]
+- [[71_26|71:26]] <span class="named">Named</span> <span lang="en">And Noah said, "My Lord, do not leave upon the earth from among the disbelievers an inhabitant</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]] · [[tags/kufr|Kufr]]
+- [[71_27|71:27]] <span lang="en">Indeed, if You leave them, they will mislead Your servants and not beget except [every] wicked one and [confirmed] disbeliever</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]] · [[tags/parenting|Parenting & Children]] · [[tags/kufr|Kufr]]
+- [[71_28|71:28]] <span lang="en">My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women. And do not increase the wrongdoers except in destruction</span>
+  [[tags/story_nuh|Prophet Nuh]] · [[tags/dua|Dua]] · [[tags/parents|Parents & Elders]] · [[tags/iman|Iman]] · [[tags/women|Women]]
 
 <!-- GENERATED:END -->
 ## Study Notes

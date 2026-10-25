@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 مریم علیہا السلام
 
-> [[Personalities/index#People|Person]] · Straight Path · Roman-era Palestine · [[#Mentioned in Quran|32 ayaat in 8 surahs]]
+> [[Personalities/index#People|Person]] · Straight Path · Roman-era Palestine · [[#Mentioned in Quran|47 ayaat in 13 surahs]]
 >
 > **Also known as:** Mary, The only woman with a Surah named after her, Siddiqah (the truthful)
 >
@@ -59,15 +59,21 @@ Born to Imran and Hannah, dedicated to the temple before birth. Cared for by Zak
 
 ## Mentioned in Quran
 
-**Named** in 18 ayaat: the Arabic names Maryam. **Not named** in 14 ayaat: the ayah is about Maryam, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 31 ayaat: the Arabic names Maryam. **Not named** in 16 ayaat: the ayah is about Maryam, but the name is not in the Arabic (the English sometimes adds it).
 
-### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[2_87|2:87]] <span class="named">Named</span> <span lang="en">And We did certainly give Moses the Torah and followed up after him with messengers. And We gave Jesus, the son of Mary, clear proofs and supported him with the Pure Spirit. But is it [not] that every time a messenger came to you, [O Children of Israel], with what your souls did not desire, you were arrogant? And a party [of messengers] you denied and another party you killed</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_isa|Prophet Isa]] · [[tags/kibr|Arrogance & Humility]]
+- [[2_253|2:253]] <span class="named">Named</span> <span lang="en">Those messengers - some of them We caused to exceed others. Among them were those to whom Allah spoke, and He raised some of them in degree. And We gave Jesus, the Son of Mary, clear proofs, and We supported him with the Pure Spirit. If Allah had willed, those [generations] succeeding them would not have fought each other after the clear proofs had come to them. But they differed, and some of them believed and some of them disbelieved. And if Allah had willed, they would not have fought each other, but Allah does what He intends</span>
+  [[tags/prophethood|Prophethood]] · [[tags/story_isa|Prophet Isa]] · [[tags/qadr|Qadr]]
 
-### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">7 <span class="unit">ayaat</span></span>
+### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
+- [[3_33|3:33]] <span lang="en">Indeed, Allah chose Adam and Noah and the family of Abraham and the family of 'Imran over the worlds</span>
+  [[tags/prophethood|Prophethood]] · [[tags/story_maryam|Maryam]] · [[tags/family|Family & Kinship]]
+- [[3_35|3:35]] <span lang="en">[Mention, O Muhammad], when the wife of 'Imran said, "My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing</span>
+  [[tags/story_maryam|Maryam]] · [[tags/dua|Dua]] · [[tags/parenting|Parenting & Children]]
 - [[3_36|3:36]] <span class="named">Named</span> <span lang="en">But when she delivered her, she said, "My Lord, I have delivered a female." And Allah was most knowing of what she delivered, "And the male is not like the female. And I have named her Mary, and I seek refuge for her in You and [for] her descendants from Satan, the expelled [from the mercy of Allah]</span>
   [[tags/story_maryam|Maryam]] · [[tags/women|Women]] · [[tags/dua|Dua]] · [[tags/shaytan|Shaytan]]
 - [[3_37|3:37]] <span class="named">Named</span> <span lang="en">So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, "O Mary, from where is this [coming] to you?" She said, "It is from Allah. Indeed, Allah provides for whom He wills without account</span>
@@ -92,18 +98,33 @@ Born to Imran and Hannah, dedicated to the temple before birth. Cared for by Zak
 - [[4_171|4:171]] <span class="named">Named</span> <span lang="en">O People of the Scripture, do not commit excess in your religion or say about Allah except the truth. The Messiah, Jesus, the son of Mary, was but a messenger of Allah and His word which He directed to Mary and a soul [created at a command] from Him. So believe in Allah and His messengers. And do not say, "Three"; desist - it is better for you. Indeed, Allah is but one God. Exalted is He above having a son. To Him belongs whatever is in the heavens and whatever is on the earth. And sufficient is Allah as Disposer of affairs</span>
   [[tags/ahl_al_kitab|People of the Book]] · [[tags/story_isa|Prophet Isa]] · [[tags/tawheed|Tawheed]] · [[tags/shirk|Shirk]] · [[tags/prohibitions|Prohibitions]]
 
-### <span class="num">5</span> The Table Spread <span lang="ar">المائدة</span> <span class="count">4 <span class="unit">ayaat</span></span>
+### <span class="num">5</span> The Table Spread <span lang="ar">المائدة</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[5_17|5:17]] <span class="named">Named</span> <span lang="en">They have certainly disbelieved who say that Allah is Christ, the son of Mary. Say, "Then who could prevent Allah at all if He had intended to destroy Christ, the son of Mary, or his mother or everyone on the earth?" And to Allah belongs the dominion of the heavens and the earth and whatever is between them. He creates what He wills, and Allah is over all things competent</span>
   [[tags/shirk|Shirk]] · [[tags/story_isa|Prophet Isa]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/tawheed|Tawheed]]
+- [[5_46|5:46]] <span class="named">Named</span> <span lang="en">And We sent, following in their footsteps, Jesus, the son of Mary, confirming that which came before him in the Torah; and We gave him the Gospel, in which was guidance and light and confirming that which preceded it of the Torah as guidance and instruction for the righteous</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]]
+- [[5_72|5:72]] <span class="named">Named</span> <span lang="en">They have certainly disbelieved who say, "Allah is the Messiah, the son of Mary" while the Messiah has said, "O Children of Israel, worship Allah, my Lord and your Lord." Indeed, he who associates others with Allah - Allah has forbidden him Paradise, and his refuge is the Fire. And there are not for the wrongdoers any helpers</span>
+  [[tags/shirk|Shirk]] · [[tags/story_isa|Prophet Isa]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/jahannam|Jahannam]]
 - [[5_75|5:75]] <span class="named">Named</span> <span lang="en">The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food. Look how We make clear to them the signs; then look how they are deluded</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/story_maryam|Maryam]] · [[tags/prophethood|Prophethood]] · [[tags/tawheed|Tawheed]]
+- [[5_78|5:78]] <span class="named">Named</span> <span lang="en">Cursed were those who disbelieved among the Children of Israel by the tongue of David and of Jesus, the son of Mary. That was because they disobeyed and [habitually] transgressed</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/kufr|Kufr]] · [[tags/prophethood|Prophethood]]
 - [[5_110|5:110]] <span class="named">Named</span> <span lang="en">[The Day] when Allah will say, "O Jesus, Son of Mary, remember My favor upon you and upon your mother when I supported you with the Pure Spirit and you spoke to the people in the cradle and in maturity; and [remember] when I taught you writing and wisdom and the Torah and the Gospel; and when you designed from clay [what was] like the form of a bird with My permission, then you breathed into it, and it became a bird with My permission; and you healed the blind and the leper with My permission; and when you brought forth the dead with My permission; and when I restrained the Children of Israel from [killing] you when you came to them with clear proofs and those who disbelieved among them said, "This is not but obvious magic</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/miracles|Miracles]] · [[tags/akhirah|Akhirah & Judgment Day]]
+- [[5_112|5:112]] <span class="named">Named</span> <span lang="en">[And remember] when the disciples said, "O Jesus, Son of Mary, can your Lord send down to us a table [spread with food] from the heaven? [Jesus] said," Fear Allah, if you should be believers</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/miracles|Miracles]] · [[tags/taqwa|Taqwa]]
+- [[5_114|5:114]] <span class="named">Named</span> <span lang="en">Said Jesus, the son of Mary, "O Allah, our Lord, send down to us a table [spread with food] from the heaven to be for us a festival for the first of us and the last of us and a sign from You. And provide for us, and You are the best of providers</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/dua|Dua]] · [[tags/rizq|Rizq]] · [[tags/miracles|Miracles]]
 - [[5_116|5:116]] <span class="named">Named</span> <span lang="en">And [beware the Day] when Allah will say, "O Jesus, Son of Mary, did you say to the people, 'Take me and my mother as deities besides Allah?'" He will say, "Exalted are You! It was not for me to say that to which I have no right. If I had said it, You would have known it. You know what is within myself, and I do not know what is within Yourself. Indeed, it is You who is Knower of the unseen</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/shirk|Shirk]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
-### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">14 <span class="unit">ayaat</span></span>
+### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[9_31|9:31]] <span class="named">Named</span> <span lang="en">They have taken their scholars and monks as lords besides Allah, and [also] the Messiah, the son of Mary. And they were not commanded except to worship one God; there is no deity except Him. Exalted is He above whatever they associate with Him</span>
+  [[tags/ahl_al_kitab|People of the Book]] · [[tags/shirk|Shirk]] · [[tags/tawheed|Tawheed]] · [[tags/story_isa|Prophet Isa]]
+
+### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">15 <span class="unit">ayaat</span></span>
 
 - [[19_16|19:16]] <span class="named">Named</span> <span lang="en">And mention, [O Muhammad], in the Book [the story of] Mary, when she withdrew from her family to a place toward the east</span>
   [[tags/story_maryam|Maryam]] · [[tags/women|Women]]
@@ -133,6 +154,8 @@ Born to Imran and Hannah, dedicated to the temple before birth. Cared for by Zak
   [[tags/story_maryam|Maryam]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/family|Family & Kinship]]
 - [[19_29|19:29]] <span lang="en">So she pointed to him. They said, "How can we speak to one who is in the cradle a child</span>
   [[tags/story_maryam|Maryam]] · [[tags/story_isa|Prophet Isa]]
+- [[19_34|19:34]] <span class="named">Named</span> <span lang="en">That is Jesus, the son of Mary - the word of truth about which they are in dispute</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/ahl_al_kitab|People of the Book]]
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -143,6 +166,28 @@ Born to Imran and Hannah, dedicated to the temple before birth. Cared for by Zak
 
 - [[23_50|23:50]] <span class="named">Named</span> <span lang="en">And We made the son of Mary and his mother a sign and sheltered them within a high ground having level [areas] and flowing water</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/story_maryam|Maryam]] · [[tags/miracles|Miracles]]
+
+### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[33_7|33:7]] <span class="named">Named</span> <span lang="en">And [mention, O Muhammad], when We took from the prophets their covenant and from you and from Noah and Abraham and Moses and Jesus, the son of Mary; and We took from them a solemn covenant</span>
+  [[tags/prophethood|Prophethood]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
+
+### <span class="num">43</span> The Ornaments of Gold <span lang="ar">الزخرف</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[43_57|43:57]] <span class="named">Named</span> <span lang="en">And when the son of Mary was presented as an example, immediately your people laughed aloud</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/kufr|Kufr]] · [[tags/speech_ethics|Ethics of Speech]]
+
+### <span class="num">57</span> The Iron <span lang="ar">الحديد</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[57_27|57:27]] <span class="named">Named</span> <span lang="en">Then We sent following their footsteps Our messengers and followed [them] with Jesus, the son of Mary, and gave him the Gospel. And We placed in the hearts of those who followed him compassion and mercy and monasticism, which they innovated; We did not prescribe it for them except [that they did so] seeking the approval of Allah. But they did not observe it with due observance. So We gave the ones who believed among them their reward, but many of them are defiantly disobedient</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/community|Ummah & Brotherhood]]
+
+### <span class="num">61</span> The Ranks <span lang="ar">الصف</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[61_6|61:6]] <span class="named">Named</span> <span lang="en">And [mention] when Jesus, the son of Mary, said, "O children of Israel, indeed I am the messenger of Allah to you confirming what came before me of the Torah and bringing good tidings of a messenger to come after me, whose name is Ahmad." But when he came to them with clear evidences, they said, "This is obvious magic</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/prophethood|Prophethood]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/revelation|Revelation]] · [[tags/story_bani_israil|Bani Israil]]
+- [[61_14|61:14]] <span class="named">Named</span> <span lang="en">O you who have believed, be supporters of Allah, as when Jesus, the son of Mary, said to the disciples, "Who are my supporters for Allah?" The disciples said, "We are supporters of Allah." And a faction of the Children of Israel believed and a faction disbelieved. So We supported those who believed against their enemy, and they became dominant</span>
+  [[tags/o_believers|O You Who Believe]] · [[tags/story_isa|Prophet Isa]] · [[tags/dawah|Da'wah]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/iman|Iman]]
 
 ### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 

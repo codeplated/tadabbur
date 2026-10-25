@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 عیسیٰ علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Roman-era Palestine, approximately 1-33 CE · [[#Mentioned in Quran|64 ayaat in 14 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Roman-era Palestine, approximately 1-33 CE · [[#Mentioned in Quran|67 ayaat in 14 surahs]]
 >
 > **Also known as:** Jesus, Al-Masih (The Messiah), Kalimullah (Word of Allah), Ruhullah (Spirit of Allah), Ibn Maryam (Son of Mary)
 >
@@ -61,7 +61,7 @@ Born without a father to Maryam bint Imran — a miracle. Spoke in the cradle (1
 
 ## Mentioned in Quran
 
-**Named** in 31 ayaat: the Arabic names Isa. **Not named** in 33 ayaat: the ayah is about Isa, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 31 ayaat: the Arabic names Isa. **Not named** in 36 ayaat: the ayah is about Isa, but the name is not in the Arabic (the English sometimes adds it).
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
@@ -72,7 +72,7 @@ Born without a father to Maryam bint Imran — a miracle. Spoke in the cradle (1
 - [[2_253|2:253]] <span class="named">Named</span> <span lang="en">Those messengers - some of them We caused to exceed others. Among them were those to whom Allah spoke, and He raised some of them in degree. And We gave Jesus, the Son of Mary, clear proofs, and We supported him with the Pure Spirit. If Allah had willed, those [generations] succeeding them would not have fought each other after the clear proofs had come to them. But they differed, and some of them believed and some of them disbelieved. And if Allah had willed, they would not have fought each other, but Allah does what He intends</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_isa|Prophet Isa]] · [[tags/qadr|Qadr]]
 
-### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">13 <span class="unit">ayaat</span></span>
+### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">15 <span class="unit">ayaat</span></span>
 
 - [[3_45|3:45]] <span class="named">Named</span> <span lang="en">[And mention] when the angels said, "O Mary, indeed Allah gives you good tidings of a word from Him, whose name will be the Messiah, Jesus, the son of Mary - distinguished in this world and the Hereafter and among those brought near [to Allah]</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/story_maryam|Maryam]] · [[tags/angels|Angels]] · [[tags/glad_tidings|Glad Tidings]]
@@ -98,15 +98,21 @@ Born without a father to Maryam bint Imran — a miracle. Spoke in the cradle (1
   [[tags/story_isa|Prophet Isa]] · [[tags/miracles|Miracles]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[3_59|3:59]] <span class="named">Named</span> <span lang="en">Indeed, the example of Jesus to Allah is like that of Adam. He created Him from dust; then He said to him, "Be," and he was</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/story_adam|Prophet Adam]] · [[tags/human_creation|Creation of Mankind]] · [[tags/parables|Parables & Amthal]]
+- [[3_61|3:61]] <span lang="en">Then whoever argues with you about it after [this] knowledge has come to you - say, "Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allah upon the liars [among us]</span>
+  [[tags/ahl_al_kitab|People of the Book]] · [[tags/story_isa|Prophet Isa]] · [[tags/sidq|Sidq]] · [[tags/prophets_household|Prophet's Household]]
+- [[3_62|3:62]] <span lang="en">Indeed, this is the true narration. And there is no deity except Allah. And indeed, Allah is the Exalted in Might, the Wise</span>
+  [[tags/tawheed|Tawheed]] · [[tags/story_isa|Prophet Isa]]
 - [[3_84|3:84]] <span class="named">Named</span> <span lang="en">Say, "We have believed in Allah and in what was revealed to us and what was revealed to Abraham, Ishmael, Isaac, Jacob, and the Descendants, and in what was given to Moses and Jesus and to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [submitting] to Him</span>
   [[tags/iman|Iman]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]]
 
-### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">5 <span class="unit">ayaat</span></span>
+### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[4_157|4:157]] <span class="named">Named</span> <span lang="en">And [for] their saying, "Indeed, we have killed the Messiah, Jesus, the son of Mary, the messenger of Allah." And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them. And indeed, those who differ over it are in doubt about it. They have no knowledge of it except the following of assumption. And they did not kill him, for certain</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/miracles|Miracles]]
 - [[4_158|4:158]] <span lang="en">Rather, Allah raised him to Himself. And ever is Allah Exalted in Might and Wise</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/miracles|Miracles]]
+- [[4_159|4:159]] <span lang="en">And there is none from the People of the Scripture but that he will surely believe in Jesus before his death. And on the Day of Resurrection he will be against them a witness</span>
+  [[tags/story_isa|Prophet Isa]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[4_163|4:163]] <span class="named">Named</span> <span lang="en">Indeed, We have revealed to you, [O Muhammad], as We revealed to Noah and the prophets after him. And we revealed to Abraham, Ishmael, Isaac, Jacob, the Descendants, Jesus, Job, Jonah, Aaron, and Solomon, and to David We gave the book [of Psalms]</span>
   [[tags/revelation|Revelation]] · [[tags/prophethood|Prophethood]]
 - [[4_171|4:171]] <span class="named">Named</span> <span lang="en">O People of the Scripture, do not commit excess in your religion or say about Allah except the truth. The Messiah, Jesus, the son of Mary, was but a messenger of Allah and His word which He directed to Mary and a soul [created at a command] from Him. So believe in Allah and His messengers. And do not say, "Three"; desist - it is better for you. Indeed, Allah is but one God. Exalted is He above having a son. To Him belongs whatever is in the heavens and whatever is on the earth. And sufficient is Allah as Disposer of affairs</span>

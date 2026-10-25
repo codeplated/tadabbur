@@ -12,7 +12,7 @@ cssclasses: [profile]
 
 موسیٰ علیہ السلام
 
-> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Egypt, Sinai, approximately 1300 BCE · [[#Mentioned in Quran|367 ayaat in 33 surahs]]
+> [[Personalities/index#Prophets and Messengers|Prophet / Messenger]] · Straight Path · Egypt, Sinai, approximately 1300 BCE · [[#Mentioned in Quran|442 ayaat in 42 surahs]]
 >
 > **Also known as:** Moses, Kalimullah (The one Allah spoke to directly), Ulul Azm
 >
@@ -63,10 +63,14 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 
 ## Mentioned in Quran
 
-**Named** in 123 ayaat: the Arabic names Musa. **Not named** in 244 ayaat: the ayah is about Musa, but the name is not in the Arabic (the English sometimes adds it).
+**Named** in 131 ayaat: the Arabic names Musa. **Not named** in 311 ayaat: the ayah is about Musa, but the name is not in the Arabic (the English sometimes adds it).
 
-### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">11 <span class="unit">ayaat</span></span>
+### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">20 <span class="unit">ayaat</span></span>
 
+- [[2_49|2:49]] <span lang="en">And [recall] when We saved your forefathers from the people of Pharaoh, who afflicted you with the worst torment, slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/oppression|Oppression]] · [[tags/trial_test|Trials & Tests]]
+- [[2_50|2:50]] <span lang="en">And [recall] when We parted the sea for you and saved you and drowned the people of Pharaoh while you were looking on</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/miracles|Miracles]]
 - [[2_51|2:51]] <span class="named">Named</span> <span lang="en">And [recall] when We made an appointment with Moses for forty nights. Then you took [for worship] the calf after him, while you were wrongdoers</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
 - [[2_53|2:53]] <span class="named">Named</span> <span lang="en">And [recall] when We gave Moses the Scripture and criterion that perhaps you would be guided</span>
@@ -83,12 +87,26 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]] · [[tags/kufr|Kufr]] · [[tags/history_lessons|Lessons from History]]
 - [[2_67|2:67]] <span class="named">Named</span> <span lang="en">And [recall] when Moses said to his people, "Indeed, Allah commands you to slaughter a cow." They said, "Do you take us in ridicule?" He said, "I seek refuge in Allah from being among the ignorant</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/speech_ethics|Ethics of Speech]]
+- [[2_68|2:68]] <span lang="en">They said, "Call upon your Lord to make clear to us what it is." [Moses] said, "[Allah] says, 'It is a cow which is neither old nor virgin, but median between that,' so do what you are commanded</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]]
+- [[2_69|2:69]] <span lang="en">They said, "Call upon your Lord to show us what is her color." He said, "He says, 'It is a yellow cow, bright in color - pleasing to the observers</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]]
+- [[2_70|2:70]] <span lang="en">They said, "Call upon your Lord to make clear to us what it is. Indeed, [all] cows look alike to us. And indeed we, if Allah wills, will be guided</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]]
+- [[2_71|2:71]] <span lang="en">He said, "He says, 'It is a cow neither trained to plow the earth nor to irrigate the field, one free from fault with no spot upon her.' " They said, "Now you have come with the truth." So they slaughtered her, but they could hardly do it</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]]
 - [[2_87|2:87]] <span class="named">Named</span> <span lang="en">And We did certainly give Moses the Torah and followed up after him with messengers. And We gave Jesus, the son of Mary, clear proofs and supported him with the Pure Spirit. But is it [not] that every time a messenger came to you, [O Children of Israel], with what your souls did not desire, you were arrogant? And a party [of messengers] you denied and another party you killed</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_isa|Prophet Isa]] · [[tags/kibr|Arrogance & Humility]]
 - [[2_92|2:92]] <span class="named">Named</span> <span lang="en">And Moses had certainly brought you clear proofs. Then you took the calf [in worship] after that, while you were wrongdoers</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]]
 - [[2_108|2:108]] <span class="named">Named</span> <span lang="en">Or do you intend to ask your Messenger as Moses was asked before? And whoever exchanges faith for disbelief has certainly strayed from the soundness of the way</span>
   [[tags/adab|Adab]] · [[tags/kufr|Kufr]] · [[tags/hidayah|Guidance]]
+- [[2_136|2:136]] <span class="named">Named</span> <span lang="en">Say, [O believers], "We have believed in Allah and what has been revealed to us and what has been revealed to Abraham and Ishmael and Isaac and Jacob and the Descendants and what was given to Moses and Jesus and what was given to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [in submission] to Him</span>
+  [[tags/iman|Iman]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]]
+- [[2_246|2:246]] <span class="named">Named</span> <span lang="en">Have you not considered the assembly of the Children of Israel after [the time of] Moses when they said to a prophet of theirs, "Send to us a king, and we will fight in the way of Allah "? He said, "Would you perhaps refrain from fighting if fighting was prescribed for you?" They said, "And why should we not fight in the cause of Allah when we have been driven out from our homes and from our children?" But when fighting was prescribed for them, they turned away, except for a few of them. And Allah is Knowing of the wrongdoers</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/leadership|Leadership & Authority]] · [[tags/trial_test|Trials & Tests]]
+- [[2_248|2:248]] <span class="named">Named</span> <span lang="en">And their prophet said to them, "Indeed, a sign of his kingship is that the chest will come to you in which is assurance from your Lord and a remnant of what the family of Moses and the family of Aaron had left, carried by the angels. Indeed in that is a sign for you, if you are believers</span>
+  [[tags/story_bani_israil|Bani Israil]] · [[tags/miracles|Miracles]] · [[tags/angels|Angels]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -128,7 +146,7 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[6_154|6:154]] <span class="named">Named</span> <span lang="en">Then We gave Moses the Scripture, making complete [Our favor] upon the one who did good and as a detailed explanation of all things and as guidance and mercy that perhaps in [the matter of] the meeting with their Lord they would believe</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]] · [[tags/rahmah|Mercy & Forgiveness]]
 
-### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">48 <span class="unit">ayaat</span></span>
+### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">51 <span class="unit">ayaat</span></span>
 
 - [[7_103|7:103]] <span class="named">Named</span> <span lang="en">Then We sent after them Moses with Our signs to Pharaoh and his establishment, but they were unjust toward them. So see how was the end of the corrupters</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
@@ -172,6 +190,12 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/iman|Iman]]
 - [[7_123|7:123]] <span lang="en">Said Pharaoh, "You believed in him before I gave you permission. Indeed, this is a conspiracy which you conspired in the city to expel therefrom its people. But you are going to know</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+- [[7_124|7:124]] <span lang="en">I will surely cut off your hands and your feet on opposite sides; then I will surely crucify you all</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]]
+- [[7_125|7:125]] <span lang="en">They said, "Indeed, to our Lord we will return</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]] · [[tags/death_reminder|Death & the Grave]]
+- [[7_126|7:126]] <span lang="en">And you do not resent us except because we believed in the signs of our Lord when they came to us. Our Lord, pour upon us patience and let us die as Muslims [in submission to You]</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/sabr|Sabr]] · [[tags/iman|Iman]]
 - [[7_127|7:127]] <span class="named">Named</span> <span lang="en">And the eminent among the people of Pharaoh said," Will you leave Moses and his people to cause corruption in the land and abandon you and your gods?" [Pharaoh] said, "We will kill their sons and keep their women alive; and indeed, we are subjugators over them</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/story_bani_israil|Bani Israil]]
 - [[7_128|7:128]] <span class="named">Named</span> <span lang="en">Said Moses to his people, "Seek help through Allah and be patient. Indeed, the earth belongs to Allah. He causes to inherit it whom He wills of His servants. And the [best] outcome is for the righteous</span>
@@ -227,7 +251,7 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[7_160|7:160]] <span class="named">Named</span> <span lang="en">And We divided them into twelve descendant tribes [as distinct] nations. And We inspired to Moses when his people implored him for water, "Strike with your staff the stone," and there gushed forth from it twelve springs. Every people knew its watering place. And We shaded them with clouds and sent down upon them manna and quails, [saying], "Eat from the good things with which We have provided you." And they wronged Us not, but they were [only] wronging themselves</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/rizq|Rizq]]
 
-### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">16 <span class="unit">ayaat</span></span>
+### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
 - [[10_75|10:75]] <span class="named">Named</span> <span lang="en">Then We sent after them Moses and Aaron to Pharaoh and his establishment with Our signs, but they behaved arrogantly and were a criminal people</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/kibr|Arrogance & Humility]]
@@ -261,8 +285,12 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/hidayah|Guidance]]
 - [[10_90|10:90]] <span lang="en">And We took the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and enmity until, when drowning overtook him, he said, "I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/tawbah|Tawbah]] · [[tags/death_reminder|Death & the Grave]]
+- [[10_91|10:91]] <span lang="en">Now? And you had disobeyed [Him] before and were of the corrupters</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/tawbah|Tawbah]]
+- [[10_92|10:92]] <span lang="en">So today We will save you in body that you may be to those who succeed you a sign. And indeed, many among the people, of Our signs, are heedless</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/miracles|Miracles]]
 
-### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">4 <span class="unit">ayaat</span></span>
+### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[11_17|11:17]] <span class="named">Named</span> <span lang="en">So is one who [stands] upon a clear evidence from his Lord [like the aforementioned]? And a witness from Him follows it, and before it was the Scripture of Moses to lead and as mercy. Those [believers in the former revelations] believe in the Qur'an. But whoever disbelieves in it from the [various] factions - the Fire is his promised destination. So be not in doubt about it. Indeed, it is the truth from your Lord, but most of the people do not believe</span>
   [[tags/revelation|Revelation]] · [[tags/story_musa|Prophet Musa]] · [[tags/iman|Iman]] · [[tags/jahannam|Jahannam]]
@@ -270,6 +298,10 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]]
 - [[11_97|11:97]] <span lang="en">To Pharaoh and his establishment, but they followed the command of Pharaoh, and the command of Pharaoh was not [at all] discerning</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/oppression|Oppression]]
+- [[11_98|11:98]] <span lang="en">He will precede his people on the Day of Resurrection and lead them into the Fire; and wretched is the place to which they are led</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/jahannam|Jahannam]] · [[tags/akhirah|Akhirah & Judgment Day]]
+- [[11_99|11:99]] <span lang="en">And they were followed in this [world] with a curse and on the Day of Resurrection. And wretched is the gift which is given</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 - [[11_110|11:110]] <span class="named">Named</span> <span lang="en">And We had certainly given Moses the Scripture, but it came under disagreement. And if not for a word that preceded from your Lord, it would have been judged between them. And indeed they are, concerning the Qur'an, in disquieting doubt</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]] · [[tags/community|Ummah & Brotherhood]]
 
@@ -282,7 +314,7 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[14_8|14:8]] <span class="named">Named</span> <span lang="en">And Moses said, "If you should disbelieve, you and whoever is on the earth entirely - indeed, Allah is Free of need and Praiseworthy</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/tawheed|Tawheed]]
 
-### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">3 <span class="unit">ayaat</span></span>
+### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
 - [[17_2|17:2]] <span class="named">Named</span> <span lang="en">And We gave Moses the Scripture and made it a guidance for the Children of Israel that you not take other than Me as Disposer of affairs</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/tawakkul|Tawakkul]]
@@ -290,11 +322,21 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]]
 - [[17_102|17:102]] <span lang="en">[Moses] said, "You have already known that none has sent down these [signs] except the Lord of the heavens and the earth as evidence, and indeed I think, O Pharaoh, that you are destroyed</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+- [[17_103|17:103]] <span lang="en">So he intended to drive them from the land, but We drowned him and those with him all together</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 
-### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">19 <span class="unit">ayaat</span></span>
+### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">23 <span class="unit">ayaat</span></span>
 
 - [[18_60|18:60]] <span class="named">Named</span> <span lang="en">And [mention] when Moses said to his servant, "I will not cease [traveling] until I reach the junction of the two seas or continue for a long period</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]]
+- [[18_61|18:61]] <span lang="en">But when they reached the junction between them, they forgot their fish, and it took its course into the sea, slipping away</span>
+  [[tags/story_musa|Prophet Musa]]
+- [[18_62|18:62]] <span lang="en">So when they had passed beyond it, [Moses] said to his boy, "Bring us our morning meal. We have certainly suffered in this, our journey, [much] fatigue</span>
+  [[tags/story_musa|Prophet Musa]]
+- [[18_63|18:63]] <span lang="en">He said, "Did you see when we retired to the rock? Indeed, I forgot [there] the fish. And none made me forget it except Satan - that I should mention it. And it took its course into the sea amazingly</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/shaytan|Shaytan]]
+- [[18_64|18:64]] <span lang="en">[Moses] said, "That is what we were seeking." So they returned, following their footprints</span>
+  [[tags/story_musa|Prophet Musa]]
 - [[18_65|18:65]] <span lang="en">And they found a servant from among Our servants to whom we had given mercy from us and had taught him from Us a [certain] knowledge</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[18_66|18:66]] <span class="named">Named</span> <span lang="en">Moses said to him, "May I follow you on [the condition] that you teach me from what you have been taught of sound judgement</span>
@@ -341,7 +383,7 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[19_53|19:53]] <span lang="en">And We gave him out of Our mercy his brother Aaron as a prophet</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/rahmah|Mercy & Forgiveness]]
 
-### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">83 <span class="unit">ayaat</span></span>
+### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">84 <span class="unit">ayaat</span></span>
 
 - [[20_9|20:9]] <span class="named">Named</span> <span lang="en">And has the story of Moses reached you</span>
   [[tags/story_musa|Prophet Musa]]
@@ -477,6 +519,8 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]] · [[tags/story_bani_israil|Bani Israil]]
 - [[20_78|20:78]] <span lang="en">So Pharaoh pursued them with his soldiers, and there covered them from the sea that which covered them</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+- [[20_79|20:79]] <span lang="en">And Pharaoh led his people astray and did not guide [them]</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/hidayah|Guidance]]
 - [[20_80|20:80]] <span lang="en">O Children of Israel, We delivered you from your enemy, and We made an appointment with you at the right side of the mount, and We sent down to you manna and quails</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shukr|Shukr]] · [[tags/rizq|Rizq]]
 - [[20_83|20:83]] <span class="named">Named</span> <span lang="en">[Allah] said, "And what made you hasten from your people, O Moses</span>
@@ -515,17 +559,30 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[21_48|21:48]] <span class="named">Named</span> <span lang="en">And We had already given Moses and Aaron the criterion and a light and a reminder for the righteous</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/revelation|Revelation]] · [[tags/taqwa|Taqwa]]
 
-### <span class="num">23</span> The Believers <span lang="ar">المؤمنون</span> <span class="count">2 <span class="unit">ayaat</span></span>
+### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[22_44|22:44]] <span class="named">Named</span> <span lang="en">And the inhabitants of Madyan. And Moses was denied, so I prolonged enjoyment for the disbelievers; then I seized them, and how [terrible] was My reproach</span>
+  [[tags/history_lessons|Lessons from History]]
+
+### <span class="num">23</span> The Believers <span lang="ar">المؤمنون</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[23_45|23:45]] <span class="named">Named</span> <span lang="en">Then We sent Moses and his brother Aaron with Our signs and a clear authority</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/miracles|Miracles]]
+- [[23_46|23:46]] <span lang="en">To Pharaoh and his establishment, but they were arrogant and were a haughty people</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]]
+- [[23_47|23:47]] <span lang="en">They said, "Should we believe two men like ourselves while their people are for us in servitude</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
+- [[23_48|23:48]] <span lang="en">So they denied them and were of those destroyed</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 - [[23_49|23:49]] <span class="named">Named</span> <span lang="en">And We certainly gave Moses the Scripture that perhaps they would be guided</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]]
 
-### <span class="num">25</span> The Criterion <span lang="ar">الفرقان</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">25</span> The Criterion <span lang="ar">الفرقان</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[25_35|25:35]] <span class="named">Named</span> <span lang="en">And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/revelation|Revelation]]
+- [[25_36|25:36]] <span lang="en">And We said, "Go both of you to the people who have denied Our signs." Then We destroyed them with [complete] destruction</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">59 <span class="unit">ayaat</span></span>
 
@@ -648,7 +705,7 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[26_68|26:68]] <span lang="en">And indeed, your Lord - He is the Exalted in Might, the Merciful</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]]
 
-### <span class="num">27</span> The Ant <span lang="ar">النمل</span> <span class="count">6 <span class="unit">ayaat</span></span>
+### <span class="num">27</span> The Ant <span lang="ar">النمل</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
 - [[27_7|27:7]] <span class="named">Named</span> <span lang="en">[Mention] when Moses said to his family, "Indeed, I have perceived a fire. I will bring you from there information or will bring you a burning torch that you may warm yourselves</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/family|Family & Kinship]]
@@ -662,8 +719,12 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[27_12|27:12]] <span lang="en">And put your hand into the opening of your garment [at the breast]; it will come out white without disease. [These are] among the nine signs [you will take] to Pharaoh and his people. Indeed, they have been a people defiantly disobedient</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+- [[27_13|27:13]] <span lang="en">But when there came to them Our visible signs, they said, "This is obvious magic</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+- [[27_14|27:14]] <span lang="en">And they rejected them, while their [inner] selves were convinced thereof, out of injustice and haughtiness. So see how was the end of the corrupters</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]] · [[tags/kufr|Kufr]]
 
-### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">40 <span class="unit">ayaat</span></span>
+### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">49 <span class="unit">ayaat</span></span>
 
 - [[28_3|28:3]] <span class="named">Named</span> <span lang="en">We recite to you from the news of Moses and Pharaoh in truth for a people who believe</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]]
@@ -737,6 +798,14 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/hidayah|Guidance]] · [[tags/success_failure|Success & Failure]]
 - [[28_38|28:38]] <span class="named">Named</span> <span lang="en">And Pharaoh said, "O eminent ones, I have not known you to have a god other than me. Then ignite for me, O Haman, [a fire] upon the clay and make for me a tower that I may look at the God of Moses. And indeed, I do think he is among the liars</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]] · [[tags/kibr|Arrogance & Humility]]
+- [[28_39|28:39]] <span lang="en">And he was arrogant, he and his soldiers, in the land, without right, and they thought that they would not be returned to Us</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/akhirah|Akhirah & Judgment Day]]
+- [[28_40|28:40]] <span lang="en">So We took him and his soldiers and threw them into the sea. So see how was the end of the wrongdoers</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+- [[28_41|28:41]] <span lang="en">And We made them leaders inviting to the Fire, and on the Day of Resurrection they will not be helped</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/jahannam|Jahannam]]
+- [[28_42|28:42]] <span lang="en">And We caused to overtake them in this world a curse, and on the Day of Resurrection they will be of the despised</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[28_43|28:43]] <span class="named">Named</span> <span lang="en">And We gave Moses the Scripture, after We had destroyed the former generations, as enlightenment for the people and guidance and mercy that they might be reminded</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]]
 - [[28_44|28:44]] <span class="named">Named</span> <span lang="en">And you, [O Muhammad], were not on the western side [of the mount] when We revealed to Moses the command, and you were not among the witnesses [to that]</span>
@@ -745,6 +814,16 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/kufr|Kufr]] · [[tags/revelation|Revelation]] · [[tags/story_musa|Prophet Musa]]
 - [[28_76|28:76]] <span class="named">Named</span> <span lang="en">Indeed, Qarun was from the people of Moses, but he tyrannized them. And We gave him of treasures whose keys would burden a band of strong men; thereupon his people said to him, "Do not exult. Indeed, Allah does not like the exultant</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/wealth|Wealth & Spending]] · [[tags/kibr|Arrogance & Humility]] · [[tags/love_of_allah|Love of Allah]]
+- [[28_78|28:78]] <span lang="en">He said, "I was only given it because of knowledge I have." Did he not know that Allah had destroyed before him of generations those who were greater than him in power and greater in accumulation [of wealth]? But the criminals, about their sins, will not be asked</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/wealth|Wealth & Spending]] · [[tags/history_lessons|Lessons from History]]
+- [[28_79|28:79]] <span lang="en">So he came out before his people in his adornment. Those who desired the worldly life said, "Oh, would that we had like what was given to Qarun. Indeed, he is one of great fortune</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/dunya|Dunya]] · [[tags/wealth|Wealth & Spending]]
+- [[28_80|28:80]] <span lang="en">But those who had been given knowledge said, "Woe to you! The reward of Allah is better for he who believes and does righteousness. And none are granted it except the patient</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/sabr|Sabr]] · [[tags/iman|Iman]]
+- [[28_81|28:81]] <span lang="en">And We caused the earth to swallow him and his home. And there was for him no company to aid him other than Allah, nor was he of those who [could] defend themselves</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+- [[28_82|28:82]] <span lang="en">And those who had wished for his position the previous day began to say, "Oh, how Allah extends provision to whom He wills of His servants and restricts it! If not that Allah had conferred favor on us, He would have caused it to swallow us. Oh, how the disbelievers do not succeed</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/rizq|Rizq]] · [[tags/qadr|Qadr]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -763,7 +842,7 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[33_69|33:69]] <span class="named">Named</span> <span lang="en">O you who have believed, be not like those who abused Moses; then Allah cleared him of what they said. And he, in the sight of Allah, was distinguished</span>
   [[tags/o_believers|O You Who Believe]] · [[tags/story_musa|Prophet Musa]] · [[tags/speech_ethics|Ethics of Speech]]
 
-### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">8 <span class="unit">ayaat</span></span>
+### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
 - [[37_114|37:114]] <span class="named">Named</span> <span lang="en">And We did certainly confer favor upon Moses and Aaron</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]]
@@ -781,8 +860,10 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]]
 - [[37_121|37:121]] <span lang="en">Indeed, We thus reward the doers of good</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/ihsan|Ihsan]]
+- [[37_122|37:122]] <span lang="en">Indeed, they were of Our believing servants</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_harun|Prophet Harun]] · [[tags/iman|Iman]]
 
-### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">6 <span class="unit">ayaat</span></span>
+### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">23 <span class="unit">ayaat</span></span>
 
 - [[40_23|40:23]] <span class="named">Named</span> <span lang="en">And We did certainly send Moses with Our signs and a clear authority</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
@@ -796,6 +877,40 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/dua|Dua]] · [[tags/kibr|Arrogance & Humility]]
 - [[40_28|40:28]] <span lang="en">And a believing man from the family of Pharaoh who concealed his faith said, "Do you kill a man [merely] because he says, 'My Lord is Allah' while he has brought you clear proofs from your Lord? And if he should be lying, then upon him is [the consequence of] his lie; but if he should be truthful, there will strike you some of what he promises you. Indeed, Allah does not guide one who is a transgressor and a liar</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/iman|Iman]] · [[tags/sidq|Sidq]]
+- [[40_29|40:29]] <span lang="en">O my people, sovereignty is yours today, [your being] dominant in the land. But who would protect us from the punishment of Allah if it came to us?" Pharaoh said, "I do not show you except what I see, and I do not guide you except to the way of right conduct</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/leadership|Leadership & Authority]]
+- [[40_30|40:30]] <span lang="en">And he who believed said, "O my people, indeed I fear for you [a fate] like the day of the companies</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
+- [[40_31|40:31]] <span lang="en">Like the custom of the people of Noah and of 'Aad and Thamud and those after them. And Allah wants no injustice for [His] servants</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/adl|Adl]]
+- [[40_32|40:32]] <span lang="en">And O my people, indeed I fear for you the Day of Calling</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/akhirah|Akhirah & Judgment Day]]
+- [[40_33|40:33]] <span lang="en">The Day you will turn your backs fleeing; there is not for you from Allah any protector. And whoever Allah leaves astray - there is not for him any guide</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/hidayah|Guidance]]
+- [[40_34|40:34]] <span lang="en">And Joseph had already come to you before with clear proofs, but you remained in doubt of that which he brought to you, until when he died, you said, 'Never will Allah send a messenger after him.' Thus does Allah leave astray he who is a transgressor and skeptic</span>
+  [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+- [[40_36|40:36]] <span lang="en">And Pharaoh said, "O Haman, construct for me a tower that I might reach the ways</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]]
+- [[40_37|40:37]] <span class="named">Named</span> <span lang="en">The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar." And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]] · [[tags/success_failure|Success & Failure]]
+- [[40_38|40:38]] <span lang="en">And he who believed said, "O my people, follow me, I will guide you to the way of right conduct</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/hidayah|Guidance]]
+- [[40_39|40:39]] <span lang="en">O my people, this worldly life is only [temporary] enjoyment, and indeed, the Hereafter - that is the home of [permanent] settlement</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/dunya|Dunya]] · [[tags/akhirah|Akhirah & Judgment Day]]
+- [[40_41|40:41]] <span lang="en">And O my people, how is it that I invite you to salvation while you invite me to the Fire</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]]
+- [[40_42|40:42]] <span lang="en">You invite me to disbelieve in Allah and associate with Him that of which I have no knowledge, and I invite you to the Exalted in Might, the Perpetual Forgiver</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]] · [[tags/dawah|Da'wah]]
+- [[40_43|40:43]] <span lang="en">Assuredly, that to which you invite me has no [response to a] supplication in this world or in the Hereafter; and indeed, our return is to Allah, and indeed, the transgressors will be companions of the Fire</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/shirk|Shirk]] · [[tags/akhirah|Akhirah & Judgment Day]]
+- [[40_44|40:44]] <span lang="en">And you will remember what I [now] say to you, and I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/tawakkul|Tawakkul]] · [[tags/tawheed|Tawheed]]
+- [[40_45|40:45]] <span lang="en">So Allah protected him from the evils they plotted, and the people of Pharaoh were enveloped by the worst of punishment</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/tawakkul|Tawakkul]] · [[tags/history_lessons|Lessons from History]]
+- [[40_46|40:46]] <span lang="en">The Fire, they are exposed to it morning and evening. And the Day the Hour appears [it will be said], "Make the people of Pharaoh enter the severest punishment</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/death_reminder|Death & the Grave]] · [[tags/jahannam|Jahannam]]
+- [[40_53|40:53]] <span class="named">Named</span> <span lang="en">And We had certainly given Moses guidance, and We caused the Children of Israel to inherit the Scripture</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/revelation|Revelation]]
 
 ### <span class="num">41</span> Explained in Detail <span lang="ar">فصلت</span> <span class="count">1 <span class="unit">ayah</span></span>
 
@@ -807,7 +922,7 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[42_13|42:13]] <span class="named">Named</span> <span lang="en">He has ordained for you of religion what He enjoined upon Noah and that which We have revealed to you, [O Muhammad], and what We enjoined upon Abraham and Moses and Jesus - to establish the religion and not be divided therein. Difficult for those who associate others with Allah is that to which you invite them. Allah chooses for Himself whom He wills and guides to Himself whoever turns back [to Him]</span>
   [[tags/revelation|Revelation]] · [[tags/prophethood|Prophethood]] · [[tags/community|Ummah & Brotherhood]] · [[tags/hidayah|Guidance]]
 
-### <span class="num">43</span> The Ornaments of Gold <span lang="ar">الزخرف</span> <span class="count">10 <span class="unit">ayaat</span></span>
+### <span class="num">43</span> The Ornaments of Gold <span lang="ar">الزخرف</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[43_46|43:46]] <span class="named">Named</span> <span lang="en">And certainly did We send Moses with Our signs to Pharaoh and his establishment, and he said, "Indeed, I am the messenger of the Lord of the worlds</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]]
@@ -829,6 +944,8 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/leadership|Leadership & Authority]] · [[tags/kufr|Kufr]]
 - [[43_55|43:55]] <span lang="en">And when they angered Us, We took retribution from them and drowned them all</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
+- [[43_56|43:56]] <span lang="en">And We made them a precedent and an example for the later peoples</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/parables|Parables & Amthal]]
 
 ### <span class="num">44</span> The Smoke <span lang="ar">الدخان</span> <span class="count">15 <span class="unit">ayaat</span></span>
 
@@ -863,27 +980,57 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 - [[44_31|44:31]] <span lang="en">From Pharaoh. Indeed, he was a haughty one among the transgressors</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
 
-### <span class="num">46</span> The Wind-Curved Sandhills <span lang="ar">الأحقاف</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">46</span> The Wind-Curved Sandhills <span lang="ar">الأحقاف</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[46_12|46:12]] <span class="named">Named</span> <span lang="en">And before it was the scripture of Moses to lead and as a mercy. And this is a confirming Book in an Arabic tongue to warn those who have wronged and as good tidings to the doers of good</span>
   [[tags/revelation|Revelation]] · [[tags/story_musa|Prophet Musa]] · [[tags/glad_tidings|Glad Tidings]]
+- [[46_30|46:30]] <span class="named">Named</span> <span lang="en">They said, "O our people, indeed we have heard a [recited] Book revealed after Moses confirming what was before it which guides to the truth and to a straight path</span>
+  [[tags/jinn|Jinn]] · [[tags/revelation|Revelation]] · [[tags/story_musa|Prophet Musa]] · [[tags/hidayah|Guidance]]
 
-### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">1 <span class="unit">ayah</span></span>
+### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
 - [[51_38|51:38]] <span class="named">Named</span> <span lang="en">And in Moses [was a sign], when We sent him to Pharaoh with clear authority</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+- [[51_39|51:39]] <span lang="en">But he turned away with his supporters and said," A magician or a madman</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
+- [[51_40|51:40]] <span lang="en">So We took him and his soldiers and cast them into the sea, and he was blameworthy</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">53</span> The Star <span lang="ar">النجم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[53_36|53:36]] <span class="named">Named</span> <span lang="en">Or has he not been informed of what was in the scriptures of Moses</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]]
 
+### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[54_41|54:41]] <span lang="en">And there certainly came to the people of Pharaoh warning</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/warnings|Warnings]]
+- [[54_42|54:42]] <span lang="en">They denied Our signs, all of them, so We seized them with a seizure of one Exalted in Might and Perfect in Ability</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
+
 ### <span class="num">61</span> The Ranks <span lang="ar">الصف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[61_5|61:5]] <span class="named">Named</span> <span lang="en">And [mention, O Muhammad], when Moses said to his people, "O my people, why do you harm me while you certainly know that I am the messenger of Allah to you?" And when they deviated, Allah caused their hearts to deviate. And Allah does not guide the defiantly disobedient people</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/hidayah|Guidance]] · [[tags/adab|Adab]]
 
-### <span class="num">79</span> Those who drag forth <span lang="ar">النازعات</span> <span class="count">6 <span class="unit">ayaat</span></span>
+### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[66_11|66:11]] <span lang="en">And Allah presents an example of those who believed: the wife of Pharaoh, when she said, "My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/dua|Dua]] · [[tags/jannah|Jannah]] · [[tags/oppression|Oppression]]
+
+### <span class="num">69</span> The Reality <span lang="ar">الحاقة</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[69_9|69:9]] <span lang="en">And there came Pharaoh and those before him and the overturned cities with sin</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+
+### <span class="num">73</span> The Enshrouded One <span lang="ar">المزمل</span> <span class="count">2 <span class="unit">ayaat</span></span>
+
+- [[73_15|73:15]] <span lang="en">Indeed, We have sent to you a Messenger as a witness upon you just as We sent to Pharaoh a messenger</span>
+  [[tags/prophethood|Prophethood]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
+- [[73_16|73:16]] <span lang="en">But Pharaoh disobeyed the messenger, so We seized him with a ruinous seizure</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/kufr|Kufr]]
+
+### <span class="num">79</span> Those who drag forth <span lang="ar">النازعات</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[79_15|79:15]] <span class="named">Named</span> <span lang="en">Has there reached you the story of Moses</span>
   [[tags/story_musa|Prophet Musa]]
@@ -897,6 +1044,36 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
   [[tags/story_musa|Prophet Musa]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]] · [[tags/hidayah|Guidance]]
 - [[79_20|79:20]] <span lang="en">And he showed him the greatest sign</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/miracles|Miracles]]
+- [[79_21|79:21]] <span lang="en">But Pharaoh denied and disobeyed</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+- [[79_22|79:22]] <span lang="en">Then he turned his back, striving</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kufr|Kufr]]
+- [[79_23|79:23]] <span lang="en">And he gathered [his people] and called out</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/leadership|Leadership & Authority]]
+- [[79_24|79:24]] <span lang="en">And said, "I am your most exalted lord</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]]
+- [[79_25|79:25]] <span lang="en">So Allah seized him in exemplary punishment for the last and the first [transgression]</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
+
+### <span class="num">85</span> The Mansions of the Stars <span lang="ar">البروج</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[85_18|85:18]] <span lang="en">[Those of] Pharaoh and Thamud</span>
+  [[tags/history_lessons|Lessons from History]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_salih|Prophet Salih]]
+
+### <span class="num">87</span> The Most High <span lang="ar">الأعلى</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[87_19|87:19]] <span class="named">Named</span> <span lang="en">The scriptures of Abraham and Moses</span>
+  [[tags/revelation|Revelation]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_musa|Prophet Musa]]
+
+### <span class="num">89</span> The Dawn <span lang="ar">الفجر</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[89_10|89:10]] <span lang="en">And [with] Pharaoh, owner of the stakes</span>
+  [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/oppression|Oppression]]
+
+### <span class="num">95</span> The Fig <span lang="ar">التين</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[95_2|95:2]] <span lang="en">And [by] Mount Sinai</span>
+  [[tags/oaths|Divine Oaths]] · [[tags/story_musa|Prophet Musa]] · [[tags/nature_signs|Signs in Creation]]
 
 <!-- GENERATED:END -->
 ## Study Notes
