@@ -10,6 +10,7 @@ colors:
   black-ink: "#24221e"
   ink-teal: "#2c6461"
   olive-leaf: "#607300"
+  olive-leaf-lit: "#94a636"
   ink-teal-wash: "rgba(44, 100, 97, 0.08)"
   gilt-marker: "#f0d58a99"
   night-desk: "#1c1b19"
@@ -183,9 +184,10 @@ Warm neutrals for the page and the text, and two greens that never swap roles.
 ### Secondary
 
 - **Olive Leaf** (`olive-leaf`): every hover and pressed state, and the focus
-  ring, on every page, in both themes. The same value in light and dark, by
-  choice. It is 3.2:1 on the dark page: enough for a ring or a border, not for
-  text that has to stay readable, so nothing rests in it.
+  ring, on every page. In the dark theme its place is taken by **Olive Leaf
+  Lit** (`olive-leaf-lit`, `#94a636`, 6.4:1 on the dark page; Olive Leaf was
+  3.2:1 there, until 2026-10-25). Text on an olive fill is the page's colour:
+  cream on Olive Leaf, Night Desk on Olive Leaf Lit.
 
 ### Neutral
 

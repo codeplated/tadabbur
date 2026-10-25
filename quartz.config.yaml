@@ -37,7 +37,7 @@ configuration:
         darkgray: "#cfc8bb"
         dark: "#e8e2d6"
         secondary: "#8fbfb5"
-        tertiary: "#607300" # same as light, by choice
+        tertiary: "#94a636" # 6.4:1 on the page; #607300 was 3.2:1 here
         highlight: rgba(143, 191, 181, 0.1)
         textHighlight: "#a8862f66"
 plugins:

@@ -63,7 +63,9 @@ body * {
 
 // ── Interaction colour ──────────────────────────────────────────────────────
 // One colour for every hover, focus, pressed and selected/current state, on
-// every page: --tertiary (quartz.config.yaml, the same in both themes). Links
+// every page: --tertiary (quartz.config.yaml): #607300 in the light theme,
+// #94a636 in the dark, where #607300 was 3.2:1 on the page. Text on an olive
+// fill is --light, the page's colour, which reads on both. Links
 // at rest stay --secondary. Stock Quartz already uses --tertiary for link
 // hover; the rules below bring everything that
 // used --secondary, a grey, or nothing at all into line. Plugin CSS is
@@ -3652,14 +3654,13 @@ article.ayah {
       font-weight: 600;
       line-height: 1.3;
 
-      // Filled with the interaction colour, with cream text on it. !important
-      // because every link's hover colour is --tertiary, !important ("Interaction
-      // colour"), which made the name olive on olive: the chip went blank. Cream
-      // in both themes, as --tertiary is: it is 4.8:1 on it, where the dark
-      // theme's --light is 3.2:1.
+      // Filled with the interaction colour, with the page's colour on it.
+      // !important because every link's hover colour is --tertiary, !important
+      // ("Interaction colour"), which made the name olive on olive: the chip
+      // went blank.
       &:hover {
         background: var(--tertiary);
-        color: #f7f3ea !important;
+        color: var(--light) !important;
       }
     }
   }

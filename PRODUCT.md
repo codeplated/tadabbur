@@ -214,10 +214,8 @@ every page.
 
 **Known gaps.**
 
-- Olive Leaf (`#607300`), the hover colour, is 3.2:1 on the dark page: enough
-  for a focus ring, under the 4.5:1 that hovered text needs.
-- With the text size doubled on a phone, the bar at the top loses the site's
-  name.
+- With the text size doubled on a phone, some pages scroll sideways: the front
+  page's heading, an ayah's Prev and Next links, a theme's list of ayaat.
 - On a tablet and a desktop the feedback button floats over the page's
   content. (On a phone it is in the thumb bar.)
 

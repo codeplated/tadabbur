@@ -115,7 +115,7 @@
 
 #fb-nudge-open:hover {
   background: var(--tertiary);
-  color: #fff;
+  color: var(--light);
 }
 
 #fb-nudge-close {
@@ -158,11 +158,11 @@
   font-weight: 600;
 }
 
-/* White on hover, not --light: --tertiary is the same olive in both themes,
-   and dark mode's --light would be dark on dark. */
+/* The page's colour on the olive: cream on it in the light theme, dark on the
+   dark theme's lighter olive. White would be 2.7:1 on that one. */
 #fb-btn:hover {
   background: var(--tertiary);
-  color: #fff;
+  color: var(--light);
   box-shadow:
     0 1px 3px rgba(0, 0, 0, 0.15),
     0 6px 18px color-mix(in srgb, var(--tertiary) 40%, transparent);
@@ -380,7 +380,7 @@
   border: none;
   border-radius: 999px;
   background: var(--tertiary);
-  color: #fff;
+  color: var(--light);
   font-family: var(--bodyFont);
   font-size: 0.95rem;
   font-weight: 600;
