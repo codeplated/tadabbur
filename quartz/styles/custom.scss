@@ -3652,9 +3652,14 @@ article.ayah {
       font-weight: 600;
       line-height: 1.3;
 
+      // Filled with the interaction colour, with cream text on it. !important
+      // because every link's hover colour is --tertiary, !important ("Interaction
+      // colour"), which made the name olive on olive: the chip went blank. Cream
+      // in both themes, as --tertiary is: it is 4.8:1 on it, where the dark
+      // theme's --light is 3.2:1.
       &:hover {
         background: var(--tertiary);
-        color: var(--light);
+        color: #f7f3ea !important;
       }
     }
   }
