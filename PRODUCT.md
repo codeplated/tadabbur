@@ -217,9 +217,7 @@ every page.
 - With the text size doubled on a phone, some pages scroll sideways: the front
   page's heading, an ayah's Prev and Next links, a theme's list of ayaat.
 - On a tablet and a desktop the feedback button floats over the page's
-  content, by the owner's choice (2026-10-25): list entries pass under it on
-  the listings at 1180 to 1512px, and the front page's right-hand cards at
-  1280 and 1512px. (On a phone it is in the thumb bar.)
+  content. (On a phone it is in the thumb bar.)
 
 **Measured 2026-10-16** (headless Chrome, a build of the site, 344px to
 1920px, touch and mouse): a surah's page, an ayah's page and The Quran page.
