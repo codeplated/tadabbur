@@ -3528,12 +3528,15 @@ article.ayah {
 
     // Full width, as base.scss has it; a replaced element in a grid otherwise
     // shrinks to its intrinsic 300px. The fixed height is for Firefox, which
-    // scales the player's height with its width.
+    // scales the player's height with its width. Firefox also draws its bar as
+    // a square over the rounded corners unless the element clips it; Chrome's
+    // player is a pill of its own either way.
     > audio {
       display: block;
       width: 100%;
       height: var(--tap-target);
       margin: 0;
+      overflow: clip;
     }
 
     > a.internal {
