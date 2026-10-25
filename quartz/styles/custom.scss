@@ -704,6 +704,14 @@ article.home {
       white-space: nowrap;
     }
   }
+
+  // The prose under the cards (what Tadabbur means) keeps a reading measure:
+  // the page's column is up to 1,130px wide on a desktop, and lines ran to
+  // 95 characters before it was. Centred under the cards.
+  ul:not(li ul) ~ :is(p, blockquote, h2, h3, ol, ul) {
+    max-width: 68ch;
+    margin-inline: auto;
+  }
 }
 
 // ── Listing pages: Themes, Personalities, Asma Ul Husna ─────────────────────
@@ -1337,9 +1345,10 @@ article.index-page {
 // table of contents, no backlinks), so on a desktop they take that width. A
 // listing gets a third column from it; a theme's page puts its surah index
 // there, and so do a person's page and a Name's, with their sections over it.
-// The 404 page has nothing for it either.
+// The front page and the 404 page have nothing for it either; the front page's
+// cards get wider, and its prose keeps a reading measure ("Front page cards").
 @media all and ($desktop) {
-  .page:has(article.index-page, article.profile, .tt-tag-page) > #quartz-body,
+  .page:has(article.index-page, article.profile, .tt-tag-page, article.home) > #quartz-body,
   body[data-slug="404"] .page > #quartz-body {
     grid-template-columns: clamp(#{$sidePanelWidth}, 24vw, 23rem) minmax(0, 1fr);
     grid-template-areas:
