@@ -68,7 +68,7 @@ reader moves from a verse to an idea to every other verse on that idea.
   one way: an index of entries under headings, in columns, with a filter box,
   a row of arrangements and a switch for details. Themes can be arranged by
   topic, A to Z or by most ayaat; Personalities by type, by path, A to Z or by
-  most ayaat; the Names by meaning, 1 to 99, A to Z or by most in the Quran.
+  most named (the number beside a person is the ayaat that say the name); the Names by meaning, 1 to 99, A to Z or by most in the Quran.
   On a narrow screen the groups start closed.
 - **A theme's page** has its own heading with the Urdu name, its description,
   and one line of facts; then its ayaat grouped by surah in Quran order, each

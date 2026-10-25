@@ -69,7 +69,8 @@ const PAGES: Record<string, Page> = {
       { key: "type", label: "By Type", by: "heading" },
       { key: "path", label: "By Path", by: ".path" },
       AZ,
-      { key: "most", label: "Most Ayaat", by: "count" },
+      // The count is the ayaat that say the name; a person's page lists the rest too.
+      { key: "most", label: "Most Named", by: "count" },
     ],
     details: "Details",
     detailsOn: false,

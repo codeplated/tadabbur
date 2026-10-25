@@ -90,7 +90,7 @@ details.
 | ------------- | ---------- | ------------------------------ | ------------------------------------- |
 | The Quran     | in order   | Meccan / Medinan, A–Z, Longest | English name, revelation, Urdu; on    |
 | Themes        | category   | A–Z, Most Ayaat                | description; off to begin with        |
-| Personalities | type       | By Path, A–Z, Most Ayaat       | path, era, Urdu name; off             |
+| Personalities | type       | By Path, A–Z, Most Named       | path, era, Urdu name; off             |
 | Asma Ul Husna | category   | 1–99, A–Z, Most in Quran       | meaning in English and Urdu, root; on |
 
 The generator writes each page as plain headings and lists, one line per entry,
