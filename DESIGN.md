@@ -342,8 +342,8 @@ it is.
 - **Details switch:** a checkbox and its label, Entry size.
 - **Personalities' numbers:** one pair per figure, named/not named
   (131/311): named in Soft Ink, the slash and not named in Faded Ink Strong,
-  each half three digits wide so the slashes stand in line down a column. No
-  heading; the page's first paragraph says what the pair means.
+  the pair set to the row's right edge as a single count is. No heading; the
+  page's first paragraph says what the pair means.
 
 ### Menu
 
@@ -367,8 +367,8 @@ it is.
   link to its entry across its whole width. Hovering the card turns its
   outline Olive Leaf; hovering a row gives the row an Ink Teal Wash.
 - **Personalities' entries:** the same named/not named pair as the
-  Personalities page (131/311), slashes in line; the card's line says what it
-  means.
+  Personalities page (131/311), at the row's right edge; the card's line says
+  what it means.
 
 ### A page's own head (a theme, a person, a Name)
 

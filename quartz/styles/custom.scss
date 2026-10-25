@@ -704,11 +704,11 @@ article.home {
 
   // Personalities: each figure's ayaat as a pair, named/not named (131/311),
   // as on the Personalities page; the card's line says what the pair means.
-  // The slashes stand in line down the three rows.
+  // The pair ends at the row's right edge.
   .counts {
     display: grid;
     flex: none;
-    grid-template-columns: 3ch auto 3ch;
+    grid-template-columns: repeat(3, auto);
     color: var(--home-faded);
     font-size: 0.8rem;
     font-variant-numeric: tabular-nums;
@@ -833,16 +833,17 @@ article.index-page {
 
   // Personalities: each figure's ayaat as a pair, named/not named (131/311),
   // as the switch on its page has them; the page's opening line says what the
-  // pair means. Each half has the width of three digits, the named one set
-  // to the right, so the slashes stand in line down a column. Named, which
-  // "Most Named" sorts by, is a shade stronger.
+  // pair means. The pair ends at the row's right edge, as a single count
+  // does on the other listings (owner, 2026-10-25). Named, which "Most Named"
+  // sorts by, is a shade stronger.
   li:has(> .counts):has(> span[lang]) {
     grid-template-columns: minmax(0, 1fr) auto auto;
   }
 
   .counts {
     display: grid;
-    grid-template-columns: 3ch auto 3ch;
+    grid-template-columns: repeat(3, auto);
+    justify-content: end;
     color: var(--ti-faded);
     font-size: 0.8rem;
     font-variant-numeric: tabular-nums;
@@ -850,10 +851,6 @@ article.index-page {
 
     .count:first-child {
       color: var(--darkgray);
-    }
-
-    .not-named {
-      text-align: left;
     }
 
     .sep {
