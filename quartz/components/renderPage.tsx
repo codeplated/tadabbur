@@ -71,8 +71,18 @@ export function pageResources(
     }
   })
 
+  // The content index is 9 MB. `fetchData` is a thenable that fetches it the
+  // first time something awaits it (search when it opens, the graph, the 404
+  // page), once, instead of on every page load whether anything needs it or not.
+  // The path is relative to the page the script ran on, so it is resolved then:
+  // by the time it is fetched, SPA navigation may have moved the address.
   const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
-  const contentIndexScript = `const fetchData = fetch("${contentIndexPath}").then(data => data.json())`
+  const contentIndexScript = `const fetchData = (() => {
+  const url = new URL("${contentIndexPath}", location.href).href
+  let p
+  const get = () => (p ??= fetch(url).then(data => data.json()).catch(e => { p = undefined; throw e }))
+  return { then: (a, b) => get().then(a, b), catch: (b) => get().catch(b), finally: (f) => get().finally(f) }
+})()`
 
   const resources: StaticResources = {
     css: [
