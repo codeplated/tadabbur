@@ -5,12 +5,12 @@
 //   - a panel for what is about the surah rather than in it (its picture, its
 //     facts, its themes), which on a desktop takes the right-hand column;
 //   - one row of controls: a field that goes to any ayah (255 here, or 3:18
-//     anywhere), switches that show or hide each language and the themes and
-//     choose the Arabic's script (Madani or Indo-Pak), and
-//     the number of the ayah being read. Below a desktop's width it stays
+//     anywhere), switches that show or hide each language and the themes,
+//     and the number of the ayah being read. Below a desktop's width it stays
 //     under the top of the screen; on a desktop it sits in the panel, which
-//     stays in view. The switches keep the Show and Script settings
-//     (settings.ts), so they and the ayah page's Script switch always agree;
+//     stays in view. The switches keep the Show setting (settings.ts);
+//   - over the first ayah, which edition the Arabic is in and the way to the
+//     other (scriptSwitch.ts), which an ayah's page has too;
 //   - every ayah a way to its own page: a click anywhere on it that is not a
 //     link or a selection opens it, as its number does.
 //
@@ -70,14 +70,16 @@ document.addEventListener("nav", () => {
   ).join("")
   const switches = [...show.querySelectorAll<HTMLButtonElement>("button")]
 
-  // Which edition of the Arabic.
+  // Which edition of the Arabic: said once, over the first ayah, under the
+  // bismillah where there is one.
   const script = scriptSwitch()
+  list.before(script.element)
 
-  // The two groups fold together behind the "Show" button.
+  // The switches fold behind the "Show" button.
   const switchBox = document.createElement("div")
   switchBox.className = "sp-switches"
   switchBox.id = "sp-show"
-  switchBox.append(show, script.element)
+  switchBox.append(show)
 
   // get() keeps one language on: a surah with no text is a column of numbers.
   function applyShown() {

@@ -2230,23 +2230,6 @@ main#content:focus {
     max-height: none;
   }
 }
-
-// An ayah's Script switch on a desktop: first in the column, under a heading
-// of its own as the contents and the backlinks have, across the column's width.
-.sidebar.right > .ap-script {
-  h3 {
-    margin: 0 0 0.5rem;
-    font-size: 1rem;
-  }
-
-  .sp-show {
-    display: flex;
-
-    button {
-      flex: 1;
-    }
-  }
-}
 // ── The page header: breadcrumbs, title, properties, tags ───────────────────
 // Everything here sits between the reader and the verse, and on a phone it ran
 // to roughly 250px before the first word of content.
@@ -2534,9 +2517,8 @@ article.ayah {
 }
 
 // ── Switches ────────────────────────────────────────────────────────────────
-// A row of buttons, each pressed or not: a surah's Show and Script switches,
-// and an ayah's Script switch, which is in the right-hand column on a desktop.
-// Its lines are --gray, as --qp-line is on those pages.
+// A row of buttons, each pressed or not: a surah's Show switches. Its lines
+// are --gray, as --qp-line is on those pages.
 .sp-show {
   display: inline-flex;
   margin: 0;
@@ -2582,6 +2564,51 @@ article.ayah {
       cursor: default;
     }
   }
+}
+
+// ── Which script ────────────────────────────────────────────────────────────
+// "Madani script · Switch to Indo-Pak" (scriptSwitch.ts), under an ayah's
+// Arabic and over a surah's first ayah. A reader chooses once, so it is a
+// caption, set as the reciter's credit is, and the button a link-like phrase.
+.script-note {
+  margin: 0.25rem 0 0;
+  color: var(--qp-faded);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: center;
+
+  button {
+    position: relative;
+    z-index: 1;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--tertiary);
+      text-decoration-color: currentColor;
+    }
+
+    // A finger's target (2.75rem tall) without a taller line. The z-index
+    // keeps it over a surah's first ayah, which opens that ayah on a tap.
+    @media (hover: none) {
+      &::after {
+        content: "";
+        position: absolute;
+        inset: calc((var(--tap-target) - 1.4em) / -2) -0.5rem;
+      }
+    }
+  }
+}
+
+article.surah.sp-no-ar .script-note {
+  display: none;
 }
 
 // ── A surah's page ──────────────────────────────────────────────────────────
@@ -2842,9 +2869,9 @@ article.surah {
 
   // The switches sit in the controls' row where it has room for them, and
   // fold behind a "Show" button where it does not (a phone, a tablet's
-  // column): either way the row stays one row. With Script beside Show the
-  // row needs 54rem (861px measured: the field 283, the switches 472, where
-  // the reader is 82, and the gaps).
+  // column): either way the row stays one row. It needs 43rem (683px
+  // measured: the field 283, the switches 294 on touch, where the reader is
+  // 82, and the gaps).
   .sp-bar {
     container-type: inline-size;
   }
@@ -2886,7 +2913,7 @@ article.surah {
     }
   }
 
-  // Folded, the two groups (what to show, which script) stack in a card.
+  // Folded, the switches open in a card under the row.
   .sp-show-wrap > .sp-switches {
     position: absolute;
     top: calc(100% + 0.25rem);
@@ -2909,7 +2936,7 @@ article.surah {
     display: flex;
   }
 
-  @container (min-width: 54rem) {
+  @container (min-width: 43rem) {
     .sp-show-toggle {
       display: none;
     }
@@ -3424,19 +3451,6 @@ article.ayah {
     line-height: 2.2;
   }
 
-  // Madani | Indo-Pak (ayahPage.inline.ts), below a desktop's width: over the
-  // Arabic, at its right, where the Arabic begins. On a desktop it is in the
-  // right-hand column ("The right rail").
-  .ap-script {
-    display: flex;
-    justify-content: flex-end;
-    margin: 1.5rem 0 0;
-
-    h3 {
-      display: none;
-    }
-  }
-
   h2[id^="english"],
   h2[id^="urdu"],
   h2#themes {
@@ -3721,7 +3735,6 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
   }
 
   article.surah .sp-show button,
-  .ap-script .sp-show button,
   article.surah .sp-show-toggle,
   article.surah .sp-goto input,
   article.surah .sp-goto button {

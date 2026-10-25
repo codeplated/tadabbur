@@ -1,46 +1,52 @@
-// The Madani | Indo-Pak switch: which edition of the Arabic is shown. One of
-// two, so pressing one releases the other. A surah's page has it among its
-// switches, an ayah's page beside the Arabic; both keep the Script setting
-// (settings.ts), so every switch on the page and in other tabs agrees.
+// Which edition of the Arabic is shown, Madani or Indo-Pak, said in one line
+// under the text, as the recitation names its reciter: "Madani script · Switch
+// to Indo-Pak". A reader chooses once and rarely again, so it is a caption with
+// one small button in it, not a switch that takes a row (owner, 2026-10-25).
+// A surah's page has it over the surah's first ayah, an ayah's page under the
+// Arabic; both keep the Script setting (settings.ts), so every one on the page
+// and in other tabs agrees.
 
 import { get, set, setting } from "./settings"
 
 export function scriptSwitch(): { element: HTMLElement; remove: () => void } {
-  const element = document.createElement("div")
-  element.className = "sp-show sp-script"
-  element.setAttribute("role", "group")
-  element.setAttribute("aria-label", "Script of the Arabic")
-  element.innerHTML = setting("script")
-    .options.map(
-      (option) =>
-        `<button type="button" data-script-choice="${option.value}">${option.label}</button>`,
-    )
-    .join("")
+  const { options } = setting("script")
+  const element = document.createElement("p")
+  element.className = "script-note"
+  const now = document.createElement("span")
+  // Said when it changes: the button the reader pressed changes its words.
+  now.setAttribute("aria-live", "polite")
+  const button = document.createElement("button")
+  button.type = "button"
+  element.append(now, " · ", button)
+
+  // The one after the chosen, so with two the button offers the other.
+  function next() {
+    const [chosen] = get("script")
+    const at = options.findIndex((option) => option.value === chosen)
+    return { chosen: options[Math.max(at, 0)], other: options[(at + 1) % options.length] }
+  }
 
   function sync() {
-    const [chosen] = get("script")
-    for (const button of element.querySelectorAll<HTMLButtonElement>("button")) {
-      button.setAttribute("aria-pressed", String(button.dataset.scriptChoice === chosen))
-    }
+    const { chosen, other } = next()
+    now.textContent = `${chosen.label} script`
+    button.textContent = `Switch to ${other.label}`
+    button.dataset.scriptChoice = other.value
   }
 
-  const onClick = (event: Event) => {
-    const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button")
-    if (button?.dataset.scriptChoice) set("script", [button.dataset.scriptChoice])
-  }
+  const onClick = () => set("script", [next().other.value])
 
   const onSetting = (event: Event) => {
     if ((event as CustomEvent<{ key: string }>).detail.key === "script") sync()
   }
 
-  element.addEventListener("click", onClick)
+  button.addEventListener("click", onClick)
   document.addEventListener("settingchange", onSetting)
   sync()
 
   return {
     element,
     remove() {
-      element.removeEventListener("click", onClick)
+      button.removeEventListener("click", onClick)
       document.removeEventListener("settingchange", onSetting)
       element.remove()
     },
