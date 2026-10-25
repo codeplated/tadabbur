@@ -159,7 +159,8 @@ function readEntries(host: Element): { entries: Entry[]; headings: Map<string, s
         li,
         name,
         group,
-        count: digits(li.querySelector(":scope > .count")?.textContent),
+        // Personalities has a pair, named/not named; it sorts by the first.
+        count: digits(li.querySelector(":scope > .count, :scope > .counts > .count")?.textContent),
         number: digits(li.querySelector(":scope > .num")?.textContent),
         // A root is written ح-ي-و; typed without the hyphens it still matches.
         haystack: text + " " + text.replace(/-/g, ""),
@@ -320,33 +321,8 @@ function setup(article: HTMLElement, page: Page, pageKey: string) {
 
     const list = document.createElement(ranked ? "ol" : "ul")
     list.append(...items.map((entry) => entry.li))
-    details.append(summary)
-    if (twoCounts) details.append(countHeads())
-    details.append(list)
+    details.append(summary, list)
     return details
-  }
-
-  // Personalities: each line has two numbers, Named and Not named, as the
-  // switch on a figure's page has them. Over the numbers, one heading for
-  // each; a group sits in one column, but the ranked list runs down several,
-  // so the heading is there once per column (custom.scss shows as many as
-  // there are columns). A screen reader has the words on each number instead.
-  const twoCounts = entries.some((entry) => entry.li.querySelector(":scope > .not-named"))
-  function countHeads(): HTMLElement {
-    const strip = document.createElement("div")
-    strip.className = "ti-heads"
-    strip.setAttribute("aria-hidden", "true")
-    for (let column = 0; column < 4; column++) {
-      const head = document.createElement("div")
-      head.className = "ti-head"
-      head.append(
-        document.createElement("span"),
-        Object.assign(document.createElement("span"), { textContent: "Named" }),
-        Object.assign(document.createElement("span"), { textContent: "Not named" }),
-      )
-      strip.append(head)
-    }
-    return strip
   }
 
   // Entries under the text of one element of their line, in the order that

@@ -340,11 +340,10 @@ it is.
   is filled Ink Teal with Parchment text; hover is Olive Leaf text. Four
   buttons sit two by two on a phone.
 - **Details switch:** a checkbox and its label, Entry size.
-- **Personalities' two numbers:** Named (Soft Ink) and Not named (Faded Ink
-  Strong), each in a 2.6rem column, under a small heading row in the same two
-  shades at the top of each group and of each column of Most Named. "Not
-  named" takes two lines in its heading. Most Named runs in columns of at
-  least 23rem, so a name keeps to one line.
+- **Personalities' numbers:** one pair per figure, named/not named
+  (131/311): named in Soft Ink, the slash and not named in Faded Ink Strong,
+  each half three digits wide so the slashes stand in line down a column. No
+  heading; the page's first paragraph says what the pair means.
 
 ### Menu
 
@@ -367,11 +366,9 @@ it is.
 - **Behaviour:** the whole card is the link to its section, and each row is a
   link to its entry across its whole width. Hovering the card turns its
   outline Olive Leaf; hovering a row gives the row an Ink Teal Wash.
-
-- **Personalities' entries:** two numbers per figure, in right-aligned columns
-  under one small heading in Faded Ink Strong, "Named" and "Not named" (the
-  words of the switch on a person's page); each number keeps its word for a
-  screen reader.
+- **Personalities' entries:** the same named/not named pair as the
+  Personalities page (131/311), slashes in line; the card's line says what it
+  means.
 
 ### A page's own head (a theme, a person, a Name)
 
