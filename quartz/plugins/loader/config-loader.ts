@@ -712,25 +712,27 @@ export async function loadQuartzLayout(layoutOverrides?: {
   const HeadModule = await import("../../components/Head")
   const head = HeadModule.default()
 
-  // Feedback widget on every page type except 404. It's a core component, not
-  // a plugin, so quartz.config.yaml can't place it.
+  // Feedback widget on every page type, the 404 page too: its message says
+  // which dead link the reader followed. It's a core component, not a plugin,
+  // so quartz.config.yaml can't place it.
   const FeedbackModule = await import("../../components/Feedback")
   const feedback = FeedbackModule.default()
   defaultLayout.afterBody = [...(defaultLayout.afterBody ?? []), feedback]
-  for (const [pageType, pt] of Object.entries(byPageType)) {
-    if (pageType !== "404") pt.afterBody = [...(pt.afterBody ?? []), feedback]
+  for (const pt of Object.values(byPageType)) {
+    pt.afterBody = [...(pt.afterBody ?? []), feedback]
   }
 
   // The site menu, last in the left sidebar of every page type, with the
   // button that opens it on a phone first. Core components like the two
-  // around them, so the yaml layout can't place them.
+  // around them, so the yaml layout can't place them. The 404 page has it
+  // too: a reader who followed a dead link needs the way back most.
   const SiteMenuModule = await import("../../components/SiteMenu")
   const SiteMenuToggleModule = await import("../../components/SiteMenuToggle")
   const siteMenu = SiteMenuModule.default()
   const siteMenuToggle = SiteMenuToggleModule.default()
   defaultLayout.left = [siteMenuToggle, ...(defaultLayout.left ?? []), siteMenu]
-  for (const [pageType, pt] of Object.entries(byPageType)) {
-    if (pageType !== "404") pt.left = [siteMenuToggle, ...(pt.left ?? []), siteMenu]
+  for (const pt of Object.values(byPageType)) {
+    pt.left = [siteMenuToggle, ...(pt.left ?? []), siteMenu]
   }
 
   // Front page hero. Renders only on slug "index" (a content page, so the

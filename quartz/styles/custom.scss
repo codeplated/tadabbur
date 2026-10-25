@@ -1335,8 +1335,10 @@ article.index-page {
 // table of contents, no backlinks), so on a desktop they take that width. A
 // listing gets a third column from it; a theme's page puts its surah index
 // there, and so do a person's page and a Name's, with their sections over it.
+// The 404 page has nothing for it either.
 @media all and ($desktop) {
-  .page:has(article.index-page, article.profile, .tt-tag-page) > #quartz-body {
+  .page:has(article.index-page, article.profile, .tt-tag-page) > #quartz-body,
+  body[data-slug="404"] .page > #quartz-body {
     grid-template-columns: clamp(#{$sidePanelWidth}, 24vw, 23rem) minmax(0, 1fr);
     grid-template-areas:
       "grid-sidebar-left grid-header"
@@ -1463,17 +1465,17 @@ article.index-page {
     line-height: 1.2;
 
     a {
-      display: block;
+      display: flex;
+      align-items: center;
       // The logo moves from above the title to beside it.
       padding-top: 0;
       padding-left: calc(var(--logo-size) + 0.5rem);
-      overflow: hidden;
-      white-space: nowrap;
-      text-overflow: ellipsis;
-      // The line box does the vertical centring, which a flex box would do
-      // too — but text-overflow needs a block container to ellipsis in.
       min-height: var(--tap-target);
-      line-height: var(--tap-target);
+      // Where the name does not fit on one line (the browser's text size
+      // doubled on a phone) it takes two, inside the bar's height, rather than
+      // being cut to "Tadab…".
+      white-space: normal;
+      overflow-wrap: anywhere;
     }
 
     // Centred on the title rather than sitting over it. `margin-top` does the
@@ -1484,6 +1486,14 @@ article.index-page {
       top: 50%;
       margin-top: calc(var(--logo-size) / -2);
     }
+  }
+
+  // Everything in the bar but the name is fixed to the thumb bar or is a
+  // spacer, so it takes no room in the row. In the row, the empty group and
+  // the gaps around it cost the name 38px with the text size doubled.
+  .sidebar.left > .mobile-only,
+  .sidebar.left > .flex-component {
+    position: absolute;
   }
 
   // The toolbar group grows its search slot by inline style, which would leave

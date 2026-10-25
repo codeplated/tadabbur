@@ -207,9 +207,9 @@ layout:
       gap: 0.5rem
   byPageType:
     "404":
+      template: default # the stock minimal frame left a lost reader no menu, logo or search
       positions:
         beforeBody: []
-        left: []
         right: []
     folder:
       positions:
