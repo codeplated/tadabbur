@@ -9,7 +9,6 @@ import Feedback from "./Feedback"
 import HomeHero from "./HomeHero"
 import SiteMenu from "./SiteMenu"
 import SiteMenuToggle from "./SiteMenuToggle"
-import Settings from "./Settings"
 
 export { componentRegistry, defineComponent } from "./registry"
 export { External } from "./external"
@@ -28,5 +27,4 @@ export {
   HomeHero,
   SiteMenu,
   SiteMenuToggle,
-  Settings,
 }

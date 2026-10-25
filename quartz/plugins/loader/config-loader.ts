@@ -658,16 +658,8 @@ export async function loadQuartzLayout(layoutOverrides?: {
   const enabledWithLayout = json.plugins.filter((e) => e.enabled)
   const layoutConfig = json.layout ?? {}
 
-  // The Settings button joins the yaml's toolbar group beside Search, where the
-  // darkmode plugin was. A core component, so the yaml can't place it; it is
-  // handed to the layout before its groups are built.
-  const SettingsModule = await import("../../components/Settings")
-  const core: CoreLayoutItem[] = [
-    { position: "left", priority: 30, group: "toolbar", component: SettingsModule.default() },
-  ]
-
   // Build default layout for all page types
-  const defaultLayout = buildLayoutForEntries(enabledWithLayout, layoutConfig, core)
+  const defaultLayout = buildLayoutForEntries(enabledWithLayout, layoutConfig)
 
   // Build per-page-type overrides
   const byPageType: Record<string, Partial<FullPageLayout>> = {}
@@ -683,7 +675,7 @@ export async function loadQuartzLayout(layoutOverrides?: {
         })
       }
 
-      const ptLayout = buildLayoutForEntries(filteredEntries, layoutConfig, core)
+      const ptLayout = buildLayoutForEntries(filteredEntries, layoutConfig)
 
       // Apply position overrides (empty array = clear position)
       if (override.positions) {
@@ -764,19 +756,10 @@ export async function loadQuartzLayout(layoutOverrides?: {
   return { defaults: mergedDefaults, byPageType: mergedByPageType }
 }
 
-/** A core component placed among the plugins' components, groups included. */
-type CoreLayoutItem = {
-  position: string
-  priority: number
-  group?: string
-  component: QuartzComponent
-}
-
 /** @internal Exported for testing only. */
 export function buildLayoutForEntries(
   entries: PluginJsonEntry[],
   layoutConfig: LayoutConfig,
-  core: CoreLayoutItem[] = [],
 ): Partial<FullPageLayout> {
   const positions: Record<
     string,
@@ -902,8 +885,6 @@ export function buildLayoutForEntries(
       priority: layoutDefaults?.defaultPriority ?? 50,
     })
   }
-
-  for (const { position, ...item } of core) positions[position]?.push(item)
 
   // Sort by priority and resolve groups
   const result: Partial<FullPageLayout> = {}

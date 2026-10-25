@@ -175,6 +175,13 @@ plugins:
       position: left
       priority: 10
 
+  - source: "@quartz-community/darkmode"
+    enabled: true
+    layout:
+      position: left
+      priority: 30
+      group: toolbar
+
   - source: "@quartz-community/breadcrumbs"
     enabled: true
     layout:

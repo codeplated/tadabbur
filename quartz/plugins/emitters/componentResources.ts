@@ -18,6 +18,8 @@ import surahPageScript from "../../components/scripts/surahPage.inline"
 import ayahPageScript from "../../components/scripts/ayahPage.inline"
 // @ts-ignore
 import siteMenuScript from "../../components/scripts/siteMenu.inline"
+// @ts-ignore
+import settingsScript from "../../components/scripts/settings.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
 import popoverStyle from "../../components/styles/popover.scss"
@@ -119,6 +121,9 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   componentResources.afterDOMLoaded.push(ayahPageScript)
   // The site menu: its lists, the mark on the page being read, the drawer.
   componentResources.afterDOMLoaded.push(siteMenuScript)
+  // The reader's choices beside the text (scripts/settings.ts), applied in
+  // <head> before the page is painted: no flash of the other edition.
+  componentResources.beforeDOMLoaded.push(settingsScript)
 
   if (cfg.analytics?.provider === "google") {
     const tagId = cfg.analytics.tagId

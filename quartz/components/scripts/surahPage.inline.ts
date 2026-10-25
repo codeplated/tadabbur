@@ -9,14 +9,15 @@
 //     choose the Arabic's script (Madani or Indo-Pak), and
 //     the number of the ayah being read. Below a desktop's width it stays
 //     under the top of the screen; on a desktop it sits in the panel, which
-//     stays in view. The switches are a shortcut to the Show and Script
-//     settings (settings.ts), so they and the Settings panel always agree;
+//     stays in view. The switches keep the Show and Script settings
+//     (settings.ts), so they and the ayah page's Script switch always agree;
 //   - every ayah a way to its own page: a click anywhere on it that is not a
 //     link or a selection opens it, as its number does.
 //
 // Without it the page is still the whole surah, every number a link.
 
 import { go, loadSurahs, resolve, Surah } from "./ayahRef"
+import { scriptSwitch } from "./scriptSwitch"
 import { get, set, setting } from "./settings"
 
 // What can be shown, and which of it is text: one language always stays.
@@ -69,36 +70,14 @@ document.addEventListener("nav", () => {
   ).join("")
   const switches = [...show.querySelectorAll<HTMLButtonElement>("button")]
 
-  // Which edition of the Arabic: one of two, so pressing one releases the other.
-  const script = document.createElement("div")
-  script.className = "sp-show sp-script"
-  script.setAttribute("role", "group")
-  script.setAttribute("aria-label", "Script of the Arabic")
-  script.innerHTML = setting("script")
-    .options.map(
-      (option) =>
-        `<button type="button" data-script-choice="${option.value}">${option.label}</button>`,
-    )
-    .join("")
-
-  function applyScript() {
-    const [chosen] = get("script")
-    for (const button of script.querySelectorAll<HTMLButtonElement>("button")) {
-      button.setAttribute("aria-pressed", String(button.dataset.scriptChoice === chosen))
-    }
-  }
-
-  const onScript = (event: Event) => {
-    const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button")
-    if (button?.dataset.scriptChoice) set("script", [button.dataset.scriptChoice])
-  }
-  script.addEventListener("click", onScript)
+  // Which edition of the Arabic.
+  const script = scriptSwitch()
 
   // The two groups fold together behind the "Show" button.
   const switchBox = document.createElement("div")
   switchBox.className = "sp-switches"
   switchBox.id = "sp-show"
-  switchBox.append(show, script)
+  switchBox.append(show, script.element)
 
   // get() keeps one language on: a surah with no text is a column of numbers.
   function applyShown() {
@@ -124,10 +103,9 @@ document.addEventListener("nav", () => {
   }
   show.addEventListener("click", onSwitch)
 
-  // A change here, in the Settings panel or in another tab.
+  // A change here, on an ayah's page or in another tab.
   const onSetting = (event: Event) => {
     const { key, values } = (event as CustomEvent<{ key: string; values: string[] }>).detail
-    if (key === "script") applyScript()
     if (key !== "show") return
     shown = new Set(values)
     applyShown()
@@ -290,7 +268,7 @@ document.addEventListener("nav", () => {
     window.removeEventListener("resize", onScroll)
     desktop.removeEventListener("change", place)
     show.removeEventListener("click", onSwitch)
-    script.removeEventListener("click", onScript)
+    script.remove()
     document.removeEventListener("settingchange", onSetting)
     showToggle.removeEventListener("click", onShowToggle)
     document.removeEventListener("click", onOutside)
@@ -302,7 +280,6 @@ document.addEventListener("nav", () => {
   })
 
   applyShown()
-  applyScript()
   place()
   // Before going to an ayah: the class sets the two-column layout on a
   // desktop, which changes every ayah's height.

@@ -1,4 +1,4 @@
-// Three small things for reaching and reading an ayah.
+// Four small things for reaching and reading an ayah.
 //
 // At the end of an ayah's page, a line that opens the feedback form about
 // that ayah.
@@ -8,10 +8,14 @@
 // ayah, so the next ayah opens the same ones. Kept in this browser; without
 // storage, or without this script, both start folded and open with a click.
 //
+// On an ayah's page, a switch between the Arabic's two editions, Madani and
+// Indo-Pak (scriptSwitch.ts).
+//
 // In the search field, a reference (2:255, Baqarah 255) followed by Enter
 // goes straight to the ayah instead of searching for the text "2:255".
 
 import { go, loadSurahs, resolve } from "./ayahRef"
+import { scriptSwitch } from "./scriptSwitch"
 
 const OPEN = "tadabbur:tafsir-open"
 
@@ -64,6 +68,39 @@ document.addEventListener("nav", () => {
   for (const tafsir of tafsirs) tafsir.addEventListener("toggle", onToggle)
   window.addCleanup(() => {
     for (const tafsir of tafsirs) tafsir.removeEventListener("toggle", onToggle)
+  })
+})
+
+// Madani | Indo-Pak for the Arabic. On a desktop it heads the right-hand column
+// (owner's choice, 2026-10-25); anywhere narrower that column falls to the end
+// of the page, so the switch sits over the Arabic instead.
+const DESKTOP = "(min-width: 1200px)"
+
+document.addEventListener("nav", () => {
+  const heading = document.querySelector<HTMLElement>("article.ayah h2#arabic")
+  if (!heading) return
+
+  const box = document.createElement("div")
+  box.className = "ap-script"
+  const title = document.createElement("h3")
+  title.textContent = "Script"
+  const script = scriptSwitch()
+  box.append(title, script.element)
+
+  const desktop = window.matchMedia(DESKTOP)
+  // Before the heading, so the heading and the Arabic stay side by side.
+  const place = () => {
+    const column = document.querySelector<HTMLElement>(".sidebar.right")
+    if (desktop.matches && column) column.prepend(box)
+    else heading.before(box)
+  }
+  desktop.addEventListener("change", place)
+  place()
+
+  window.addCleanup(() => {
+    desktop.removeEventListener("change", place)
+    script.remove()
+    box.remove()
   })
 })
 

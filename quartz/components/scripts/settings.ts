@@ -1,20 +1,16 @@
-// What a reader can choose, in one table: the Settings panel draws itself from
-// it (settingsPanel.inline.ts), the page applies it before it is first painted
-// (settings.inline.ts), and a shortcut beside the text (the surah page's Show
-// switches) reads and writes the same entry. A new option is a new row here,
-// not a new button somewhere on the page.
+// What a reader can choose beside the text, in one table: the page applies it
+// before it is first painted (settings.inline.ts), and every switch for it (the
+// surah page's Show and Script switches, the ayah page's Script switch) reads
+// and writes the same entry, so they always agree. The theme is the darkmode
+// plugin's own.
 //
-// Choices are kept in this browser, each under its own key. The keys are the
-// ones the site used before the panel (the theme's is the darkmode plugin's),
-// so no reader loses a choice already made.
+// Choices are kept in this browser, each under its own key.
 
 export type Choice = { value: string; label: string }
 
 export type Setting = {
   key: string
-  group: string
-  label: string
-  // one: a choice of one (radios); many: any of them (checkboxes)
+  // one: a choice of one; many: any of them
   kind: "one" | "many"
   options: Choice[]
   storage: string
@@ -26,9 +22,6 @@ export type Setting = {
   // change. A setting that only a page's own script reads has none.
   apply?: (values: string[]) => void
 }
-
-const systemTheme = () =>
-  window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
 
 const SOUTH_ASIA_ZONES = ["Asia/Karachi", "Asia/Kolkata", "Asia/Calcutta", "Asia/Dhaka"]
 const SOUTH_ASIA_LANGUAGES = ["ur", "hi", "bn"]
@@ -49,31 +42,7 @@ function southAsian(): boolean {
 
 export const SETTINGS: Setting[] = [
   {
-    key: "theme",
-    group: "Appearance",
-    label: "Theme",
-    kind: "one",
-    options: [
-      { value: "light", label: "Light" },
-      { value: "dark", label: "Dark" },
-      { value: "auto", label: "Auto" },
-    ],
-    storage: "theme",
-    // Auto is the absence of a choice: the page follows the system.
-    fallback: () => ["auto"],
-    apply: ([value]) => {
-      const theme = value === "auto" ? systemTheme() : value
-      const root = document.documentElement
-      if (root.getAttribute("saved-theme") === theme) return
-      root.setAttribute("saved-theme", theme)
-      // The graph redraws its colours on this, as it did for the darkmode plugin.
-      document.dispatchEvent(new CustomEvent("themechange", { detail: { theme } }))
-    },
-  },
-  {
     key: "script",
-    group: "Quran text",
-    label: "Script",
     kind: "one",
     options: [
       { value: "madani", label: "Madani" },
@@ -88,8 +57,6 @@ export const SETTINGS: Setting[] = [
   },
   {
     key: "show",
-    group: "A surah's page",
-    label: "Show",
     kind: "many",
     options: [
       { value: "ar", label: "Arabic" },
@@ -129,16 +96,10 @@ export function get(key: string): string[] {
   return values
 }
 
-export function isChosen(key: string): boolean {
-  return stored(setting(key)) !== null
-}
-
 export function set(key: string, values: string[]) {
   const entry = setting(key)
   try {
-    // A theme of Auto is no choice at all, so the page keeps following the system.
-    if (key === "theme" && values[0] === "auto") localStorage.removeItem(entry.storage)
-    else localStorage.setItem(entry.storage, values.join(","))
+    localStorage.setItem(entry.storage, values.join(","))
   } catch {}
   const now = get(key)
   entry.apply?.(now)
