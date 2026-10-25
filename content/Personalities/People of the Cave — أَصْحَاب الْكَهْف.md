@@ -56,9 +56,11 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names the people of the Cave. **Not named** in 17 ayaat: the ayah is about the people of the Cave, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
-- [[18_9|18:9]] <span lang="en">Or have you thought that the companions of the cave and the inscription were, among Our signs, a wonder</span>
+- [[18_9|18:9]] <span class="named">Named</span> <span lang="en">Or have you thought that the companions of the cave and the inscription were, among Our signs, a wonder</span>
   [[tags/story_ashab_al_kahf|People of the Cave]] · [[tags/miracles|Miracles]]
 - [[18_10|18:10]] <span lang="en">[Mention] when the youths retreated to the cave and said, "Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance</span>
   [[tags/story_ashab_al_kahf|People of the Cave]] · [[tags/dua|Dua]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/hidayah|Guidance]] · [[tags/tawakkul|Tawakkul]] · [[tags/hope_raja|Hope & Raja]]

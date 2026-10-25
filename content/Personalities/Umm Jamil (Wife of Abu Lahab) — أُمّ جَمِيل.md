@@ -55,6 +55,8 @@ Wife of Abu Lahab and sister of Abu Sufyan. She would carry bundles of thorns an
 
 ## Mentioned in Quran
 
+None of these ayaat names Umm Jamil in the Arabic.
+
 ### <span class="num">111</span> The Palm Fiber <span lang="ar">المسد</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[111_4|111:4]] <span lang="en">And his wife [as well] - the carrier of firewood</span>

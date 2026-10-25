@@ -56,11 +56,13 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
+**Named** in 2 ayaat: the Arabic names Luqman. **Not named** in 6 ayaat: the ayah is about Luqman, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">31</span> Luqman <span lang="ar">لقمان</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
-- [[31_12|31:12]] <span lang="en">And We had certainly given Luqman wisdom [and said], "Be grateful to Allah." And whoever is grateful is grateful for [the benefit of] himself. And whoever denies [His favor] - then indeed, Allah is Free of need and Praiseworthy</span>
+- [[31_12|31:12]] <span class="named">Named</span> <span lang="en">And We had certainly given Luqman wisdom [and said], "Be grateful to Allah." And whoever is grateful is grateful for [the benefit of] himself. And whoever denies [His favor] - then indeed, Allah is Free of need and Praiseworthy</span>
   [[tags/story_luqman|Luqman]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/shukr|Shukr]]
-- [[31_13|31:13]] <span lang="en">And [mention, O Muhammad], when Luqman said to his son while he was instructing him, "O my son, do not associate [anything] with Allah. Indeed, association [with him] is great injustice</span>
+- [[31_13|31:13]] <span class="named">Named</span> <span lang="en">And [mention, O Muhammad], when Luqman said to his son while he was instructing him, "O my son, do not associate [anything] with Allah. Indeed, association [with him] is great injustice</span>
   [[tags/story_luqman|Luqman]] · [[tags/parenting|Parenting & Children]] · [[tags/shirk|Shirk]] · [[tags/tawheed|Tawheed]] · [[tags/prohibitions|Prohibitions]]
 - [[31_14|31:14]] <span lang="en">And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination</span>
   [[tags/parents|Parents & Elders]] · [[tags/shukr|Shukr]] · [[tags/women|Women]] · [[tags/commands|Direct Commands]]

@@ -57,14 +57,16 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ## Mentioned in Quran
 
+**Named** in 24 ayaat: the Arabic names Lut. **Not named** in 54 ayaat: the ayah is about Lut, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_86|6:86]] <span lang="en">And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds</span>
+- [[6_86|6:86]] <span class="named">Named</span> <span lang="en">And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds</span>
   [[tags/prophethood|Prophethood]]
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[7_80|7:80]] <span lang="en">And [We had sent] Lot when he said to his people, "Do you commit such immorality as no one has preceded you with from among the worlds</span>
+- [[7_80|7:80]] <span class="named">Named</span> <span lang="en">And [We had sent] Lot when he said to his people, "Do you commit such immorality as no one has preceded you with from among the worlds</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
 - [[7_81|7:81]] <span lang="en">Indeed, you approach men with desire, instead of women. Rather, you are a transgressing people</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
@@ -79,7 +81,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 - [[11_69|11:69]] <span lang="en">And certainly did Our messengers come to Abraham with good tidings; they said, "Peace." He said, "Peace," and did not delay in bringing [them] a roasted calf</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]] · [[tags/adab|Adab]] · [[tags/glad_tidings|Glad Tidings]]
-- [[11_70|11:70]] <span lang="en">But when he saw their hands not reaching for it, he distrusted them and felt from them apprehension. They said, "Fear not. We have been sent to the people of Lot</span>
+- [[11_70|11:70]] <span class="named">Named</span> <span lang="en">But when he saw their hands not reaching for it, he distrusted them and felt from them apprehension. They said, "Fear not. We have been sent to the people of Lot</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]] · [[tags/story_lut|Prophet Lut]]
 - [[11_71|11:71]] <span lang="en">And his Wife was standing, and she smiled. Then We gave her good tidings of Isaac and after Isaac, Jacob</span>
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/women|Women]]
@@ -87,9 +89,9 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/miracles|Miracles]] · [[tags/women|Women]]
 - [[11_73|11:73]] <span lang="en">They said, "Are you amazed at the decree of Allah? May the mercy of Allah and His blessings be upon you, people of the house. Indeed, He is Praiseworthy and Honorable</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/family|Family & Kinship]]
-- [[11_74|11:74]] <span lang="en">And when the fright had left Abraham and the good tidings had reached him, he began to argue with Us concerning the people of Lot</span>
+- [[11_74|11:74]] <span class="named">Named</span> <span lang="en">And when the fright had left Abraham and the good tidings had reached him, he began to argue with Us concerning the people of Lot</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_lut|Prophet Lut]]
-- [[11_77|11:77]] <span lang="en">And when Our messengers, [the angels], came to Lot, he was anguished for them and felt for them great discomfort and said, "This is a trying day</span>
+- [[11_77|11:77]] <span class="named">Named</span> <span lang="en">And when Our messengers, [the angels], came to Lot, he was anguished for them and felt for them great discomfort and said, "This is a trying day</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[11_78|11:78]] <span lang="en">And his people came hastening to him, and before [this] they had been doing evil deeds. He said, "O my people, these are my daughters; they are purer for you. So fear Allah and do not disgrace me concerning my guests. Is there not among you a man of reason</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]] · [[tags/adab|Adab]]
@@ -97,7 +99,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
 - [[11_80|11:80]] <span lang="en">He said, "If only I had against you some power or could take refuge in a strong support</span>
   [[tags/story_lut|Prophet Lut]]
-- [[11_81|11:81]] <span lang="en">The angels said, "O Lot, indeed we are messengers of your Lord; [therefore], they will never reach you. So set out with your family during a portion of the night and let not any among you look back - except your wife; indeed, she will be struck by that which strikes them. Indeed, their appointment is [for] the morning. Is not the morning near</span>
+- [[11_81|11:81]] <span class="named">Named</span> <span lang="en">The angels said, "O Lot, indeed we are messengers of your Lord; [therefore], they will never reach you. So set out with your family during a portion of the night and let not any among you look back - except your wife; indeed, she will be struck by that which strikes them. Indeed, their appointment is [for] the morning. Is not the morning near</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]] · [[tags/family|Family & Kinship]]
 - [[11_82|11:82]] <span lang="en">So when Our command came, We made the highest part [of the city] its lowest and rained upon them stones of layered hard clay, [which were]</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
@@ -110,11 +112,11 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]]
 - [[15_58|15:58]] <span lang="en">They said, "Indeed, we have been sent to a people of criminals</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]]
-- [[15_59|15:59]] <span lang="en">Except the family of Lot; indeed, we will save them all</span>
+- [[15_59|15:59]] <span class="named">Named</span> <span lang="en">Except the family of Lot; indeed, we will save them all</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/family|Family & Kinship]]
 - [[15_60|15:60]] <span lang="en">Except his wife." Allah decreed that she is of those who remain behind</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/qadr|Qadr]]
-- [[15_61|15:61]] <span lang="en">And when the messengers came to the family of Lot</span>
+- [[15_61|15:61]] <span class="named">Named</span> <span lang="en">And when the messengers came to the family of Lot</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]]
 - [[15_62|15:62]] <span lang="en">He said, "Indeed, you are people unknown</span>
   [[tags/story_lut|Prophet Lut]]
@@ -141,23 +143,23 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
-- [[21_71|21:71]] <span lang="en">And We delivered him and Lot to the land which We had blessed for the worlds</span>
+- [[21_71|21:71]] <span class="named">Named</span> <span lang="en">And We delivered him and Lot to the land which We had blessed for the worlds</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_lut|Prophet Lut]]
-- [[21_74|21:74]] <span lang="en">And to Lot We gave judgement and knowledge, and We saved him from the city that was committing wicked deeds. Indeed, they were a people of evil, defiantly disobedient</span>
+- [[21_74|21:74]] <span class="named">Named</span> <span lang="en">And to Lot We gave judgement and knowledge, and We saved him from the city that was committing wicked deeds. Indeed, they were a people of evil, defiantly disobedient</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/haya|Haya]]
 - [[21_75|21:75]] <span lang="en">And We admitted him into Our mercy. Indeed, he was of the righteous</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/rahmah|Mercy & Forgiveness]]
 
 ### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[22_43|22:43]] <span lang="en">And the people of Abraham and the people of Lot</span>
+- [[22_43|22:43]] <span class="named">Named</span> <span lang="en">And the people of Abraham and the people of Lot</span>
   [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">14 <span class="unit">ayaat</span></span>
 
-- [[26_160|26:160]] <span lang="en">The people of Lot denied the messengers</span>
+- [[26_160|26:160]] <span class="named">Named</span> <span lang="en">The people of Lot denied the messengers</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/kufr|Kufr]]
-- [[26_161|26:161]] <span lang="en">When their brother Lot said to them, "Will you not fear Allah</span>
+- [[26_161|26:161]] <span class="named">Named</span> <span lang="en">When their brother Lot said to them, "Will you not fear Allah</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/taqwa|Taqwa]]
 - [[26_162|26:162]] <span lang="en">Indeed, I am to you a trustworthy messenger</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/amanah|Amanah & Promises]] · [[tags/prophethood|Prophethood]]
@@ -169,7 +171,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
 - [[26_166|26:166]] <span lang="en">And leave what your Lord has created for you as mates? But you are a people transgressing</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]] · [[tags/marriage|Marriage & Nikah]]
-- [[26_167|26:167]] <span lang="en">They said, "If you do not desist, O Lot, you will surely be of those evicted</span>
+- [[26_167|26:167]] <span class="named">Named</span> <span lang="en">They said, "If you do not desist, O Lot, you will surely be of those evicted</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/oppression|Oppression]]
 - [[26_168|26:168]] <span lang="en">He said, "Indeed, I am, toward your deed, of those who detest [it]</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
@@ -186,11 +188,11 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ### <span class="num">27</span> The Ant <span lang="ar">النمل</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[27_54|27:54]] <span lang="en">And [mention] Lot, when he said to his people, "Do you commit immorality while you are seeing</span>
+- [[27_54|27:54]] <span class="named">Named</span> <span lang="en">And [mention] Lot, when he said to his people, "Do you commit immorality while you are seeing</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
 - [[27_55|27:55]] <span lang="en">Do you indeed approach men with desire instead of women? Rather, you are a people behaving ignorantly</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
-- [[27_56|27:56]] <span lang="en">But the answer of his people was not except that they said, "Expel the family of Lot from your city. Indeed, they are people who keep themselves pure</span>
+- [[27_56|27:56]] <span class="named">Named</span> <span lang="en">But the answer of his people was not except that they said, "Expel the family of Lot from your city. Indeed, they are people who keep themselves pure</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/oppression|Oppression]]
 - [[27_57|27:57]] <span lang="en">So We saved him and his family, except for his wife; We destined her to be of those who remained behind</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/family|Family & Kinship]] · [[tags/women|Women]]
@@ -199,9 +201,9 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
-- [[29_26|29:26]] <span lang="en">And Lot believed him. [Abraham] said, "Indeed, I will emigrate to [the service of] my Lord. Indeed, He is the Exalted in Might, the Wise</span>
+- [[29_26|29:26]] <span class="named">Named</span> <span lang="en">And Lot believed him. [Abraham] said, "Indeed, I will emigrate to [the service of] my Lord. Indeed, He is the Exalted in Might, the Wise</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/hijrah|Hijrah]] · [[tags/iman|Iman]]
-- [[29_28|29:28]] <span lang="en">And [mention] Lot, when he said to his people, "Indeed, you commit such immorality as no one has preceded you with from among the worlds</span>
+- [[29_28|29:28]] <span class="named">Named</span> <span lang="en">And [mention] Lot, when he said to his people, "Indeed, you commit such immorality as no one has preceded you with from among the worlds</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
 - [[29_29|29:29]] <span lang="en">Indeed, you approach men and obstruct the road and commit in your meetings [every] evil." And the answer of his people was not but they said, "Bring us the punishment of Allah, if you should be of the truthful</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]] · [[tags/oppression|Oppression]]
@@ -209,9 +211,9 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
   [[tags/story_lut|Prophet Lut]] · [[tags/dua|Dua]]
 - [[29_31|29:31]] <span lang="en">And when Our messengers came to Abraham with the good tidings, they said, "Indeed, we will destroy the people of that Lot's city. Indeed, its people have been wrongdoers</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/angels|Angels]] · [[tags/story_lut|Prophet Lut]]
-- [[29_32|29:32]] <span lang="en">[Abraham] said, "Indeed, within it is Lot." They said, "We are more knowing of who is within it. We will surely save him and his family, except his wife. She is to be of those who remain behind</span>
+- [[29_32|29:32]] <span class="named">Named</span> <span lang="en">[Abraham] said, "Indeed, within it is Lot." They said, "We are more knowing of who is within it. We will surely save him and his family, except his wife. She is to be of those who remain behind</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]]
-- [[29_33|29:33]] <span lang="en">And when Our messengers came to Lot, he was distressed for them and felt for them great discomfort. They said, "Fear not, nor grieve. Indeed, we will save you and your family, except your wife; she is to be of those who remain behind</span>
+- [[29_33|29:33]] <span class="named">Named</span> <span lang="en">And when Our messengers came to Lot, he was distressed for them and felt for them great discomfort. They said, "Fear not, nor grieve. Indeed, we will save you and your family, except your wife; she is to be of those who remain behind</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/angels|Angels]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[29_34|29:34]] <span lang="en">Indeed, we will bring down on the people of this city punishment from the sky because they have been defiantly disobedient</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
@@ -220,7 +222,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[37_133|37:133]] <span lang="en">And indeed, Lot was among the messengers</span>
+- [[37_133|37:133]] <span class="named">Named</span> <span lang="en">And indeed, Lot was among the messengers</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/prophethood|Prophethood]]
 - [[37_134|37:134]] <span lang="en">[So mention] when We saved him and his family, all</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/family|Family & Kinship]]
@@ -233,9 +235,9 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[54_33|54:33]] <span lang="en">The people of Lot denied the warning</span>
+- [[54_33|54:33]] <span class="named">Named</span> <span lang="en">The people of Lot denied the warning</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/kufr|Kufr]]
-- [[54_34|54:34]] <span lang="en">Indeed, We sent upon them a storm of stones, except the family of Lot - We saved them before dawn</span>
+- [[54_34|54:34]] <span class="named">Named</span> <span lang="en">Indeed, We sent upon them a storm of stones, except the family of Lot - We saved them before dawn</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/family|Family & Kinship]]
 - [[54_35|54:35]] <span lang="en">As favor from us. Thus do We reward he who is grateful</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/shukr|Shukr]] · [[tags/rahmah|Mercy & Forgiveness]]
@@ -246,7 +248,7 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 
 ### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[66_10|66:10]] <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
+- [[66_10|66:10]] <span class="named">Named</span> <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/amanah|Amanah & Promises]] · [[tags/family|Family & Kinship]]
 
 <!-- GENERATED:END -->

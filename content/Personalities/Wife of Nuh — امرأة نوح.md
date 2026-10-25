@@ -55,6 +55,8 @@ The Quran presents her as one of two women cited as warnings (66:10) — alongsi
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names the wife of Nuh. **Not named** in 1 ayah: the ayah is about the wife of Nuh, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[11_27|11:27]] <span lang="en">So the eminent among those who disbelieved from his people said, "We do not see you but as a man like ourselves, and we do not see you followed except by those who are the lowest of us [and] at first suggestion. And we do not see in you over us any merit; rather, we think you are liars</span>
@@ -62,7 +64,7 @@ The Quran presents her as one of two women cited as warnings (66:10) — alongsi
 
 ### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[66_10|66:10]] <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
+- [[66_10|66:10]] <span class="named">Named</span> <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/amanah|Amanah & Promises]] · [[tags/family|Family & Kinship]]
 
 <!-- GENERATED:END -->

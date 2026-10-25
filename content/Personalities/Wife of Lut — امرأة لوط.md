@@ -55,6 +55,8 @@ Wife of the prophet Lut who secretly sympathized with her people rather than her
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names the wife of Lut. **Not named** in 8 ayaat: the ayah is about the wife of Lut, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[7_83|7:83]] <span lang="en">So We saved him and his family, except for his wife; she was of those who remained [with the evildoers]</span>
@@ -94,7 +96,7 @@ Wife of the prophet Lut who secretly sympathized with her people rather than her
 
 ### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[66_10|66:10]] <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
+- [[66_10|66:10]] <span class="named">Named</span> <span lang="en">Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, "Enter the Fire with those who enter</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/parables|Parables & Amthal]] · [[tags/amanah|Amanah & Promises]] · [[tags/family|Family & Kinship]]
 
 <!-- GENERATED:END -->

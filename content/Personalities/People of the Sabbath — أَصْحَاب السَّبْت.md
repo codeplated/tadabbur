@@ -55,6 +55,8 @@ A community by the sea who were forbidden from fishing on the Sabbath (Saturday)
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names the people of the Sabbath. **Not named** in 6 ayaat: the ayah is about the people of the Sabbath, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[2_65|2:65]] <span lang="en">And you had already known about those who transgressed among you concerning the sabbath, and We said to them, "Be apes, despised</span>
@@ -62,7 +64,7 @@ A community by the sea who were forbidden from fishing on the Sabbath (Saturday)
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[4_47|4:47]] <span lang="en">O you who were given the Scripture, believe in what We have sent down [to Muhammad], confirming that which is with you, before We obliterate faces and turn them toward their backs or curse them as We cursed the sabbath-breakers. And ever is the decree of Allah accomplished</span>
+- [[4_47|4:47]] <span class="named">Named</span> <span lang="en">O you who were given the Scripture, believe in what We have sent down [to Muhammad], confirming that which is with you, before We obliterate faces and turn them toward their backs or curse them as We cursed the sabbath-breakers. And ever is the decree of Allah accomplished</span>
   [[tags/ahl_al_kitab|People of the Book]] · [[tags/revelation|Revelation]] · [[tags/warnings|Warnings]]
 - [[4_154|4:154]] <span lang="en">And We raised over them the mount for [refusal of] their covenant; and We said to them, "Enter the gate bowing humbly", and We said to them, "Do not transgress on the sabbath", and We took from them a solemn covenant</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/amanah|Amanah & Promises]]

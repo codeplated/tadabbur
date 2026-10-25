@@ -6,7 +6,9 @@
 // the select and the "top" links move the page.
 //
 // Each group is an element with an id (a surah's section or its heading); the
-// list's links point at those ids and the select's values are them.
+// list's links point at those ids and the select's values are them. A group
+// that is hidden (a person's page showing only the ayaat that name them) is
+// passed over; `refresh` marks again after one is hidden or shown.
 
 export type SurahIndex = {
   root: HTMLElement
@@ -35,6 +37,7 @@ export function followSurahs({ root, groups, rail, bar, select, top }: SurahInde
     const line = (barShown ? bar.getBoundingClientRect().bottom : 0) + 32
     let id = ""
     for (const group of groups) {
+      if (group.hidden) continue
       if (group.getBoundingClientRect().top > line) break
       id = group.id
     }
@@ -44,7 +47,7 @@ export function followSurahs({ root, groups, rail, bar, select, top }: SurahInde
     current = id
     const link = links.get(id)
     link?.setAttribute("aria-current", "location")
-    if (select) select.value = id || groups[0].id
+    if (select) select.value = id || (groups.find((group) => !group.hidden) ?? groups[0]).id
 
     // Back above the first surah, the list goes back to its start.
     if (rail && !link) rail.scrollTop = 0
@@ -94,4 +97,12 @@ export function followSurahs({ root, groups, rail, bar, select, top }: SurahInde
   })
 
   mark()
+
+  return {
+    refresh() {
+      if (current) links.get(current)?.removeAttribute("aria-current")
+      current = null
+      mark()
+    },
+  }
 }

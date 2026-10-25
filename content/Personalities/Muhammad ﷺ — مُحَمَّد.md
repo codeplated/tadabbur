@@ -60,6 +60,8 @@ The final prophet and messenger of Allah. Born in Makkah, the city of Ibrahim. N
 
 ## Mentioned in Quran
 
+Every one of these ayaat names Muhammad ﷺ in the Arabic.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[3_144|3:144]] <span lang="en">Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]? And he who turns back on his heels will never harm Allah at all; but Allah will reward the grateful</span>

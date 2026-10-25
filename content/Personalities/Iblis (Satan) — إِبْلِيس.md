@@ -59,9 +59,11 @@ A jinn (not an angel) who had risen to the rank of angels through worship. When 
 
 ## Mentioned in Quran
 
+**Named** in 11 ayaat: the Arabic names Iblis. **Not named** in 40 ayaat: the ayah is about Iblis, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[2_34|2:34]] <span lang="en">And [mention] when We said to the angels, "Prostrate before Adam"; so they prostrated, except for Iblees. He refused and was arrogant and became of the disbelievers</span>
+- [[2_34|2:34]] <span class="named">Named</span> <span lang="en">And [mention] when We said to the angels, "Prostrate before Adam"; so they prostrated, except for Iblees. He refused and was arrogant and became of the disbelievers</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[2_36|2:36]] <span lang="en">But Satan caused them to slip out of it and removed them from that [condition] in which they had been. And We said, "Go down, [all of you], as enemies to one another, and you will have upon the earth a place of settlement and provision for a time</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/trial_test|Trials & Tests]]
@@ -82,7 +84,7 @@ A jinn (not an angel) who had risen to the rank of angels through worship. When 
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
-- [[7_11|7:11]] <span lang="en">And We have certainly created you, [O Mankind], and given you [human] form. Then We said to the angels, "Prostrate to Adam"; so they prostrated, except for Iblees. He was not of those who prostrated</span>
+- [[7_11|7:11]] <span class="named">Named</span> <span lang="en">And We have certainly created you, [O Mankind], and given you [human] form. Then We said to the angels, "Prostrate to Adam"; so they prostrated, except for Iblees. He was not of those who prostrated</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]] · [[tags/human_creation|Creation of Mankind]]
 - [[7_12|7:12]] <span lang="en">[Allah] said, "What prevented you from prostrating when I commanded you?" [Satan] said, "I am better than him. You created me from fire and created him from clay</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
@@ -106,9 +108,9 @@ A jinn (not an angel) who had risen to the rank of angels through worship. When 
 
 ### <span class="num">15</span> The Rocky Tract <span lang="ar">الحجر</span> <span class="count">10 <span class="unit">ayaat</span></span>
 
-- [[15_31|15:31]] <span lang="en">Except Iblees, he refused to be with those who prostrated</span>
+- [[15_31|15:31]] <span class="named">Named</span> <span lang="en">Except Iblees, he refused to be with those who prostrated</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
-- [[15_32|15:32]] <span lang="en">[Allah] said, O Iblees, what is [the matter] with you that you are not with those who prostrate</span>
+- [[15_32|15:32]] <span class="named">Named</span> <span lang="en">[Allah] said, O Iblees, what is [the matter] with you that you are not with those who prostrate</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]]
 - [[15_33|15:33]] <span lang="en">He said, "Never would I prostrate to a human whom You created out of clay from an altered black mud</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
@@ -129,7 +131,7 @@ A jinn (not an angel) who had risen to the rank of angels through worship. When 
 
 ### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[17_61|17:61]] <span lang="en">And [mention] when We said to the angles, "Prostrate to Adam," and they prostrated, except for Iblees. He said, "Should I prostrate to one You created from clay</span>
+- [[17_61|17:61]] <span class="named">Named</span> <span lang="en">And [mention] when We said to the angles, "Prostrate to Adam," and they prostrated, except for Iblees. He said, "Should I prostrate to one You created from clay</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[17_62|17:62]] <span lang="en">[Iblees] said, "Do You see this one whom You have honored above me? If You delay me until the Day of Resurrection, I will surely destroy his descendants, except for a few</span>
   [[tags/shaytan|Shaytan]] · [[tags/story_adam|Prophet Adam]]
@@ -142,22 +144,22 @@ A jinn (not an angel) who had risen to the rank of angels through worship. When 
 
 ### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[18_50|18:50]] <span lang="en">And [mention] when We said to the angels, "Prostrate to Adam," and they prostrated, except for Iblees. He was of the jinn and departed from the command of his Lord. Then will you take him and his descendants as allies other than Me while they are enemies to you? Wretched it is for the wrongdoers as an exchange</span>
+- [[18_50|18:50]] <span class="named">Named</span> <span lang="en">And [mention] when We said to the angels, "Prostrate to Adam," and they prostrated, except for Iblees. He was of the jinn and departed from the command of his Lord. Then will you take him and his descendants as allies other than Me while they are enemies to you? Wretched it is for the wrongdoers as an exchange</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/jinn|Jinn]] · [[tags/wala_bara|Alliances & Loyalty]]
 
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[20_116|20:116]] <span lang="en">And [mention] when We said to the angels, "Prostrate to Adam," and they prostrated, except Iblees; he refused</span>
+- [[20_116|20:116]] <span class="named">Named</span> <span lang="en">And [mention] when We said to the angels, "Prostrate to Adam," and they prostrated, except Iblees; he refused</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[26_95|26:95]] <span lang="en">And the soldiers of Iblees, all together</span>
+- [[26_95|26:95]] <span class="named">Named</span> <span lang="en">And the soldiers of Iblees, all together</span>
   [[tags/shaytan|Shaytan]] · [[tags/jahannam|Jahannam]]
 
 ### <span class="num">34</span> Sheba <span lang="ar">سبإ</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[34_20|34:20]] <span lang="en">And Iblees had already confirmed through them his assumption, so they followed him, except for a party of believers</span>
+- [[34_20|34:20]] <span class="named">Named</span> <span lang="en">And Iblees had already confirmed through them his assumption, so they followed him, except for a party of believers</span>
   [[tags/shaytan|Shaytan]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">35</span> Originator <span lang="ar">فاطر</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -178,9 +180,9 @@ A jinn (not an angel) who had risen to the rank of angels through worship. When 
   [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]] · [[tags/human_creation|Creation of Mankind]]
 - [[38_73|38:73]] <span lang="en">So the angels prostrated - all of them entirely</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/angels|Angels]]
-- [[38_74|38:74]] <span lang="en">Except Iblees; he was arrogant and became among the disbelievers</span>
+- [[38_74|38:74]] <span class="named">Named</span> <span lang="en">Except Iblees; he was arrogant and became among the disbelievers</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
-- [[38_75|38:75]] <span lang="en">[Allah] said, "O Iblees, what prevented you from prostrating to that which I created with My hands? Were you arrogant [then], or were you [already] among the haughty</span>
+- [[38_75|38:75]] <span class="named">Named</span> <span lang="en">[Allah] said, "O Iblees, what prevented you from prostrating to that which I created with My hands? Were you arrogant [then], or were you [already] among the haughty</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]
 - [[38_76|38:76]] <span lang="en">He said, "I am better than him. You created me from fire and created him from clay</span>
   [[tags/story_adam|Prophet Adam]] · [[tags/shaytan|Shaytan]] · [[tags/kibr|Arrogance & Humility]]

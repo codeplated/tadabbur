@@ -55,9 +55,11 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names the people of the Ditch. **Not named** in 6 ayaat: the ayah is about the people of the Ditch, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">85</span> The Mansions of the Stars <span lang="ar">البروج</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
-- [[85_4|85:4]] <span lang="en">Cursed were the companions of the trench</span>
+- [[85_4|85:4]] <span class="named">Named</span> <span lang="en">Cursed were the companions of the trench</span>
   [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/history_lessons|Lessons from History]]
 - [[85_5|85:5]] <span lang="en">[Containing] the fire full of fuel</span>
   [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]

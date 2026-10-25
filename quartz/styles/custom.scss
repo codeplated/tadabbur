@@ -3872,6 +3872,10 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
 
   .tt-jump li {
     margin: 0;
+
+    &[hidden] {
+      display: none;
+    }
   }
 
   .tt-jump li > a {
@@ -4167,6 +4171,117 @@ article.profile {
     margin-top: 0.75rem;
   }
 
+  // A surah with none of the ayaat the switch shows (below). The heading is a
+  // flex row, which would otherwise outweigh `hidden`.
+  #{$pf-surah}[hidden],
+  #{$pf-surah} + ul[hidden] {
+    display: none;
+  }
+
+  // ── Named, not named ──
+  // The generator writes a line over a person's ayaat: which of them say the
+  // person's name ("**Named** in 123 ayaat: these name Musa. **Not named**
+  // in 244 …"), or that all or none do. With scripts off it explains the
+  // "Named" marks; with them, it is the key under the switch.
+  h2#mentioned-in-quran + p,
+  .pf-named-key {
+    margin: 0.5rem 0 1.25rem;
+    color: var(--pf-faded);
+    font-size: 0.9rem;
+    line-height: 1.6;
+
+    strong {
+      color: var(--dark);
+      font-weight: 600;
+    }
+  }
+
+  // The switch (profilePage.inline.ts): "Show", then All, Named and Not named
+  // with their counts, joined as a surah's Show switches are, in a thin frame
+  // with its key under it, so what it does is said beside it.
+  .pf-named {
+    container-type: inline-size;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 0.85rem;
+    margin: 0.75rem 0 1.5rem;
+    padding: 0.85rem 1rem 0.9rem;
+    border: 1px solid var(--lightgray);
+    border-radius: var(--radius);
+
+    .pf-named-key {
+      flex: 1 1 100%;
+      margin: 0;
+    }
+  }
+
+  .pf-named-label {
+    color: var(--dark);
+    font-family: var(--headerFont);
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  .pf-named-switch button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .pf-named-count {
+    color: var(--pf-faded);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pf-named-switch button[aria-pressed="true"] .pf-named-count {
+    color: inherit;
+  }
+
+  // Too narrow for the three in a row with their counts beside them: they take
+  // the width, each count under its name.
+  @container (max-width: 30rem) {
+    .pf-named-switch {
+      display: flex;
+      flex: 1 1 100%;
+
+      button {
+        flex: 1 1 0;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+        min-width: 0;
+        height: auto;
+        min-height: calc(var(--tap-target) - 2px);
+        padding: 0.3rem 0.4rem;
+        line-height: 1.25;
+        white-space: normal;
+      }
+    }
+  }
+
+  // An ayah that says the name: "Named" in the gutter under its reference, so
+  // the named ones can be picked out down the column. Showing only those, the
+  // mark would be on every one.
+  #{$pf-surah} + ul > li > .named {
+    position: absolute;
+    top: 2.6rem;
+    left: 0;
+    padding: 0 0.3rem;
+    border: 1px solid var(--gray);
+    border-radius: var(--radius-sm);
+    color: var(--pf-faded);
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+
+  &[data-ayaat="named"] #{$pf-surah} + ul > li > .named {
+    display: none;
+  }
+
   // An ayah: the reference in a gutter of its own, as on a theme's page, so
   // the English and the themes share one left edge.
   #{$pf-surah} + ul {
@@ -4187,7 +4302,9 @@ article.profile {
     font-size: 0.85rem;
     line-height: 1.7;
 
-    &:last-child {
+    // The last one shown: the switch can hide those after it.
+    &:last-child,
+    &:not(:has(~ li:not([hidden]))) {
       border-bottom: 0;
     }
 
@@ -4264,6 +4381,11 @@ article.profile {
   article.profile #{$pf-surah} + ul > li > a.internal:not(:first-child) {
     display: inline-block;
     padding-block: 0.3rem;
+  }
+
+  article.profile .pf-named-switch button {
+    height: auto;
+    min-height: calc(var(--tap-target) - 2px);
   }
 }
 

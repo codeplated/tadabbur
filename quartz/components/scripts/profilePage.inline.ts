@@ -10,7 +10,9 @@
 //     marked (it replaces the stock contents, graph and backlinks there);
 //   - anywhere narrower, a select of the surahs that stays under the top of
 //     the screen while the ayaat are read;
-//   - a click anywhere on an ayah opens its page, as on a surah's page.
+//   - a click anywhere on an ayah opens its page, as on a surah's page;
+//   - on a person's page, a switch between all their ayaat, those that say
+//     their name and those that do not.
 // surahIndex.ts does the marking and the moving, for theme pages too.
 
 import { followSurahs } from "./surahIndex"
@@ -72,6 +74,44 @@ document.addEventListener("nav", () => {
     name: words(group),
     count: group.querySelector(".count")?.firstChild?.textContent?.trim() ?? "",
   }))
+
+  // ── Named, not named (a person's page) ──────────────────────────────────
+  // The generator marks each ayah that says the person's name ("Named") and
+  // writes a line over the ayaat that says what Named and Not named mean.
+  // Where some ayaat are named and some are not, a switch shows either kind
+  // alone; the line goes under it as its key.
+  const ayaat = [...section.querySelectorAll<HTMLLIElement>(":scope > ul > li")]
+  const isNamed = (ayah: HTMLElement) => ayah.querySelector(":scope > .named") !== null
+  const namedCount = ayaat.filter(isNamed).length
+  let chooser: HTMLElement | null = null
+  const kindButtons: HTMLButtonElement[] = []
+  if (namedCount > 0 && namedCount < ayaat.length) {
+    chooser = el("div", "pf-named")
+    const label = el("span", "pf-named-label", "Show")
+    label.id = "pf-named-label"
+    const row = el("div", "sp-show pf-named-switch")
+    row.setAttribute("role", "group")
+    row.setAttribute("aria-labelledby", label.id)
+    for (const [kind, name, count] of [
+      ["all", "All", ayaat.length],
+      ["named", "Named", namedCount],
+      ["not-named", "Not named", ayaat.length - namedCount],
+    ] as const) {
+      const button = el("button", "")
+      button.type = "button"
+      button.dataset.kind = kind
+      button.append(el("span", "pf-named-name", name), el("span", "pf-named-count", String(count)))
+      kindButtons.push(button)
+      row.append(button)
+    }
+    chooser.append(label, row)
+    const key = heading.nextElementSibling
+    if (key instanceof HTMLParagraphElement) {
+      key.classList.add("pf-named-key")
+      chooser.append(key)
+    }
+    heading.after(chooser)
+  }
 
   // ── The column beside the page (a desktop) ──────────────────────────────
   const aside = el("aside", "pf-aside")
@@ -135,7 +175,7 @@ document.addEventListener("nav", () => {
     up.setAttribute("aria-label", "Back to the first surah")
     up.innerHTML = CHEVRON_UP
     bar.append(wrap, up)
-    heading.after(bar)
+    ;(chooser ?? heading).after(bar)
   }
 
   // The page goes into one block beside the column, so its spacing is what it
@@ -167,7 +207,76 @@ document.addEventListener("nav", () => {
   window.addCleanup(() => section.removeEventListener("click", onAyah))
 
   article.classList.add("pf-ready")
-  if (groups.length > 1) followSurahs({ root: article, groups, rail, bar, select, top: heading })
+  const index =
+    groups.length > 1
+      ? followSurahs({ root: article, groups, rail, bar, select, top: heading })
+      : null
+
+  // Shows one kind of ayah, or both. A surah with none of that kind goes, from
+  // the page and from both indexes, and every count says what is shown. The
+  // choice is kept in the address, so Back from an ayah returns to it.
+  const show = (kind: string) => {
+    groups.forEach((group, i) => {
+      const list = group.nextElementSibling
+      let shown = 0
+      for (const ayah of list instanceof HTMLUListElement ? list.children : []) {
+        const on = kind === "all" || (kind === "named") === isNamed(ayah as HTMLElement)
+        ;(ayah as HTMLElement).hidden = !on
+        if (on) shown++
+      }
+      group.hidden = shown === 0
+      if (list instanceof HTMLElement) list.hidden = shown === 0
+      const count = group.querySelector(".count")
+      if (count?.firstChild) count.firstChild.textContent = `${shown} `
+      const unit = count?.querySelector(".unit")
+      if (unit) unit.textContent = shown === 1 ? "ayah" : "ayaat"
+      surahs[i].count = String(shown)
+      const item = rail?.querySelectorAll<HTMLElement>("li")[i]
+      if (item) {
+        item.hidden = shown === 0
+        item.querySelector(".tt-count")!.textContent = String(shown)
+      }
+    })
+    if (select) {
+      select.replaceChildren(
+        ...surahs
+          .filter((surah) => surah.count !== "0")
+          .map((surah) => {
+            const option = el("option", "", `${surah.num}. ${surah.name} (${surah.count})`)
+            option.value = surah.id
+            return option
+          }),
+      )
+    }
+    for (const button of kindButtons) {
+      button.setAttribute("aria-pressed", String(button.dataset.kind === kind))
+    }
+    article.dataset.ayaat = kind
+    index?.refresh()
+  }
+
+  if (chooser) {
+    const params = new URLSearchParams(location.search)
+    const asked = params.get("ayaat")
+    show(asked === "named" || asked === "not-named" ? asked : "all")
+    const onKind = (event: MouseEvent) => {
+      const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button[data-kind]")
+      if (!button) return
+      const kind = button.dataset.kind!
+      show(kind)
+      const query = new URLSearchParams(location.search)
+      if (kind === "all") query.delete("ayaat")
+      else query.set("ayaat", kind)
+      const search = query.toString()
+      history.replaceState(
+        history.state,
+        "",
+        location.pathname + (search ? "?" + search : "") + location.hash,
+      )
+    }
+    chooser.addEventListener("click", onKind)
+    window.addCleanup(() => chooser!.removeEventListener("click", onKind))
+  }
 
   // A link to a surah or a section was followed before the page was laid out
   // in two columns, which moved it; go to it again.

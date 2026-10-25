@@ -58,11 +58,13 @@ The greatest of the angels, the bearer of divine revelation. Brought the Quran t
 
 ## Mentioned in Quran
 
+**Named** in 3 ayaat: the Arabic names Jibreel. **Not named** in 7 ayaat: the ayah is about Jibreel, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
-- [[2_97|2:97]] <span lang="en">Say, "Whoever is an enemy to Gabriel - it is [none but] he who has brought the Qur'an down upon your heart, [O Muhammad], by permission of Allah, confirming that which was before it and as guidance and good tidings for the believers</span>
+- [[2_97|2:97]] <span class="named">Named</span> <span lang="en">Say, "Whoever is an enemy to Gabriel - it is [none but] he who has brought the Qur'an down upon your heart, [O Muhammad], by permission of Allah, confirming that which was before it and as guidance and good tidings for the believers</span>
   [[tags/angels|Angels]] · [[tags/revelation|Revelation]] · [[tags/ahl_al_kitab|People of the Book]]
-- [[2_98|2:98]] <span lang="en">Whoever is an enemy to Allah and His angels and His messengers and Gabriel and Michael - then indeed, Allah is an enemy to the disbelievers</span>
+- [[2_98|2:98]] <span class="named">Named</span> <span lang="en">Whoever is an enemy to Allah and His angels and His messengers and Gabriel and Michael - then indeed, Allah is an enemy to the disbelievers</span>
   [[tags/angels|Angels]] · [[tags/kufr|Kufr]] · [[tags/prophethood|Prophethood]]
 - [[2_253|2:253]] <span lang="en">Those messengers - some of them We caused to exceed others. Among them were those to whom Allah spoke, and He raised some of them in degree. And We gave Jesus, the Son of Mary, clear proofs, and We supported him with the Pure Spirit. If Allah had willed, those [generations] succeeding them would not have fought each other after the clear proofs had come to them. But they differed, and some of them believed and some of them disbelieved. And if Allah had willed, they would not have fought each other, but Allah does what He intends</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_isa|Prophet Isa]] · [[tags/qadr|Qadr]]
@@ -84,7 +86,7 @@ The greatest of the angels, the bearer of divine revelation. Brought the Quran t
 
 ### <span class="num">66</span> The Prohibition <span lang="ar">التحريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[66_4|66:4]] <span lang="en">If you two [wives] repent to Allah, [it is best], for your hearts have deviated. But if you cooperate against him - then indeed Allah is his protector, and Gabriel and the righteous of the believers and the angels, moreover, are [his] assistants</span>
+- [[66_4|66:4]] <span class="named">Named</span> <span lang="en">If you two [wives] repent to Allah, [it is best], for your hearts have deviated. But if you cooperate against him - then indeed Allah is his protector, and Gabriel and the righteous of the believers and the angels, moreover, are [his] assistants</span>
   [[tags/prophets_household|Prophet's Household]] · [[tags/tawbah|Tawbah]] · [[tags/angels|Angels]] · [[tags/tazkiyah|Tazkiyah]]
 
 ### <span class="num">81</span> The Overthrowing <span lang="ar">التكوير</span> <span class="count">3 <span class="unit">ayaat</span></span>

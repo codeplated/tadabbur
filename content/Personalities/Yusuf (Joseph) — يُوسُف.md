@@ -61,28 +61,30 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
 
 ## Mentioned in Quran
 
+**Named** in 26 ayaat: the Arabic names Yusuf. **Not named** in 74 ayaat: the ayah is about Yusuf, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_84|6:84]] <span lang="en">And We gave to Abraham, Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good</span>
+- [[6_84|6:84]] <span class="named">Named</span> <span lang="en">And We gave to Abraham, Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good</span>
   [[tags/prophethood|Prophethood]] · [[tags/hidayah|Guidance]] · [[tags/ihsan|Ihsan]]
 
 ### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">98 <span class="unit">ayaat</span></span>
 
-- [[12_4|12:4]] <span lang="en">[Of these stories mention] when Joseph said to his father, "O my father, indeed I have seen [in a dream] eleven stars and the sun and the moon; I saw them prostrating to me</span>
+- [[12_4|12:4]] <span class="named">Named</span> <span lang="en">[Of these stories mention] when Joseph said to his father, "O my father, indeed I have seen [in a dream] eleven stars and the sun and the moon; I saw them prostrating to me</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]]
 - [[12_5|12:5]] <span lang="en">He said, "O my son, do not relate your vision to your brothers or they will contrive against you a plan. Indeed Satan, to man, is a manifest enemy</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/shaytan|Shaytan]] · [[tags/hasad|Hasad]] · [[tags/parenting|Parenting & Children]]
 - [[12_6|12:6]] <span lang="en">And thus will your Lord choose you and teach you the interpretation of narratives and complete His favor upon you and upon the family of Jacob, as He completed it upon your fathers before, Abraham and Isaac. Indeed, your Lord is Knowing and Wise</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/prophethood|Prophethood]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[12_7|12:7]] <span lang="en">Certainly were there in Joseph and his brothers signs for those who ask</span>
+- [[12_7|12:7]] <span class="named">Named</span> <span lang="en">Certainly were there in Joseph and his brothers signs for those who ask</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[12_8|12:8]] <span lang="en">When they said, "Joseph and his brother are more beloved to our father than we, while we are a clan. Indeed, our father is in clear error</span>
+- [[12_8|12:8]] <span class="named">Named</span> <span lang="en">When they said, "Joseph and his brother are more beloved to our father than we, while we are a clan. Indeed, our father is in clear error</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/hasad|Hasad]] · [[tags/family|Family & Kinship]]
-- [[12_9|12:9]] <span lang="en">Kill Joseph or cast him out to [another] land; the countenance of your father will [then] be only for you, and you will be after that a righteous people</span>
+- [[12_9|12:9]] <span class="named">Named</span> <span lang="en">Kill Joseph or cast him out to [another] land; the countenance of your father will [then] be only for you, and you will be after that a righteous people</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/hasad|Hasad]]
-- [[12_10|12:10]] <span lang="en">Said a speaker among them, "Do not kill Joseph but throw him into the bottom of the well; some travelers will pick him up - if you would do [something]</span>
+- [[12_10|12:10]] <span class="named">Named</span> <span lang="en">Said a speaker among them, "Do not kill Joseph but throw him into the bottom of the well; some travelers will pick him up - if you would do [something]</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/hasad|Hasad]]
-- [[12_11|12:11]] <span lang="en">They said, "O our father, why do you not entrust us with Joseph while indeed, we are to him sincere counselors</span>
+- [[12_11|12:11]] <span class="named">Named</span> <span lang="en">They said, "O our father, why do you not entrust us with Joseph while indeed, we are to him sincere counselors</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/amanah|Amanah & Promises]] · [[tags/sidq|Sidq]]
 - [[12_12|12:12]] <span lang="en">Send him with us tomorrow that he may eat well and play. And indeed, we will be his guardians</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/sidq|Sidq]]
@@ -94,7 +96,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/trial_test|Trials & Tests]] · [[tags/hope_raja|Hope & Raja]]
 - [[12_16|12:16]] <span lang="en">And they came to their father at night, weeping</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
-- [[12_17|12:17]] <span lang="en">They said, "O our father, indeed we went racing each other and left Joseph with our possessions, and a wolf ate him. But you would not believe us, even if we were truthful</span>
+- [[12_17|12:17]] <span class="named">Named</span> <span lang="en">They said, "O our father, indeed we went racing each other and left Joseph with our possessions, and a wolf ate him. But you would not believe us, even if we were truthful</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
 - [[12_18|12:18]] <span lang="en">And they brought upon his shirt false blood. [Jacob] said, "Rather, your souls have enticed you to something, so patience is most fitting. And Allah is the one sought for help against that which you describe</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/sabr|Sabr]] · [[tags/tawakkul|Tawakkul]] · [[tags/grief_loss|Grief & Loss]]
@@ -102,7 +104,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]]
 - [[12_20|12:20]] <span lang="en">And they sold him for a reduced price - a few dirhams - and they were, concerning him, of those content with little</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/wealth|Wealth & Spending]]
-- [[12_21|12:21]] <span lang="en">And the one from Egypt who bought him said to his wife, "Make his residence comfortable. Perhaps he will benefit us, or we will adopt him as a son." And thus, We established Joseph in the land that We might teach him the interpretation of events. And Allah is predominant over His affair, but most of the people do not know</span>
+- [[12_21|12:21]] <span class="named">Named</span> <span lang="en">And the one from Egypt who bought him said to his wife, "Make his residence comfortable. Perhaps he will benefit us, or we will adopt him as a son." And thus, We established Joseph in the land that We might teach him the interpretation of events. And Allah is predominant over His affair, but most of the people do not know</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/qadr|Qadr]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[12_22|12:22]] <span lang="en">And when Joseph reached maturity, We gave him judgment and knowledge. And thus We reward the doers of good</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/ihsan|Ihsan]]
@@ -118,7 +120,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]] · [[tags/adl|Adl]]
 - [[12_28|12:28]] <span lang="en">So when her husband saw his shirt torn from the back, he said, "Indeed, it is of the women's plan. Indeed, your plan is great</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
-- [[12_29|12:29]] <span lang="en">Joseph, ignore this. And, [my wife], ask forgiveness for your sin. Indeed, you were of the sinful</span>
+- [[12_29|12:29]] <span class="named">Named</span> <span lang="en">Joseph, ignore this. And, [my wife], ask forgiveness for your sin. Indeed, you were of the sinful</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawbah|Tawbah]]
 - [[12_30|12:30]] <span lang="en">And women in the city said, "The wife of al-'Azeez is seeking to seduce her slave boy; he has impassioned her with love. Indeed, we see her [to be] in clear error</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/women|Women]]
@@ -152,7 +154,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[12_45|12:45]] <span lang="en">But the one who was freed and remembered after a time said, "I will inform you of its interpretation, so send me forth</span>
   [[tags/story_yusuf|Prophet Yusuf]]
-- [[12_46|12:46]] <span lang="en">[He said], "Joseph, O man of truth, explain to us about seven fat cows eaten by seven [that were] lean, and seven green spikes [of grain] and others [that were] dry - that I may return to the people; perhaps they will know [about you]</span>
+- [[12_46|12:46]] <span class="named">Named</span> <span lang="en">[He said], "Joseph, O man of truth, explain to us about seven fat cows eaten by seven [that were] lean, and seven green spikes [of grain] and others [that were] dry - that I may return to the people; perhaps they will know [about you]</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
 - [[12_47|12:47]] <span lang="en">[Joseph] said, "You will plant for seven years consecutively; and what you harvest leave in its spikes, except a little from which you will eat</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/work_ethics|Work & Effort]] · [[tags/rizq|Rizq]] · [[tags/knowledge|Knowledge & Wisdom]]
@@ -162,7 +164,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/nature_signs|Signs in Creation]] · [[tags/rizq|Rizq]]
 - [[12_50|12:50]] <span lang="en">And the king said, "Bring him to me." But when the messenger came to him, [Joseph] said, "Return to your master and ask him what is the case of the women who cut their hands. Indeed, my Lord is Knowing of their plan</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sabr|Sabr]] · [[tags/adl|Adl]]
-- [[12_51|12:51]] <span lang="en">Said [the king to the women], "What was your condition when you sought to seduce Joseph?" They said, "Perfect is Allah! We know about him no evil." The wife of al-'Azeez said, "Now the truth has become evident. It was I who sought to seduce him, and indeed, he is of the truthful</span>
+- [[12_51|12:51]] <span class="named">Named</span> <span lang="en">Said [the king to the women], "What was your condition when you sought to seduce Joseph?" They said, "Perfect is Allah! We know about him no evil." The wife of al-'Azeez said, "Now the truth has become evident. It was I who sought to seduce him, and indeed, he is of the truthful</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]] · [[tags/women|Women]] · [[tags/tawbah|Tawbah]]
 - [[12_52|12:52]] <span lang="en">That is so al-'Azeez will know that I did not betray him in [his] absence and that Allah does not guide the plan of betrayers</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/amanah|Amanah & Promises]]
@@ -172,11 +174,11 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/leadership|Leadership & Authority]] · [[tags/amanah|Amanah & Promises]]
 - [[12_55|12:55]] <span lang="en">[Joseph] said, "Appoint me over the storehouses of the land. Indeed, I will be a knowing guardian</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/leadership|Leadership & Authority]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/work_ethics|Work & Effort]] · [[tags/amanah|Amanah & Promises]]
-- [[12_56|12:56]] <span lang="en">And thus We established Joseph in the land to settle therein wherever he willed. We touch with Our mercy whom We will, and We do not allow to be lost the reward of those who do good</span>
+- [[12_56|12:56]] <span class="named">Named</span> <span lang="en">And thus We established Joseph in the land to settle therein wherever he willed. We touch with Our mercy whom We will, and We do not allow to be lost the reward of those who do good</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/ihsan|Ihsan]]
 - [[12_57|12:57]] <span lang="en">And the reward of the Hereafter is better for those who believed and were fearing Allah</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/iman|Iman]] · [[tags/taqwa|Taqwa]]
-- [[12_58|12:58]] <span lang="en">And the brothers of Joseph came [seeking food], and they entered upon him; and he recognized them, but he was to them unknown</span>
+- [[12_58|12:58]] <span class="named">Named</span> <span lang="en">And the brothers of Joseph came [seeking food], and they entered upon him; and he recognized them, but he was to them unknown</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/family|Family & Kinship]]
 - [[12_59|12:59]] <span lang="en">And when he had furnished them with their supplies, he said, "Bring me a brother of yours from your father. Do not you see that I give full measure and that I am the best of accommodators</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/trade|Trade & Business]]
@@ -198,7 +200,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawakkul|Tawakkul]] · [[tags/qadr|Qadr]]
 - [[12_68|12:68]] <span lang="en">And when they entered from where their father had ordered them, it did not avail them against Allah at all except [it was] a need within the soul of Jacob, which he satisfied. And indeed, he was a possessor of knowledge because of what We had taught him, but most of the people do not know</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/qadr|Qadr]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[12_69|12:69]] <span lang="en">And when they entered upon Joseph, he took his brother to himself; he said, "Indeed, I am your brother, so do not despair over what they used to do [to me]</span>
+- [[12_69|12:69]] <span class="named">Named</span> <span lang="en">And when they entered upon Joseph, he took his brother to himself; he said, "Indeed, I am your brother, so do not despair over what they used to do [to me]</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/family|Family & Kinship]] · [[tags/grief_loss|Grief & Loss]]
 - [[12_70|12:70]] <span lang="en">So when he had furnished them with their supplies, he put the [gold measuring] bowl into the bag of his brother. Then an announcer called out, "O caravan, indeed you are thieves</span>
   [[tags/story_yusuf|Prophet Yusuf]]
@@ -212,15 +214,15 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]]
 - [[12_75|12:75]] <span lang="en">[The brothers] said, "Its recompense is that he in whose bag it is found - he [himself] will be its recompense. Thus do we recompense the wrongdoers</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/criminal_law|Crime & Punishment]]
-- [[12_76|12:76]] <span lang="en">So he began [the search] with their bags before the bag of his brother; then he extracted it from the bag of his brother. Thus did We plan for Joseph. He could not have taken his brother within the religion of the king except that Allah willed. We raise in degrees whom We will, but over every possessor of knowledge is one [more] knowing</span>
+- [[12_76|12:76]] <span class="named">Named</span> <span lang="en">So he began [the search] with their bags before the bag of his brother; then he extracted it from the bag of his brother. Thus did We plan for Joseph. He could not have taken his brother within the religion of the king except that Allah willed. We raise in degrees whom We will, but over every possessor of knowledge is one [more] knowing</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/qadr|Qadr]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[12_77|12:77]] <span lang="en">They said, "If he steals - a brother of his has stolen before." But Joseph kept it within himself and did not reveal it to them. He said, "You are worse in position, and Allah is most knowing of what you describe</span>
+- [[12_77|12:77]] <span class="named">Named</span> <span lang="en">They said, "If he steals - a brother of his has stolen before." But Joseph kept it within himself and did not reveal it to them. He said, "You are worse in position, and Allah is most knowing of what you describe</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/hilm|Hilm & Afw]] · [[tags/speech_ethics|Ethics of Speech]]
 - [[12_78|12:78]] <span lang="en">They said, "O 'Azeez, indeed he has a father [who is] an old man, so take one of us in place of him. Indeed, we see you as a doer of good</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/family|Family & Kinship]]
 - [[12_79|12:79]] <span lang="en">He said, "[I seek] the refuge of Allah [to prevent] that we take except him with whom we found our possession. Indeed, we would then be unjust</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/adl|Adl]]
-- [[12_80|12:80]] <span lang="en">So when they had despaired of him, they secluded themselves in private consultation. The eldest of them said, "Do you not know that your father has taken upon you an oath by Allah and [that] before you failed in [your duty to] Joseph? So I will never leave [this] land until my father permits me or Allah decides for me, and He is the best of judges</span>
+- [[12_80|12:80]] <span class="named">Named</span> <span lang="en">So when they had despaired of him, they secluded themselves in private consultation. The eldest of them said, "Do you not know that your father has taken upon you an oath by Allah and [that] before you failed in [your duty to] Joseph? So I will never leave [this] land until my father permits me or Allah decides for me, and He is the best of judges</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/amanah|Amanah & Promises]]
 - [[12_81|12:81]] <span lang="en">Return to your father and say, "O our father, indeed your son has stolen, and we did not testify except to what we knew. And we were not witnesses of the unseen</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
@@ -228,19 +230,19 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
 - [[12_83|12:83]] <span lang="en">[Jacob] said, "Rather, your souls have enticed you to something, so patience is most fitting. Perhaps Allah will bring them to me all together. Indeed it is He who is the Knowing, the Wise</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sabr|Sabr]] · [[tags/hope_raja|Hope & Raja]]
-- [[12_84|12:84]] <span lang="en">And he turned away from them and said, "Oh, my sorrow over Joseph," and his eyes became white from grief, for he was [of that] a suppressor</span>
+- [[12_84|12:84]] <span class="named">Named</span> <span lang="en">And he turned away from them and said, "Oh, my sorrow over Joseph," and his eyes became white from grief, for he was [of that] a suppressor</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/grief_loss|Grief & Loss]] · [[tags/sabr|Sabr]]
-- [[12_85|12:85]] <span lang="en">They said, "By Allah, you will not cease remembering Joseph until you become fatally ill or become of those who perish</span>
+- [[12_85|12:85]] <span class="named">Named</span> <span lang="en">They said, "By Allah, you will not cease remembering Joseph until you become fatally ill or become of those who perish</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/grief_loss|Grief & Loss]]
 - [[12_86|12:86]] <span lang="en">He said, "I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/grief_loss|Grief & Loss]] · [[tags/sabr|Sabr]] · [[tags/dua|Dua]]
-- [[12_87|12:87]] <span lang="en">O my sons, go and find out about Joseph and his brother and despair not of relief from Allah. Indeed, no one despairs of relief from Allah except the disbelieving people</span>
+- [[12_87|12:87]] <span class="named">Named</span> <span lang="en">O my sons, go and find out about Joseph and his brother and despair not of relief from Allah. Indeed, no one despairs of relief from Allah except the disbelieving people</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/hope_raja|Hope & Raja]] · [[tags/tawakkul|Tawakkul]]
 - [[12_88|12:88]] <span lang="en">So when they entered upon Joseph, they said, "O 'Azeez, adversity has touched us and our family, and we have come with goods poor in quality, but give us full measure and be charitable to us. Indeed, Allah rewards the charitable</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/zakat|Zakat & Sadaqah]]
-- [[12_89|12:89]] <span lang="en">He said, "Do you know what you did with Joseph and his brother when you were ignorant</span>
+- [[12_89|12:89]] <span class="named">Named</span> <span lang="en">He said, "Do you know what you did with Joseph and his brother when you were ignorant</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/family|Family & Kinship]]
-- [[12_90|12:90]] <span lang="en">They said, "Are you indeed Joseph?" He said "I am Joseph, and this is my brother. Allah has certainly favored us. Indeed, he who fears Allah and is patient, then indeed, Allah does not allow to be lost the reward of those who do good</span>
+- [[12_90|12:90]] <span class="named">Named</span> <span lang="en">They said, "Are you indeed Joseph?" He said "I am Joseph, and this is my brother. Allah has certainly favored us. Indeed, he who fears Allah and is patient, then indeed, Allah does not allow to be lost the reward of those who do good</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/taqwa|Taqwa]] · [[tags/sabr|Sabr]] · [[tags/ihsan|Ihsan]] · [[tags/glad_tidings|Glad Tidings]]
 - [[12_91|12:91]] <span lang="en">They said, "By Allah, certainly has Allah preferred you over us, and indeed, we have been sinners</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawbah|Tawbah]] · [[tags/family|Family & Kinship]]
@@ -248,7 +250,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/hilm|Hilm & Afw]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[12_93|12:93]] <span lang="en">Take this, my shirt, and cast it over the face of my father; he will become seeing. And bring me your family, all together</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/miracles|Miracles]] · [[tags/family|Family & Kinship]]
-- [[12_94|12:94]] <span lang="en">And when the caravan departed [from Egypt], their father said, "Indeed, I find the smell of Joseph [and would say that he was alive] if you did not think me weakened in mind</span>
+- [[12_94|12:94]] <span class="named">Named</span> <span lang="en">And when the caravan departed [from Egypt], their father said, "Indeed, I find the smell of Joseph [and would say that he was alive] if you did not think me weakened in mind</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/miracles|Miracles]]
 - [[12_95|12:95]] <span lang="en">They said, "By Allah, indeed you are in your [same] old error</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]]
@@ -258,7 +260,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawbah|Tawbah]] · [[tags/family|Family & Kinship]]
 - [[12_98|12:98]] <span lang="en">He said, "I will ask forgiveness for you from my Lord. Indeed, it is He who is the Forgiving, the Merciful</span>
   [[tags/story_yaqub|Prophet Yaqub]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]]
-- [[12_99|12:99]] <span lang="en">And when they entered upon Joseph, he took his parents to himself and said, "Enter Egypt, Allah willing, safe [and secure]</span>
+- [[12_99|12:99]] <span class="named">Named</span> <span lang="en">And when they entered upon Joseph, he took his parents to himself and said, "Enter Egypt, Allah willing, safe [and secure]</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/parents|Parents & Elders]] · [[tags/family|Family & Kinship]]
 - [[12_100|12:100]] <span lang="en">And he raised his parents upon the throne, and they bowed to him in prostration. And he said, "O my father, this is the explanation of my vision of before. My Lord has made it reality. And He was certainly good to me when He took me out of prison and brought you [here] from bedouin life after Satan had induced [estrangement] between me and my brothers. Indeed, my Lord is Subtle in what He wills. Indeed, it is He who is the Knowing, the Wise</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/parents|Parents & Elders]] · [[tags/shaytan|Shaytan]] · [[tags/qadr|Qadr]] · [[tags/shukr|Shukr]]
@@ -267,7 +269,7 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
 
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[40_34|40:34]] <span lang="en">And Joseph had already come to you before with clear proofs, but you remained in doubt of that which he brought to you, until when he died, you said, 'Never will Allah send a messenger after him.' Thus does Allah leave astray he who is a transgressor and skeptic</span>
+- [[40_34|40:34]] <span class="named">Named</span> <span lang="en">And Joseph had already come to you before with clear proofs, but you remained in doubt of that which he brought to you, until when he died, you said, 'Never will Allah send a messenger after him.' Thus does Allah leave astray he who is a transgressor and skeptic</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]]
 
 <!-- GENERATED:END -->

@@ -57,41 +57,43 @@ Son of Dawud, given an unrivalled kingdom (38:35) — command over wind, jinn, b
 
 ## Mentioned in Quran
 
+**Named** in 16 ayaat: the Arabic names Sulayman. **Not named** in 37 ayaat: the ayah is about Sulayman, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_102|2:102]] <span lang="en">And they followed [instead] what the devils had recited during the reign of Solomon. It was not Solomon who disbelieved, but the devils disbelieved, teaching people magic and that which was revealed to the two angels at Babylon, Harut and Marut. But the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve [by practicing magic]." And [yet] they learn from them that by which they cause separation between a man and his wife. But they do not harm anyone through it except by permission of Allah. And the people learn what harms them and does not benefit them. But the Children of Israel certainly knew that whoever purchased the magic would not have in the Hereafter any share. And wretched is that for which they sold themselves, if they only knew</span>
+- [[2_102|2:102]] <span class="named">Named</span> <span lang="en">And they followed [instead] what the devils had recited during the reign of Solomon. It was not Solomon who disbelieved, but the devils disbelieved, teaching people magic and that which was revealed to the two angels at Babylon, Harut and Marut. But the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve [by practicing magic]." And [yet] they learn from them that by which they cause separation between a man and his wife. But they do not harm anyone through it except by permission of Allah. And the people learn what harms them and does not benefit them. But the Children of Israel certainly knew that whoever purchased the magic would not have in the Hereafter any share. And wretched is that for which they sold themselves, if they only knew</span>
   [[tags/shaytan|Shaytan]] · [[tags/story_sulayman|Prophet Sulayman]] · [[tags/angels|Angels]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/trial_test|Trials & Tests]] · [[tags/marriage|Marriage & Nikah]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_163|4:163]] <span lang="en">Indeed, We have revealed to you, [O Muhammad], as We revealed to Noah and the prophets after him. And we revealed to Abraham, Ishmael, Isaac, Jacob, the Descendants, Jesus, Job, Jonah, Aaron, and Solomon, and to David We gave the book [of Psalms]</span>
+- [[4_163|4:163]] <span class="named">Named</span> <span lang="en">Indeed, We have revealed to you, [O Muhammad], as We revealed to Noah and the prophets after him. And we revealed to Abraham, Ishmael, Isaac, Jacob, the Descendants, Jesus, Job, Jonah, Aaron, and Solomon, and to David We gave the book [of Psalms]</span>
   [[tags/revelation|Revelation]] · [[tags/prophethood|Prophethood]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_84|6:84]] <span lang="en">And We gave to Abraham, Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good</span>
+- [[6_84|6:84]] <span class="named">Named</span> <span lang="en">And We gave to Abraham, Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good</span>
   [[tags/prophethood|Prophethood]] · [[tags/hidayah|Guidance]] · [[tags/ihsan|Ihsan]]
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
-- [[21_78|21:78]] <span lang="en">And [mention] David and Solomon, when they judged concerning the field - when the sheep of a people overran it [at night], and We were witness to their judgement</span>
+- [[21_78|21:78]] <span class="named">Named</span> <span lang="en">And [mention] David and Solomon, when they judged concerning the field - when the sheep of a people overran it [at night], and We were witness to their judgement</span>
   [[tags/story_dawud|Prophet Dawud]] · [[tags/story_sulayman|Prophet Sulayman]] · [[tags/adl|Adl]] · [[tags/animals|Animals]]
-- [[21_79|21:79]] <span lang="en">And We gave understanding of the case to Solomon, and to each [of them] We gave judgement and knowledge. And We subjected the mountains to exalt [Us], along with David and [also] the birds. And We were doing [that]</span>
+- [[21_79|21:79]] <span class="named">Named</span> <span lang="en">And We gave understanding of the case to Solomon, and to each [of them] We gave judgement and knowledge. And We subjected the mountains to exalt [Us], along with David and [also] the birds. And We were doing [that]</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/nature_signs|Signs in Creation]]
-- [[21_81|21:81]] <span lang="en">And to Solomon [We subjected] the wind, blowing forcefully, proceeding by his command toward the land which We had blessed. And We are ever, of all things, Knowing</span>
+- [[21_81|21:81]] <span class="named">Named</span> <span lang="en">And to Solomon [We subjected] the wind, blowing forcefully, proceeding by his command toward the land which We had blessed. And We are ever, of all things, Knowing</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/miracles|Miracles]] · [[tags/nature_signs|Signs in Creation]]
 - [[21_82|21:82]] <span lang="en">And of the devils were those who dived for him and did work other than that. And We were of them a guardian</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/jinn|Jinn]] · [[tags/shaytan|Shaytan]]
 
 ### <span class="num">27</span> The Ant <span lang="ar">النمل</span> <span class="count">30 <span class="unit">ayaat</span></span>
 
-- [[27_15|27:15]] <span lang="en">And We had certainly given to David and Solomon knowledge, and they said, "Praise [is due] to Allah, who has favored us over many of His believing servants</span>
+- [[27_15|27:15]] <span class="named">Named</span> <span lang="en">And We had certainly given to David and Solomon knowledge, and they said, "Praise [is due] to Allah, who has favored us over many of His believing servants</span>
   [[tags/story_dawud|Prophet Dawud]] · [[tags/story_sulayman|Prophet Sulayman]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/shukr|Shukr]]
-- [[27_16|27:16]] <span lang="en">And Solomon inherited David. He said, "O people, we have been taught the language of birds, and we have been given from all things. Indeed, this is evident bounty</span>
+- [[27_16|27:16]] <span class="named">Named</span> <span lang="en">And Solomon inherited David. He said, "O people, we have been taught the language of birds, and we have been given from all things. Indeed, this is evident bounty</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/animals|Animals]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[27_17|27:17]] <span lang="en">And gathered for Solomon were his soldiers of the jinn and men and birds, and they were [marching] in rows</span>
+- [[27_17|27:17]] <span class="named">Named</span> <span lang="en">And gathered for Solomon were his soldiers of the jinn and men and birds, and they were [marching] in rows</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/jinn|Jinn]] · [[tags/animals|Animals]] · [[tags/leadership|Leadership & Authority]]
-- [[27_18|27:18]] <span lang="en">Until, when they came upon the valley of the ants, an ant said, "O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not</span>
+- [[27_18|27:18]] <span class="named">Named</span> <span lang="en">Until, when they came upon the valley of the ants, an ant said, "O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/animals|Animals]]
 - [[27_19|27:19]] <span lang="en">So [Solomon] smiled, amused at her speech, and said, "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dua|Dua]] · [[tags/shukr|Shukr]] · [[tags/parents|Parents & Elders]]
@@ -115,7 +117,7 @@ Son of Dawud, given an unrivalled kingdom (38:35) — command over wind, jinn, b
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dawah|Da'wah]]
 - [[27_29|27:29]] <span lang="en">She said, "O eminent ones, indeed, to me has been delivered a noble letter</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/women|Women]]
-- [[27_30|27:30]] <span lang="en">Indeed, it is from Solomon, and indeed, it reads: 'In the name of Allah, the Entirely Merciful, the Especially Merciful</span>
+- [[27_30|27:30]] <span class="named">Named</span> <span lang="en">Indeed, it is from Solomon, and indeed, it reads: 'In the name of Allah, the Entirely Merciful, the Especially Merciful</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dawah|Da'wah]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[27_31|27:31]] <span lang="en">Be not haughty with me but come to me in submission [as Muslims]</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dawah|Da'wah]] · [[tags/kibr|Arrogance & Humility]]
@@ -127,7 +129,7 @@ Son of Dawud, given an unrivalled kingdom (38:35) — command over wind, jinn, b
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/leadership|Leadership & Authority]] · [[tags/oppression|Oppression]]
 - [[27_35|27:35]] <span lang="en">But indeed, I will send to them a gift and see with what [reply] the messengers will return</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/leadership|Leadership & Authority]]
-- [[27_36|27:36]] <span lang="en">So when they came to Solomon, he said, "Do you provide me with wealth? But what Allah has given me is better than what He has given you. Rather, it is you who rejoice in your gift</span>
+- [[27_36|27:36]] <span class="named">Named</span> <span lang="en">So when they came to Solomon, he said, "Do you provide me with wealth? But what Allah has given me is better than what He has given you. Rather, it is you who rejoice in your gift</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]]
 - [[27_37|27:37]] <span lang="en">Return to them, for we will surely come to them with soldiers that they will be powerless to encounter, and we will surely expel them therefrom in humiliation, and they will be debased</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/conflict|War, Ethics & Peace]]
@@ -143,12 +145,12 @@ Son of Dawud, given an unrivalled kingdom (38:35) — command over wind, jinn, b
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/iman|Iman]]
 - [[27_43|27:43]] <span lang="en">And that which she was worshipping other than Allah had averted her [from submission to Him]. Indeed, she was from a disbelieving people</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/shirk|Shirk]] · [[tags/women|Women]]
-- [[27_44|27:44]] <span lang="en">She was told, "Enter the palace." But when she saw it, she thought it was a body of water and uncovered her shins [to wade through]. He said, "Indeed, it is a palace [whose floor is] made smooth with glass." She said, "My Lord, indeed I have wronged myself, and I submit with Solomon to Allah, Lord of the worlds</span>
+- [[27_44|27:44]] <span class="named">Named</span> <span lang="en">She was told, "Enter the palace." But when she saw it, she thought it was a body of water and uncovered her shins [to wade through]. He said, "Indeed, it is a palace [whose floor is] made smooth with glass." She said, "My Lord, indeed I have wronged myself, and I submit with Solomon to Allah, Lord of the worlds</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/women|Women]] · [[tags/tawbah|Tawbah]] · [[tags/iman|Iman]]
 
 ### <span class="num">34</span> Sheba <span lang="ar">سبإ</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[34_12|34:12]] <span lang="en">And to Solomon [We subjected] the wind - its morning [journey was that of] a month - and its afternoon [journey was that of] a month, and We made flow for him a spring of [liquid] copper. And among the jinn were those who worked for him by the permission of his Lord. And whoever deviated among them from Our command - We will make him taste of the punishment of the Blaze</span>
+- [[34_12|34:12]] <span class="named">Named</span> <span lang="en">And to Solomon [We subjected] the wind - its morning [journey was that of] a month - and its afternoon [journey was that of] a month, and We made flow for him a spring of [liquid] copper. And among the jinn were those who worked for him by the permission of his Lord. And whoever deviated among them from Our command - We will make him taste of the punishment of the Blaze</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/miracles|Miracles]] · [[tags/jinn|Jinn]]
 - [[34_13|34:13]] <span lang="en">They made for him what he willed of elevated chambers, statues, bowls like reservoirs, and stationary kettles. [We said], "Work, O family of David, in gratitude." And few of My servants are grateful</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/jinn|Jinn]] · [[tags/shukr|Shukr]] · [[tags/work_ethics|Work & Effort]]
@@ -161,7 +163,7 @@ Son of Dawud, given an unrivalled kingdom (38:35) — command over wind, jinn, b
 
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
-- [[38_30|38:30]] <span lang="en">And to David We gave Solomon. An excellent servant, indeed he was one repeatedly turning back [to Allah]</span>
+- [[38_30|38:30]] <span class="named">Named</span> <span lang="en">And to David We gave Solomon. An excellent servant, indeed he was one repeatedly turning back [to Allah]</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/tawbah|Tawbah]]
 - [[38_31|38:31]] <span lang="en">[Mention] when there were exhibited before him in the afternoon the poised [standing] racehorses</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/animals|Animals]]
@@ -169,7 +171,7 @@ Son of Dawud, given an unrivalled kingdom (38:35) — command over wind, jinn, b
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/dunya|Dunya]]
 - [[38_33|38:33]] <span lang="en">[He said], "Return them to me," and set about striking [their] legs and necks</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/animals|Animals]]
-- [[38_34|38:34]] <span lang="en">And We certainly tried Solomon and placed on his throne a body; then he returned</span>
+- [[38_34|38:34]] <span class="named">Named</span> <span lang="en">And We certainly tried Solomon and placed on his throne a body; then he returned</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/trial_test|Trials & Tests]]
 - [[38_35|38:35]] <span lang="en">He said, "My Lord, forgive me and grant me a kingdom such as will not belong to anyone after me. Indeed, You are the Bestower</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dua|Dua]] · [[tags/tawbah|Tawbah]] · [[tags/leadership|Leadership & Authority]]

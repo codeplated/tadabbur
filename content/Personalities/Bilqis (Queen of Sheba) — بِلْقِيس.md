@@ -56,6 +56,8 @@ Queen of Yemen (Sheba) and her people worshipped the sun. The Hudhud reported he
 
 ## Mentioned in Quran
 
+None of these ayaat names Bilqis in the Arabic.
+
 ### <span class="num">27</span> The Ant <span lang="ar">النمل</span> <span class="count">21 <span class="unit">ayaat</span></span>
 
 - [[27_22|27:22]] <span lang="en">But the hoopoe stayed not long and said, "I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news</span>

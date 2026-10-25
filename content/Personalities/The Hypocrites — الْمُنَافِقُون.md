@@ -57,6 +57,8 @@ The hypocrites of Madinah who outwardly professed Islam while concealing disbeli
 
 ## Mentioned in Quran
 
+**Named** in 19 ayaat: the Arabic names the Hypocrites. **Not named** in 32 ayaat: the ayah is about the Hypocrites, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">13 <span class="unit">ayaat</span></span>
 
 - [[2_8|2:8]] <span lang="en">And of the people are some who say, "We believe in Allah and the Last Day," but they are not believers</span>
@@ -93,33 +95,33 @@ The hypocrites of Madinah who outwardly professed Islam while concealing disbeli
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
-- [[4_61|4:61]] <span lang="en">And when it is said to them, "Come to what Allah has revealed and to the Messenger," you see the hypocrites turning away from you in aversion</span>
+- [[4_61|4:61]] <span class="named">Named</span> <span lang="en">And when it is said to them, "Come to what Allah has revealed and to the Messenger," you see the hypocrites turning away from you in aversion</span>
   [[tags/nifaq|Nifaq]] · [[tags/revelation|Revelation]]
-- [[4_88|4:88]] <span lang="en">What is [the matter] with you [that you are] two groups concerning the hypocrites, while Allah has made them fall back [into error and disbelief] for what they earned. Do you wish to guide those whom Allah has sent astray? And he whom Allah sends astray - never will you find for him a way [of guidance]</span>
+- [[4_88|4:88]] <span class="named">Named</span> <span lang="en">What is [the matter] with you [that you are] two groups concerning the hypocrites, while Allah has made them fall back [into error and disbelief] for what they earned. Do you wish to guide those whom Allah has sent astray? And he whom Allah sends astray - never will you find for him a way [of guidance]</span>
   [[tags/nifaq|Nifaq]] · [[tags/hidayah|Guidance]]
-- [[4_138|4:138]] <span lang="en">Give tidings to the hypocrites that there is for them a painful punishment</span>
+- [[4_138|4:138]] <span class="named">Named</span> <span lang="en">Give tidings to the hypocrites that there is for them a painful punishment</span>
   [[tags/nifaq|Nifaq]] · [[tags/warnings|Warnings]]
-- [[4_140|4:140]] <span lang="en">And it has already come down to you in the Book that when you hear the verses of Allah [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation. Indeed, you would then be like them. Indeed Allah will gather the hypocrites and disbelievers in Hell all together</span>
+- [[4_140|4:140]] <span class="named">Named</span> <span lang="en">And it has already come down to you in the Book that when you hear the verses of Allah [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation. Indeed, you would then be like them. Indeed Allah will gather the hypocrites and disbelievers in Hell all together</span>
   [[tags/speech_ethics|Ethics of Speech]] · [[tags/adab|Adab]] · [[tags/nifaq|Nifaq]] · [[tags/jahannam|Jahannam]]
-- [[4_142|4:142]] <span lang="en">Indeed, the hypocrites [think to] deceive Allah, but He is deceiving them. And when they stand for prayer, they stand lazily, showing [themselves to] the people and not remembering Allah except a little</span>
+- [[4_142|4:142]] <span class="named">Named</span> <span lang="en">Indeed, the hypocrites [think to] deceive Allah, but He is deceiving them. And when they stand for prayer, they stand lazily, showing [themselves to] the people and not remembering Allah except a little</span>
   [[tags/nifaq|Nifaq]] · [[tags/salah|Salah]] · [[tags/ikhlas|Ikhlas]] · [[tags/dhikr|Dhikr & Tasbih]]
 - [[4_143|4:143]] <span lang="en">Wavering between them, [belonging] neither to the believers nor to the disbelievers. And whoever Allah leaves astray - never will you find for him a way</span>
   [[tags/nifaq|Nifaq]] · [[tags/hidayah|Guidance]]
-- [[4_145|4:145]] <span lang="en">Indeed, the hypocrites will be in the lowest depths of the Fire - and never will you find for them a helper</span>
+- [[4_145|4:145]] <span class="named">Named</span> <span lang="en">Indeed, the hypocrites will be in the lowest depths of the Fire - and never will you find for them a helper</span>
   [[tags/nifaq|Nifaq]] · [[tags/jahannam|Jahannam]]
 
 ### <span class="num">8</span> The Spoils of War <span lang="ar">الأنفال</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[8_49|8:49]] <span lang="en">[Remember] when the hypocrites and those in whose hearts was disease said, "Their religion has deluded those [Muslims]." But whoever relies upon Allah - then indeed, Allah is Exalted in Might and Wise</span>
+- [[8_49|8:49]] <span class="named">Named</span> <span lang="en">[Remember] when the hypocrites and those in whose hearts was disease said, "Their religion has deluded those [Muslims]." But whoever relies upon Allah - then indeed, Allah is Exalted in Might and Wise</span>
   [[tags/nifaq|Nifaq]] · [[tags/tawakkul|Tawakkul]] · [[tags/battle_badr|Battle of Badr]]
 
 ### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
-- [[9_64|9:64]] <span lang="en">They hypocrites are apprehensive lest a surah be revealed about them, informing them of what is in their hearts. Say, "Mock [as you wish]; indeed, Allah will expose that which you fear</span>
+- [[9_64|9:64]] <span class="named">Named</span> <span lang="en">They hypocrites are apprehensive lest a surah be revealed about them, informing them of what is in their hearts. Say, "Mock [as you wish]; indeed, Allah will expose that which you fear</span>
   [[tags/nifaq|Nifaq]] · [[tags/revelation|Revelation]]
-- [[9_67|9:67]] <span lang="en">The hypocrite men and hypocrite women are of one another. They enjoin what is wrong and forbid what is right and close their hands. They have forgotten Allah, so He has forgotten them [accordingly]. Indeed, the hypocrites - it is they who are the defiantly disobedient</span>
+- [[9_67|9:67]] <span class="named">Named</span> <span lang="en">The hypocrite men and hypocrite women are of one another. They enjoin what is wrong and forbid what is right and close their hands. They have forgotten Allah, so He has forgotten them [accordingly]. Indeed, the hypocrites - it is they who are the defiantly disobedient</span>
   [[tags/nifaq|Nifaq]] · [[tags/dawah|Da'wah]] · [[tags/wealth|Wealth & Spending]]
-- [[9_73|9:73]] <span lang="en">O Prophet, fight against the disbelievers and the hypocrites and be harsh upon them. And their refuge is Hell, and wretched is the destination</span>
+- [[9_73|9:73]] <span class="named">Named</span> <span lang="en">O Prophet, fight against the disbelievers and the hypocrites and be harsh upon them. And their refuge is Hell, and wretched is the destination</span>
   [[tags/conflict|War, Ethics & Peace]] · [[tags/nifaq|Nifaq]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/jihad|Jihad & Striving]]
 - [[9_77|9:77]] <span lang="en">So He penalized them with hypocrisy in their hearts until the Day they will meet Him - because they failed Allah in what they promised Him and because they [habitually] used to lie</span>
   [[tags/nifaq|Nifaq]] · [[tags/amanah|Amanah & Promises]] · [[tags/sidq|Sidq]]
@@ -140,16 +142,16 @@ The hypocrites of Madinah who outwardly professed Islam while concealing disbeli
 
 ### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[29_11|29:11]] <span lang="en">And Allah will surely make evident those who believe, and He will surely make evident the hypocrites</span>
+- [[29_11|29:11]] <span class="named">Named</span> <span lang="en">And Allah will surely make evident those who believe, and He will surely make evident the hypocrites</span>
   [[tags/nifaq|Nifaq]] · [[tags/iman|Iman]] · [[tags/trial_test|Trials & Tests]]
 
 ### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
-- [[33_1|33:1]] <span lang="en">O Prophet, fear Allah and do not obey the disbelievers and the hypocrites. Indeed, Allah is ever Knowing and Wise</span>
+- [[33_1|33:1]] <span class="named">Named</span> <span lang="en">O Prophet, fear Allah and do not obey the disbelievers and the hypocrites. Indeed, Allah is ever Knowing and Wise</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/taqwa|Taqwa]] · [[tags/nifaq|Nifaq]] · [[tags/prohibitions|Prohibitions]]
-- [[33_48|33:48]] <span lang="en">And do not obey the disbelievers and the hypocrites but do not harm them, and rely upon Allah. And sufficient is Allah as Disposer of affairs</span>
+- [[33_48|33:48]] <span class="named">Named</span> <span lang="en">And do not obey the disbelievers and the hypocrites but do not harm them, and rely upon Allah. And sufficient is Allah as Disposer of affairs</span>
   [[tags/nifaq|Nifaq]] · [[tags/tawakkul|Tawakkul]] · [[tags/prohibitions|Prohibitions]]
-- [[33_60|33:60]] <span lang="en">If the hypocrites and those in whose hearts is disease and those who spread rumors in al-Madinah do not cease, We will surely incite you against them; then they will not remain your neighbors therein except for a little</span>
+- [[33_60|33:60]] <span class="named">Named</span> <span lang="en">If the hypocrites and those in whose hearts is disease and those who spread rumors in al-Madinah do not cease, We will surely incite you against them; then they will not remain your neighbors therein except for a little</span>
   [[tags/nifaq|Nifaq]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/warnings|Warnings]]
 
 ### <span class="num">47</span> Muhammad <span lang="ar">محمد</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -159,12 +161,12 @@ The hypocrites of Madinah who outwardly professed Islam while concealing disbeli
 
 ### <span class="num">48</span> The Victory <span lang="ar">الفتح</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[48_6|48:6]] <span lang="en">And [that] He may punish the hypocrite men and hypocrite women, and the polytheist men and polytheist women - those who assume about Allah an assumption of evil nature. Upon them is a misfortune of evil nature; and Allah has become angry with them and has cursed them and prepared for them Hell, and evil it is as a destination</span>
+- [[48_6|48:6]] <span class="named">Named</span> <span lang="en">And [that] He may punish the hypocrite men and hypocrite women, and the polytheist men and polytheist women - those who assume about Allah an assumption of evil nature. Upon them is a misfortune of evil nature; and Allah has become angry with them and has cursed them and prepared for them Hell, and evil it is as a destination</span>
   [[tags/nifaq|Nifaq]] · [[tags/shirk|Shirk]] · [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
 
 ### <span class="num">57</span> The Iron <span lang="ar">الحديد</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[57_13|57:13]] <span lang="en">On the [same] Day the hypocrite men and hypocrite women will say to those who believed, "Wait for us that we may acquire some of your light." It will be said, "Go back behind you and seek light." And a wall will be placed between them with a door, its interior containing mercy, but on the outside of it is torment</span>
+- [[57_13|57:13]] <span class="named">Named</span> <span lang="en">On the [same] Day the hypocrite men and hypocrite women will say to those who believed, "Wait for us that we may acquire some of your light." It will be said, "Go back behind you and seek light." And a wall will be placed between them with a door, its interior containing mercy, but on the outside of it is torment</span>
   [[tags/nifaq|Nifaq]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[57_14|57:14]] <span lang="en">The hypocrites will call to the believers, "Were we not with you?" They will say, "Yes, but you afflicted yourselves and awaited [misfortune for us] and doubted, and wishful thinking deluded you until there came the command of Allah. And the Deceiver deceived you concerning Allah</span>
   [[tags/nifaq|Nifaq]] · [[tags/dunya|Dunya]] · [[tags/shaytan|Shaytan]]
@@ -181,7 +183,7 @@ The hypocrites of Madinah who outwardly professed Islam while concealing disbeli
 
 ### <span class="num">63</span> The Hypocrites <span lang="ar">المنافقون</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
-- [[63_1|63:1]] <span lang="en">When the hypocrites come to you, [O Muhammad], they say, "We testify that you are the Messenger of Allah." And Allah knows that you are His Messenger, and Allah testifies that the hypocrites are liars</span>
+- [[63_1|63:1]] <span class="named">Named</span> <span lang="en">When the hypocrites come to you, [O Muhammad], they say, "We testify that you are the Messenger of Allah." And Allah knows that you are His Messenger, and Allah testifies that the hypocrites are liars</span>
   [[tags/nifaq|Nifaq]] · [[tags/sidq|Sidq]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
 - [[63_2|63:2]] <span lang="en">They have taken their oaths as a cover, so they averted [people] from the way of Allah. Indeed, it was evil that they were doing</span>
   [[tags/nifaq|Nifaq]] · [[tags/amanah|Amanah & Promises]] · [[tags/dawah|Da'wah]]
@@ -193,9 +195,9 @@ The hypocrites of Madinah who outwardly professed Islam while concealing disbeli
   [[tags/nifaq|Nifaq]] · [[tags/kibr|Arrogance & Humility]] · [[tags/tawbah|Tawbah]]
 - [[63_6|63:6]] <span lang="en">It is all the same for them whether you ask forgiveness for them or do not ask forgiveness for them; never will Allah forgive them. Indeed, Allah does not guide the defiantly disobedient people</span>
   [[tags/nifaq|Nifaq]] · [[tags/hidayah|Guidance]] · [[tags/dua|Dua]]
-- [[63_7|63:7]] <span lang="en">They are the ones who say, "Do not spend on those who are with the Messenger of Allah until they disband." And to Allah belongs the depositories of the heavens and the earth, but the hypocrites do not understand</span>
+- [[63_7|63:7]] <span class="named">Named</span> <span lang="en">They are the ones who say, "Do not spend on those who are with the Messenger of Allah until they disband." And to Allah belongs the depositories of the heavens and the earth, but the hypocrites do not understand</span>
   [[tags/nifaq|Nifaq]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/rizq|Rizq]] · [[tags/sahabah|Sahabah]]
-- [[63_8|63:8]] <span lang="en">They say, "If we return to al-Madinah, the more honored [for power] will surely expel therefrom the more humble." And to Allah belongs [all] honor, and to His Messenger, and to the believers, but the hypocrites do not know</span>
+- [[63_8|63:8]] <span class="named">Named</span> <span lang="en">They say, "If we return to al-Madinah, the more honored [for power] will surely expel therefrom the more humble." And to Allah belongs [all] honor, and to His Messenger, and to the believers, but the hypocrites do not know</span>
   [[tags/nifaq|Nifaq]] · [[tags/kibr|Arrogance & Humility]] · [[tags/hijrah|Hijrah]] · [[tags/iman|Iman]]
 
 <!-- GENERATED:END -->

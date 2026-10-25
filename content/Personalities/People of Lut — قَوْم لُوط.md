@@ -55,6 +55,8 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
 
 ## Mentioned in Quran
 
+**Named** in 5 ayaat: the Arabic names the people of Lut. **Not named** in 22 ayaat: the ayah is about the people of Lut, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[7_80|7:80]] <span lang="en">And [We had sent] Lot when he said to his people, "Do you commit such immorality as no one has preceded you with from among the worlds</span>
@@ -95,12 +97,12 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
 
 ### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[22_43|22:43]] <span lang="en">And the people of Abraham and the people of Lot</span>
+- [[22_43|22:43]] <span class="named">Named</span> <span lang="en">And the people of Abraham and the people of Lot</span>
   [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[26_160|26:160]] <span lang="en">The people of Lot denied the messengers</span>
+- [[26_160|26:160]] <span class="named">Named</span> <span lang="en">The people of Lot denied the messengers</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/kufr|Kufr]]
 - [[26_165|26:165]] <span lang="en">Do you approach males among the worlds</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
@@ -111,7 +113,7 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
 - [[27_55|27:55]] <span lang="en">Do you indeed approach men with desire instead of women? Rather, you are a people behaving ignorantly</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]]
-- [[27_56|27:56]] <span lang="en">But the answer of his people was not except that they said, "Expel the family of Lot from your city. Indeed, they are people who keep themselves pure</span>
+- [[27_56|27:56]] <span class="named">Named</span> <span lang="en">But the answer of his people was not except that they said, "Expel the family of Lot from your city. Indeed, they are people who keep themselves pure</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/oppression|Oppression]]
 
 ### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">3 <span class="unit">ayaat</span></span>
@@ -137,9 +139,9 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
 
 ### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[54_33|54:33]] <span lang="en">The people of Lot denied the warning</span>
+- [[54_33|54:33]] <span class="named">Named</span> <span lang="en">The people of Lot denied the warning</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/kufr|Kufr]]
-- [[54_34|54:34]] <span lang="en">Indeed, We sent upon them a storm of stones, except the family of Lot - We saved them before dawn</span>
+- [[54_34|54:34]] <span class="named">Named</span> <span lang="en">Indeed, We sent upon them a storm of stones, except the family of Lot - We saved them before dawn</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]] · [[tags/family|Family & Kinship]]
 
 <!-- GENERATED:END -->

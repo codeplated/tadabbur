@@ -56,9 +56,11 @@ Uncle of the Prophet ﷺ (son of Abd al-Muttalib, making him a blood relative). 
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names Abu Lahab. **Not named** in 4 ayaat: the ayah is about Abu Lahab, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">111</span> The Palm Fiber <span lang="ar">المسد</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[111_1|111:1]] <span lang="en">May the hands of Abu Lahab be ruined, and ruined is he</span>
+- [[111_1|111:1]] <span class="named">Named</span> <span lang="en">May the hands of Abu Lahab be ruined, and ruined is he</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/warnings|Warnings]] · [[tags/success_failure|Success & Failure]]
 - [[111_2|111:2]] <span lang="en">His wealth will not avail him or that which he gained</span>
   [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]] · [[tags/kufr|Kufr]]

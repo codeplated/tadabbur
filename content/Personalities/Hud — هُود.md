@@ -52,9 +52,11 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
 
 ## Mentioned in Quran
 
+**Named** in 6 ayaat: the Arabic names Hud. **Not named** in 37 ayaat: the ayah is about Hud, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
-- [[7_65|7:65]] <span lang="en">And to the 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. Then will you not fear Him</span>
+- [[7_65|7:65]] <span class="named">Named</span> <span lang="en">And to the 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. Then will you not fear Him</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawheed|Tawheed]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
 - [[7_66|7:66]] <span lang="en">Said the eminent ones who disbelieved among his people, "Indeed, we see you in foolishness, and indeed, we think you are of the liars</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
@@ -73,13 +75,13 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
-- [[11_50|11:50]] <span lang="en">And to 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. You are not but inventors [of falsehood]</span>
+- [[11_50|11:50]] <span class="named">Named</span> <span lang="en">And to 'Aad [We sent] their brother Hud. He said, "O my people, worship Allah; you have no deity other than Him. You are not but inventors [of falsehood]</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawheed|Tawheed]]
 - [[11_51|11:51]] <span lang="en">O my people, I do not ask you for it any reward. My reward is only from the one who created me. Then will you not reason</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/ikhlas|Ikhlas]] · [[tags/dawah|Da'wah]]
 - [[11_52|11:52]] <span lang="en">And O my people, ask forgiveness of your Lord and then repent to Him. He will send [rain from] the sky upon you in showers and increase you in strength [added] to your strength. And do not turn away, [being] criminals</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/tawbah|Tawbah]] · [[tags/rizq|Rizq]]
-- [[11_53|11:53]] <span lang="en">They said, "O Hud, you have not brought us clear evidence, and we are not ones to leave our gods on your say-so. Nor are we believers in you</span>
+- [[11_53|11:53]] <span class="named">Named</span> <span lang="en">They said, "O Hud, you have not brought us clear evidence, and we are not ones to leave our gods on your say-so. Nor are we believers in you</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]] · [[tags/shirk|Shirk]]
 - [[11_54|11:54]] <span lang="en">We only say that some of our gods have possessed you with evil." He said, "Indeed, I call Allah to witness, and witness [yourselves] that I am free from whatever you associate with Allah</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/shirk|Shirk]]
@@ -89,18 +91,18 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
   [[tags/story_hud|Prophet Hud]] · [[tags/tawakkul|Tawakkul]] · [[tags/qadr|Qadr]]
 - [[11_57|11:57]] <span lang="en">But if they turn away, [say], "I have already conveyed that with which I was sent to you. My Lord will give succession to a people other than you, and you will not harm Him at all. Indeed my Lord is, over all things, Guardian</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/dawah|Da'wah]]
-- [[11_58|11:58]] <span lang="en">And when Our command came, We saved Hud and those who believed with him, by mercy from Us; and We saved them from a harsh punishment</span>
+- [[11_58|11:58]] <span class="named">Named</span> <span lang="en">And when Our command came, We saved Hud and those who believed with him, by mercy from Us; and We saved them from a harsh punishment</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[11_59|11:59]] <span lang="en">And that was 'Aad, who rejected the signs of their Lord and disobeyed His messengers and followed the order of every obstinate tyrant</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]] · [[tags/oppression|Oppression]]
-- [[11_60|11:60]] <span lang="en">And they were [therefore] followed in this world with a curse and [as well] on the Day of Resurrection. Unquestionably, 'Aad denied their Lord; then away with 'Aad, the people of Hud</span>
+- [[11_60|11:60]] <span class="named">Named</span> <span lang="en">And they were [therefore] followed in this world with a curse and [as well] on the Day of Resurrection. Unquestionably, 'Aad denied their Lord; then away with 'Aad, the people of Hud</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">26</span> The Poets <span lang="ar">الشعراء</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
 - [[26_123|26:123]] <span lang="en">Aad denied the messengers</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/kufr|Kufr]]
-- [[26_124|26:124]] <span lang="en">When their brother Hud said to them, "Will you not fear Allah</span>
+- [[26_124|26:124]] <span class="named">Named</span> <span lang="en">When their brother Hud said to them, "Will you not fear Allah</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/taqwa|Taqwa]]
 - [[26_125|26:125]] <span lang="en">Indeed, I am to you a trustworthy messenger</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/amanah|Amanah & Promises]] · [[tags/prophethood|Prophethood]]

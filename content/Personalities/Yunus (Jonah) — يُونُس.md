@@ -56,31 +56,33 @@ Sent to the people of Nineveh. Left them in frustration before receiving permiss
 
 ## Mentioned in Quran
 
+**Named** in 6 ayaat: the Arabic names Yunus. **Not named** in 12 ayaat: the ayah is about Yunus, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_163|4:163]] <span lang="en">Indeed, We have revealed to you, [O Muhammad], as We revealed to Noah and the prophets after him. And we revealed to Abraham, Ishmael, Isaac, Jacob, the Descendants, Jesus, Job, Jonah, Aaron, and Solomon, and to David We gave the book [of Psalms]</span>
+- [[4_163|4:163]] <span class="named">Named</span> <span lang="en">Indeed, We have revealed to you, [O Muhammad], as We revealed to Noah and the prophets after him. And we revealed to Abraham, Ishmael, Isaac, Jacob, the Descendants, Jesus, Job, Jonah, Aaron, and Solomon, and to David We gave the book [of Psalms]</span>
   [[tags/revelation|Revelation]] · [[tags/prophethood|Prophethood]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_86|6:86]] <span lang="en">And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds</span>
+- [[6_86|6:86]] <span class="named">Named</span> <span lang="en">And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds</span>
   [[tags/prophethood|Prophethood]]
 
 ### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[10_98|10:98]] <span lang="en">Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah? When they believed, We removed from them the punishment of disgrace in worldly life and gave them enjoyment for a time</span>
+- [[10_98|10:98]] <span class="named">Named</span> <span lang="en">Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah? When they believed, We removed from them the punishment of disgrace in worldly life and gave them enjoyment for a time</span>
   [[tags/story_yunus|Prophet Yunus]] · [[tags/tawbah|Tawbah]] · [[tags/iman|Iman]] · [[tags/rahmah|Mercy & Forgiveness]]
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[21_87|21:87]] <span lang="en">And [mention] the man of the fish, when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers</span>
+- [[21_87|21:87]] <span class="named">Named</span> <span lang="en">And [mention] the man of the fish, when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers</span>
   [[tags/story_yunus|Prophet Yunus]] · [[tags/dua|Dua]] · [[tags/tawbah|Tawbah]] · [[tags/tawheed|Tawheed]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[21_88|21:88]] <span lang="en">So We responded to him and saved him from the distress. And thus do We save the believers</span>
   [[tags/story_yunus|Prophet Yunus]] · [[tags/dua|Dua]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/glad_tidings|Glad Tidings]]
 
 ### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">10 <span class="unit">ayaat</span></span>
 
-- [[37_139|37:139]] <span lang="en">And indeed, Jonah was among the messengers</span>
+- [[37_139|37:139]] <span class="named">Named</span> <span lang="en">And indeed, Jonah was among the messengers</span>
   [[tags/story_yunus|Prophet Yunus]] · [[tags/prophethood|Prophethood]]
 - [[37_140|37:140]] <span lang="en">[Mention] when he ran away to the laden ship</span>
   [[tags/story_yunus|Prophet Yunus]]
@@ -103,7 +105,7 @@ Sent to the people of Nineveh. Left them in frustration before receiving permiss
 
 ### <span class="num">68</span> The Pen <span lang="ar">القلم</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
-- [[68_48|68:48]] <span lang="en">Then be patient for the decision of your Lord, [O Muhammad], and be not like the companion of the fish when he called out while he was distressed</span>
+- [[68_48|68:48]] <span class="named">Named</span> <span lang="en">Then be patient for the decision of your Lord, [O Muhammad], and be not like the companion of the fish when he called out while he was distressed</span>
   [[tags/sabr|Sabr]] · [[tags/story_yunus|Prophet Yunus]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/commands|Direct Commands]]
 - [[68_49|68:49]] <span lang="en">If not that a favor from his Lord overtook him, he would have been thrown onto the naked shore while he was censured</span>
   [[tags/story_yunus|Prophet Yunus]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/dua|Dua]]

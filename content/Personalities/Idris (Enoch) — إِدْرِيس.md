@@ -52,16 +52,18 @@ Mentioned as a prophet, a truthful one, and one raised to a high station (rafa'n
 
 ## Mentioned in Quran
 
+**Named** in 2 ayaat: the Arabic names Idris. **Not named** in 2 ayaat: the ayah is about Idris, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[19_56|19:56]] <span lang="en">And mention in the Book, Idrees. Indeed, he was a man of truth and a prophet</span>
+- [[19_56|19:56]] <span class="named">Named</span> <span lang="en">And mention in the Book, Idrees. Indeed, he was a man of truth and a prophet</span>
   [[tags/story_idris|Prophet Idris]] · [[tags/sidq|Sidq]] · [[tags/prophethood|Prophethood]]
 - [[19_57|19:57]] <span lang="en">And We raised him to a high station</span>
   [[tags/story_idris|Prophet Idris]]
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[21_85|21:85]] <span lang="en">And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient</span>
+- [[21_85|21:85]] <span class="named">Named</span> <span lang="en">And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient</span>
   [[tags/story_ismail|Prophet Ismail]] · [[tags/story_idris|Prophet Idris]] · [[tags/story_dhulkifl|Prophet Dhul-Kifl]] · [[tags/sabr|Sabr]]
 - [[21_86|21:86]] <span lang="en">And We admitted them into Our mercy. Indeed, they were of the righteous</span>
   [[tags/rahmah|Mercy & Forgiveness]] · [[tags/prophethood|Prophethood]]

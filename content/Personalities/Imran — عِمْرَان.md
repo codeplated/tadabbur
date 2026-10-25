@@ -56,6 +56,8 @@ Father of Maryam, chosen by Allah among the families (3:33). His wife Hannah mad
 
 ## Mentioned in Quran
 
+Every one of these ayaat names Imran in the Arabic.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[3_33|3:33]] <span lang="en">Indeed, Allah chose Adam and Noah and the family of Abraham and the family of 'Imran over the worlds</span>

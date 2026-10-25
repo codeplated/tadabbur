@@ -56,6 +56,8 @@ Eleven brothers who were jealous of Yusuf's special place in their father's hear
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names the brothers of Yusuf. **Not named** in 41 ayaat: the ayah is about the brothers of Yusuf, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">42 <span class="unit">ayaat</span></span>
 
 - [[12_7|12:7]] <span lang="en">Certainly were there in Joseph and his brothers signs for those who ask</span>
@@ -82,7 +84,7 @@ Eleven brothers who were jealous of Yusuf's special place in their father's hear
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
 - [[12_18|12:18]] <span lang="en">And they brought upon his shirt false blood. [Jacob] said, "Rather, your souls have enticed you to something, so patience is most fitting. And Allah is the one sought for help against that which you describe</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_yaqub|Prophet Yaqub]] · [[tags/sabr|Sabr]] · [[tags/tawakkul|Tawakkul]] · [[tags/grief_loss|Grief & Loss]]
-- [[12_58|12:58]] <span lang="en">And the brothers of Joseph came [seeking food], and they entered upon him; and he recognized them, but he was to them unknown</span>
+- [[12_58|12:58]] <span class="named">Named</span> <span lang="en">And the brothers of Joseph came [seeking food], and they entered upon him; and he recognized them, but he was to them unknown</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/family|Family & Kinship]]
 - [[12_59|12:59]] <span lang="en">And when he had furnished them with their supplies, he said, "Bring me a brother of yours from your father. Do not you see that I give full measure and that I am the best of accommodators</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/trade|Trade & Business]]

@@ -53,6 +53,8 @@ Cousin and son-in-law of the Prophet ﷺ. The first child to embrace Islam. Slep
 
 ## Mentioned in Quran
 
+None of these ayaat names Ali ibn Abi Talib in the Arabic.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[2_207|2:207]] <span lang="en">And of the people is he who sells himself, seeking means to the approval of Allah. And Allah is kind to [His] servants</span>

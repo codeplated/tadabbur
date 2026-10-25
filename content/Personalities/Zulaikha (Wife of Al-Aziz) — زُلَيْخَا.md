@@ -55,6 +55,8 @@ Wife of the Egyptian nobleman (Al-Aziz) who bought Yusuf. She fell deeply in lov
 
 ## Mentioned in Quran
 
+**Named** in 2 ayaat: the Arabic names Zulaikha. **Not named** in 9 ayaat: the ayah is about Zulaikha, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">11 <span class="unit">ayaat</span></span>
 
 - [[12_23|12:23]] <span lang="en">And she, in whose house he was, sought to seduce him. She closed the doors and said, "Come, you." He said, "[I seek] the refuge of Allah. Indeed, he is my master, who has made good my residence. Indeed, wrongdoers will not succeed</span>
@@ -71,13 +73,13 @@ Wife of the Egyptian nobleman (Al-Aziz) who bought Yusuf. She fell deeply in lov
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]]
 - [[12_29|12:29]] <span lang="en">Joseph, ignore this. And, [my wife], ask forgiveness for your sin. Indeed, you were of the sinful</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawbah|Tawbah]]
-- [[12_30|12:30]] <span lang="en">And women in the city said, "The wife of al-'Azeez is seeking to seduce her slave boy; he has impassioned her with love. Indeed, we see her [to be] in clear error</span>
+- [[12_30|12:30]] <span class="named">Named</span> <span lang="en">And women in the city said, "The wife of al-'Azeez is seeking to seduce her slave boy; he has impassioned her with love. Indeed, we see her [to be] in clear error</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/women|Women]]
 - [[12_31|12:31]] <span lang="en">So when she heard of their scheming, she sent for them and prepared for them a banquet and gave each one of them a knife and said [to Joseph], "Come out before them." And when they saw him, they greatly admired him and cut their hands and said, "Perfect is Allah! This is not a man; this is none but a noble angel</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/women|Women]] · [[tags/haya|Haya]]
 - [[12_32|12:32]] <span lang="en">She said, "That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/haya|Haya]] · [[tags/oppression|Oppression]]
-- [[12_51|12:51]] <span lang="en">Said [the king to the women], "What was your condition when you sought to seduce Joseph?" They said, "Perfect is Allah! We know about him no evil." The wife of al-'Azeez said, "Now the truth has become evident. It was I who sought to seduce him, and indeed, he is of the truthful</span>
+- [[12_51|12:51]] <span class="named">Named</span> <span lang="en">Said [the king to the women], "What was your condition when you sought to seduce Joseph?" They said, "Perfect is Allah! We know about him no evil." The wife of al-'Azeez said, "Now the truth has become evident. It was I who sought to seduce him, and indeed, he is of the truthful</span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/sidq|Sidq]] · [[tags/women|Women]] · [[tags/tawbah|Tawbah]]
 
 <!-- GENERATED:END -->

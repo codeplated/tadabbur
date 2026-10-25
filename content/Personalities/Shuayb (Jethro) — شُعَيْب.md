@@ -55,34 +55,36 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
 
 ## Mentioned in Quran
 
+**Named** in 10 ayaat: the Arabic names Shuayb. **Not named** in 29 ayaat: the ayah is about Shuayb, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
-- [[7_85|7:85]] <span lang="en">And to [the people of] Madyan [We sent] their brother Shu'ayb. He said, "O my people, worship Allah; you have no deity other than Him. There has come to you clear evidence from your Lord. So fulfill the measure and weight and do not deprive people of their due and cause not corruption upon the earth after its reformation. That is better for you, if you should be believers</span>
+- [[7_85|7:85]] <span class="named">Named</span> <span lang="en">And to [the people of] Madyan [We sent] their brother Shu'ayb. He said, "O my people, worship Allah; you have no deity other than Him. There has come to you clear evidence from your Lord. So fulfill the measure and weight and do not deprive people of their due and cause not corruption upon the earth after its reformation. That is better for you, if you should be believers</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawheed|Tawheed]] · [[tags/trade|Trade & Business]] · [[tags/environment|Earth & Corruption]]
 - [[7_86|7:86]] <span lang="en">And do not sit on every path, threatening and averting from the way of Allah those who believe in Him, seeking to make it [seem] deviant. And remember when you were few and He increased you. And see how was the end of the corrupters</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
 - [[7_87|7:87]] <span lang="en">And if there should be a group among you who has believed in that with which I have been sent and a group that has not believed, then be patient until Allah judges between us. And He is the best of judges</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/sabr|Sabr]]
-- [[7_88|7:88]] <span lang="en">Said the eminent ones who were arrogant among his people, "We will surely evict you, O Shu'ayb, and those who have believed with you from our city, or you must return to our religion." He said, "Even if we were unwilling</span>
+- [[7_88|7:88]] <span class="named">Named</span> <span lang="en">Said the eminent ones who were arrogant among his people, "We will surely evict you, O Shu'ayb, and those who have believed with you from our city, or you must return to our religion." He said, "Even if we were unwilling</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
 - [[7_89|7:89]] <span lang="en">We would have invented against Allah a lie if we returned to your religion after Allah had saved us from it. And it is not for us to return to it except that Allah, our Lord, should will. Our Lord has encompassed all things in knowledge. Upon Allah we have relied. Our Lord, decide between us and our people in truth, and You are the best of those who give decision</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawakkul|Tawakkul]] · [[tags/dua|Dua]]
-- [[7_90|7:90]] <span lang="en">Said the eminent ones who disbelieved among his people, "If you should follow Shu'ayb, indeed, you would then be losers</span>
+- [[7_90|7:90]] <span class="named">Named</span> <span lang="en">Said the eminent ones who disbelieved among his people, "If you should follow Shu'ayb, indeed, you would then be losers</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/kufr|Kufr]] · [[tags/success_failure|Success & Failure]]
 - [[7_91|7:91]] <span lang="en">So the earthquake seized them, and they became within their home [corpses] fallen prone</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]
-- [[7_92|7:92]] <span lang="en">Those who denied Shu'ayb - it was as though they had never resided there. Those who denied Shu'ayb - it was they who were the losers</span>
+- [[7_92|7:92]] <span class="named">Named</span> <span lang="en">Those who denied Shu'ayb - it was as though they had never resided there. Those who denied Shu'ayb - it was they who were the losers</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">12 <span class="unit">ayaat</span></span>
 
-- [[11_84|11:84]] <span lang="en">And to Madyan [We sent] their brother Shu'ayb. He said, "O my people, worship Allah; you have no deity other than Him. And do not decrease from the measure and the scale. Indeed, I see you in prosperity, but indeed, I fear for you the punishment of an all-encompassing Day</span>
+- [[11_84|11:84]] <span class="named">Named</span> <span lang="en">And to Madyan [We sent] their brother Shu'ayb. He said, "O my people, worship Allah; you have no deity other than Him. And do not decrease from the measure and the scale. Indeed, I see you in prosperity, but indeed, I fear for you the punishment of an all-encompassing Day</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawheed|Tawheed]] · [[tags/trade|Trade & Business]]
 - [[11_85|11:85]] <span lang="en">And O my people, give full measure and weight in justice and do not deprive the people of their due and do not commit abuse on the earth, spreading corruption</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/trade|Trade & Business]] · [[tags/adl|Adl]] · [[tags/environment|Earth & Corruption]]
 - [[11_86|11:86]] <span lang="en">What remains [lawful] from Allah is best for you, if you would be believers. But I am not a guardian over you</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/rizq|Rizq]] · [[tags/iman|Iman]]
-- [[11_87|11:87]] <span lang="en">They said, "O Shu'ayb, does your prayer command you that we should leave what our fathers worship or not do with our wealth what we please? Indeed, you are the forbearing, the discerning</span>
+- [[11_87|11:87]] <span class="named">Named</span> <span lang="en">They said, "O Shu'ayb, does your prayer command you that we should leave what our fathers worship or not do with our wealth what we please? Indeed, you are the forbearing, the discerning</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/salah|Salah]] · [[tags/wealth|Wealth & Spending]] · [[tags/shirk|Shirk]]
 - [[11_88|11:88]] <span lang="en">He said, "O my people, have you considered: if I am upon clear evidence from my Lord and He has provided me with a good provision from Him...? And I do not intend to differ from you in that which I have forbidden you; I only intend reform as much as I am able. And my success is not but through Allah. Upon him I have relied, and to Him I return</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawakkul|Tawakkul]] · [[tags/dawah|Da'wah]] · [[tags/tawheed|Tawheed]] · [[tags/success_failure|Success & Failure]]
@@ -90,13 +92,13 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
 - [[11_90|11:90]] <span lang="en">And ask forgiveness of your Lord and then repent to Him. Indeed, my Lord is Merciful and Affectionate</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/love_of_allah|Love of Allah]]
-- [[11_91|11:91]] <span lang="en">They said, "O Shu'ayb, we do not understand much of what you say, and indeed, we consider you among us as weak. And if not for your family, we would have stoned you [to death]; and you are not to us one respected</span>
+- [[11_91|11:91]] <span class="named">Named</span> <span lang="en">They said, "O Shu'ayb, we do not understand much of what you say, and indeed, we consider you among us as weak. And if not for your family, we would have stoned you [to death]; and you are not to us one respected</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/kibr|Arrogance & Humility]]
 - [[11_92|11:92]] <span lang="en">He said, "O my people, is my family more respected for power by you than Allah? But you put Him behind your backs [in neglect]. Indeed, my Lord is encompassing of what you do</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/family|Family & Kinship]] · [[tags/taqwa|Taqwa]]
 - [[11_93|11:93]] <span lang="en">And O my people, work according to your position; indeed, I am working. You are going to know to whom will come a punishment that will disgrace him and who is a liar. So watch; indeed, I am with you a watcher, [awaiting the outcome]</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/warnings|Warnings]]
-- [[11_94|11:94]] <span lang="en">And when Our command came, We saved Shu'ayb and those who believed with him, by mercy from Us. And the shriek seized those who had wronged, and they became within their homes [corpses] fallen prone</span>
+- [[11_94|11:94]] <span class="named">Named</span> <span lang="en">And when Our command came, We saved Shu'ayb and those who believed with him, by mercy from Us. And the shriek seized those who had wronged, and they became within their homes [corpses] fallen prone</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[11_95|11:95]] <span lang="en">As if they had never prospered therein. Then, away with Madyan as Thamud was taken away</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]
@@ -115,7 +117,7 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
 
 - [[26_176|26:176]] <span lang="en">The companions of the thicket denied the messengers</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/kufr|Kufr]]
-- [[26_177|26:177]] <span lang="en">When Shu'ayb said to them, "Will you not fear Allah</span>
+- [[26_177|26:177]] <span class="named">Named</span> <span lang="en">When Shu'ayb said to them, "Will you not fear Allah</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/taqwa|Taqwa]]
 - [[26_178|26:178]] <span lang="en">Indeed, I am to you a trustworthy messenger</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/amanah|Amanah & Promises]] · [[tags/prophethood|Prophethood]]
@@ -146,7 +148,7 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
 
 ### <span class="num">29</span> The Spider <span lang="ar">العنكبوت</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[29_36|29:36]] <span lang="en">And to Madyan [We sent] their brother Shu'ayb, and he said, "O my people, worship Allah and expect the Last Day and do not commit abuse on the earth, spreading corruption</span>
+- [[29_36|29:36]] <span class="named">Named</span> <span lang="en">And to Madyan [We sent] their brother Shu'ayb, and he said, "O my people, worship Allah and expect the Last Day and do not commit abuse on the earth, spreading corruption</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawheed|Tawheed]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/environment|Earth & Corruption]]
 - [[29_37|29:37]] <span lang="en">But they denied him, so the earthquake seized them, and they became within their home [corpses] fallen prone</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/history_lessons|Lessons from History]]

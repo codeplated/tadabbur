@@ -54,6 +54,8 @@ Wife of Ibrahim and mother of Ishaq. When the angels visited with glad tidings t
 
 ## Mentioned in Quran
 
+None of these ayaat names Sarah in the Arabic.
+
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[11_71|11:71]] <span lang="en">And his Wife was standing, and she smiled. Then We gave her good tidings of Isaac and after Isaac, Jacob</span>

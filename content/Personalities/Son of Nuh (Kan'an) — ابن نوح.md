@@ -56,6 +56,8 @@ When the flood came and Nuh called his son to board the ark, the son refused —
 
 ## Mentioned in Quran
 
+None of these ayaat names the son of Nuh in the Arabic.
+
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[11_42|11:42]] <span lang="en">And it sailed with them through waves like mountains, and Noah called to his son who was apart [from them], "O my son, come aboard with us and be not with the disbelievers</span>

@@ -376,6 +376,16 @@ it is.
 - **Narrower:** one select stuck under the top of the screen with a "top" link
   beside it.
 
+### Named, not named (a person's page)
+
+- **Switch:** above a person's ayaat, in a 1px Parchment Edge frame: "Show",
+  then All, Named and Not named as joined buttons with their counts, styled as
+  a surah's Show switches (the shown one filled Ink Teal); the generator's
+  line under it, in Faded Ink Strong, says what each means. Narrower than
+  30rem the three take the width, each count under its name.
+- **Mark:** "Named" in a 6px box outlined in Faded Ink, in the ayah's gutter
+  under its reference.
+
 ### Tag chip
 
 - **Style:** Ink Teal text on Ink Teal Wash, 6px corners, weight 600.

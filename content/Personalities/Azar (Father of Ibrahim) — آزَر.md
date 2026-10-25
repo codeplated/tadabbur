@@ -56,9 +56,11 @@ The father (or uncle by some interpretations) of Ibrahim who carved and worshipp
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names Azar. **Not named** in 16 ayaat: the ayah is about Azar, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_74|6:74]] <span lang="en">And [mention, O Muhammad], when Abraham said to his father Azar, "Do you take idols as deities? Indeed, I see you and your people to be in manifest error</span>
+- [[6_74|6:74]] <span class="named">Named</span> <span lang="en">And [mention, O Muhammad], when Abraham said to his father Azar, "Do you take idols as deities? Indeed, I see you and your people to be in manifest error</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/shirk|Shirk]] · [[tags/parents|Parents & Elders]]
 
 ### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>

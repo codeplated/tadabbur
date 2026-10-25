@@ -52,6 +52,8 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
+This ayah does not name Ridwan in the Arabic.
+
 ### <span class="num">39</span> The Troops <span lang="ar">الزمر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[39_73|39:73]] <span lang="en">But those who feared their Lord will be driven to Paradise in groups until, when they reach it while its gates have been opened and its keepers say, "Peace be upon you; you have become pure; so enter it to abide eternally therein," [they will enter]</span>

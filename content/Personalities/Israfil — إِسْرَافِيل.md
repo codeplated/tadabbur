@@ -52,6 +52,8 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
+None of these ayaat names Israfil in the Arabic.
+
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[6_73|6:73]] <span lang="en">And it is He who created the heavens and earth in truth. And the day He says, "Be," and it is, His word is the truth. And His is the dominion [on] the Day the Horn is blown. [He is] Knower of the unseen and the witnessed; and He is the Wise, the Acquainted</span>

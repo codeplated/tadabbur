@@ -54,9 +54,11 @@ The people of Yunus (Nineveh). When Yunus left them, punishment signs appeared. 
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names the people of Yunus. **Not named** in 2 ayaat: the ayah is about the people of Yunus, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[10_98|10:98]] <span lang="en">Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah? When they believed, We removed from them the punishment of disgrace in worldly life and gave them enjoyment for a time</span>
+- [[10_98|10:98]] <span class="named">Named</span> <span lang="en">Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah? When they believed, We removed from them the punishment of disgrace in worldly life and gave them enjoyment for a time</span>
   [[tags/story_yunus|Prophet Yunus]] · [[tags/tawbah|Tawbah]] · [[tags/iman|Iman]] · [[tags/rahmah|Mercy & Forgiveness]]
 
 ### <span class="num">37</span> Those who set the Ranks <span lang="ar">الصافات</span> <span class="count">2 <span class="unit">ayaat</span></span>

@@ -55,6 +55,8 @@ One of the chieftains of Quraysh and the most vicious persecutor of the Prophet 
 
 ## Mentioned in Quran
 
+None of these ayaat names Abu Jahl in the Arabic.
+
 ### <span class="num">96</span> The Clot <span lang="ar">العلق</span> <span class="count">10 <span class="unit">ayaat</span></span>
 
 - [[96_9|96:9]] <span lang="en">Have you seen the one who forbids</span>

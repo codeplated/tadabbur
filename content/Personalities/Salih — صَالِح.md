@@ -53,17 +53,19 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 
 ## Mentioned in Quran
 
+**Named** in 8 ayaat: the Arabic names Salih. **Not named** in 48 ayaat: the ayah is about Salih, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
-- [[7_73|7:73]] <span lang="en">And to the Thamud [We sent] their brother Salih. He said, "O my people, worship Allah; you have no deity other than Him. There has come to you clear evidence from your Lord. This is the she-camel of Allah [sent] to you as a sign. So leave her to eat within Allah 's land and do not touch her with harm, lest there seize you a painful punishment</span>
+- [[7_73|7:73]] <span class="named">Named</span> <span lang="en">And to the Thamud [We sent] their brother Salih. He said, "O my people, worship Allah; you have no deity other than Him. There has come to you clear evidence from your Lord. This is the she-camel of Allah [sent] to you as a sign. So leave her to eat within Allah 's land and do not touch her with harm, lest there seize you a painful punishment</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/tawheed|Tawheed]] · [[tags/miracles|Miracles]] · [[tags/animals|Animals]]
 - [[7_74|7:74]] <span lang="en">And remember when He made you successors after the 'Aad and settled you in the land, [and] you take for yourselves palaces from its plains and carve from the mountains, homes. Then remember the favors of Allah and do not commit abuse on the earth, spreading corruption</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/shukr|Shukr]] · [[tags/environment|Earth & Corruption]]
-- [[7_75|7:75]] <span lang="en">Said the eminent ones who were arrogant among his people to those who were oppressed - to those who believed among them, "Do you [actually] know that Salih is sent from his Lord?" They said, "Indeed we, in that with which he was sent, are believers</span>
+- [[7_75|7:75]] <span class="named">Named</span> <span lang="en">Said the eminent ones who were arrogant among his people to those who were oppressed - to those who believed among them, "Do you [actually] know that Salih is sent from his Lord?" They said, "Indeed we, in that with which he was sent, are believers</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]]
 - [[7_76|7:76]] <span lang="en">Said those who were arrogant, "Indeed we, in that which you have believed, are disbelievers</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
-- [[7_77|7:77]] <span lang="en">So they hamstrung the she-camel and were insolent toward the command of their Lord and said, "O Salih, bring us what you promise us, if you should be of the messengers</span>
+- [[7_77|7:77]] <span class="named">Named</span> <span lang="en">So they hamstrung the she-camel and were insolent toward the command of their Lord and said, "O Salih, bring us what you promise us, if you should be of the messengers</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
 - [[7_78|7:78]] <span lang="en">So the earthquake seized them, and they became within their home [corpses] fallen prone</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
@@ -72,9 +74,9 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">8 <span class="unit">ayaat</span></span>
 
-- [[11_61|11:61]] <span lang="en">And to Thamud [We sent] their brother Salih. He said, "O my people, worship Allah; you have no deity other than Him. He has produced you from the earth and settled you in it, so ask forgiveness of Him and then repent to Him. Indeed, my Lord is near and responsive</span>
+- [[11_61|11:61]] <span class="named">Named</span> <span lang="en">And to Thamud [We sent] their brother Salih. He said, "O my people, worship Allah; you have no deity other than Him. He has produced you from the earth and settled you in it, so ask forgiveness of Him and then repent to Him. Indeed, my Lord is near and responsive</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/tawheed|Tawheed]] · [[tags/tawbah|Tawbah]] · [[tags/human_creation|Creation of Mankind]] · [[tags/dua|Dua]]
-- [[11_62|11:62]] <span lang="en">They said, "O Salih, you were among us a man of promise before this. Do you forbid us to worship what our fathers worshipped? And indeed we are, about that to which you invite us, in disquieting doubt</span>
+- [[11_62|11:62]] <span class="named">Named</span> <span lang="en">They said, "O Salih, you were among us a man of promise before this. Do you forbid us to worship what our fathers worshipped? And indeed we are, about that to which you invite us, in disquieting doubt</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/shirk|Shirk]]
 - [[11_63|11:63]] <span lang="en">He said, "O my people, have you considered: if I should be upon clear evidence from my Lord and He has given me mercy from Himself, who would protect me from Allah if I disobeyed Him? So you would not increase me except in loss</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/dawah|Da'wah]] · [[tags/success_failure|Success & Failure]]
@@ -82,7 +84,7 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
   [[tags/story_salih|Prophet Salih]] · [[tags/miracles|Miracles]] · [[tags/animals|Animals]]
 - [[11_65|11:65]] <span lang="en">But they hamstrung her, so he said, "Enjoy yourselves in your homes for three days. That is a promise not to be denied</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/warnings|Warnings]]
-- [[11_66|11:66]] <span lang="en">So when Our command came, We saved Salih and those who believed with him, by mercy from Us, and [saved them] from the disgrace of that day. Indeed, it is your Lord who is the Powerful, the Exalted in Might</span>
+- [[11_66|11:66]] <span class="named">Named</span> <span lang="en">So when Our command came, We saved Salih and those who believed with him, by mercy from Us, and [saved them] from the disgrace of that day. Indeed, it is your Lord who is the Powerful, the Exalted in Might</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[11_67|11:67]] <span lang="en">And the shriek seized those who had wronged, and they became within their homes [corpses] fallen prone</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
@@ -93,7 +95,7 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 
 - [[26_141|26:141]] <span lang="en">Thamud denied the messengers</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/kufr|Kufr]]
-- [[26_142|26:142]] <span lang="en">When their brother Salih said to them, "Will you not fear Allah</span>
+- [[26_142|26:142]] <span class="named">Named</span> <span lang="en">When their brother Salih said to them, "Will you not fear Allah</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/taqwa|Taqwa]]
 - [[26_143|26:143]] <span lang="en">Indeed, I am to you a trustworthy messenger</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/amanah|Amanah & Promises]] · [[tags/prophethood|Prophethood]]
@@ -130,7 +132,7 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 
 ### <span class="num">27</span> The Ant <span lang="ar">النمل</span> <span class="count">9 <span class="unit">ayaat</span></span>
 
-- [[27_45|27:45]] <span lang="en">And We had certainly sent to Thamud their brother Salih, [saying], "Worship Allah," and at once they were two parties conflicting</span>
+- [[27_45|27:45]] <span class="named">Named</span> <span lang="en">And We had certainly sent to Thamud their brother Salih, [saying], "Worship Allah," and at once they were two parties conflicting</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/tawheed|Tawheed]] · [[tags/community|Ummah & Brotherhood]]
 - [[27_46|27:46]] <span lang="en">He said, "O my people, why are you impatient for evil instead of good? Why do you not seek forgiveness of Allah that you may receive mercy</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]]

@@ -56,6 +56,8 @@ Youngest wife of the Prophet ﷺ and daughter of Abu Bakr. The incident of Al-If
 
 ## Mentioned in Quran
 
+None of these ayaat names Aisha bint Abi Bakr in the Arabic.
+
 ### <span class="num">24</span> The Light <span lang="ar">النور</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[24_11|24:11]] <span lang="en">Indeed, those who came with falsehood are a group among you. Do not think it bad for you; rather it is good for you. For every person among them is what [punishment] he has earned from the sin, and he who took upon himself the greater portion thereof - for him is a great punishment</span>

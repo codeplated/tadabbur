@@ -56,6 +56,8 @@ Wife of Ibrahim and mother of Ismail. Left with her infant in the barren, uninha
 
 ## Mentioned in Quran
 
+None of these ayaat names Hajar in the Arabic.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[2_158|2:158]] <span lang="en">Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'umrah - there is no blame upon him for walking between them. And whoever volunteers good - then indeed, Allah is appreciative and Knowing</span>

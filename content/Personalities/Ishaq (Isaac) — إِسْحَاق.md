@@ -56,6 +56,8 @@ Son of Ibrahim and Sarah, born miraculously to an elderly barren woman. Promised
 
 ## Mentioned in Quran
 
+Every one of these ayaat names Ishaq in the Arabic.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 
 - [[2_133|2:133]] <span lang="en">Or were you witnesses when death approached Jacob, when he said to his sons, "What will you worship after me?" They said, "We will worship your God and the God of your fathers, Abraham and Ishmael and Isaac - one God. And we are Muslims [in submission] to Him</span>

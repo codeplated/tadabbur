@@ -55,11 +55,13 @@ A man among Bani Israel who, during Musa's absence to receive the Torah, collect
 
 ## Mentioned in Quran
 
+**Named** in 2 ayaat: the Arabic names Al-Samiri. **Not named** in 4 ayaat: the ayah is about Al-Samiri, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
-- [[20_85|20:85]] <span lang="en">[Allah] said, "But indeed, We have tried your people after you [departed], and the Samiri has led them astray</span>
+- [[20_85|20:85]] <span class="named">Named</span> <span lang="en">[Allah] said, "But indeed, We have tried your people after you [departed], and the Samiri has led them astray</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/trial_test|Trials & Tests]] · [[tags/shirk|Shirk]]
-- [[20_87|20:87]] <span lang="en">They said, "We did not break our promise to you by our will, but we were made to carry burdens from the ornaments of the people [of Pharaoh], so we threw them [into the fire], and thus did the Samiri throw</span>
+- [[20_87|20:87]] <span class="named">Named</span> <span lang="en">They said, "We did not break our promise to you by our will, but we were made to carry burdens from the ornaments of the people [of Pharaoh], so we threw them [into the fire], and thus did the Samiri throw</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]
 - [[20_88|20:88]] <span lang="en">And he extracted for them [the statue of] a calf which had a lowing sound, and they said, "This is your god and the god of Moses, but he forgot</span>
   [[tags/story_bani_israil|Bani Israil]] · [[tags/shirk|Shirk]]

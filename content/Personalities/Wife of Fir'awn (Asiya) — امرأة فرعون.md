@@ -57,6 +57,8 @@ Wife of Fir'awn who is the counterpart to the wives of Nuh and Lut — while tho
 
 ## Mentioned in Quran
 
+Every one of these ayaat names the wife of Fir'awn in the Arabic.
+
 ### <span class="num">28</span> The Stories <span lang="ar">القصص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[28_9|28:9]] <span lang="en">And the wife of Pharaoh said, "[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son." And they perceived not</span>

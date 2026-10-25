@@ -58,11 +58,13 @@ Prophet and guardian of Maryam in the temple. When he saw miraculous provision a
 
 ## Mentioned in Quran
 
+**Named** in 6 ayaat: the Arabic names Zakariyya. **Not named** in 12 ayaat: the ayah is about Zakariyya, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[3_37|3:37]] <span lang="en">So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, "O Mary, from where is this [coming] to you?" She said, "It is from Allah. Indeed, Allah provides for whom He wills without account</span>
+- [[3_37|3:37]] <span class="named">Named</span> <span lang="en">So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, "O Mary, from where is this [coming] to you?" She said, "It is from Allah. Indeed, Allah provides for whom He wills without account</span>
   [[tags/story_maryam|Maryam]] · [[tags/story_zakariya|Prophet Zakariya]] · [[tags/rizq|Rizq]] · [[tags/miracles|Miracles]]
-- [[3_38|3:38]] <span lang="en">At that, Zechariah called upon his Lord, saying, "My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication</span>
+- [[3_38|3:38]] <span class="named">Named</span> <span lang="en">At that, Zechariah called upon his Lord, saying, "My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/dua|Dua]] · [[tags/parenting|Parenting & Children]]
 - [[3_39|3:39]] <span lang="en">So the angels called him while he was standing in prayer in the chamber, "Indeed, Allah gives you good tidings of John, confirming a word from Allah and [who will be] honorable, abstaining [from women], and a prophet from among the righteous</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/story_yahya|Prophet Yahya]] · [[tags/angels|Angels]] · [[tags/glad_tidings|Glad Tidings]]
@@ -73,12 +75,12 @@ Prophet and guardian of Maryam in the temple. When he saw miraculous provision a
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_85|6:85]] <span lang="en">And Zechariah and John and Jesus and Elias - and all were of the righteous</span>
+- [[6_85|6:85]] <span class="named">Named</span> <span lang="en">And Zechariah and John and Jesus and Elias - and all were of the righteous</span>
   [[tags/prophethood|Prophethood]]
 
 ### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">10 <span class="unit">ayaat</span></span>
 
-- [[19_2|19:2]] <span lang="en">[This is] a mention of the mercy of your Lord to His servant Zechariah</span>
+- [[19_2|19:2]] <span class="named">Named</span> <span lang="en">[This is] a mention of the mercy of your Lord to His servant Zechariah</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[19_3|19:3]] <span lang="en">When he called to his Lord a private supplication</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/dua|Dua]]
@@ -88,7 +90,7 @@ Prophet and guardian of Maryam in the temple. When he saw miraculous provision a
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/dua|Dua]] · [[tags/family|Family & Kinship]]
 - [[19_6|19:6]] <span lang="en">Who will inherit me and inherit from the family of Jacob. And make him, my Lord, pleasing [to You]</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/dua|Dua]] · [[tags/family|Family & Kinship]]
-- [[19_7|19:7]] <span lang="en">[He was told], "O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name</span>
+- [[19_7|19:7]] <span class="named">Named</span> <span lang="en">[He was told], "O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/story_yahya|Prophet Yahya]] · [[tags/glad_tidings|Glad Tidings]]
 - [[19_8|19:8]] <span lang="en">He said, "My Lord, how will I have a boy when my wife has been barren and I have reached extreme old age</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/miracles|Miracles]]
@@ -101,7 +103,7 @@ Prophet and guardian of Maryam in the temple. When he saw miraculous provision a
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[21_89|21:89]] <span lang="en">And [mention] Zechariah, when he called to his Lord, "My Lord, do not leave me alone [with no heir], while you are the best of inheritors</span>
+- [[21_89|21:89]] <span class="named">Named</span> <span lang="en">And [mention] Zechariah, when he called to his Lord, "My Lord, do not leave me alone [with no heir], while you are the best of inheritors</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/dua|Dua]] · [[tags/family|Family & Kinship]]
 - [[21_90|21:90]] <span lang="en">So We responded to him, and We gave to him John, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear, and they were to Us humbly submissive</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/story_yahya|Prophet Yahya]] · [[tags/dua|Dua]] · [[tags/hope_raja|Hope & Raja]] · [[tags/kibr|Arrogance & Humility]]

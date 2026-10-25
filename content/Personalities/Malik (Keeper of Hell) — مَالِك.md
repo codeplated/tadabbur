@@ -52,6 +52,8 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
+This ayah names Malik in the Arabic.
+
 ### <span class="num">43</span> The Ornaments of Gold <span lang="ar">الزخرف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[43_77|43:77]] <span lang="en">And they will call, "O Malik, let your Lord put an end to us!" He will say, "Indeed, you will remain</span>

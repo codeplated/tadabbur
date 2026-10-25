@@ -55,6 +55,8 @@ The closest companion of the Prophet ﷺ and his father-in-law. The Quran refere
 
 ## Mentioned in Quran
 
+None of these ayaat names Abu Bakr As-Siddiq in the Arabic.
+
 ### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[9_40|9:40]] <span lang="en">If you do not aid the Prophet - Allah has already aided him when those who disbelieved had driven him out [of Makkah] as one of two, when they were in the cave and he said to his companion, "Do not grieve; indeed Allah is with us." And Allah sent down his tranquillity upon him and supported him with angels you did not see and made the word of those who disbelieved the lowest, while the word of Allah - that is the highest. And Allah is Exalted in Might and Wise</span>

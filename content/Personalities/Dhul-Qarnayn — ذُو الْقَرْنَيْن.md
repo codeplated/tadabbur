@@ -55,9 +55,11 @@ _No connections recorded._
 
 ## Mentioned in Quran
 
+**Named** in 1 ayah: the Arabic names Dhul-Qarnayn. **Not named** in 16 ayaat: the ayah is about Dhul-Qarnayn, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">17 <span class="unit">ayaat</span></span>
 
-- [[18_83|18:83]] <span lang="en">And they ask you, [O Muhammad], about Dhul-Qarnayn. Say, "I will recite to you about him a report</span>
+- [[18_83|18:83]] <span class="named">Named</span> <span lang="en">And they ask you, [O Muhammad], about Dhul-Qarnayn. Say, "I will recite to you about him a report</span>
   [[tags/they_ask_you|They Ask You]] · [[tags/story_dhulqarnayn|Dhul-Qarnayn]]
 - [[18_84|18:84]] <span lang="en">Indeed We established him upon the earth, and We gave him to everything a way</span>
   [[tags/story_dhulqarnayn|Dhul-Qarnayn]] · [[tags/leadership|Leadership & Authority]]

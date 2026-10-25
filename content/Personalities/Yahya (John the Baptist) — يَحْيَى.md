@@ -57,21 +57,23 @@ Son of Zakariyya, named by Allah before his birth — a unique honor. Given wisd
 
 ## Mentioned in Quran
 
+**Named** in 5 ayaat: the Arabic names Yahya. **Not named** in 3 ayaat: the ayah is about Yahya, but the name is not in the Arabic (the English sometimes adds it).
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_39|3:39]] <span lang="en">So the angels called him while he was standing in prayer in the chamber, "Indeed, Allah gives you good tidings of John, confirming a word from Allah and [who will be] honorable, abstaining [from women], and a prophet from among the righteous</span>
+- [[3_39|3:39]] <span class="named">Named</span> <span lang="en">So the angels called him while he was standing in prayer in the chamber, "Indeed, Allah gives you good tidings of John, confirming a word from Allah and [who will be] honorable, abstaining [from women], and a prophet from among the righteous</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/story_yahya|Prophet Yahya]] · [[tags/angels|Angels]] · [[tags/glad_tidings|Glad Tidings]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_85|6:85]] <span lang="en">And Zechariah and John and Jesus and Elias - and all were of the righteous</span>
+- [[6_85|6:85]] <span class="named">Named</span> <span lang="en">And Zechariah and John and Jesus and Elias - and all were of the righteous</span>
   [[tags/prophethood|Prophethood]]
 
 ### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[19_7|19:7]] <span lang="en">[He was told], "O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name</span>
+- [[19_7|19:7]] <span class="named">Named</span> <span lang="en">[He was told], "O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/story_yahya|Prophet Yahya]] · [[tags/glad_tidings|Glad Tidings]]
-- [[19_12|19:12]] <span lang="en">[Allah] said, "O John, take the Scripture with determination." And We gave him judgement [while yet] a boy</span>
+- [[19_12|19:12]] <span class="named">Named</span> <span lang="en">[Allah] said, "O John, take the Scripture with determination." And We gave him judgement [while yet] a boy</span>
   [[tags/story_yahya|Prophet Yahya]] · [[tags/revelation|Revelation]] · [[tags/knowledge|Knowledge & Wisdom]]
 - [[19_13|19:13]] <span lang="en">And affection from Us and purity, and he was fearing of Allah</span>
   [[tags/story_yahya|Prophet Yahya]] · [[tags/taqwa|Taqwa]] · [[tags/rahmah|Mercy & Forgiveness]]
@@ -82,7 +84,7 @@ Son of Zakariyya, named by Allah before his birth — a unique honor. Given wisd
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[21_90|21:90]] <span lang="en">So We responded to him, and We gave to him John, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear, and they were to Us humbly submissive</span>
+- [[21_90|21:90]] <span class="named">Named</span> <span lang="en">So We responded to him, and We gave to him John, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear, and they were to Us humbly submissive</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/story_yahya|Prophet Yahya]] · [[tags/dua|Dua]] · [[tags/hope_raja|Hope & Raja]] · [[tags/kibr|Arrogance & Humility]]
 
 <!-- GENERATED:END -->

@@ -56,6 +56,8 @@ Described as a servant of Allah 'upon whom We had bestowed mercy from Ourselves 
 
 ## Mentioned in Quran
 
+None of these ayaat names Al-Khidr in the Arabic.
+
 ### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">18 <span class="unit">ayaat</span></span>
 
 - [[18_65|18:65]] <span lang="en">And they found a servant from among Our servants to whom we had given mercy from us and had taught him from Us a [certain] knowledge</span>

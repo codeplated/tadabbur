@@ -55,6 +55,8 @@ Created as a companion for Adam. Together they lived in Jannah. Iblis deceived t
 
 ## Mentioned in Quran
 
+None of these ayaat names Hawwa in the Arabic.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[2_35|2:35]] <span lang="en">And We said, "O Adam, dwell, you and your wife, in Paradise and eat therefrom in [ease and] abundance from wherever you will. But do not approach this tree, lest you be among the wrongdoers</span>

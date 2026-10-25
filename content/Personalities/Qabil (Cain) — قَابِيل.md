@@ -57,6 +57,8 @@ Son of Adam whose sacrifice was not accepted while his brother's was. Instead of
 
 ## Mentioned in Quran
 
+None of these ayaat names Qabil in the Arabic.
+
 ### <span class="num">5</span> The Table Spread <span lang="ar">المائدة</span> <span class="count">6 <span class="unit">ayaat</span></span>
 
 - [[5_27|5:27]] <span lang="en">And recite to them the story of Adam's two sons, in truth, when they both offered a sacrifice [to Allah], and it was accepted from one of them but was not accepted from the other. Said [the latter], "I will surely kill you." Said [the former], "Indeed, Allah only accepts from the righteous [who fear Him]</span>
