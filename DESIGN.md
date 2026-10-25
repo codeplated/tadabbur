@@ -342,7 +342,8 @@ it is.
 - **Details switch:** a checkbox and its label, Entry size.
 - **Personalities' numbers:** one pair per figure, named/not named
   (131/311): named in Soft Ink, the slash and not named in Faded Ink Strong,
-  the pair set to the row's right edge as a single count is. No heading; the
+  the pair set to the row's right edge as a single count is, in a column as
+  wide as the widest pair so the Arabic names stand in line. No heading; the
   page's first paragraph says what the pair means.
 
 ### Menu

@@ -840,10 +840,15 @@ article.index-page {
     grid-template-columns: minmax(0, 1fr) auto auto;
   }
 
+  // Every pair takes the width of the widest, 131/311 (seven digits and
+  // slash, and the slash's room), and ends at the right edge: so the Arabic
+  // names before it stand in line down a column, as they did beside a single
+  // count of fixed width.
   .counts {
     display: grid;
     grid-template-columns: repeat(3, auto);
     justify-content: end;
+    min-width: calc(7ch + 0.24em);
     color: var(--ti-faded);
     font-size: 0.8rem;
     font-variant-numeric: tabular-nums;
