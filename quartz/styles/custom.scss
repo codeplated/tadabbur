@@ -851,6 +851,61 @@ article.index-page {
     text-align: right;
   }
 
+  // Personalities: two numbers on a line, Named and Not named, as the switch
+  // on a figure's page has them, each in a column of fixed width under its
+  // own heading (.ti-heads, from indexPage.inline.ts). The fixed widths are
+  // what keep a heading over its numbers in every row. Named, which "Most
+  // Named" sorts by, is a shade stronger, and so is its heading.
+  // Both 2.6rem: "Not named" takes two lines in its heading rather than a
+  // wider column in all 79 rows, which left fifteen names on two lines.
+  --ti-named: 2.6rem;
+  --ti-not-named: 2.6rem;
+
+  li:has(> .not-named):has(> span[lang]) {
+    grid-template-columns: minmax(0, 1fr) auto var(--ti-named) var(--ti-not-named);
+    column-gap: 0.5rem;
+  }
+
+  li:has(> .not-named) > .count:not(.not-named) {
+    color: var(--darkgray);
+  }
+
+  // With the browser's text doubled the name's column is narrow; a word
+  // wider than it ("(Abraham)") breaks rather than running under a number.
+  li:has(> .not-named) > a.internal {
+    overflow-wrap: anywhere;
+  }
+
+  .ti-heads {
+    display: grid;
+    // As many headings as the index has columns, at the columns' widths: the
+    // same sum the index's `columns: 18.5rem` and its gap make. The ones that
+    // do not fit wrap to a second row, which has no height.
+    grid-template-columns: repeat(auto-fill, minmax(min(var(--ti-column, 18.5rem), 100%), 1fr));
+    grid-template-rows: auto;
+    grid-auto-rows: 0;
+    column-gap: 3rem;
+    overflow: hidden;
+  }
+
+  .ti-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--ti-named) var(--ti-not-named);
+    align-items: end;
+    gap: 0 0.5rem;
+    padding: 0.4rem 0 0.25rem;
+    border-bottom: 1px solid var(--lightgray);
+    color: var(--ti-faded);
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: right;
+
+    span:nth-child(2) {
+      color: var(--darkgray);
+    }
+  }
+
   // "ayaat" after each number is for a screen reader and for Obsidian; on the
   // page the closing note says what the numbers are.
   .unit {
@@ -1142,7 +1197,7 @@ article.index-page {
   // ── The index ───────────────────────────────────────────────────────────
   .ti-index {
     container-type: inline-size;
-    columns: 18.5rem;
+    columns: var(--ti-column, 18.5rem);
     column-gap: 3rem;
     margin-top: 1.5rem;
   }
@@ -1176,6 +1231,19 @@ article.index-page {
     li > .count {
       grid-row: 1;
       grid-column: -2;
+    }
+
+    // Two numbers keep their columns; the other name goes under, as above.
+    li:has(> .not-named):has(> span[lang]) {
+      grid-template-columns: minmax(0, 1fr) var(--ti-named) var(--ti-not-named);
+    }
+
+    .ti-ranked li:has(> .not-named):has(> span[lang]) {
+      grid-template-columns: auto minmax(0, 1fr) var(--ti-named) var(--ti-not-named);
+    }
+
+    li:has(> .not-named) > .count:not(.not-named) {
+      grid-column: -3;
     }
   }
 
@@ -1243,6 +1311,21 @@ article.index-page {
 
     .ti-group > summary {
       display: none;
+    }
+
+    // One heading per column, over the whole width of the index.
+    .ti-heads {
+      column-span: all;
+    }
+
+    // Personalities ranked: a rank, a name, its Arabic and two numbers. At
+    // the usual 18.5rem a name had 8rem and one in four took two lines.
+    &:has(.not-named) {
+      --ti-column: 23rem;
+    }
+
+    li:has(> .not-named):has(> span[lang]) {
+      grid-template-columns: 1.8rem minmax(0, 1fr) auto var(--ti-named) var(--ti-not-named);
     }
 
     ol {

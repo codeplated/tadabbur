@@ -340,6 +340,11 @@ it is.
   is filled Ink Teal with Parchment text; hover is Olive Leaf text. Four
   buttons sit two by two on a phone.
 - **Details switch:** a checkbox and its label, Entry size.
+- **Personalities' two numbers:** Named (Soft Ink) and Not named (Faded Ink
+  Strong), each in a 2.6rem column, under a small heading row in the same two
+  shades at the top of each group and of each column of Most Named. "Not
+  named" takes two lines in its heading. Most Named runs in columns of at
+  least 23rem, so a name keeps to one line.
 
 ### Menu
 
