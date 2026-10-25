@@ -343,6 +343,14 @@ Existing patches:
   slowed 4 times. The script is one minified line inside a
   template literal, twice (see above), so the patch file is large; an edit to it
   must not add a backtick, `${` or a backslash.
+- `@quartz-community+canvas-page+1.0.0.patch` — a canvas that embeds an
+  index page (the Opener's canvas embeds `Personalities/index.md`) had every
+  link inside the embed broken: 154 on that page, the site's only broken
+  internal links (2026-10-25). The plugin rebases an embed's links as the
+  canvas's path to the root + `simplifySlug(embedded page)` + `..` + link,
+  and `simplifySlug` drops a trailing `index`, so the `..` stepped one folder
+  too far. The patch uses the page's own slug, unsimplified. Embedded notes
+  that are not index pages come out as before.
 
 ### Local changes to Quartz core
 

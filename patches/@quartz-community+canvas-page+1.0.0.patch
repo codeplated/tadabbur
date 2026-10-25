@@ -1,0 +1,32 @@
+diff --git a/node_modules/@quartz-community/canvas-page/dist/components/index.js b/node_modules/@quartz-community/canvas-page/dist/components/index.js
+index d034a91..f2df187 100644
+--- a/node_modules/@quartz-community/canvas-page/dist/components/index.js
++++ b/node_modules/@quartz-community/canvas-page/dist/components/index.js
+@@ -98,7 +98,10 @@ function _rebaseHastElement(el, attr, curBase, newBase) {
+   if (value === void 0 || value === null) return;
+   const href = String(value);
+   if (!isRelativeURL(href)) return;
+-  el.properties[attr] = joinSegments(resolveRelative(curBase, newBase), "..", href);
++  // The embedded page's own slug, not simplified: for an index page
++  // (personalities/index) simplifySlug drops "index", and the ".." then
++  // stepped one folder above the page's links. Patched for Tadabbur.
++  el.properties[attr] = joinSegments(pathToRoot(curBase), newBase, "..", href);
+ }
+ function _sluggify(s2) {
+   return slugifyPath(s2);
+diff --git a/node_modules/@quartz-community/canvas-page/dist/index.js b/node_modules/@quartz-community/canvas-page/dist/index.js
+index 047751b..5781d4e 100644
+--- a/node_modules/@quartz-community/canvas-page/dist/index.js
++++ b/node_modules/@quartz-community/canvas-page/dist/index.js
+@@ -101,7 +101,10 @@ function _rebaseHastElement(el, attr, curBase, newBase) {
+   if (value === void 0 || value === null) return;
+   const href = String(value);
+   if (!isRelativeURL(href)) return;
+-  el.properties[attr] = joinSegments(resolveRelative(curBase, newBase), "..", href);
++  // The embedded page's own slug, not simplified: for an index page
++  // (personalities/index) simplifySlug drops "index", and the ".." then
++  // stepped one folder above the page's links. Patched for Tadabbur.
++  el.properties[attr] = joinSegments(pathToRoot(curBase), newBase, "..", href);
+ }
+ function _sluggify(s2) {
+   return slugifyPath(s2);
