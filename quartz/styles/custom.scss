@@ -2247,11 +2247,18 @@ dialog.settings {
   }
 }
 
-// Search covers the whole screen on a phone, the bar included; the feedback
-// button, drawn in a layer above the bar, goes too.
+// Search covers the whole screen on a phone, the bar included, and blurs what
+// is under it. To lift the overlay out of the left sidebar's layer, the search
+// plugin sets that sidebar's z-index to 9999 while it is open, which puts the
+// thumb bar's background over the feedback button: the button was gone, and
+// the bar showed a gap where it had been. It stays in its place over the bar,
+// blurred as the overlay blurs the other three places, and lets taps through
+// to the overlay as they do. The nudge goes with it.
 @media all and ($mobile) {
-  html:has(.search-container.active) #fb-btn {
-    visibility: hidden;
+  html:has(.search-container.active) :is(#fb-btn, #fb-nudge) {
+    z-index: 10000;
+    filter: blur(4px);
+    pointer-events: none;
   }
 }
 
