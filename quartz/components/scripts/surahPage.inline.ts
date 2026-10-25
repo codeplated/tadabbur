@@ -8,43 +8,30 @@
 //     anywhere), switches that show or hide each language and the themes, and
 //     the number of the ayah being read. Below a desktop's width it stays
 //     under the top of the screen; on a desktop it sits in the panel, which
-//     stays in view. The switches are kept in this browser for every surah;
+//     stays in view. The switches are a shortcut to the Show setting
+//     (settings.ts), so they and the Settings panel always agree;
 //   - every ayah a way to its own page: a click anywhere on it that is not a
 //     link or a selection opens it, as its number does.
 //
 // Without it the page is still the whole surah, every number a link.
 
 import { go, loadSurahs, resolve, Surah } from "./ayahRef"
+import { get, set, setting } from "./settings"
 
-const PARTS = [
-  { key: "ar", label: "Arabic", text: true },
-  { key: "en", label: "English", text: true },
-  { key: "ur", label: "Urdu", text: true },
-  { key: "themes", label: "Themes", text: false },
-] as const
+// What can be shown, and which of it is text: one language always stays.
+const SHOW = setting("show")
+const PARTS = SHOW.options.map((option) => ({
+  key: option.value,
+  label: option.label,
+  text: SHOW.keepOne!.includes(option.value),
+}))
 
-const SHOWN = "tadabbur:surah-show"
 const DESKTOP = "(min-width: 1200px)"
 
 const ICON = {
   go: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
   top: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
   show: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="17" cy="6" r="2"/><circle cx="14" cy="18" r="2"/></svg>',
-}
-
-// Storage can be refused (private browsing); the page then forgets.
-function readShown(): Set<string> {
-  try {
-    const saved = localStorage.getItem(SHOWN)
-    if (saved !== null) return new Set(saved.split(",").filter(Boolean))
-  } catch {}
-  return new Set(PARTS.map((part) => part.key))
-}
-
-function writeShown(shown: Set<string>) {
-  try {
-    localStorage.setItem(SHOWN, [...shown].join(","))
-  } catch {}
 }
 
 document.addEventListener("nav", () => {
@@ -71,7 +58,7 @@ document.addEventListener("nav", () => {
   ;(line ?? heading).after(aside)
 
   // ── Show and hide ───────────────────────────────────────────────────────
-  const shown = readShown()
+  let shown = new Set(get("show"))
   const show = document.createElement("div")
   show.className = "sp-show"
   show.id = "sp-show"
@@ -82,9 +69,8 @@ document.addEventListener("nav", () => {
   ).join("")
   const switches = [...show.querySelectorAll<HTMLButtonElement>("button")]
 
+  // get() keeps one language on: a surah with no text is a column of numbers.
   function applyShown() {
-    // One language always stays: a surah with no text is a column of numbers.
-    if (!PARTS.some((part) => part.text && shown.has(part.key))) shown.add("ar")
     for (const part of PARTS) article!.classList.toggle(`sp-no-${part.key}`, !shown.has(part.key))
     const languages = PARTS.filter((part) => part.text && shown.has(part.key)).length
     for (const button of switches) {
@@ -100,12 +86,21 @@ document.addEventListener("nav", () => {
     const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button[data-part]")
     if (!button || button.disabled) return
     const key = button.dataset.part!
-    if (shown.has(key)) shown.delete(key)
-    else shown.add(key)
-    writeShown(shown)
-    applyShown()
+    const next = new Set(shown)
+    if (next.has(key)) next.delete(key)
+    else next.add(key)
+    set("show", [...next])
   }
   show.addEventListener("click", onSwitch)
+
+  // A change here, in the Settings panel or in another tab.
+  const onSetting = (event: Event) => {
+    const { key, values } = (event as CustomEvent<{ key: string; values: string[] }>).detail
+    if (key !== "show") return
+    shown = new Set(values)
+    applyShown()
+  }
+  document.addEventListener("settingchange", onSetting)
 
   // ── The controls: go to an ayah, what to show, where the reader is ────────
   const bar = document.createElement("div")
@@ -263,6 +258,7 @@ document.addEventListener("nav", () => {
     window.removeEventListener("resize", onScroll)
     desktop.removeEventListener("change", place)
     show.removeEventListener("click", onSwitch)
+    document.removeEventListener("settingchange", onSetting)
     showToggle.removeEventListener("click", onShowToggle)
     document.removeEventListener("click", onOutside)
     document.removeEventListener("keydown", onEscape)

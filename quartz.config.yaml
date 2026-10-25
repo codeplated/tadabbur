@@ -11,7 +11,7 @@ configuration:
     - "**/.obsidian"
     - "**/attachments/audio/**" # audio is served from cdn.islamic.app
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: local # every font is in quartz/static/fonts (quartz/styles/fonts.scss)
     cdnCaching: true
     typography:
       header:
@@ -96,7 +96,7 @@ plugins:
   - source: "@quartz-community/quartz-fonts"
     enabled: true
     options:
-      fontOrigin: local # theme.typography + Head.tsx already load the Google Fonts
+      fontOrigin: local # fonts.scss declares them; nothing is fetched from Google
       header: '"Lora", "Scheherazade New", Georgia, "Noto Emoji", serif'
       body: '"Literata", "Scheherazade New", Georgia, "Noto Emoji", serif'
       code: '"IBM Plex Mono", ui-monospace, "Noto Emoji", monospace'
@@ -174,13 +174,6 @@ plugins:
     layout:
       position: left
       priority: 10
-
-  - source: "@quartz-community/darkmode"
-    enabled: true
-    layout:
-      position: left
-      priority: 30
-      group: toolbar
 
   - source: "@quartz-community/breadcrumbs"
     enabled: true

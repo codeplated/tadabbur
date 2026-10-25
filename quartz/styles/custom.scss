@@ -1,5 +1,6 @@
 @use "sass:map";
 @use "./variables.scss" as *;
+@use "./fonts.scss";
 
 // put your custom CSS here!
 
@@ -133,8 +134,11 @@ ul.toc-content > li > a.in-view {
   }
 }
 
-.darkmode:hover svg {
-  fill: var(--tertiary) !important;
+.settings-btn:hover,
+.settings-btn[aria-expanded="true"],
+.settings-close:hover,
+.settings-options label:not(:has(input:checked)):hover {
+  color: var(--tertiary);
 }
 
 .toc-header:hover {
@@ -303,7 +307,8 @@ article {
 
 // The ScriptLang transformer tags Arabic-script text as lang="ar" or
 // lang="ur" on every page. Anything it can't reach (sidebar, page title,
-// search) falls back from the Latin fonts to the Arabic font.
+// search) falls back from the Latin fonts to the Arabic font. The fonts
+// themselves are in fonts.scss.
 :root {
   // "Noto Emoji" is the monochrome cut, and it holds no Latin or Arabic
   // glyphs, so sitting last it only catches what the text fonts lack: an
@@ -1468,7 +1473,7 @@ article.index-page {
   }
 
   // The toolbar group grows its search slot by inline style, which would leave
-  // a gap between the search and theme icons once the button is icon-sized.
+  // a gap between the search and settings icons once the button is icon-sized.
   .sidebar.left > .flex-component > div {
     flex: 0 0 auto !important;
   }
@@ -1503,17 +1508,6 @@ article.index-page {
 // Every control in the bar gets a finger-sized box. The icons stay 20px; it is
 // the hit area that grows.
 @media (hover: none) {
-  .darkmode {
-    width: var(--tap-target);
-    height: var(--tap-target);
-  }
-
-  .darkmode svg {
-    top: 50%;
-    left: 50%;
-    translate: -50% -50%;
-  }
-
   // The tablet sidebar keeps the full-width search button and the table of
   // contents fold header; both were around 20–32px tall.
   .search > .search-button {
@@ -1828,16 +1822,243 @@ article.index-page {
   }
 }
 
+// ── Settings ─────────────────────────────────────────────────────────────────
+// The button beside Search and the panel it opens (Settings.tsx, drawn from
+// scripts/settings.ts). Its options look as the surah page's Show switches
+// do: they are the same choices.
+
+// The browser's own parts (scrollbars, form controls) follow the theme. The
+// darkmode plugin set this until the Theme setting replaced it.
+:root[saved-theme="dark"] {
+  color-scheme: dark;
+}
+
+:root[saved-theme="light"] {
+  color-scheme: light;
+}
+
+.settings-btn {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--darkgray);
+  cursor: pointer;
+
+  &[hidden] {
+    display: none;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+// The word is for the phone's thumb bar; beside Search the gear stands alone.
+.settings-word {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+// Under the button (its script sets top and left); a sheet on a phone.
+dialog.settings {
+  position: fixed;
+  inset: auto;
+  box-sizing: border-box;
+  width: min(22rem, calc(100vw - 2rem));
+  // The browser's own max-width for a modal dialog would keep the phone's
+  // sheet 38px short of the screen's edge; the width above already bounds it.
+  max-width: none;
+  max-height: calc(100dvh - 2rem);
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid var(--lightgray);
+  border-top: 3px solid var(--tertiary);
+  border-radius: 14px;
+  background: var(--light);
+  color: var(--darkgray);
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.06),
+    0 16px 40px rgba(0, 0, 0, 0.16);
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.2);
+  }
+
+  button:focus-visible {
+    outline: 2px solid var(--tertiary);
+    outline-offset: 2px;
+  }
+}
+
+.settings-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 0.6rem 0 1.1rem;
+
+  h2 {
+    margin: 0;
+    color: var(--dark);
+    font-family: var(--headerFont);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+}
+
+.settings-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--gray);
+  cursor: pointer;
+
+  svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+  }
+}
+
+.settings-form {
+  padding: 0.5rem 1.1rem 1.1rem;
+
+  section + section {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--lightgray);
+  }
+
+  h3 {
+    margin: 0 0 0.6rem;
+    color: var(--gray);
+    font-family: var(--bodyFont);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+
+    & + fieldset {
+      margin-top: 0.85rem;
+    }
+  }
+
+  legend {
+    margin-bottom: 0.4rem;
+    padding: 0;
+    color: var(--dark);
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+}
+
+// One row of choices, the chosen ones filled. The inputs stay real radios and
+// checkboxes for the keyboard and a screen reader; they lie unseen over their
+// labels.
+.settings-options {
+  display: flex;
+  overflow: hidden;
+  border: 1px solid var(--gray);
+  border-radius: var(--radius);
+
+  label {
+    position: relative;
+    display: grid;
+    flex: 1 1 0;
+    place-items: center;
+    min-width: 0;
+    min-height: 2.5rem;
+    padding: 0 0.4rem;
+    color: var(--darkgray);
+    font-family: var(--bodyFont);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+
+    & + label {
+      border-left: 1px solid var(--gray);
+    }
+
+    &:has(input:checked) {
+      background: var(--secondary);
+      color: var(--light);
+    }
+
+    // The last language left stays on, and looks it.
+    &:has(input:disabled) {
+      cursor: default;
+    }
+
+    // Inside the frame, which clips anything outside it.
+    &:has(input:focus-visible) {
+      outline: 2px solid var(--tertiary);
+      outline-offset: -3px;
+    }
+  }
+
+  input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: inherit;
+  }
+}
+
+// Fingers: the button, the close and every choice are full targets.
+@media (hover: none) {
+  .settings-btn,
+  .settings-close {
+    width: var(--tap-target);
+    height: var(--tap-target);
+  }
+
+  .settings-options label {
+    min-height: var(--tap-target);
+  }
+}
+
 // ── The phone's thumb bar ───────────────────────────────────────────────────
 // On a phone the controls live along the foot of the screen, where a thumb
-// is, and stay there: Menu, Search, Feedback, Theme, each an icon over its
+// is, and stay there: Menu, Search, Feedback, Settings, each an icon over its
 // word. They were a row at the top left of the page, the farthest corner from
 // the thumb, and scrolled away with it. The top keeps the logo and the name.
 //
 // The four are the same elements as on a wider screen (the menu button, the
-// search plugin, Feedback.tsx's button, the theme switch), each fixed to a
+// search plugin, Feedback.tsx's button, the Settings button), each fixed to a
 // quarter of the bar; the bar itself is the left sidebar's ::after. The menu
-// opens as a sheet that rises from behind the bar.
+// and the settings open as sheets that rise from the bar.
 @media all and ($mobile) {
   body {
     padding-bottom: calc(var(--thumb-bar) + env(safe-area-inset-bottom, 0px));
@@ -1858,7 +2079,7 @@ article.index-page {
 
   .sm-toggle,
   .sidebar.left .search,
-  .sidebar.left .darkmode {
+  .sidebar.left .settings-btn {
     position: fixed;
     bottom: env(safe-area-inset-bottom, 0px);
     z-index: 46;
@@ -1866,7 +2087,7 @@ article.index-page {
     height: var(--thumb-bar);
   }
 
-  // From the right, where a right thumb rests: Menu, Search, Feedback, Theme.
+  // From the right, where a right thumb rests: Menu, Search, Feedback, Settings.
   .sm-toggle {
     left: 75%;
   }
@@ -1877,14 +2098,15 @@ article.index-page {
     z-index: 47;
   }
 
-  .sidebar.left .darkmode {
+  .sidebar.left .settings-btn {
     left: 0;
     margin: 0;
   }
 
   // Icon over word, in all four.
   .sm-toggle,
-  .sidebar.left .search > .search-button {
+  .sidebar.left .search > .search-button,
+  .sidebar.left .settings-btn:not([hidden]) {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1903,7 +2125,8 @@ article.index-page {
   }
 
   .sm-toggle svg,
-  .sidebar.left .search > .search-button svg {
+  .sidebar.left .search > .search-button svg,
+  .sidebar.left .settings-btn svg {
     width: 1.4rem;
     min-width: 0;
     height: 1.4rem;
@@ -1926,33 +2149,25 @@ article.index-page {
     }
   }
 
-  // The theme switch draws its sun and moon on top of each other in the
-  // middle of the button; they move up to leave room for the word.
-  .sidebar.left .darkmode {
-    color: var(--darkgray);
+  .sidebar.left .settings-word {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
 
-    // Where the other three put theirs: the icon's middle 23px down the bar,
-    // the word's 43px.
-    svg {
-      top: calc(50% - 0.45rem);
-      left: 50%;
-      width: 1.4rem;
-      height: 1.4rem;
-      translate: -50% -50%;
-    }
-
-    &::after {
-      content: "Theme";
-      position: absolute;
-      right: 0;
-      bottom: calc(50% - 1.13rem);
-      left: 0;
-      font-family: var(--bodyFont);
-      font-size: 0.7rem;
-      font-weight: 600;
-      line-height: 1;
-      text-align: center;
-    }
+  // The settings sheet rises from the bar, as the menu does. It is a modal
+  // dialog, so it sits over the bar's layer and its backdrop dims the bar too.
+  dialog.settings {
+    top: auto;
+    right: 0;
+    bottom: calc(var(--thumb-bar) + env(safe-area-inset-bottom, 0px));
+    left: 0;
+    width: 100%;
+    max-height: min(80dvh, calc(100dvh - var(--thumb-bar) - 3rem));
+    border-bottom: 0;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
   }
 
   // The sheet: from the bar up to most of the screen, behind the bar while it
