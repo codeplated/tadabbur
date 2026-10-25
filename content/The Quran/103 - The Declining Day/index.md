@@ -38,17 +38,17 @@ The Declining Day · <span lang="ur">زمانہ</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[103_1|1]] <span lang="ar" id="1">وَٱلۡعَصۡرِ</span>
+- [[103_1|1]] <span lang="ar" id="1"><span data-script="madani">وَٱلۡعَصۡرِ</span><span data-script="indopak">وَالْعَصْرِ ۝١ۙ</span></span>
   <span lang="en">By time</span>
   <span lang="ur">زمانے کی قسم</span>
   [[tags/oaths|Divine Oaths]] · [[tags/time|Time]]
-- [[103_2|2]] <span lang="ar" id="2">إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ</span>
+- [[103_2|2]] <span lang="ar" id="2"><span data-script="madani">إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ</span><span data-script="indopak">اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍ ۝٢ۙ</span></span>
   <span lang="en">Indeed, mankind is in loss</span>
   <span lang="ur">انسان درحقیقت بڑے خسارے میں ہے</span>
   [[tags/success_failure|Success & Failure]] · [[tags/dunya|Dunya]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/warnings|Warnings]]
-- [[103_3|3]] <span lang="ar" id="3">إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ</span>
+- [[103_3|3]] <span lang="ar" id="3"><span data-script="madani">إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ</span><span data-script="indopak">اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ࣢ۙ وَتَوَاصَوْا بِالصَّبْرِ ۝٣ࣖ</span></span>
   <span lang="en">Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience</span>
   <span lang="ur">سوائے اُن لوگوں کے جو ایمان لائے، اور نیک اعمال کرتے رہے، اور ایک دوسرے کو حق کی نصیحت اور صبر کی تلقین کرتے رہے</span>
   [[tags/iman|Iman]] · [[tags/sabr|Sabr]] · [[tags/sidq|Sidq]] · [[tags/dawah|Da'wah]] · [[tags/community|Ummah & Brotherhood]] · [[tags/success_failure|Success & Failure]]

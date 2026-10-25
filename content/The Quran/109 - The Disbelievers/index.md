@@ -21,29 +21,29 @@ The Disbelievers · <span lang="ur">کافرین</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[109_1|1]] <span lang="ar" id="1">قُلۡ يَـٰٓأَيُّهَا ٱلۡكَٰفِرُونَ</span>
+- [[109_1|1]] <span lang="ar" id="1"><span data-script="madani">قُلۡ يَـٰٓأَيُّهَا ٱلۡكَٰفِرُونَ</span><span data-script="indopak">قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَ ۝١ۙ</span></span>
   <span lang="en">Say, "O disbelievers</span>
   <span lang="ur">کہہ دو کہ اے کافرو</span>
   [[tags/tawheed|Tawheed]] · [[tags/ikhlas|Ikhlas]] · [[tags/kufr|Kufr]]
-- [[109_2|2]] <span lang="ar" id="2">لَآ أَعۡبُدُ مَا تَعۡبُدُونَ</span>
+- [[109_2|2]] <span lang="ar" id="2"><span data-script="madani">لَآ أَعۡبُدُ مَا تَعۡبُدُونَ</span><span data-script="indopak">لَا͏ٓ اَعْبُدُ مَا تَعْبُدُوْنَ ۝٢ۙ</span></span>
   <span lang="en">I do not worship what you worship</span>
   <span lang="ur">میں اُن کی عبادت نہیں کرتا جن کی عبادت تم کرتے ہو</span>
   [[tags/tawheed|Tawheed]] · [[tags/ikhlas|Ikhlas]] · [[tags/shirk|Shirk]]
-- [[109_3|3]] <span lang="ar" id="3">وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ</span>
+- [[109_3|3]] <span lang="ar" id="3"><span data-script="madani">وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ</span><span data-script="indopak">وَلَا͏ٓ اَنْتُمْ عٰبِدُوْنَ مَا͏ٓ اَعْبُدُ ۝٣ۚ</span></span>
   <span lang="en">Nor are you worshippers of what I worship</span>
   <span lang="ur">اور نہ تم اُس کی عبادت کرنے والے ہو جس کی عبادت میں کرتا ہوں</span>
   [[tags/tawheed|Tawheed]] · [[tags/shirk|Shirk]]
-- [[109_4|4]] <span lang="ar" id="4">وَلَآ أَنَا۠ عَابِدٞ مَّا عَبَدتُّمۡ</span>
+- [[109_4|4]] <span lang="ar" id="4"><span data-script="madani">وَلَآ أَنَا۠ عَابِدٞ مَّا عَبَدتُّمۡ</span><span data-script="indopak">وَلَا͏ٓ اَنَا عَابِدٌ مَّا عَبَدْتُّمْ ۝٤ۙ</span></span>
   <span lang="en">Nor will I be a worshipper of what you worship</span>
   <span lang="ur">اور نہ میں اُن کی عبادت کرنے والا ہوں جن کی عبادت تم نے کی ہے</span>
   [[tags/tawheed|Tawheed]] · [[tags/ikhlas|Ikhlas]] · [[tags/shirk|Shirk]]
-- [[109_5|5]] <span lang="ar" id="5">وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ</span>
+- [[109_5|5]] <span lang="ar" id="5"><span data-script="madani">وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ</span><span data-script="indopak">وَلَا͏ٓ اَنْتُمْ عٰبِدُوْنَ مَا͏ٓ اَعْبُدُ ۝٥ؕ</span></span>
   <span lang="en">Nor will you be worshippers of what I worship</span>
   <span lang="ur">اور نہ تم اُس کی عبادت کرنے والے ہو جس کی عبادت میں کرتا ہوں</span>
   [[tags/tawheed|Tawheed]] · [[tags/shirk|Shirk]]
-- [[109_6|6]] <span lang="ar" id="6">لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ</span>
+- [[109_6|6]] <span lang="ar" id="6"><span data-script="madani">لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ</span><span data-script="indopak">لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ۝٦ࣖ</span></span>
   <span lang="en">For you is your religion, and for me is my religion</span>
   <span lang="ur">تمہارے لیے تمہارا دین ہے اور میرے لیے میرا دین</span>
   [[tags/tawheed|Tawheed]] · [[tags/ikhlas|Ikhlas]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/dawah|Da'wah]]

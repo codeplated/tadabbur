@@ -329,6 +329,20 @@ article {
   font-family: var(--urduFont);
 }
 
+// The Quran text comes in two editions side by side (the generator's
+// mushaf.py): Madani and Indo-Pak. The reader's Script setting shows one
+// (settings.ts sets data-mushaf on <html> before the page is painted); with
+// scripts off it is Madani. Each edition is drawn in the font made for it,
+// and no rule here changes a letter or a mark of either.
+html:not([data-mushaf="indopak"]) [data-script="indopak"],
+html[data-mushaf="indopak"] [data-script="madani"] {
+  display: none;
+}
+
+[data-script="indopak"] {
+  font-family: "DigitalKhatt IndoPak", var(--arabicFont);
+}
+
 // Inline runs inside Latin text. Line-height stays under the block's so one
 // Arabic word doesn't stretch the line it sits on, but Nastaliq needs enough
 // room that a run wrapping onto its own line doesn't collide with the line
@@ -2954,7 +2968,9 @@ article.surah {
 
   // The switches sit in the controls' row where it has room for them, and
   // fold behind a "Show" button where it does not (a phone, a tablet's
-  // column): either way the row stays one row.
+  // column): either way the row stays one row. With Script beside Show the
+  // row needs 54rem (861px measured: the field 283, the switches 472, where
+  // the reader is 82, and the gaps).
   .sp-bar {
     container-type: inline-size;
   }
@@ -2996,30 +3012,39 @@ article.surah {
     }
   }
 
-  .sp-show-wrap > .sp-show {
+  // Folded, the two groups (what to show, which script) stack in a card.
+  .sp-show-wrap > .sp-switches {
     position: absolute;
     top: calc(100% + 0.25rem);
     left: 50%;
     z-index: 6;
     display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
     width: max-content;
+    max-width: calc(100% - 1rem);
+    padding: 0.5rem;
+    border-radius: var(--radius);
     translate: -50% 0;
     background: var(--light);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
   }
 
-  .sp-show-open .sp-show-wrap > .sp-show {
-    display: inline-flex;
+  .sp-show-open .sp-show-wrap > .sp-switches {
+    display: flex;
   }
 
-  @container (min-width: 40rem) {
+  @container (min-width: 54rem) {
     .sp-show-toggle {
       display: none;
     }
 
-    .sp-show-wrap > .sp-show {
+    .sp-show-wrap > .sp-switches {
       position: static;
       display: inline-flex;
+      flex-direction: row;
+      padding: 0;
       translate: none;
       box-shadow: none;
     }
@@ -3398,12 +3423,20 @@ article.surah .sp-aside {
       order: 3;
     }
 
-    .sp-show-wrap > .sp-show {
+    .sp-show-wrap > .sp-switches {
       position: static;
       display: flex;
+      flex-direction: column;
+      align-items: stretch;
       width: auto;
+      max-width: none;
+      padding: 0;
       translate: none;
       box-shadow: none;
+    }
+
+    .sp-show {
+      display: flex;
 
       button {
         flex: 1;

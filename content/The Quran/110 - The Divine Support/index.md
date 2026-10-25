@@ -37,17 +37,17 @@ The Divine Support · <span lang="ur">نصرت</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[110_1|1]] <span lang="ar" id="1">إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ</span>
+- [[110_1|1]] <span lang="ar" id="1"><span data-script="madani">إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ</span><span data-script="indopak">اِذَا جَا࢜ءَ نَصْرُ اللّٰهِ وَالْفَتْحُ ۝١ۙ</span></span>
   <span lang="en">When the victory of Allah has come and the conquest</span>
   <span lang="ur">جب اللہ کی مدد آ جائے اور فتح نصیب ہو جائے</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/glad_tidings|Glad Tidings]]
-- [[110_2|2]] <span lang="ar" id="2">وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجٗا</span>
+- [[110_2|2]] <span lang="ar" id="2"><span data-script="madani">وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجٗا</span><span data-script="indopak">وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًا ۝٢ۙ</span></span>
   <span lang="en">And you see the people entering into the religion of Allah in multitudes</span>
   <span lang="ur">اور (اے نبیؐ) تم دیکھ لو کہ لوگ فوج در فوج اللہ کے دین میں داخل ہو رہے ہیں</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/dawah|Da'wah]] · [[tags/community|Ummah & Brotherhood]] · [[tags/hidayah|Guidance]]
-- [[110_3|3]] <span lang="ar" id="3">فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا</span>
+- [[110_3|3]] <span lang="ar" id="3"><span data-script="madani">فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا</span><span data-script="indopak">فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُؕؔ اِنَّهٗ كَانَ تَوَّابًا ۝٣ࣖ</span></span>
   <span lang="en">Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance</span>
   <span lang="ur">تو اپنے رب کی حمد کے ساتھ اُس کی تسبیح کرو، اور اُس سے مغفرت کی دعا مانگو، بے شک وہ بڑا توبہ قبول کرنے والا ہے</span>
   [[tags/dhikr|Dhikr & Tasbih]] · [[tags/tawbah|Tawbah]] · [[tags/shukr|Shukr]] · [[tags/commands|Direct Commands]]

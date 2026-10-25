@@ -54,105 +54,105 @@ The Sundering · <span lang="ur">پھٹنا</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[84_1|1]] <span lang="ar" id="1">إِذَا ٱلسَّمَآءُ ٱنشَقَّتۡ</span>
+- [[84_1|1]] <span lang="ar" id="1"><span data-script="madani">إِذَا ٱلسَّمَآءُ ٱنشَقَّتۡ</span><span data-script="indopak">اِذَا السَّمَا࢜ءُ انْشَقَّتْ ۝١ۙ</span></span>
   <span lang="en">When the sky has split [open]</span>
   <span lang="ur">جب آسمان پھٹ جائے گا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/nature_signs|Signs in Creation]]
-- [[84_2|2]] <span lang="ar" id="2">وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ</span>
+- [[84_2|2]] <span lang="ar" id="2"><span data-script="madani">وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ</span><span data-script="indopak">وَاَذِنَتْ لِرَبِّهَا وَحُقَّتْ ۝٢ۙ</span></span>
   <span lang="en">And has responded to its Lord and was obligated [to do so]</span>
   <span lang="ur">اور اپنے رب کے فرمان کی تعمیل کرے گا اور اُس کے لیے حق یہی ہے (کہ اپنے رب کا حکم مانے)</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/nature_signs|Signs in Creation]] · [[tags/tawheed|Tawheed]]
-- [[84_3|3]] <span lang="ar" id="3">وَإِذَا ٱلۡأَرۡضُ مُدَّتۡ</span>
+- [[84_3|3]] <span lang="ar" id="3"><span data-script="madani">وَإِذَا ٱلۡأَرۡضُ مُدَّتۡ</span><span data-script="indopak">وَاِذَا الْاَرْضُ مُدَّتْ ۝٣ؕ</span></span>
   <span lang="en">And when the earth has been extended</span>
   <span lang="ur">اور جب زمین پھیلا دی جائے گی</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/nature_signs|Signs in Creation]]
-- [[84_4|4]] <span lang="ar" id="4">وَأَلۡقَتۡ مَا فِيهَا وَتَخَلَّتۡ</span>
+- [[84_4|4]] <span lang="ar" id="4"><span data-script="madani">وَأَلۡقَتۡ مَا فِيهَا وَتَخَلَّتۡ</span><span data-script="indopak">وَاَلْقَتْ مَا فِيْهَا وَتَخَلَّتْ ۝٤ۙ</span></span>
   <span lang="en">And has cast out that within it and relinquished [it]</span>
   <span lang="ur">اور جو کچھ اس کے اندر ہے اُسے باہر پھینک کر خالی ہو جائے گی</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/resurrection|Resurrection]]
-- [[84_5|5]] <span lang="ar" id="5">وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ</span>
+- [[84_5|5]] <span lang="ar" id="5"><span data-script="madani">وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ</span><span data-script="indopak">وَاَذِنَتْ لِرَبِّهَا وَحُقَّتْ ۝٥ؕ</span></span>
   <span lang="en">And has responded to its Lord and was obligated [to do so]</span>
   <span lang="ur">اور اپنے رب کے حکم کی تعمیل کرے گی اور اُس کے لیے حق یہی ہے (کہ اس کی تعمیل کرے)</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tawheed|Tawheed]]
-- [[84_6|6]] <span lang="ar" id="6">يَـٰٓأَيُّهَا ٱلۡإِنسَٰنُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدۡحٗا فَمُلَٰقِيهِ</span>
+- [[84_6|6]] <span lang="ar" id="6"><span data-script="madani">يَـٰٓأَيُّهَا ٱلۡإِنسَٰنُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدۡحٗا فَمُلَٰقِيهِ</span><span data-script="indopak">يٰٓاَيُّهَا الْاِنْسَانُ اِنَّكَ كَادِحٌ اِلٰي رَبِّكَ كَدْحًا فَمُلٰقِيْهِ ۝٦ۚ</span></span>
   <span lang="en">O mankind, indeed you are laboring toward your Lord with [great] exertion and will meet it</span>
   <span lang="ur">اے انسان، تو کشاں کشاں اپنے رب کی طرف چلا جا رہا ہے، اور اُس سے ملنے والا ہے</span>
   [[tags/o_mankind|O Mankind]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/work_ethics|Work & Effort]] · [[tags/death_reminder|Death & the Grave]]
-- [[84_7|7]] <span lang="ar" id="7">فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ</span>
+- [[84_7|7]] <span lang="ar" id="7"><span data-script="madani">فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ</span><span data-script="indopak">فَاَمَّا مَنْ اُوْتِيَ كِتٰبَهٗ بِيَمِيْنِهٖ ۝٧ۙ</span></span>
   <span lang="en">Then as for he who is given his record in his right hand</span>
   <span lang="ur">پھر جس کا نامہ اعمال اُس کے سیدھے ہاتھ میں دیا گیا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/glad_tidings|Glad Tidings]]
-- [[84_8|8]] <span lang="ar" id="8">فَسَوۡفَ يُحَاسَبُ حِسَابٗا يَسِيرٗا</span>
+- [[84_8|8]] <span lang="ar" id="8"><span data-script="madani">فَسَوۡفَ يُحَاسَبُ حِسَابٗا يَسِيرٗا</span><span data-script="indopak">فَسَوْفَ يُحَاسَبُ حِسَابًا يَّسِيْرًا ۝٨ۙ</span></span>
   <span lang="en">He will be judged with an easy account</span>
   <span lang="ur">اُس سے ہلکا حساب لیا جائے گا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/rahmah|Mercy & Forgiveness]]
-- [[84_9|9]] <span lang="ar" id="9">وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورٗا</span>
+- [[84_9|9]] <span lang="ar" id="9"><span data-script="madani">وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورٗا</span><span data-script="indopak">وَّيَنْقَلِبُ اِلٰٓي اَهْلِهٖ مَسْرُوْرًا ۝٩ؕ</span></span>
   <span lang="en">And return to his people in happiness</span>
   <span lang="ur">اور وہ اپنے لوگوں کی طرف خوش خوش پلٹے گا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/jannah|Jannah]] · [[tags/family|Family & Kinship]]
-- [[84_10|10]] <span lang="ar" id="10">وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ وَرَآءَ ظَهۡرِهِۦ</span>
+- [[84_10|10]] <span lang="ar" id="10"><span data-script="madani">وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ وَرَآءَ ظَهۡرِهِۦ</span><span data-script="indopak">وَاَمَّا مَنْ اُوْتِيَ كِتٰبَهٗ وَرَا࢜ءَ ظَهْرِهٖ ۝١٠ۙ</span></span>
   <span lang="en">But as for he who is given his record behind his back</span>
   <span lang="ur">رہا وہ شخص جس کا نامہ اعمال اُس کی پیٹھ کے پیچھے دیا جائے گا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/kufr|Kufr]]
-- [[84_11|11]] <span lang="ar" id="11">فَسَوۡفَ يَدۡعُواْ ثُبُورٗا</span>
+- [[84_11|11]] <span lang="ar" id="11"><span data-script="madani">فَسَوۡفَ يَدۡعُواْ ثُبُورٗا</span><span data-script="indopak">فَسَوْفَ يَدْعُوْا ثُبُوْرًا ۝١١ۙ</span></span>
   <span lang="en">He will cry out for destruction</span>
   <span lang="ur">تو وہ موت کو پکارے گا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/jahannam|Jahannam]]
-- [[84_12|12]] <span lang="ar" id="12">وَيَصۡلَىٰ سَعِيرًا</span>
+- [[84_12|12]] <span lang="ar" id="12"><span data-script="madani">وَيَصۡلَىٰ سَعِيرًا</span><span data-script="indopak">وَّيَصْلٰي سَعِيْرًا ۝١٢ؕ</span></span>
   <span lang="en">And [enter to] burn in a Blaze</span>
   <span lang="ur">اور بھڑکتی ہوئی آگ میں جا پڑے گا</span>
   [[tags/jahannam|Jahannam]]
-- [[84_13|13]] <span lang="ar" id="13">إِنَّهُۥ كَانَ فِيٓ أَهۡلِهِۦ مَسۡرُورًا</span>
+- [[84_13|13]] <span lang="ar" id="13"><span data-script="madani">إِنَّهُۥ كَانَ فِيٓ أَهۡلِهِۦ مَسۡرُورًا</span><span data-script="indopak">اِنَّهٗ كَانَ فِيْٓ اَهْلِهٖ مَسْرُوْرًا ۝١٣ؕ</span></span>
   <span lang="en">Indeed, he had [once] been among his people in happiness</span>
   <span lang="ur">وہ اپنے گھر والوں میں مگن تھا</span>
   [[tags/dunya|Dunya]] · [[tags/kufr|Kufr]]
-- [[84_14|14]] <span lang="ar" id="14">إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ</span>
+- [[84_14|14]] <span lang="ar" id="14"><span data-script="madani">إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ</span><span data-script="indopak">اِنَّهٗ ظَنَّ اَنْ لَّنْ يَّحُوْرَ ۝١٤ۚۛ</span></span>
   <span lang="en">Indeed, he had thought he would never return [to Allah]</span>
   <span lang="ur">اُس نے سمجھا تھا کہ اسے کبھی پلٹنا نہیں ہے</span>
   [[tags/resurrection|Resurrection]] · [[tags/kufr|Kufr]]
-- [[84_15|15]] <span lang="ar" id="15">بَلَىٰٓۚ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرٗا</span>
+- [[84_15|15]] <span lang="ar" id="15"><span data-script="madani">بَلَىٰٓۚ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرٗا</span><span data-script="indopak">بَلٰٓيۚۛ اِنَّ رَبَّهٗ كَانَ بِهٖ بَصِيْرًا ۝١٥ؕ</span></span>
   <span lang="en">But yes! Indeed, his Lord was ever of him, Seeing</span>
   <span lang="ur">پلٹنا کیسے نہ تھا، اُس کا رب اُس کے کرتوت دیکھ رہا تھا</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/taqwa|Taqwa]]
-- [[84_16|16]] <span lang="ar" id="16">فَلَآ أُقۡسِمُ بِٱلشَّفَقِ</span>
+- [[84_16|16]] <span lang="ar" id="16"><span data-script="madani">فَلَآ أُقۡسِمُ بِٱلشَّفَقِ</span><span data-script="indopak">فَلَا͏ٓ اُقْسِمُ بِالشَّفَقِ ۝١٦ۙ</span></span>
   <span lang="en">So I swear by the twilight glow</span>
   <span lang="ur">پس نہیں، میں قسم کھاتا ہوں شفق کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]] · [[tags/time|Time]]
-- [[84_17|17]] <span lang="ar" id="17">وَٱلَّيۡلِ وَمَا وَسَقَ</span>
+- [[84_17|17]] <span lang="ar" id="17"><span data-script="madani">وَٱلَّيۡلِ وَمَا وَسَقَ</span><span data-script="indopak">وَالَّيْلِ وَمَا وَسَقَ ۝١٧ۙ</span></span>
   <span lang="en">And [by] the night and what it envelops</span>
   <span lang="ur">اور رات کی اور جو کچھ وہ سمیٹ لیتی ہے</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]] · [[tags/time|Time]]
-- [[84_18|18]] <span lang="ar" id="18">وَٱلۡقَمَرِ إِذَا ٱتَّسَقَ</span>
+- [[84_18|18]] <span lang="ar" id="18"><span data-script="madani">وَٱلۡقَمَرِ إِذَا ٱتَّسَقَ</span><span data-script="indopak">وَالْقَمَرِ اِذَا اتَّسَقَ ۝١٨ۙ</span></span>
   <span lang="en">And [by] the moon when it becomes full</span>
   <span lang="ur">اور چاند کی جب کہ وہ ماہ کامل ہو جاتا ہے</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[84_19|19]] <span lang="ar" id="19">لَتَرۡكَبُنَّ طَبَقًا عَن طَبَقٖ</span>
+- [[84_19|19]] <span lang="ar" id="19"><span data-script="madani">لَتَرۡكَبُنَّ طَبَقًا عَن طَبَقٖ</span><span data-script="indopak">لَتَرْكَبُنَّ طَبَقًا عَنْ طَبَقٍ ۝١٩ؕ</span></span>
   <span lang="en">[That] you will surely experience state after state</span>
   <span lang="ur">تم کو ضرور درجہ بدرجہ ایک حالت سے دوسری حالت کی طرف گزرتے چلے جانا ہے</span>
   [[tags/trial_test|Trials & Tests]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/human_creation|Creation of Mankind]]
-- [[84_20|20]] <span lang="ar" id="20">فَمَا لَهُمۡ لَا يُؤۡمِنُونَ</span>
+- [[84_20|20]] <span lang="ar" id="20"><span data-script="madani">فَمَا لَهُمۡ لَا يُؤۡمِنُونَ</span><span data-script="indopak">فَمَا لَهُمْ لَا يُو͏ٔ͏ْمِنُوْنَ ۝٢٠ۙ</span></span>
   <span lang="en">So what is [the matter] with them [that] they do not believe</span>
   <span lang="ur">پھر اِن لوگوں کو کیا ہو گیا ہے کہ یہ ایمان نہیں لاتے</span>
   [[tags/kufr|Kufr]] · [[tags/iman|Iman]]
-- [[84_21|21]] <span lang="ar" id="21">وَإِذَا قُرِئَ عَلَيۡهِمُ ٱلۡقُرۡءَانُ لَا يَسۡجُدُونَۤ۩</span>
+- [[84_21|21]] <span lang="ar" id="21"><span data-script="madani">وَإِذَا قُرِئَ عَلَيۡهِمُ ٱلۡقُرۡءَانُ لَا يَسۡجُدُونَۤ۩</span><span data-script="indopak">وَاِذَا قُرِي͏ٔ͏َ عَلَيْهِمُ الْقُرْاٰنُ لَا يَسْجُدُوْنَ ۝٢١ࣛؕ</span></span>
   <span lang="en">And when the Qur'an is recited to them, they do not prostrate [to Allah]</span>
   <span lang="ur">اور جب قرآن اِن کے سامنے پڑھا جاتا ہے تو سجدہ نہیں کرتے؟</span>
   [[tags/sajdah_tilawah|Sajdah Ayaat]] · [[tags/quran_recitation|Tilawah & Tadabbur]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
-- [[84_22|22]] <span lang="ar" id="22">بَلِ ٱلَّذِينَ كَفَرُواْ يُكَذِّبُونَ</span>
+- [[84_22|22]] <span lang="ar" id="22"><span data-script="madani">بَلِ ٱلَّذِينَ كَفَرُواْ يُكَذِّبُونَ</span><span data-script="indopak">بَلِ الَّذِيْنَ كَفَرُوْا يُكَذِّبُوْنَ ۝٢٢ؗۖ</span></span>
   <span lang="en">But those who have disbelieved deny</span>
   <span lang="ur">بلکہ یہ منکرین تو الٹا جھٹلاتے ہیں</span>
   [[tags/kufr|Kufr]] · [[tags/revelation|Revelation]]
-- [[84_23|23]] <span lang="ar" id="23">وَٱللَّهُ أَعۡلَمُ بِمَا يُوعُونَ</span>
+- [[84_23|23]] <span lang="ar" id="23"><span data-script="madani">وَٱللَّهُ أَعۡلَمُ بِمَا يُوعُونَ</span><span data-script="indopak">وَاللّٰهُ اَعْلَمُ بِمَا يُوْعُوْنَ ۝٢٣ؗۖ</span></span>
   <span lang="en">And Allah is most knowing of what they keep within themselves</span>
   <span lang="ur">حالانکہ جو کچھ یہ (اپنے نامہ اعمال میں) جمع کر رہے ہیں اللہ اُسے خوب جانتا ہے</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/kufr|Kufr]]
-- [[84_24|24]] <span lang="ar" id="24">فَبَشِّرۡهُم بِعَذَابٍ أَلِيمٍ</span>
+- [[84_24|24]] <span lang="ar" id="24"><span data-script="madani">فَبَشِّرۡهُم بِعَذَابٍ أَلِيمٍ</span><span data-script="indopak">فَبَشِّرْهُمْ بِعَذَابٍ اَلِيْمٍ ۝٢٤ۙ</span></span>
   <span lang="en">So give them tidings of a painful punishment</span>
   <span lang="ur">لہٰذا اِن کو دردناک عذاب کی بشارت دے دو</span>
   [[tags/warnings|Warnings]] · [[tags/kufr|Kufr]]
-- [[84_25|25]] <span lang="ar" id="25">إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ لَهُمۡ أَجۡرٌ غَيۡرُ مَمۡنُونِۭ</span>
+- [[84_25|25]] <span lang="ar" id="25"><span data-script="madani">إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ لَهُمۡ أَجۡرٌ غَيۡرُ مَمۡنُونِۭ</span><span data-script="indopak">اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ اَجْرٌ غَيْرُ مَمْنُوْنٍ ۝٢٥ࣖ</span></span>
   <span lang="en">Except for those who believe and do righteous deeds. For them is a reward uninterrupted</span>
   <span lang="ur">البتہ جو لوگ ایمان لے آئے ہیں اور جنہوں نے نیک عمل کیے ہیں ان کے لیے کبھی ختم نہ ہونے والا اجر ہے</span>
   [[tags/iman|Iman]] · [[tags/jannah|Jannah]] · [[tags/glad_tidings|Glad Tidings]]

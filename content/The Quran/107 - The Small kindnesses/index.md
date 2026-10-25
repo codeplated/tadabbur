@@ -39,33 +39,33 @@ The Small kindnesses · <span lang="ur">تھوڑی سی چیز</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[107_1|1]] <span lang="ar" id="1">أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ</span>
+- [[107_1|1]] <span lang="ar" id="1"><span data-script="madani">أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ</span><span data-script="indopak">اَرَءَيْتَ الَّذِيْ يُكَذِّبُ بِالدِّيْنِ ۝١ؕ</span></span>
   <span lang="en">Have you seen the one who denies the Recompense</span>
   <span lang="ur">تم نے دیکھا اُس شخص کو جو آخرت کی جزا و سزا کو جھٹلاتا ہے؟</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/kufr|Kufr]]
-- [[107_2|2]] <span lang="ar" id="2">فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ</span>
+- [[107_2|2]] <span lang="ar" id="2"><span data-script="madani">فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ</span><span data-script="indopak">فَذٰلِكَ الَّذِيْ يَدُعُّ الْيَتِيْمَ ۝٢ۙ</span></span>
   <span lang="en">For that is the one who drives away the orphan</span>
   <span lang="ur">وہی تو ہے جو یتیم کو دھکے دیتا ہے</span>
   [[tags/orphans|Orphans & the Vulnerable]] · [[tags/oppression|Oppression]] · [[tags/kufr|Kufr]]
-- [[107_3|3]] <span lang="ar" id="3">وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</span>
+- [[107_3|3]] <span lang="ar" id="3"><span data-script="madani">وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</span><span data-script="indopak">وَلَا يَحُضُّ عَلٰي طَعَامِ الْمِسْكِيْنِ ۝٣ؕ</span></span>
   <span lang="en">And does not encourage the feeding of the poor</span>
   <span lang="ur">اور مسکین کو کھانا دینے پر نہیں اکساتا</span>
   [[tags/social_justice|Social Justice]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/kufr|Kufr]]
-- [[107_4|4]] <span lang="ar" id="4">فَوَيۡلٞ لِّلۡمُصَلِّينَ</span>
+- [[107_4|4]] <span lang="ar" id="4"><span data-script="madani">فَوَيۡلٞ لِّلۡمُصَلِّينَ</span><span data-script="indopak">فَوَيْلٌ لِّلْمُصَلِّيْنَ ۝٤ۙ</span></span>
   <span lang="en">So woe to those who pray</span>
   <span lang="ur">پھر تباہی ہے اُن نماز پڑھنے والوں کے لیے</span>
   [[tags/salah|Salah]] · [[tags/nifaq|Nifaq]] · [[tags/warnings|Warnings]]
-- [[107_5|5]] <span lang="ar" id="5">ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ</span>
+- [[107_5|5]] <span lang="ar" id="5"><span data-script="madani">ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ</span><span data-script="indopak">الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَ ۝٥ۙ</span></span>
   <span lang="en">[But] who are heedless of their prayer</span>
   <span lang="ur">جو اپنی نماز سے غفلت برتتے ہیں</span>
   [[tags/salah|Salah]] · [[tags/nifaq|Nifaq]] · [[tags/dunya|Dunya]]
-- [[107_6|6]] <span lang="ar" id="6">ٱلَّذِينَ هُمۡ يُرَآءُونَ</span>
+- [[107_6|6]] <span lang="ar" id="6"><span data-script="madani">ٱلَّذِينَ هُمۡ يُرَآءُونَ</span><span data-script="indopak">الَّذِيْنَ هُمْ يُرَا࢜ءُوْنَ ۝٦ۙ</span></span>
   <span lang="en">Those who make show [of their deeds]</span>
   <span lang="ur">جو ریا کاری کرتے ہیں</span>
   [[tags/ikhlas|Ikhlas]] · [[tags/nifaq|Nifaq]] · [[tags/salah|Salah]]
-- [[107_7|7]] <span lang="ar" id="7">وَيَمۡنَعُونَ ٱلۡمَاعُونَ</span>
+- [[107_7|7]] <span lang="ar" id="7"><span data-script="madani">وَيَمۡنَعُونَ ٱلۡمَاعُونَ</span><span data-script="indopak">وَيَمْنَعُوْنَ الْمَاعُوْنَ ۝٧ࣖ</span></span>
   <span lang="en">And withhold [simple] assistance</span>
   <span lang="ur">اور معمولی ضرورت کی چیزیں (لوگوں کو) دینے سے گریز کرتے ہیں</span>
   [[tags/social_justice|Social Justice]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/ihsan|Ihsan]]

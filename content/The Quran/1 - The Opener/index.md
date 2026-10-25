@@ -39,31 +39,31 @@ The Opener · <span lang="ur">کھولنے والی</span>
 
 ## Ayaat
 
-- [[1_1|1]] <span lang="ar" id="1">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span>
+- [[1_1|1]] <span lang="ar" id="1"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></span>
   <span lang="en">In the name of Allah, the Entirely Merciful, the Especially Merciful</span>
   <span lang="ur">اللہ کے نام سے جو رحمان و رحیم ہے</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/dhikr|Dhikr & Tasbih]]
-- [[1_2|2]] <span lang="ar" id="2">ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ</span>
+- [[1_2|2]] <span lang="ar" id="2"><span data-script="madani">ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ</span><span data-script="indopak">اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَ ۝١ۙ</span></span>
   <span lang="en">[All] praise is [due] to Allah, Lord of the worlds</span>
   <span lang="ur">تعریف اللہ ہی کے لیے ہے جو تمام کائنات کا رب ہے</span>
   [[tags/shukr|Shukr]] · [[tags/tawheed|Tawheed]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/asma_ul_husna|Asma ul Husna]]
-- [[1_3|3]] <span lang="ar" id="3">ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span>
+- [[1_3|3]] <span lang="ar" id="3"><span data-script="madani">ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">الرَّحْمٰنِ الرَّحِيْمِ ۝٢ۙ</span></span>
   <span lang="en">The Entirely Merciful, the Especially Merciful</span>
   <span lang="ur">رحمان اور رحیم ہے</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/hope_raja|Hope & Raja]]
-- [[1_4|4]] <span lang="ar" id="4">مَٰلِكِ يَوۡمِ ٱلدِّينِ</span>
+- [[1_4|4]] <span lang="ar" id="4"><span data-script="madani">مَٰلِكِ يَوۡمِ ٱلدِّينِ</span><span data-script="indopak">مٰلِكِ يَوْمِ الدِّيْنِ ۝٣ؕ</span></span>
   <span lang="en">Sovereign of the Day of Recompense</span>
   <span lang="ur">روز جزا کا مالک ہے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]]
-- [[1_5|5]] <span lang="ar" id="5">إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ</span>
+- [[1_5|5]] <span lang="ar" id="5"><span data-script="madani">إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ</span><span data-script="indopak">اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُ ۝٤ؕ</span></span>
   <span lang="en">It is You we worship and You we ask for help</span>
   <span lang="ur">ہم تیری ہی عبادت کرتے ہیں اور تجھی سے مدد مانگتے ہیں</span>
   [[tags/tawheed|Tawheed]] · [[tags/ikhlas|Ikhlas]] · [[tags/tawakkul|Tawakkul]] · [[tags/dua|Dua]]
-- [[1_6|6]] <span lang="ar" id="6">ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ</span>
+- [[1_6|6]] <span lang="ar" id="6"><span data-script="madani">ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ</span><span data-script="indopak">اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ ۝٥ۙ</span></span>
   <span lang="en">Guide us to the straight path</span>
   <span lang="ur">ہمیں سیدھا راستہ دکھا</span>
   [[tags/dua|Dua]] · [[tags/hidayah|Guidance]]
-- [[1_7|7]] <span lang="ar" id="7">صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ</span>
+- [[1_7|7]] <span lang="ar" id="7"><span data-script="madani">صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ</span><span data-script="indopak">صِرَاطَ الَّذِيْنَ اَنْعَمْتَ عَلَيْهِمْ‮٦࣢ۙ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّا࢜لِّيْنَ ۝٧ࣖ</span></span>
   <span lang="en">The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray</span>
   <span lang="ur">اُن لوگوں کا راستہ جن پر تو نے انعام فرمایا، جو معتوب نہیں ہوئے، جو بھٹکے ہوئے نہیں ہیں</span>
   [[tags/hidayah|Guidance]] · [[tags/dua|Dua]] · [[tags/history_lessons|Lessons from History]]

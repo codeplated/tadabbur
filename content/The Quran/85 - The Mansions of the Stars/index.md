@@ -55,93 +55,93 @@ The Mansions of the Stars · <span lang="ur">برج</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[85_1|1]] <span lang="ar" id="1">وَٱلسَّمَآءِ ذَاتِ ٱلۡبُرُوجِ</span>
+- [[85_1|1]] <span lang="ar" id="1"><span data-script="madani">وَٱلسَّمَآءِ ذَاتِ ٱلۡبُرُوجِ</span><span data-script="indopak">وَالسَّمَا࢜ءِ ذَاتِ الْبُرُوْجِ ۝١ۙ</span></span>
   <span lang="en">By the sky containing great stars</span>
   <span lang="ur">قسم ہے مضبوط قلعوں والے آسمان کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[85_2|2]] <span lang="ar" id="2">وَٱلۡيَوۡمِ ٱلۡمَوۡعُودِ</span>
+- [[85_2|2]] <span lang="ar" id="2"><span data-script="madani">وَٱلۡيَوۡمِ ٱلۡمَوۡعُودِ</span><span data-script="indopak">وَالْيَوْمِ الْمَوْعُوْدِ ۝٢ۙ</span></span>
   <span lang="en">And [by] the promised Day</span>
   <span lang="ur">اور اُس دن کی جس کا وعدہ کیا گیا ہے</span>
   [[tags/oaths|Divine Oaths]] · [[tags/akhirah|Akhirah & Judgment Day]]
-- [[85_3|3]] <span lang="ar" id="3">وَشَاهِدٖ وَمَشۡهُودٖ</span>
+- [[85_3|3]] <span lang="ar" id="3"><span data-script="madani">وَشَاهِدٖ وَمَشۡهُودٖ</span><span data-script="indopak">وَشَاهِدٍ وَّمَشْهُوْدٍ ۝٣ؕ</span></span>
   <span lang="en">And [by] the witness and what is witnessed</span>
   <span lang="ur">اور دیکھنے والے کی اور دیکھی جانے والی چیز کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/akhirah|Akhirah & Judgment Day]]
-- [[85_4|4]] <span lang="ar" id="4">قُتِلَ أَصۡحَٰبُ ٱلۡأُخۡدُودِ</span>
+- [[85_4|4]] <span lang="ar" id="4"><span data-script="madani">قُتِلَ أَصۡحَٰبُ ٱلۡأُخۡدُودِ</span><span data-script="indopak">قُتِلَ اَصْحٰبُ الْاُخْدُوْدِ ۝٤ۙ</span></span>
   <span lang="en">Cursed were the companions of the trench</span>
   <span lang="ur">کہ مارے گئے گڑھے والے</span>
   [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/history_lessons|Lessons from History]]
-- [[85_5|5]] <span lang="ar" id="5">ٱلنَّارِ ذَاتِ ٱلۡوَقُودِ</span>
+- [[85_5|5]] <span lang="ar" id="5"><span data-script="madani">ٱلنَّارِ ذَاتِ ٱلۡوَقُودِ</span><span data-script="indopak">النَّارِ ذَاتِ الْوَقُوْدِ ۝٥ۙ</span></span>
   <span lang="en">[Containing] the fire full of fuel</span>
   <span lang="ur">(اُس گڑھے والے) جس میں خوب بھڑکتے ہوئے ایندھن کی آگ تھی</span>
   [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
-- [[85_6|6]] <span lang="ar" id="6">إِذۡ هُمۡ عَلَيۡهَا قُعُودٞ</span>
+- [[85_6|6]] <span lang="ar" id="6"><span data-script="madani">إِذۡ هُمۡ عَلَيۡهَا قُعُودٞ</span><span data-script="indopak">اِذْ هُمْ عَلَيْهَا قُعُوْدٌ ۝٦ۙ</span></span>
   <span lang="en">When they were sitting near it</span>
   <span lang="ur">جبکہ وہ اُس گڑھے کے کنارے بیٹھے ہوئے تھے</span>
   [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
-- [[85_7|7]] <span lang="ar" id="7">وَهُمۡ عَلَىٰ مَا يَفۡعَلُونَ بِٱلۡمُؤۡمِنِينَ شُهُودٞ</span>
+- [[85_7|7]] <span lang="ar" id="7"><span data-script="madani">وَهُمۡ عَلَىٰ مَا يَفۡعَلُونَ بِٱلۡمُؤۡمِنِينَ شُهُودٞ</span><span data-script="indopak">وَّهُمْ عَلٰي مَا يَفْعَلُوْنَ بِالْمُو͏ٔ͏ْمِنِيْنَ شُهُوْدٌ ۝٧ؕ</span></span>
   <span lang="en">And they, to what they were doing against the believers, were witnesses</span>
   <span lang="ur">اور جو کچھ وہ ایمان لانے والوں کے ساتھ کر رہے تھے اُسے دیکھ رہے تھے</span>
   [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/sabr|Sabr]]
-- [[85_8|8]] <span lang="ar" id="8">وَمَا نَقَمُواْ مِنۡهُمۡ إِلَّآ أَن يُؤۡمِنُواْ بِٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَمِيدِ</span>
+- [[85_8|8]] <span lang="ar" id="8"><span data-script="madani">وَمَا نَقَمُواْ مِنۡهُمۡ إِلَّآ أَن يُؤۡمِنُواْ بِٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَمِيدِ</span><span data-script="indopak">وَمَا نَقَمُوْا مِنْهُمْ اِلَّا͏ٓ اَنْ يُّو͏ٔ͏ْمِنُوْا بِاللّٰهِ الْعَزِيْزِ الْحَمِيْدِ ۝٨ۙ</span></span>
   <span lang="en">And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy</span>
   <span lang="ur">اور اُن اہل ایمان سے اُن کی دشمنی اِس کے سوا کسی وجہ سے نہ تھی کہ وہ اُس خدا پر ایمان لے آئے تھے جو زبردست اور اپنی ذات میں آپ محمود ہے</span>
   [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/asma_ul_husna|Asma ul Husna]]
-- [[85_9|9]] <span lang="ar" id="9">ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ شَهِيدٌ</span>
+- [[85_9|9]] <span lang="ar" id="9"><span data-script="madani">ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ شَهِيدٌ</span><span data-script="indopak">الَّذِيْ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِؕ وَاللّٰهُ عَلٰي كُلِّ شَيْءٍ شَهِيْدٌ ۝٩ؕ</span></span>
   <span lang="en">To whom belongs the dominion of the heavens and the earth. And Allah, over all things, is Witness</span>
   <span lang="ur">جو آسمانوں اور زمین کی سلطنت کا مالک ہے، اور وہ خدا سب کچھ دیکھ رہا ہے</span>
   [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/taqwa|Taqwa]]
-- [[85_10|10]] <span lang="ar" id="10">إِنَّ ٱلَّذِينَ فَتَنُواْ ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ ثُمَّ لَمۡ يَتُوبُواْ فَلَهُمۡ عَذَابُ جَهَنَّمَ وَلَهُمۡ عَذَابُ ٱلۡحَرِيقِ</span>
+- [[85_10|10]] <span lang="ar" id="10"><span data-script="madani">إِنَّ ٱلَّذِينَ فَتَنُواْ ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ ثُمَّ لَمۡ يَتُوبُواْ فَلَهُمۡ عَذَابُ جَهَنَّمَ وَلَهُمۡ عَذَابُ ٱلۡحَرِيقِ</span><span data-script="indopak">اِنَّ الَّذِيْنَ فَتَنُوا الْمُو͏ٔ͏ْمِنِيْنَ وَالْمُو͏ٔ͏ْمِنٰتِ ثُمَّ لَمْ يَتُوْبُوْا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيْقِ ۝١٠ؕ</span></span>
   <span lang="en">Indeed, those who have tortured the believing men and believing women and then have not repented will have the punishment of Hell, and they will have the punishment of the Burning Fire</span>
   <span lang="ur">جن لوگوں نے مومن مردوں اور عورتوں پر ظلم و ستم توڑا اور پھر اس سے تائب نہ ہوئے، یقیناً اُن کے لیے جہنم کا عذاب ہے اور ان کے لیے جلائے جانے کی سزا ہے</span>
   [[tags/oppression|Oppression]] · [[tags/tawbah|Tawbah]] · [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
-- [[85_11|11]] <span lang="ar" id="11">إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ لَهُمۡ جَنَّـٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡكَبِيرُ</span>
+- [[85_11|11]] <span lang="ar" id="11"><span data-script="madani">إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ لَهُمۡ جَنَّـٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡكَبِيرُ</span><span data-script="indopak">اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ جَنّٰتٌ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ࣢ؕؔ ذٰلِكَ الْفَوْزُ الْكَبِيْرُ ۝١١ؕ</span></span>
   <span lang="en">Indeed, those who have believed and done righteous deeds will have gardens beneath which rivers flow. That is the great attainment</span>
   <span lang="ur">جو لوگ ایمان لائے اور جنہوں نے نیک عمل کیے، یقیناً اُن کے لیے جنت کے باغ ہیں جن کے نیچے نہریں بہتی ہوں گی، یہ ہے بڑی کامیابی</span>
   [[tags/jannah|Jannah]] · [[tags/iman|Iman]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/success_failure|Success & Failure]]
-- [[85_12|12]] <span lang="ar" id="12">إِنَّ بَطۡشَ رَبِّكَ لَشَدِيدٌ</span>
+- [[85_12|12]] <span lang="ar" id="12"><span data-script="madani">إِنَّ بَطۡشَ رَبِّكَ لَشَدِيدٌ</span><span data-script="indopak">اِنَّ بَطْشَ رَبِّكَ لَشَدِيْدٌ ۝١٢ؕ</span></span>
   <span lang="en">Indeed, the vengeance of your Lord is severe</span>
   <span lang="ur">درحقیقت تمہارے رب کی پکڑ بڑی سخت ہے</span>
   [[tags/warnings|Warnings]] · [[tags/adl|Adl]] · [[tags/oppression|Oppression]]
-- [[85_13|13]] <span lang="ar" id="13">إِنَّهُۥ هُوَ يُبۡدِئُ وَيُعِيدُ</span>
+- [[85_13|13]] <span lang="ar" id="13"><span data-script="madani">إِنَّهُۥ هُوَ يُبۡدِئُ وَيُعِيدُ</span><span data-script="indopak">اِنَّهٗ هُوَ يُبْدِي͏ٔ͏ُ وَيُعِيْدُ ۝١٣ۚ</span></span>
   <span lang="en">Indeed, it is He who originates [creation] and repeats</span>
   <span lang="ur">وہی پہلی بار پیدا کرتا ہے اور وہی دوبارہ پیدا کرے گا</span>
   [[tags/resurrection|Resurrection]] · [[tags/qadr|Qadr]] · [[tags/tawheed|Tawheed]]
-- [[85_14|14]] <span lang="ar" id="14">وَهُوَ ٱلۡغَفُورُ ٱلۡوَدُودُ</span>
+- [[85_14|14]] <span lang="ar" id="14"><span data-script="madani">وَهُوَ ٱلۡغَفُورُ ٱلۡوَدُودُ</span><span data-script="indopak">وَهُوَ الْغَفُوْرُ الْوَدُوْدُ ۝١٤ۙ</span></span>
   <span lang="en">And He is the Forgiving, the Affectionate</span>
   <span lang="ur">اور وہ بخشنے والا ہے، محبت کرنے والا ہے</span>
   [[tags/rahmah|Mercy & Forgiveness]] · [[tags/love_of_allah|Love of Allah]] · [[tags/asma_ul_husna|Asma ul Husna]]
-- [[85_15|15]] <span lang="ar" id="15">ذُو ٱلۡعَرۡشِ ٱلۡمَجِيدُ</span>
+- [[85_15|15]] <span lang="ar" id="15"><span data-script="madani">ذُو ٱلۡعَرۡشِ ٱلۡمَجِيدُ</span><span data-script="indopak">ذُو الْعَرْشِ الْمَجِيْدُ ۝١٥ۙ</span></span>
   <span lang="en">Honorable Owner of the Throne</span>
   <span lang="ur">عرش کا مالک ہے، بزرگ و برتر ہے</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]]
-- [[85_16|16]] <span lang="ar" id="16">فَعَّالٞ لِّمَا يُرِيدُ</span>
+- [[85_16|16]] <span lang="ar" id="16"><span data-script="madani">فَعَّالٞ لِّمَا يُرِيدُ</span><span data-script="indopak">فَعَّالٌ لِّمَا يُرِيْدُ ۝١٦ؕ</span></span>
   <span lang="en">Effecter of what He intends</span>
   <span lang="ur">اور جو کچھ چاہے کر ڈالنے والا ہے</span>
   [[tags/qadr|Qadr]] · [[tags/tawheed|Tawheed]]
-- [[85_17|17]] <span lang="ar" id="17">هَلۡ أَتَىٰكَ حَدِيثُ ٱلۡجُنُودِ</span>
+- [[85_17|17]] <span lang="ar" id="17"><span data-script="madani">هَلۡ أَتَىٰكَ حَدِيثُ ٱلۡجُنُودِ</span><span data-script="indopak">هَلْ اَتٰىكَ حَدِيْثُ الْجُنُوْدِ ۝١٧ۙ</span></span>
   <span lang="en">Has there reached you the story of the soldiers</span>
   <span lang="ur">کیا تمہیں لشکروں کی خبر پہنچی ہے؟</span>
   [[tags/history_lessons|Lessons from History]]
-- [[85_18|18]] <span lang="ar" id="18">فِرۡعَوۡنَ وَثَمُودَ</span>
+- [[85_18|18]] <span lang="ar" id="18"><span data-script="madani">فِرۡعَوۡنَ وَثَمُودَ</span><span data-script="indopak">فِرْعَوْنَ وَثَمُوْدَ ۝١٨ؕ</span></span>
   <span lang="en">[Those of] Pharaoh and Thamud</span>
   <span lang="ur">فرعون اور ثمود (کے لشکروں) کی؟</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/story_musa|Prophet Musa]] · [[tags/story_salih|Prophet Salih]]
-- [[85_19|19]] <span lang="ar" id="19">بَلِ ٱلَّذِينَ كَفَرُواْ فِي تَكۡذِيبٖ</span>
+- [[85_19|19]] <span lang="ar" id="19"><span data-script="madani">بَلِ ٱلَّذِينَ كَفَرُواْ فِي تَكۡذِيبٖ</span><span data-script="indopak">بَلِ الَّذِيْنَ كَفَرُوْا فِيْ تَكْذِيْبٍ ۝١٩ۙ</span></span>
   <span lang="en">But they who disbelieve are in [persistent] denial</span>
   <span lang="ur">مگر جنہوں نے کفر کیا ہے وہ جھٹلانے میں لگے ہوئے ہیں</span>
   [[tags/kufr|Kufr]]
-- [[85_20|20]] <span lang="ar" id="20">وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطُۢ</span>
+- [[85_20|20]] <span lang="ar" id="20"><span data-script="madani">وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطُۢ</span><span data-script="indopak">وَّاللّٰهُ مِنْ وَّرَا࢜ىِٕهِمْ مُّحِيْطٌ ۝٢٠ۚ</span></span>
   <span lang="en">While Allah encompasses them from behind</span>
   <span lang="ur">حالانکہ اللہ نے ان کو گھیرے میں لے رکھا ہے</span>
   [[tags/qadr|Qadr]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[85_21|21]] <span lang="ar" id="21">بَلۡ هُوَ قُرۡءَانٞ مَّجِيدٞ</span>
+- [[85_21|21]] <span lang="ar" id="21"><span data-script="madani">بَلۡ هُوَ قُرۡءَانٞ مَّجِيدٞ</span><span data-script="indopak">بَلْ هُوَ قُرْاٰنٌ مَّجِيْدٌ ۝٢١ۙ</span></span>
   <span lang="en">But this is an honored Qur'an</span>
   <span lang="ur">(اُن کے جھٹلانے سے اِس قرآن کا کچھ نہیں بگڑتا) بلکہ یہ قرآن بلند پایہ ہے</span>
   [[tags/revelation|Revelation]] · [[tags/quran_recitation|Tilawah & Tadabbur]]
-- [[85_22|22]] <span lang="ar" id="22">فِي لَوۡحٖ مَّحۡفُوظِۭ</span>
+- [[85_22|22]] <span lang="ar" id="22"><span data-script="madani">فِي لَوۡحٖ مَّحۡفُوظِۭ</span><span data-script="indopak">فِيْ لَوْحٍ مَّحْفُوْظٍ ۝٢٢ࣖ</span></span>
   <span lang="en">[Inscribed] in a Preserved Slate</span>
   <span lang="ur">اُس لوح میں (نقش ہے) جو محفوظ ہے</span>
   [[tags/revelation|Revelation]] · [[tags/qadr|Qadr]]

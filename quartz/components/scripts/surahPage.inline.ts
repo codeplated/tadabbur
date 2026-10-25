@@ -5,11 +5,12 @@
 //   - a panel for what is about the surah rather than in it (its picture, its
 //     facts, its themes), which on a desktop takes the right-hand column;
 //   - one row of controls: a field that goes to any ayah (255 here, or 3:18
-//     anywhere), switches that show or hide each language and the themes, and
+//     anywhere), switches that show or hide each language and the themes and
+//     choose the Arabic's script (Madani or Indo-Pak), and
 //     the number of the ayah being read. Below a desktop's width it stays
 //     under the top of the screen; on a desktop it sits in the panel, which
-//     stays in view. The switches are a shortcut to the Show setting
-//     (settings.ts), so they and the Settings panel always agree;
+//     stays in view. The switches are a shortcut to the Show and Script
+//     settings (settings.ts), so they and the Settings panel always agree;
 //   - every ayah a way to its own page: a click anywhere on it that is not a
 //     link or a selection opens it, as its number does.
 //
@@ -61,13 +62,43 @@ document.addEventListener("nav", () => {
   let shown = new Set(get("show"))
   const show = document.createElement("div")
   show.className = "sp-show"
-  show.id = "sp-show"
   show.setAttribute("role", "group")
   show.setAttribute("aria-label", "Show in the text")
   show.innerHTML = PARTS.map(
     (part) => `<button type="button" data-part="${part.key}">${part.label}</button>`,
   ).join("")
   const switches = [...show.querySelectorAll<HTMLButtonElement>("button")]
+
+  // Which edition of the Arabic: one of two, so pressing one releases the other.
+  const script = document.createElement("div")
+  script.className = "sp-show sp-script"
+  script.setAttribute("role", "group")
+  script.setAttribute("aria-label", "Script of the Arabic")
+  script.innerHTML = setting("script")
+    .options.map(
+      (option) =>
+        `<button type="button" data-script-choice="${option.value}">${option.label}</button>`,
+    )
+    .join("")
+
+  function applyScript() {
+    const [chosen] = get("script")
+    for (const button of script.querySelectorAll<HTMLButtonElement>("button")) {
+      button.setAttribute("aria-pressed", String(button.dataset.scriptChoice === chosen))
+    }
+  }
+
+  const onScript = (event: Event) => {
+    const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button")
+    if (button?.dataset.scriptChoice) set("script", [button.dataset.scriptChoice])
+  }
+  script.addEventListener("click", onScript)
+
+  // The two groups fold together behind the "Show" button.
+  const switchBox = document.createElement("div")
+  switchBox.className = "sp-switches"
+  switchBox.id = "sp-show"
+  switchBox.append(show, script)
 
   // get() keeps one language on: a surah with no text is a column of numbers.
   function applyShown() {
@@ -96,6 +127,7 @@ document.addEventListener("nav", () => {
   // A change here, in the Settings panel or in another tab.
   const onSetting = (event: Event) => {
     const { key, values } = (event as CustomEvent<{ key: string; values: string[] }>).detail
+    if (key === "script") applyScript()
     if (key !== "show") return
     shown = new Set(values)
     applyShown()
@@ -118,7 +150,7 @@ document.addEventListener("nav", () => {
     `${ICON.top}<span class="sp-where"></span></a>` +
     `<span class="sp-progress" aria-hidden="true"><span></span></span>` +
     `<p class="sp-msg" id="sp-msg" role="status"></p>`
-  bar.querySelector(".sp-show-wrap")!.append(show)
+  bar.querySelector(".sp-show-wrap")!.append(switchBox)
 
   const form = bar.querySelector<HTMLFormElement>("form")!
   const input = bar.querySelector<HTMLInputElement>("input")!
@@ -258,6 +290,7 @@ document.addEventListener("nav", () => {
     window.removeEventListener("resize", onScroll)
     desktop.removeEventListener("change", place)
     show.removeEventListener("click", onSwitch)
+    script.removeEventListener("click", onScript)
     document.removeEventListener("settingchange", onSetting)
     showToggle.removeEventListener("click", onShowToggle)
     document.removeEventListener("click", onOutside)
@@ -269,6 +302,7 @@ document.addEventListener("nav", () => {
   })
 
   applyShown()
+  applyScript()
   place()
   // Before going to an ayah: the class sets the two-column layout on a
   // desktop, which changes every ayah's height.

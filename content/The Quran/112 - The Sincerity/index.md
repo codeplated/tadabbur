@@ -21,21 +21,21 @@ The Sincerity · <span lang="ur">اخلاص</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[112_1|1]] <span lang="ar" id="1">قُلۡ هُوَ ٱللَّهُ أَحَدٌ</span>
+- [[112_1|1]] <span lang="ar" id="1"><span data-script="madani">قُلۡ هُوَ ٱللَّهُ أَحَدٌ</span><span data-script="indopak">قُلْ هُوَ اللّٰهُ اَحَدٌ ۝١ۚ</span></span>
   <span lang="en">Say, "He is Allah, [who is] One</span>
   <span lang="ur">کہو، وہ اللہ ہے، یکتا</span>
   [[tags/tawheed|Tawheed]] · [[tags/ikhlas|Ikhlas]] · [[tags/asma_ul_husna|Asma ul Husna]]
-- [[112_2|2]] <span lang="ar" id="2">ٱللَّهُ ٱلصَّمَدُ</span>
+- [[112_2|2]] <span lang="ar" id="2"><span data-script="madani">ٱللَّهُ ٱلصَّمَدُ</span><span data-script="indopak">اَللّٰهُ الصَّمَدُ ۝٢ۚ</span></span>
   <span lang="en">Allah, the Eternal Refuge</span>
   <span lang="ur">اللہ سب سے بے نیاز ہے اور سب اس کے محتاج ہیں</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawakkul|Tawakkul]]
-- [[112_3|3]] <span lang="ar" id="3">لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ</span>
+- [[112_3|3]] <span lang="ar" id="3"><span data-script="madani">لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ</span><span data-script="indopak">لَمْ يَلِدْ࣢ۙ وَلَمْ يُوْلَدْ ۝٣ۙ</span></span>
   <span lang="en">He neither begets nor is born</span>
   <span lang="ur">نہ اس کی کوئی اولاد ہے اور نہ وہ کسی کی اولاد</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/shirk|Shirk]]
-- [[112_4|4]] <span lang="ar" id="4">وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ</span>
+- [[112_4|4]] <span lang="ar" id="4"><span data-script="madani">وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ</span><span data-script="indopak">وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ۝٤ࣖ</span></span>
   <span lang="en">Nor is there to Him any equivalent</span>
   <span lang="ur">اور کوئی اس کا ہمسر نہیں ہے</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/shirk|Shirk]]

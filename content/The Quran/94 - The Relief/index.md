@@ -37,37 +37,37 @@ The Relief · <span lang="ur">تسکین</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[94_1|1]] <span lang="ar" id="1">أَلَمۡ نَشۡرَحۡ لَكَ صَدۡرَكَ</span>
+- [[94_1|1]] <span lang="ar" id="1"><span data-script="madani">أَلَمۡ نَشۡرَحۡ لَكَ صَدۡرَكَ</span><span data-script="indopak">اَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ۝١ۙ</span></span>
   <span lang="en">Did We not expand for you, [O Muhammad], your breast</span>
   <span lang="ur">(اے نبیؐ) کیا ہم نے تمہارا سینہ تمہارے لیے کھول نہیں دیا؟</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/rahmah|Mercy & Forgiveness]]
-- [[94_2|2]] <span lang="ar" id="2">وَوَضَعۡنَا عَنكَ وِزۡرَكَ</span>
+- [[94_2|2]] <span lang="ar" id="2"><span data-script="madani">وَوَضَعۡنَا عَنكَ وِزۡرَكَ</span><span data-script="indopak">وَوَضَعْنَا عَنْكَ وِزْرَكَ ۝٢ۙ</span></span>
   <span lang="en">And We removed from you your burden</span>
   <span lang="ur">اور تم پر سے وہ بھاری بوجھ اتار دیا</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
-- [[94_3|3]] <span lang="ar" id="3">ٱلَّذِيٓ أَنقَضَ ظَهۡرَكَ</span>
+- [[94_3|3]] <span lang="ar" id="3"><span data-script="madani">ٱلَّذِيٓ أَنقَضَ ظَهۡرَكَ</span><span data-script="indopak">الَّذِيْٓ اَنْقَضَ ظَهْرَكَ ۝٣ۙ</span></span>
   <span lang="en">Which had weighed upon your back</span>
   <span lang="ur">جو تمہاری کمر توڑے ڈال رہا تھا</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/rahmah|Mercy & Forgiveness]]
-- [[94_4|4]] <span lang="ar" id="4">وَرَفَعۡنَا لَكَ ذِكۡرَكَ</span>
+- [[94_4|4]] <span lang="ar" id="4"><span data-script="madani">وَرَفَعۡنَا لَكَ ذِكۡرَكَ</span><span data-script="indopak">وَرَفَعْنَا لَكَ ذِكْرَكَ ۝٤ؕ</span></span>
   <span lang="en">And raised high for you your repute</span>
   <span lang="ur">اور تمہاری خاطر تمہارے ذکر کا آوازہ بلند کر دیا</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/glad_tidings|Glad Tidings]]
-- [[94_5|5]] <span lang="ar" id="5">فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا</span>
+- [[94_5|5]] <span lang="ar" id="5"><span data-script="madani">فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا</span><span data-script="indopak">فَاِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٥ۙ</span></span>
   <span lang="en">For indeed, with hardship [will be] ease</span>
   <span lang="ur">پس حقیقت یہ ہے کہ تنگی کے ساتھ فراخی بھی ہے</span>
   [[tags/glad_tidings|Glad Tidings]] · [[tags/sabr|Sabr]] · [[tags/hope_raja|Hope & Raja]]
-- [[94_6|6]] <span lang="ar" id="6">إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا</span>
+- [[94_6|6]] <span lang="ar" id="6"><span data-script="madani">إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا</span><span data-script="indopak">اِنَّ مَعَ الْعُسْرِ يُسْرًا ۝٦ؕ</span></span>
   <span lang="en">Indeed, with hardship [will be] ease</span>
   <span lang="ur">بے شک تنگی کے ساتھ فراخی بھی ہے</span>
   [[tags/glad_tidings|Glad Tidings]] · [[tags/sabr|Sabr]] · [[tags/hope_raja|Hope & Raja]]
-- [[94_7|7]] <span lang="ar" id="7">فَإِذَا فَرَغۡتَ فَٱنصَبۡ</span>
+- [[94_7|7]] <span lang="ar" id="7"><span data-script="madani">فَإِذَا فَرَغۡتَ فَٱنصَبۡ</span><span data-script="indopak">فَاِذَا فَرَغْتَ فَانْصَبْ ۝٧ۙ</span></span>
   <span lang="en">So when you have finished [your duties], then stand up [for worship]</span>
   <span lang="ur">لہٰذا جب تم فارغ ہو تو عبادت کی مشقت میں لگ جاؤ</span>
   [[tags/work_ethics|Work & Effort]] · [[tags/commands|Direct Commands]]
-- [[94_8|8]] <span lang="ar" id="8">وَإِلَىٰ رَبِّكَ فَٱرۡغَب</span>
+- [[94_8|8]] <span lang="ar" id="8"><span data-script="madani">وَإِلَىٰ رَبِّكَ فَٱرۡغَب</span><span data-script="indopak">وَاِلٰي رَبِّكَ فَارْغَبْ ۝٨ࣖ</span></span>
   <span lang="en">And to your Lord direct [your] longing</span>
   <span lang="ur">اور اپنے رب ہی کی طرف راغب ہو</span>
   [[tags/dhikr|Dhikr & Tasbih]] · [[tags/ikhlas|Ikhlas]] · [[tags/commands|Direct Commands]]

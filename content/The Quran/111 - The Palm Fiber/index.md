@@ -37,25 +37,25 @@ The Palm Fiber · <span lang="ur">خوب بٹی ہوئی</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[111_1|1]] <span lang="ar" id="1">تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ</span>
+- [[111_1|1]] <span lang="ar" id="1"><span data-script="madani">تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ</span><span data-script="indopak">تَبَّتْ يَدَا͏ٓ اَبِيْ لَهَبٍ وَّتَبَّ ۝١ؕ</span></span>
   <span lang="en">May the hands of Abu Lahab be ruined, and ruined is he</span>
   <span lang="ur">ٹوٹ گئے ابولہب کے ہاتھ اور نامراد ہو گیا وہ</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/warnings|Warnings]] · [[tags/success_failure|Success & Failure]]
-- [[111_2|2]] <span lang="ar" id="2">مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ</span>
+- [[111_2|2]] <span lang="ar" id="2"><span data-script="madani">مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ</span><span data-script="indopak">مَا͏ٓ اَغْنٰي عَنْهُ مَالُهٗ وَمَا كَسَبَ ۝٢ؕ</span></span>
   <span lang="en">His wealth will not avail him or that which he gained</span>
   <span lang="ur">اُس کا مال اور جو کچھ اس نے کمایا وہ اُس کے کسی کام نہ آیا</span>
   [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]] · [[tags/kufr|Kufr]]
-- [[111_3|3]] <span lang="ar" id="3">سَيَصۡلَىٰ نَارٗا ذَاتَ لَهَبٖ</span>
+- [[111_3|3]] <span lang="ar" id="3"><span data-script="madani">سَيَصۡلَىٰ نَارٗا ذَاتَ لَهَبٖ</span><span data-script="indopak">سَيَصْلٰي نَارًا ذَاتَ لَهَبٍ ۝٣ۚۖ</span></span>
   <span lang="en">He will [enter to] burn in a Fire of [blazing] flame</span>
   <span lang="ur">ضرور وہ شعلہ زن آگ میں ڈالا جائے گا</span>
   [[tags/jahannam|Jahannam]] · [[tags/kufr|Kufr]]
-- [[111_4|4]] <span lang="ar" id="4">وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ</span>
+- [[111_4|4]] <span lang="ar" id="4"><span data-script="madani">وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ</span><span data-script="indopak">وَّامْرَاَتُهٗؕ حَمَّالَةَ الْحَطَبِ ۝٤ۚ</span></span>
   <span lang="en">And his wife [as well] - the carrier of firewood</span>
   <span lang="ur">اور (اُس کے ساتھ) اُس کی جورو بھی، لگائی بجھائی کرنے والی</span>
   [[tags/women|Women]] · [[tags/kufr|Kufr]] · [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
-- [[111_5|5]] <span lang="ar" id="5">فِي جِيدِهَا حَبۡلٞ مِّن مَّسَدِۭ</span>
+- [[111_5|5]] <span lang="ar" id="5"><span data-script="madani">فِي جِيدِهَا حَبۡلٞ مِّن مَّسَدِۭ</span><span data-script="indopak">فِيْ جِيْدِهَا حَبْلٌ مِّنْ مَّسَدٍ ۝٥ࣖ</span></span>
   <span lang="en">Around her neck is a rope of [twisted] fiber</span>
   <span lang="ur">اُس کی گردن میں مونجھ کی رسی ہوگی</span>
   [[tags/jahannam|Jahannam]] · [[tags/women|Women]]

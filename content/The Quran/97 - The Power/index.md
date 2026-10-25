@@ -21,25 +21,25 @@ The Power · <span lang="ur">شب قدر</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[97_1|1]] <span lang="ar" id="1">إِنَّآ أَنزَلۡنَٰهُ فِي لَيۡلَةِ ٱلۡقَدۡرِ</span>
+- [[97_1|1]] <span lang="ar" id="1"><span data-script="madani">إِنَّآ أَنزَلۡنَٰهُ فِي لَيۡلَةِ ٱلۡقَدۡرِ</span><span data-script="indopak">اِنَّا͏ٓ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ ۝١ۚۖ</span></span>
   <span lang="en">Indeed, We sent the Qur'an down during the Night of Decree</span>
   <span lang="ur">ہم نے اِس (قرآن) کو شب قدر میں نازل کیا ہے</span>
   [[tags/revelation|Revelation]] · [[tags/time|Time]] · [[tags/qadr|Qadr]]
-- [[97_2|2]] <span lang="ar" id="2">وَمَآ أَدۡرَىٰكَ مَا لَيۡلَةُ ٱلۡقَدۡرِ</span>
+- [[97_2|2]] <span lang="ar" id="2"><span data-script="madani">وَمَآ أَدۡرَىٰكَ مَا لَيۡلَةُ ٱلۡقَدۡرِ</span><span data-script="indopak">وَمَا͏ٓ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِ ۝٢ؕ</span></span>
   <span lang="en">And what can make you know what is the Night of Decree</span>
   <span lang="ur">اور تم کیا جانو کہ شب قدر کیا ہے؟</span>
   [[tags/time|Time]] · [[tags/revelation|Revelation]]
-- [[97_3|3]] <span lang="ar" id="3">لَيۡلَةُ ٱلۡقَدۡرِ خَيۡرٞ مِّنۡ أَلۡفِ شَهۡرٖ</span>
+- [[97_3|3]] <span lang="ar" id="3"><span data-script="madani">لَيۡلَةُ ٱلۡقَدۡرِ خَيۡرٞ مِّنۡ أَلۡفِ شَهۡرٖ</span><span data-script="indopak">لَيْلَةُ الْقَدْرِ࣢ۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍ ۝٣ؕؔ</span></span>
   <span lang="en">The Night of Decree is better than a thousand months</span>
   <span lang="ur">شب قدر ہزار مہینوں سے زیادہ بہتر ہے</span>
   [[tags/time|Time]] · [[tags/sawm|Sawm]] · [[tags/glad_tidings|Glad Tidings]]
-- [[97_4|4]] <span lang="ar" id="4">تَنَزَّلُ ٱلۡمَلَـٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذۡنِ رَبِّهِم مِّن كُلِّ أَمۡرٖ</span>
+- [[97_4|4]] <span lang="ar" id="4"><span data-script="madani">تَنَزَّلُ ٱلۡمَلَـٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذۡنِ رَبِّهِم مِّن كُلِّ أَمۡرٖ</span><span data-script="indopak">تَنَزَّلُ الْمَلٰ࢜ىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍ ۝٤ۙۛ</span></span>
   <span lang="en">The angels and the Spirit descend therein by permission of their Lord for every matter</span>
   <span lang="ur">فرشتے اور روح اُس میں اپنے رب کے اذن سے ہر حکم لے کر اترتے ہیں</span>
   [[tags/angels|Angels]] · [[tags/qadr|Qadr]] · [[tags/time|Time]]
-- [[97_5|5]] <span lang="ar" id="5">سَلَٰمٌ هِيَ حَتَّىٰ مَطۡلَعِ ٱلۡفَجۡرِ</span>
+- [[97_5|5]] <span lang="ar" id="5"><span data-script="madani">سَلَٰمٌ هِيَ حَتَّىٰ مَطۡلَعِ ٱلۡفَجۡرِ</span><span data-script="indopak">سَلٰمٌࣞۛ هِيَ حَتّٰي مَطْلَعِ الْفَجْرِ ۝٥ࣖ</span></span>
   <span lang="en">Peace it is until the emergence of dawn</span>
   <span lang="ur">وہ رات سراسر سلامتی ہے طلوع فجر تک</span>
   [[tags/time|Time]] · [[tags/angels|Angels]] · [[tags/glad_tidings|Glad Tidings]]

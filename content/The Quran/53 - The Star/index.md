@@ -80,253 +80,253 @@ The Star · <span lang="ur">ستارہ</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[53_1|1]] <span lang="ar" id="1">وَٱلنَّجۡمِ إِذَا هَوَىٰ</span>
+- [[53_1|1]] <span lang="ar" id="1"><span data-script="madani">وَٱلنَّجۡمِ إِذَا هَوَىٰ</span><span data-script="indopak">وَالنَّجْمِ اِذَا هَوٰي ۝١ۙ</span></span>
   <span lang="en">By the star when it descends</span>
   <span lang="ur">قسم ہے تارے کی جبکہ وہ غروب ہوا</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[53_2|2]] <span lang="ar" id="2">مَا ضَلَّ صَاحِبُكُمۡ وَمَا غَوَىٰ</span>
+- [[53_2|2]] <span lang="ar" id="2"><span data-script="madani">مَا ضَلَّ صَاحِبُكُمۡ وَمَا غَوَىٰ</span><span data-script="indopak">مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوٰي ۝٢ۚ</span></span>
   <span lang="en">Your companion [Muhammad] has not strayed, nor has he erred</span>
   <span lang="ur">تمہارا رفیق نہ بھٹکا ہے نہ بہکا ہے</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]]
-- [[53_3|3]] <span lang="ar" id="3">وَمَا يَنطِقُ عَنِ ٱلۡهَوَىٰٓ</span>
+- [[53_3|3]] <span lang="ar" id="3"><span data-script="madani">وَمَا يَنطِقُ عَنِ ٱلۡهَوَىٰٓ</span><span data-script="indopak">وَمَا يَنْطِقُ عَنِ الْهَوٰي ۝٣ؕ</span></span>
   <span lang="en">Nor does he speak from [his own] inclination</span>
   <span lang="ur">وہ اپنی خواہش نفس سے نہیں بولتا</span>
   [[tags/revelation|Revelation]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
-- [[53_4|4]] <span lang="ar" id="4">إِنۡ هُوَ إِلَّا وَحۡيٞ يُوحَىٰ</span>
+- [[53_4|4]] <span lang="ar" id="4"><span data-script="madani">إِنۡ هُوَ إِلَّا وَحۡيٞ يُوحَىٰ</span><span data-script="indopak">اِنْ هُوَ اِلَّا وَحْيٌ يُّوْحٰي ۝٤ۙ</span></span>
   <span lang="en">It is not but a revelation revealed</span>
   <span lang="ur">یہ تو ایک وحی ہے جو اُس پر نازل کی جاتی ہے</span>
   [[tags/revelation|Revelation]]
-- [[53_5|5]] <span lang="ar" id="5">عَلَّمَهُۥ شَدِيدُ ٱلۡقُوَىٰ</span>
+- [[53_5|5]] <span lang="ar" id="5"><span data-script="madani">عَلَّمَهُۥ شَدِيدُ ٱلۡقُوَىٰ</span><span data-script="indopak">عَلَّمَهٗ شَدِيْدُ الْقُوٰي ۝٥ۙ</span></span>
   <span lang="en">Taught to him by one intense in strength</span>
   <span lang="ur">اُسے زبردست قوت والے نے تعلیم دی ہے</span>
   [[tags/revelation|Revelation]] · [[tags/angels|Angels]]
-- [[53_6|6]] <span lang="ar" id="6">ذُو مِرَّةٖ فَٱسۡتَوَىٰ</span>
+- [[53_6|6]] <span lang="ar" id="6"><span data-script="madani">ذُو مِرَّةٖ فَٱسۡتَوَىٰ</span><span data-script="indopak">ذُوْ مِرَّةٍؕ فَاسْتَوٰي ۝٦ۙ</span></span>
   <span lang="en">One of soundness. And he rose to [his] true form</span>
   <span lang="ur">جو بڑا صاحب حکمت ہے</span>
   [[tags/angels|Angels]] · [[tags/isra_miraj|Isra & Mi'raj]]
-- [[53_7|7]] <span lang="ar" id="7">وَهُوَ بِٱلۡأُفُقِ ٱلۡأَعۡلَىٰ</span>
+- [[53_7|7]] <span lang="ar" id="7"><span data-script="madani">وَهُوَ بِٱلۡأُفُقِ ٱلۡأَعۡلَىٰ</span><span data-script="indopak">وَهُوَ بِالْاُفُقِ الْاَعْلٰي ۝٧ؕ</span></span>
   <span lang="en">While he was in the higher [part of the] horizon</span>
   <span lang="ur">وہ سامنے آ کھڑا ہوا جبکہ وہ بالائی افق پر تھا</span>
   [[tags/angels|Angels]] · [[tags/isra_miraj|Isra & Mi'raj]]
-- [[53_8|8]] <span lang="ar" id="8">ثُمَّ دَنَا فَتَدَلَّىٰ</span>
+- [[53_8|8]] <span lang="ar" id="8"><span data-script="madani">ثُمَّ دَنَا فَتَدَلَّىٰ</span><span data-script="indopak">ثُمَّ دَنَا فَتَدَلّٰي ۝٨ۙ</span></span>
   <span lang="en">Then he approached and descended</span>
   <span lang="ur">پھر قریب آیا اور اوپر معلق ہو گیا</span>
   [[tags/angels|Angels]] · [[tags/isra_miraj|Isra & Mi'raj]]
-- [[53_9|9]] <span lang="ar" id="9">فَكَانَ قَابَ قَوۡسَيۡنِ أَوۡ أَدۡنَىٰ</span>
+- [[53_9|9]] <span lang="ar" id="9"><span data-script="madani">فَكَانَ قَابَ قَوۡسَيۡنِ أَوۡ أَدۡنَىٰ</span><span data-script="indopak">فَكَانَ قَابَ قَوْسَيْنِ اَوْ اَدْنٰي ۝٩ۚ</span></span>
   <span lang="en">And was at a distance of two bow lengths or nearer</span>
   <span lang="ur">یہاں تک کہ دو کمانوں کے برابر یا اس سے کچھ کم فاصلہ رہ گیا</span>
   [[tags/angels|Angels]] · [[tags/isra_miraj|Isra & Mi'raj]]
-- [[53_10|10]] <span lang="ar" id="10">فَأَوۡحَىٰٓ إِلَىٰ عَبۡدِهِۦ مَآ أَوۡحَىٰ</span>
+- [[53_10|10]] <span lang="ar" id="10"><span data-script="madani">فَأَوۡحَىٰٓ إِلَىٰ عَبۡدِهِۦ مَآ أَوۡحَىٰ</span><span data-script="indopak">فَاَوْحٰٓي اِلٰي عَبْدِهٖ مَا͏ٓ اَوْحٰي ۝١٠ؕ</span></span>
   <span lang="en">And he revealed to His Servant what he revealed</span>
   <span lang="ur">تب اُس نے اللہ کے بندے کو وحی پہنچائی جو وحی بھی اُسے پہنچانی تھی</span>
   [[tags/revelation|Revelation]] · [[tags/isra_miraj|Isra & Mi'raj]]
-- [[53_11|11]] <span lang="ar" id="11">مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ</span>
+- [[53_11|11]] <span lang="ar" id="11"><span data-script="madani">مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ</span><span data-script="indopak">مَا كَذَبَ الْفُو͏ٔ͏َادُ مَا رَاٰي ۝١١</span></span>
   <span lang="en">The heart did not lie [about] what it saw</span>
   <span lang="ur">نظر نے جو کچھ دیکھا، دل نے اُس میں جھوٹ نہ ملایا</span>
   [[tags/isra_miraj|Isra & Mi'raj]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/sidq|Sidq]]
-- [[53_12|12]] <span lang="ar" id="12">أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ</span>
+- [[53_12|12]] <span lang="ar" id="12"><span data-script="madani">أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ</span><span data-script="indopak">اَفَتُمٰرُوْنَهٗ عَلٰي مَا يَرٰي ۝١٢</span></span>
   <span lang="en">So will you dispute with him over what he saw</span>
   <span lang="ur">اب کیا تم اُس چیز پر اُس سے جھگڑتے ہو جسے وہ آنکھوں سے دیکھتا ہے؟</span>
   [[tags/isra_miraj|Isra & Mi'raj]] · [[tags/kufr|Kufr]]
-- [[53_13|13]] <span lang="ar" id="13">وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ</span>
+- [[53_13|13]] <span lang="ar" id="13"><span data-script="madani">وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ</span><span data-script="indopak">وَلَقَدْ رَاٰهُ نَزْلَةً اُخْرٰي ۝١٣ۙ</span></span>
   <span lang="en">And he certainly saw him in another descent</span>
   <span lang="ur">اور ایک مرتبہ پھر اُس نے</span>
   [[tags/isra_miraj|Isra & Mi'raj]] · [[tags/angels|Angels]]
-- [[53_14|14]] <span lang="ar" id="14">عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ</span>
+- [[53_14|14]] <span lang="ar" id="14"><span data-script="madani">عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ</span><span data-script="indopak">عِنْدَ سِدْرَةِ الْمُنْتَهٰي ۝١٤</span></span>
   <span lang="en">At the Lote Tree of the Utmost Boundary</span>
   <span lang="ur">سدرۃالمنتہیٰ کے پاس اُس کو دیکھا</span>
   [[tags/isra_miraj|Isra & Mi'raj]] · [[tags/jannah|Jannah]]
-- [[53_15|15]] <span lang="ar" id="15">عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ</span>
+- [[53_15|15]] <span lang="ar" id="15"><span data-script="madani">عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ</span><span data-script="indopak">عِنْدَهَا جَنَّةُ الْمَاْوٰي ۝١٥ؕ</span></span>
   <span lang="en">Near it is the Garden of Refuge</span>
   <span lang="ur">جہاں پاس ہی جنت الماویٰ ہے</span>
   [[tags/isra_miraj|Isra & Mi'raj]] · [[tags/jannah|Jannah]]
-- [[53_16|16]] <span lang="ar" id="16">إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ</span>
+- [[53_16|16]] <span lang="ar" id="16"><span data-script="madani">إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ</span><span data-script="indopak">اِذْ يَغْشَي السِّدْرَةَ مَا يَغْشٰي ۝١٦ۙ</span></span>
   <span lang="en">When there covered the Lote Tree that which covered [it]</span>
   <span lang="ur">اُس وقت سدرہ پر چھا رہا تھا جو کچھ کہ چھا رہا تھا</span>
   [[tags/isra_miraj|Isra & Mi'raj]]
-- [[53_17|17]] <span lang="ar" id="17">مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ</span>
+- [[53_17|17]] <span lang="ar" id="17"><span data-script="madani">مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ</span><span data-script="indopak">مَا زَاغَ الْبَصَرُ وَمَا طَغٰي ۝١٧</span></span>
   <span lang="en">The sight [of the Prophet] did not swerve, nor did it transgress [its limit]</span>
   <span lang="ur">نگاہ نہ چوندھیائی نہ حد سے متجاوز ہوئی</span>
   [[tags/isra_miraj|Isra & Mi'raj]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/adab|Adab]]
-- [[53_18|18]] <span lang="ar" id="18">لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ</span>
+- [[53_18|18]] <span lang="ar" id="18"><span data-script="madani">لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ</span><span data-script="indopak">لَقَدْ رَاٰي مِنْ اٰيٰتِ رَبِّهِ الْكُبْرٰي ۝١٨</span></span>
   <span lang="en">He certainly saw of the greatest signs of his Lord</span>
   <span lang="ur">اور اس نے اپنے رب کی بڑی بڑی نشانیاں دیکھیں</span>
   [[tags/isra_miraj|Isra & Mi'raj]] · [[tags/miracles|Miracles]]
-- [[53_19|19]] <span lang="ar" id="19">أَفَرَءَيۡتُمُ ٱللَّـٰتَ وَٱلۡعُزَّىٰ</span>
+- [[53_19|19]] <span lang="ar" id="19"><span data-script="madani">أَفَرَءَيۡتُمُ ٱللَّـٰتَ وَٱلۡعُزَّىٰ</span><span data-script="indopak">اَفَرَءَيْتُمُ اللّٰتَ وَالْعُزّٰي ۝١٩ۙ</span></span>
   <span lang="en">So have you considered al-Lat and al-'Uzza</span>
   <span lang="ur">اب ذرا بتاؤ، تم نے کبھی اِس لات، اور اِس عزیٰ</span>
   [[tags/shirk|Shirk]]
-- [[53_20|20]] <span lang="ar" id="20">وَمَنَوٰةَ ٱلثَّالِثَةَ ٱلۡأُخۡرَىٰٓ</span>
+- [[53_20|20]] <span lang="ar" id="20"><span data-script="madani">وَمَنَوٰةَ ٱلثَّالِثَةَ ٱلۡأُخۡرَىٰٓ</span><span data-script="indopak">وَمَنٰوةَ الثَّالِثَةَ الْاُخْرٰي ۝٢٠</span></span>
   <span lang="en">And Manat, the third - the other one</span>
   <span lang="ur">اور تیسری ایک اور دیوی منات کی حقیقت پر کچھ غور بھی کیا؟</span>
   [[tags/shirk|Shirk]]
-- [[53_21|21]] <span lang="ar" id="21">أَلَكُمُ ٱلذَّكَرُ وَلَهُ ٱلۡأُنثَىٰ</span>
+- [[53_21|21]] <span lang="ar" id="21"><span data-script="madani">أَلَكُمُ ٱلذَّكَرُ وَلَهُ ٱلۡأُنثَىٰ</span><span data-script="indopak">اَلَكُمُ الذَّكَرُ وَلَهُ الْاُنْثٰي ۝٢١</span></span>
   <span lang="en">Is the male for you and for Him the female</span>
   <span lang="ur">کیا بیٹے تمہارے لیے ہیں اور بیٹیاں خدا کے لیے؟</span>
   [[tags/shirk|Shirk]] · [[tags/women|Women]]
-- [[53_22|22]] <span lang="ar" id="22">تِلۡكَ إِذٗا قِسۡمَةٞ ضِيزَىٰٓ</span>
+- [[53_22|22]] <span lang="ar" id="22"><span data-script="madani">تِلۡكَ إِذٗا قِسۡمَةٞ ضِيزَىٰٓ</span><span data-script="indopak">تِلْكَ اِذًا قِسْمَةٌ ضِيْزٰي ۝٢٢</span></span>
   <span lang="en">That, then, is an unjust division</span>
   <span lang="ur">یہ تو بڑی دھاندلی کی تقسیم ہوئی</span>
   [[tags/shirk|Shirk]] · [[tags/adl|Adl]]
-- [[53_23|23]] <span lang="ar" id="23">إِنۡ هِيَ إِلَّآ أَسۡمَآءٞ سَمَّيۡتُمُوهَآ أَنتُمۡ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلۡطَٰنٍۚ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَمَا تَهۡوَى ٱلۡأَنفُسُۖ وَلَقَدۡ جَآءَهُم مِّن رَّبِّهِمُ ٱلۡهُدَىٰٓ</span>
+- [[53_23|23]] <span lang="ar" id="23"><span data-script="madani">إِنۡ هِيَ إِلَّآ أَسۡمَآءٞ سَمَّيۡتُمُوهَآ أَنتُمۡ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلۡطَٰنٍۚ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَمَا تَهۡوَى ٱلۡأَنفُسُۖ وَلَقَدۡ جَآءَهُم مِّن رَّبِّهِمُ ٱلۡهُدَىٰٓ</span><span data-script="indopak">اِنْ هِيَ اِلَّا͏ٓ اَسْمَا࢜ءٌ سَمَّيْتُمُوْهَا͏ٓ اَنْتُمْ وَاٰبَا࢜و͏ٔ͏ُكُمْ مَّا͏ٓ اَنْزَلَ اللّٰهُ بِهَا مِنْ سُلْطٰنٍؕ اِنْ يَّتَّبِعُوْنَ اِلَّا الظَّنَّ وَمَا تَهْوَي الْاَنْفُسُۚ وَلَقَدْ جَا࢜ءَهُمْ مِّنْ رَّبِّهِمُ الْهُدٰي ۝٢٣ؕ</span></span>
   <span lang="en">They are not but [mere] names you have named them - you and your forefathers - for which Allah has sent down no authority. They follow not except assumption and what [their] souls desire, and there has already come to them from their Lord guidance</span>
   <span lang="ur">دراصل یہ کچھ نہیں ہیں مگر بس چند نام جو تم نے اور تمہارے باپ دادا نے رکھ لیے ہیں اللہ نے اِن کے لیے کوئی سند نازل نہیں کی حقیقت یہ ہے کہ لوگ محض وہم و گمان کی پیروی کر رہے ہیں اور خواہشات نفس کے مرید بنے ہوئے ہیں حالانکہ اُن کے رب کی طرف سے اُن کے پاس ہدایت آ چکی ہے</span>
   [[tags/shirk|Shirk]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/hidayah|Guidance]]
-- [[53_24|24]] <span lang="ar" id="24">أَمۡ لِلۡإِنسَٰنِ مَا تَمَنَّىٰ</span>
+- [[53_24|24]] <span lang="ar" id="24"><span data-script="madani">أَمۡ لِلۡإِنسَٰنِ مَا تَمَنَّىٰ</span><span data-script="indopak">اَمْ لِلْاِنْسَانِ مَا تَمَنّٰي ۝٢٤ؗۖ</span></span>
   <span lang="en">Or is there for man whatever he wishes</span>
   <span lang="ur">کیا انسان جو کچھ چاہے اس کے لیے وحی حق ہے</span>
   [[tags/dunya|Dunya]] · [[tags/qadr|Qadr]]
-- [[53_25|25]] <span lang="ar" id="25">فَلِلَّهِ ٱلۡأٓخِرَةُ وَٱلۡأُولَىٰ</span>
+- [[53_25|25]] <span lang="ar" id="25"><span data-script="madani">فَلِلَّهِ ٱلۡأٓخِرَةُ وَٱلۡأُولَىٰ</span><span data-script="indopak">فَلِلّٰهِ الْاٰخِرَةُ وَالْاُوْلٰي ۝٢٥ࣖ</span></span>
   <span lang="en">Rather, to Allah belongs the Hereafter and the first [life]</span>
   <span lang="ur">دنیا اور آخرت کا مالک تو اللہ ہی ہے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tawheed|Tawheed]]
-- [[53_26|26]] <span lang="ar" id="26">۞وَكَم مِّن مَّلَكٖ فِي ٱلسَّمَٰوَٰتِ لَا تُغۡنِي شَفَٰعَتُهُمۡ شَيۡـًٔا إِلَّا مِنۢ بَعۡدِ أَن يَأۡذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرۡضَىٰٓ</span>
+- [[53_26|26]] <span lang="ar" id="26"><span data-script="madani">۞وَكَم مِّن مَّلَكٖ فِي ٱلسَّمَٰوَٰتِ لَا تُغۡنِي شَفَٰعَتُهُمۡ شَيۡـًٔا إِلَّا مِنۢ بَعۡدِ أَن يَأۡذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرۡضَىٰٓ</span><span data-script="indopak">وَكَمْ مِّنْ مَّلَكٍ فِي السَّمٰوٰتِ لَا تُغْنِيْ شَفَاعَتُهُمْ شَيْـًٔا اِلَّا مِنْۢ بَعْدِ اَنْ يَّاْذَنَ اللّٰهُ لِمَنْ يَّشَا࢜ءُ وَيَرْضٰي ۝٢٦</span></span>
   <span lang="en">And how many angels there are in the heavens whose intercession will not avail at all except [only] after Allah has permitted [it] to whom He wills and approves</span>
   <span lang="ur">آسمانوں میں کتنے ہی فرشتے موجود ہیں، اُن کی شفاعت کچھ بھی کام نہیں آ سکتی جب تک کہ اللہ کسی ایسے شخص کے حق میں اُس کی اجازت نہ دے جس کے لیے وہ کوئی عرضداشت سننا چاہے اور اس کو پسند کرے</span>
   [[tags/angels|Angels]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/shirk|Shirk]]
-- [[53_27|27]] <span lang="ar" id="27">إِنَّ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِ لَيُسَمُّونَ ٱلۡمَلَـٰٓئِكَةَ تَسۡمِيَةَ ٱلۡأُنثَىٰ</span>
+- [[53_27|27]] <span lang="ar" id="27"><span data-script="madani">إِنَّ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِ لَيُسَمُّونَ ٱلۡمَلَـٰٓئِكَةَ تَسۡمِيَةَ ٱلۡأُنثَىٰ</span><span data-script="indopak">اِنَّ الَّذِيْنَ لَا يُو͏ٔ͏ْمِنُوْنَ بِالْاٰخِرَةِ لَيُسَمُّوْنَ الْمَلٰ࢜ىِٕكَةَ تَسْمِيَةَ الْاُنْثٰي ۝٢٧</span></span>
   <span lang="en">Indeed, those who do not believe in the Hereafter name the angels female names</span>
   <span lang="ur">مگر جو لوگ آخرت کو نہیں مانتے وہ فرشتوں کو دیویوں کے ناموں سے موسوم کرتے ہیں</span>
   [[tags/shirk|Shirk]] · [[tags/angels|Angels]] · [[tags/women|Women]] · [[tags/akhirah|Akhirah & Judgment Day]]
-- [[53_28|28]] <span lang="ar" id="28">وَمَا لَهُم بِهِۦ مِنۡ عِلۡمٍۖ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّۖ وَإِنَّ ٱلظَّنَّ لَا يُغۡنِي مِنَ ٱلۡحَقِّ شَيۡـٔٗا</span>
+- [[53_28|28]] <span lang="ar" id="28"><span data-script="madani">وَمَا لَهُم بِهِۦ مِنۡ عِلۡمٍۖ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّۖ وَإِنَّ ٱلظَّنَّ لَا يُغۡنِي مِنَ ٱلۡحَقِّ شَيۡـٔٗا</span><span data-script="indopak">وَمَا لَهُمْ بِهٖ مِنْ عِلْمٍؕ اِنْ يَّتَّبِعُوْنَ اِلَّا الظَّنَّۚ وَاِنَّ الظَّنَّ لَا يُغْنِيْ مِنَ الْحَقِّ شَيْـًٔا ۝٢٨ۚ</span></span>
   <span lang="en">And they have thereof no knowledge. They follow not except assumption, and indeed, assumption avails not against the truth at all</span>
   <span lang="ur">حالانکہ اس معاملہ کا کوئی علم انہیں حاصل نہیں ہے، وہ محض گمان کی پیروی کر رہے ہیں، اور گمان حق کی جگہ کچھ بھی کام نہیں دے سکتا</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/shirk|Shirk]]
-- [[53_29|29]] <span lang="ar" id="29">فَأَعۡرِضۡ عَن مَّن تَوَلَّىٰ عَن ذِكۡرِنَا وَلَمۡ يُرِدۡ إِلَّا ٱلۡحَيَوٰةَ ٱلدُّنۡيَا</span>
+- [[53_29|29]] <span lang="ar" id="29"><span data-script="madani">فَأَعۡرِضۡ عَن مَّن تَوَلَّىٰ عَن ذِكۡرِنَا وَلَمۡ يُرِدۡ إِلَّا ٱلۡحَيَوٰةَ ٱلدُّنۡيَا</span><span data-script="indopak">فَاَعْرِضْ عَنْ مَّنْ تَوَلّٰي࣢ۙ عَنْ ذِكْرِنَا وَلَمْ يُرِدْ اِلَّا الْحَيٰوةَ الدُّنْيَا ۝٢٩ؕ</span></span>
   <span lang="en">So turn away from whoever turns his back on Our message and desires not except the worldly life</span>
   <span lang="ur">پس اے نبیؐ، جو شخص ہمارے ذکر سے منہ پھیرتا ہے، اور دنیا کی زندگی کے سوا جسے کچھ مطلوب نہیں ہے، اُسے اس کے حال پر چھوڑ دو</span>
   [[tags/dunya|Dunya]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/wala_bara|Alliances & Loyalty]]
-- [[53_30|30]] <span lang="ar" id="30">ذَٰلِكَ مَبۡلَغُهُم مِّنَ ٱلۡعِلۡمِۚ إِنَّ رَبَّكَ هُوَ أَعۡلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعۡلَمُ بِمَنِ ٱهۡتَدَىٰ</span>
+- [[53_30|30]] <span lang="ar" id="30"><span data-script="madani">ذَٰلِكَ مَبۡلَغُهُم مِّنَ ٱلۡعِلۡمِۚ إِنَّ رَبَّكَ هُوَ أَعۡلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعۡلَمُ بِمَنِ ٱهۡتَدَىٰ</span><span data-script="indopak">ذٰلِكَ مَبْلَغُهُمْ مِّنَ الْعِلْمِؕ اِنَّ رَبَّكَ هُوَ اَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيْلِهٖۙ وَهُوَ اَعْلَمُ بِمَنِ اهْتَدٰي ۝٣٠</span></span>
   <span lang="en">That is their sum of knowledge. Indeed, your Lord is most knowing of who strays from His way, and He is most knowing of who is guided</span>
   <span lang="ur">اِن لوگوں کا مبلغ علم بس یہی کچھ ہے، یہ بات تیرا رب ہی زیادہ جانتا ہے کہ اُس کے راستے سے کون بھٹک گیا ہے اور کون سیدھے راستے پر ہے</span>
   [[tags/dunya|Dunya]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/hidayah|Guidance]]
-- [[53_31|31]] <span lang="ar" id="31">وَلِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ لِيَجۡزِيَ ٱلَّذِينَ أَسَـٰٓـُٔواْ بِمَا عَمِلُواْ وَيَجۡزِيَ ٱلَّذِينَ أَحۡسَنُواْ بِٱلۡحُسۡنَى</span>
+- [[53_31|31]] <span lang="ar" id="31"><span data-script="madani">وَلِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ لِيَجۡزِيَ ٱلَّذِينَ أَسَـٰٓـُٔواْ بِمَا عَمِلُواْ وَيَجۡزِيَ ٱلَّذِينَ أَحۡسَنُواْ بِٱلۡحُسۡنَى</span><span data-script="indopak">وَلِلّٰهِ مَا فِي السَّمٰوٰتِ وَمَا فِي الْاَرْضِۙ لِيَجْزِيَ الَّذِيْنَ اَسَا࢜ءُوْا بِمَا عَمِلُوْا وَيَجْزِيَ الَّذِيْنَ اَحْسَنُوْا بِالْحُسْنٰي ۝٣١ۚ</span></span>
   <span lang="en">And to Allah belongs whatever is in the heavens and whatever is in the earth - that He may recompense those who do evil with [the penalty of] what they have done and recompense those who do good with the best [reward]</span>
   <span lang="ur">اور زمین اور آسمانوں کی ہر چیز کا مالک اللہ ہی ہے تاکہ اللہ برائی کرنے والوں کو ان کے عمل کا بدلہ دے اور اُن لوگوں کو اچھی جزا سے نوازے جنہوں نے نیک رویہ اختیار کیا ہے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/adl|Adl]] · [[tags/ihsan|Ihsan]]
-- [[53_32|32]] <span lang="ar" id="32">ٱلَّذِينَ يَجۡتَنِبُونَ كَبَـٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ إِلَّا ٱللَّمَمَۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلۡمَغۡفِرَةِۚ هُوَ أَعۡلَمُ بِكُمۡ إِذۡ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَإِذۡ أَنتُمۡ أَجِنَّةٞ فِي بُطُونِ أُمَّهَٰتِكُمۡۖ فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ هُوَ أَعۡلَمُ بِمَنِ ٱتَّقَىٰٓ</span>
+- [[53_32|32]] <span lang="ar" id="32"><span data-script="madani">ٱلَّذِينَ يَجۡتَنِبُونَ كَبَـٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ إِلَّا ٱللَّمَمَۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلۡمَغۡفِرَةِۚ هُوَ أَعۡلَمُ بِكُمۡ إِذۡ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَإِذۡ أَنتُمۡ أَجِنَّةٞ فِي بُطُونِ أُمَّهَٰتِكُمۡۖ فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ هُوَ أَعۡلَمُ بِمَنِ ٱتَّقَىٰٓ</span><span data-script="indopak">اَلَّذِيْنَ يَجْتَنِبُوْنَ كَبٰ࢜ىِٕرَ الْاِثْمِ وَالْفَوَاحِشَ اِلَّا اللَّمَمَؕ اِنَّ رَبَّكَ وَاسِعُ الْمَغْفِرَةِؕ هُوَ اَعْلَمُ بِكُمْ اِذْ اَنْشَاَكُمْ مِّنَ الْاَرْضِ وَاِذْ اَنْتُمْ اَجِنَّةٌ فِيْ بُطُوْنِ اُمَّهٰتِكُمْۚ فَلَا تُزَكُّوْٓا اَنْفُسَكُمْؕ هُوَ اَعْلَمُ بِمَنِ اتَّقٰي ۝٣٢ࣖ</span></span>
   <span lang="en">Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him</span>
   <span lang="ur">جو بڑے بڑے گناہوں اور کھلے کھلے قبیح افعال سے پرہیز کرتے ہیں، الا یہ کہ کچھ قصور اُن سے سرزد ہو جائے بلاشبہ تیرے رب کا دامن مغفرت بہت وسیع ہے وہ تمھیں اُس وقت سے خوب جانتا ہے جب اُس نے زمین سے تمہیں پیدا کیا اور جب تم اپنی ماؤں کے پیٹوں میں ابھی جنین ہی تھے پس اپنے نفس کی پاکی کے دعوے نہ کرو، وہی بہتر جانتا ہے کہ واقعی متقی کون ہے</span>
   [[tags/prohibitions|Prohibitions]] · [[tags/haya|Haya]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/human_creation|Creation of Mankind]] · [[tags/ikhlas|Ikhlas]]
-- [[53_33|33]] <span lang="ar" id="33">أَفَرَءَيۡتَ ٱلَّذِي تَوَلَّىٰ</span>
+- [[53_33|33]] <span lang="ar" id="33"><span data-script="madani">أَفَرَءَيۡتَ ٱلَّذِي تَوَلَّىٰ</span><span data-script="indopak">اَفَرَءَيْتَ الَّذِيْ تَوَلّٰي ۝٣٣ۙ</span></span>
   <span lang="en">Have you seen the one who turned away</span>
   <span lang="ur">پھر اے نبیؐ، تم نے اُس شخص کو بھی دیکھا جو راہ خدا سے پھر گیا</span>
   [[tags/kufr|Kufr]] · [[tags/wealth|Wealth & Spending]]
-- [[53_34|34]] <span lang="ar" id="34">وَأَعۡطَىٰ قَلِيلٗا وَأَكۡدَىٰٓ</span>
+- [[53_34|34]] <span lang="ar" id="34"><span data-script="madani">وَأَعۡطَىٰ قَلِيلٗا وَأَكۡدَىٰٓ</span><span data-script="indopak">وَاَعْطٰي قَلِيْلًا وَّاَكْدٰي ۝٣٤</span></span>
   <span lang="en">And gave a little and [then] refrained</span>
   <span lang="ur">اور تھوڑا سا دے کر رک گیا</span>
   [[tags/wealth|Wealth & Spending]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/kufr|Kufr]]
-- [[53_35|35]] <span lang="ar" id="35">أَعِندَهُۥ عِلۡمُ ٱلۡغَيۡبِ فَهُوَ يَرَىٰٓ</span>
+- [[53_35|35]] <span lang="ar" id="35"><span data-script="madani">أَعِندَهُۥ عِلۡمُ ٱلۡغَيۡبِ فَهُوَ يَرَىٰٓ</span><span data-script="indopak">اَعِنْدَهٗ عِلْمُ الْغَيْبِ فَهُوَ يَرٰي ۝٣٥</span></span>
   <span lang="en">Does he have knowledge of the unseen, so he sees</span>
   <span lang="ur">کیا اس کے پاس غیب کا علم ہے کہ وہ حقیقت کو دیکھ رہا ہے؟</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/kufr|Kufr]]
-- [[53_36|36]] <span lang="ar" id="36">أَمۡ لَمۡ يُنَبَّأۡ بِمَا فِي صُحُفِ مُوسَىٰ</span>
+- [[53_36|36]] <span lang="ar" id="36"><span data-script="madani">أَمۡ لَمۡ يُنَبَّأۡ بِمَا فِي صُحُفِ مُوسَىٰ</span><span data-script="indopak">اَمْ لَمْ يُنَبَّاْ بِمَا فِيْ صُحُفِ مُوْسٰي ۝٣٦ۙ</span></span>
   <span lang="en">Or has he not been informed of what was in the scriptures of Moses</span>
   <span lang="ur">کیا اُسے اُن باتوں کی کوئی خبر نہیں پہنچی جو موسیٰؑ کے صحیفوں</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/revelation|Revelation]]
-- [[53_37|37]] <span lang="ar" id="37">وَإِبۡرَٰهِيمَ ٱلَّذِي وَفَّىٰٓ</span>
+- [[53_37|37]] <span lang="ar" id="37"><span data-script="madani">وَإِبۡرَٰهِيمَ ٱلَّذِي وَفَّىٰٓ</span><span data-script="indopak">وَاِبْرٰهِيْمَ الَّذِيْ وَفّٰٓي ۝٣٧ۙ</span></span>
   <span lang="en">And [of] Abraham, who fulfilled [his obligations]</span>
   <span lang="ur">اور اُس ابراہیمؑ کے صحیفوں میں بیان ہوئی ہیں جس نے وفا کا حق ادا کر دیا؟</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/amanah|Amanah & Promises]] · [[tags/revelation|Revelation]]
-- [[53_38|38]] <span lang="ar" id="38">أَلَّا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰ</span>
+- [[53_38|38]] <span lang="ar" id="38"><span data-script="madani">أَلَّا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰ</span><span data-script="indopak">اَلَّا تَزِرُ وَازِرَةٌ وِّزْرَ اُخْرٰي ۝٣٨ۙ</span></span>
   <span lang="en">That no bearer of burdens will bear the burden of another</span>
   <span lang="ur">یہ کہ کوئی بوجھ اٹھانے والا دوسرے کا بوجھ نہیں اٹھائے گا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/adl|Adl]]
-- [[53_39|39]] <span lang="ar" id="39">وَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ</span>
+- [[53_39|39]] <span lang="ar" id="39"><span data-script="madani">وَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ</span><span data-script="indopak">وَاَنْ لَّيْسَ لِلْاِنْسَانِ اِلَّا مَا سَعٰي ۝٣٩ۙ</span></span>
   <span lang="en">And that there is not for man except that [good] for which he strives</span>
   <span lang="ur">اور یہ کہ انسان کے لیے کچھ نہیں ہے مگر وہ جس کی اُس نے سعی کی ہے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/work_ethics|Work & Effort]] · [[tags/adl|Adl]]
-- [[53_40|40]] <span lang="ar" id="40">وَأَنَّ سَعۡيَهُۥ سَوۡفَ يُرَىٰ</span>
+- [[53_40|40]] <span lang="ar" id="40"><span data-script="madani">وَأَنَّ سَعۡيَهُۥ سَوۡفَ يُرَىٰ</span><span data-script="indopak">وَاَنَّ سَعْيَهٗ سَوْفَ يُرٰي ۝٤٠ࣕ</span></span>
   <span lang="en">And that his effort is going to be seen</span>
   <span lang="ur">اور یہ کہ اس کی سعی عنقریب دیکھی جائے گی</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/adl|Adl]]
-- [[53_41|41]] <span lang="ar" id="41">ثُمَّ يُجۡزَىٰهُ ٱلۡجَزَآءَ ٱلۡأَوۡفَىٰ</span>
+- [[53_41|41]] <span lang="ar" id="41"><span data-script="madani">ثُمَّ يُجۡزَىٰهُ ٱلۡجَزَآءَ ٱلۡأَوۡفَىٰ</span><span data-script="indopak">ثُمَّ يُجْزٰىهُ الْجَزَا࢜ءَ الْاَوْفٰي ۝٤١ۙ</span></span>
   <span lang="en">Then he will be recompensed for it with the fullest recompense</span>
   <span lang="ur">اور اس کی پوری جزا اسے دی جائے گی</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/adl|Adl]]
-- [[53_42|42]] <span lang="ar" id="42">وَأَنَّ إِلَىٰ رَبِّكَ ٱلۡمُنتَهَىٰ</span>
+- [[53_42|42]] <span lang="ar" id="42"><span data-script="madani">وَأَنَّ إِلَىٰ رَبِّكَ ٱلۡمُنتَهَىٰ</span><span data-script="indopak">وَاَنَّ اِلٰي رَبِّكَ الْمُنْتَهٰي ۝٤٢ۙ</span></span>
   <span lang="en">And that to your Lord is the finality</span>
   <span lang="ur">اور یہ کہ آخر کار پہنچنا تیرے رب ہی کے پاس ہے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tawheed|Tawheed]]
-- [[53_43|43]] <span lang="ar" id="43">وَأَنَّهُۥ هُوَ أَضۡحَكَ وَأَبۡكَىٰ</span>
+- [[53_43|43]] <span lang="ar" id="43"><span data-script="madani">وَأَنَّهُۥ هُوَ أَضۡحَكَ وَأَبۡكَىٰ</span><span data-script="indopak">وَاَنَّهٗ هُوَ اَضْحَكَ وَاَبْكٰي ۝٤٣ۙ</span></span>
   <span lang="en">And that it is He who makes [one] laugh and weep</span>
   <span lang="ur">اور یہ کہ اُسی نے ہنسایا اور اُسی نے رلایا</span>
   [[tags/qadr|Qadr]] · [[tags/human_creation|Creation of Mankind]]
-- [[53_44|44]] <span lang="ar" id="44">وَأَنَّهُۥ هُوَ أَمَاتَ وَأَحۡيَا</span>
+- [[53_44|44]] <span lang="ar" id="44"><span data-script="madani">وَأَنَّهُۥ هُوَ أَمَاتَ وَأَحۡيَا</span><span data-script="indopak">وَاَنَّهٗ هُوَ اَمَاتَ وَاَحْيَا ۝٤٤ۙ</span></span>
   <span lang="en">And that it is He who causes death and gives life</span>
   <span lang="ur">اور یہ کہ اُسی نے موت دی اور اُسی نے زندگی بخشی</span>
   [[tags/death_reminder|Death & the Grave]] · [[tags/resurrection|Resurrection]] · [[tags/qadr|Qadr]]
-- [[53_45|45]] <span lang="ar" id="45">وَأَنَّهُۥ خَلَقَ ٱلزَّوۡجَيۡنِ ٱلذَّكَرَ وَٱلۡأُنثَىٰ</span>
+- [[53_45|45]] <span lang="ar" id="45"><span data-script="madani">وَأَنَّهُۥ خَلَقَ ٱلزَّوۡجَيۡنِ ٱلذَّكَرَ وَٱلۡأُنثَىٰ</span><span data-script="indopak">وَاَنَّهٗ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْاُنْثٰي ۝٤٥ۙ</span></span>
   <span lang="en">And that He creates the two mates - the male and female</span>
   <span lang="ur">اور یہ کہ اُسی نے نر اور مادہ کا جوڑا پیدا کیا</span>
   [[tags/human_creation|Creation of Mankind]] · [[tags/qadr|Qadr]]
-- [[53_46|46]] <span lang="ar" id="46">مِن نُّطۡفَةٍ إِذَا تُمۡنَىٰ</span>
+- [[53_46|46]] <span lang="ar" id="46"><span data-script="madani">مِن نُّطۡفَةٍ إِذَا تُمۡنَىٰ</span><span data-script="indopak">مِنْ نُّطْفَةٍ اِذَا تُمْنٰي ۝٤٦ࣕ</span></span>
   <span lang="en">From a sperm-drop when it is emitted</span>
   <span lang="ur">ایک بوند سے جب وہ ٹپکائی جاتی ہے</span>
   [[tags/human_creation|Creation of Mankind]]
-- [[53_47|47]] <span lang="ar" id="47">وَأَنَّ عَلَيۡهِ ٱلنَّشۡأَةَ ٱلۡأُخۡرَىٰ</span>
+- [[53_47|47]] <span lang="ar" id="47"><span data-script="madani">وَأَنَّ عَلَيۡهِ ٱلنَّشۡأَةَ ٱلۡأُخۡرَىٰ</span><span data-script="indopak">وَاَنَّ عَلَيْهِ النَّشْاَةَ الْاُخْرٰي ۝٤٧ۙ</span></span>
   <span lang="en">And that [incumbent] upon Him is the next creation</span>
   <span lang="ur">اور یہ کہ دوسری زندگی بخشنا بھی اُسی کے ذمہ ہے</span>
   [[tags/resurrection|Resurrection]] · [[tags/qadr|Qadr]]
-- [[53_48|48]] <span lang="ar" id="48">وَأَنَّهُۥ هُوَ أَغۡنَىٰ وَأَقۡنَىٰ</span>
+- [[53_48|48]] <span lang="ar" id="48"><span data-script="madani">وَأَنَّهُۥ هُوَ أَغۡنَىٰ وَأَقۡنَىٰ</span><span data-script="indopak">وَاَنَّهٗ هُوَ اَغْنٰي وَاَقْنٰي ۝٤٨ۙ</span></span>
   <span lang="en">And that it is He who enriches and suffices</span>
   <span lang="ur">اور یہ کہ اُسی نے غنی کیا اور جائداد بخشی</span>
   [[tags/rizq|Rizq]] · [[tags/wealth|Wealth & Spending]] · [[tags/qadr|Qadr]]
-- [[53_49|49]] <span lang="ar" id="49">وَأَنَّهُۥ هُوَ رَبُّ ٱلشِّعۡرَىٰ</span>
+- [[53_49|49]] <span lang="ar" id="49"><span data-script="madani">وَأَنَّهُۥ هُوَ رَبُّ ٱلشِّعۡرَىٰ</span><span data-script="indopak">وَاَنَّهٗ هُوَ رَبُّ الشِّعْرٰي ۝٤٩ۙ</span></span>
   <span lang="en">And that it is He who is the Lord of Sirius</span>
   <span lang="ur">اور یہ کہ وہی شعریٰ کا رب ہے</span>
   [[tags/nature_signs|Signs in Creation]] · [[tags/tawheed|Tawheed]]
-- [[53_50|50]] <span lang="ar" id="50">وَأَنَّهُۥٓ أَهۡلَكَ عَادًا ٱلۡأُولَىٰ</span>
+- [[53_50|50]] <span lang="ar" id="50"><span data-script="madani">وَأَنَّهُۥٓ أَهۡلَكَ عَادًا ٱلۡأُولَىٰ</span><span data-script="indopak">وَاَنَّهٗٓ اَهْلَكَ عَادَا اࣙلْاُوْلٰي ۝٥٠ۙ</span></span>
   <span lang="en">And that He destroyed the first [people of] 'Aad</span>
   <span lang="ur">اور یہ کہ اُسی نے عاد اولیٰ کو ہلاک کیا</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
-- [[53_51|51]] <span lang="ar" id="51">وَثَمُودَاْ فَمَآ أَبۡقَىٰ</span>
+- [[53_51|51]] <span lang="ar" id="51"><span data-script="madani">وَثَمُودَاْ فَمَآ أَبۡقَىٰ</span><span data-script="indopak">وَثَمُوْدَا۟ فَمَا͏ٓ اَبْقٰي ۝٥١ۙ</span></span>
   <span lang="en">And Thamud - and He did not spare [them]</span>
   <span lang="ur">اور ثمود کو ایسا مٹایا کہ ان میں سے کسی کو باقی نہ چھوڑا</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
-- [[53_52|52]] <span lang="ar" id="52">وَقَوۡمَ نُوحٖ مِّن قَبۡلُۖ إِنَّهُمۡ كَانُواْ هُمۡ أَظۡلَمَ وَأَطۡغَىٰ</span>
+- [[53_52|52]] <span lang="ar" id="52"><span data-script="madani">وَقَوۡمَ نُوحٖ مِّن قَبۡلُۖ إِنَّهُمۡ كَانُواْ هُمۡ أَظۡلَمَ وَأَطۡغَىٰ</span><span data-script="indopak">وَقَوْمَ نُوْحٍ مِّنْ قَبْلُؕ اِنَّهُمْ كَانُوْا هُمْ اَظْلَمَ وَاَطْغٰي ۝٥٢ؕ</span></span>
   <span lang="en">And the people of Noah before. Indeed, it was they who were [even] more unjust and oppressing</span>
   <span lang="ur">اور اُن سے پہلے قوم نوحؑ کو تباہ کیا کیونکہ وہ تھے ہی سخت ظالم و سرکش لوگ</span>
   [[tags/story_nuh|Prophet Nuh]] · [[tags/history_lessons|Lessons from History]] · [[tags/oppression|Oppression]]
-- [[53_53|53]] <span lang="ar" id="53">وَٱلۡمُؤۡتَفِكَةَ أَهۡوَىٰ</span>
+- [[53_53|53]] <span lang="ar" id="53"><span data-script="madani">وَٱلۡمُؤۡتَفِكَةَ أَهۡوَىٰ</span><span data-script="indopak">وَالْمُو͏ٔ͏ْتَفِكَةَ اَهْوٰي ۝٥٣ۙ</span></span>
   <span lang="en">And the overturned towns He hurled down</span>
   <span lang="ur">اور اوندھی گرنے والی بستیوں کو اٹھا پھینکا</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
-- [[53_54|54]] <span lang="ar" id="54">فَغَشَّىٰهَا مَا غَشَّىٰ</span>
+- [[53_54|54]] <span lang="ar" id="54"><span data-script="madani">فَغَشَّىٰهَا مَا غَشَّىٰ</span><span data-script="indopak">فَغَشّٰىهَا مَا غَشّٰي ۝٥٤ۚ</span></span>
   <span lang="en">And covered them by that which He covered</span>
   <span lang="ur">پھر چھا دیا اُن پر وہ کچھ جو (تم جانتے ہی ہو کہ) کیا چھا دیا</span>
   [[tags/story_lut|Prophet Lut]] · [[tags/history_lessons|Lessons from History]]
-- [[53_55|55]] <span lang="ar" id="55">فَبِأَيِّ ءَالَآءِ رَبِّكَ تَتَمَارَىٰ</span>
+- [[53_55|55]] <span lang="ar" id="55"><span data-script="madani">فَبِأَيِّ ءَالَآءِ رَبِّكَ تَتَمَارَىٰ</span><span data-script="indopak">فَبِاَيِّ اٰلَا࢜ءِ رَبِّكَ تَتَمَارٰي ۝٥٥</span></span>
   <span lang="en">Then which of the favors of your Lord do you doubt</span>
   <span lang="ur">پس اے مخاطب، اپنے رب کی کن کن نعمتوں میں تو شک کرے گا؟</span>
   [[tags/shukr|Shukr]] · [[tags/nature_signs|Signs in Creation]]
-- [[53_56|56]] <span lang="ar" id="56">هَٰذَا نَذِيرٞ مِّنَ ٱلنُّذُرِ ٱلۡأُولَىٰٓ</span>
+- [[53_56|56]] <span lang="ar" id="56"><span data-script="madani">هَٰذَا نَذِيرٞ مِّنَ ٱلنُّذُرِ ٱلۡأُولَىٰٓ</span><span data-script="indopak">هٰذَا نَذِيْرٌ مِّنَ النُّذُرِ الْاُوْلٰي ۝٥٦</span></span>
   <span lang="en">This [Prophet] is a warner like the former warners</span>
   <span lang="ur">یہ ایک تنبیہ ہے پہلے آئی ہوئی تنبیہات میں سے</span>
   [[tags/prophethood|Prophethood]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/dawah|Da'wah]]
-- [[53_57|57]] <span lang="ar" id="57">أَزِفَتِ ٱلۡأٓزِفَةُ</span>
+- [[53_57|57]] <span lang="ar" id="57"><span data-script="madani">أَزِفَتِ ٱلۡأٓزِفَةُ</span><span data-script="indopak">اَزِفَتِ الْاٰزِفَةُ ۝٥٧ۚ</span></span>
   <span lang="en">The Approaching Day has approached</span>
   <span lang="ur">آنے والی گھڑی قریب آ لگی ہے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/warnings|Warnings]]
-- [[53_58|58]] <span lang="ar" id="58">لَيۡسَ لَهَا مِن دُونِ ٱللَّهِ كَاشِفَةٌ</span>
+- [[53_58|58]] <span lang="ar" id="58"><span data-script="madani">لَيۡسَ لَهَا مِن دُونِ ٱللَّهِ كَاشِفَةٌ</span><span data-script="indopak">لَيْسَ لَهَا مِنْ دُوْنِ اللّٰهِ كَاشِفَةٌ ۝٥٨ؕ</span></span>
   <span lang="en">Of it, [from those] besides Allah, there is no remover</span>
   <span lang="ur">اللہ کے سوا کوئی اُس کو ہٹا نے والا نہیں</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tawheed|Tawheed]]
-- [[53_59|59]] <span lang="ar" id="59">أَفَمِنۡ هَٰذَا ٱلۡحَدِيثِ تَعۡجَبُونَ</span>
+- [[53_59|59]] <span lang="ar" id="59"><span data-script="madani">أَفَمِنۡ هَٰذَا ٱلۡحَدِيثِ تَعۡجَبُونَ</span><span data-script="indopak">اَفَمِنْ هٰذَا الْحَدِيْثِ تَعْجَبُوْنَ ۝٥٩ۙ</span></span>
   <span lang="en">Then at this statement do you wonder</span>
   <span lang="ur">اب کیا یہی وہ باتیں ہیں جن پر تم اظہار تعجب کرتے ہو؟</span>
   [[tags/kufr|Kufr]] · [[tags/quran_recitation|Tilawah & Tadabbur]]
-- [[53_60|60]] <span lang="ar" id="60">وَتَضۡحَكُونَ وَلَا تَبۡكُونَ</span>
+- [[53_60|60]] <span lang="ar" id="60"><span data-script="madani">وَتَضۡحَكُونَ وَلَا تَبۡكُونَ</span><span data-script="indopak">وَتَضْحَكُوْنَ وَلَا تَبْكُوْنَ ۝٦٠ۙ</span></span>
   <span lang="en">And you laugh and do not weep</span>
   <span lang="ur">ہنستے ہو اور روتے نہیں ہو؟</span>
   [[tags/kufr|Kufr]] · [[tags/dunya|Dunya]] · [[tags/warnings|Warnings]]
-- [[53_61|61]] <span lang="ar" id="61">وَأَنتُمۡ سَٰمِدُونَ</span>
+- [[53_61|61]] <span lang="ar" id="61"><span data-script="madani">وَأَنتُمۡ سَٰمِدُونَ</span><span data-script="indopak">وَاَنْتُمْ سٰمِدُوْنَ ۝٦١</span></span>
   <span lang="en">While you are proudly sporting</span>
   <span lang="ur">اور گا بجا کر انہیں ٹالتے ہو؟</span>
   [[tags/kufr|Kufr]] · [[tags/dunya|Dunya]] · [[tags/kibr|Arrogance & Humility]]
-- [[53_62|62]] <span lang="ar" id="62">فَٱسۡجُدُواْۤ لِلَّهِۤ وَٱعۡبُدُواْ۩</span>
+- [[53_62|62]] <span lang="ar" id="62"><span data-script="madani">فَٱسۡجُدُواْۤ لِلَّهِۤ وَٱعۡبُدُواْ۩</span><span data-script="indopak">فَاسْجُدُوْا لِلّٰهِ وَاعْبُدُوْا ۝٦٢ࣛࣖ</span></span>
   <span lang="en">So prostrate to Allah and worship [Him]</span>
   <span lang="ur">جھک جاؤ اللہ کے آگے اور بندگی بجا لاؤ</span>
   [[tags/sajdah_tilawah|Sajdah Ayaat]] · [[tags/salah|Salah]] · [[tags/tawheed|Tawheed]] · [[tags/commands|Direct Commands]]

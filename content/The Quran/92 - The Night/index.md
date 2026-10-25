@@ -53,89 +53,89 @@ The Night · <span lang="ur">رات</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[92_1|1]] <span lang="ar" id="1">وَٱلَّيۡلِ إِذَا يَغۡشَىٰ</span>
+- [[92_1|1]] <span lang="ar" id="1"><span data-script="madani">وَٱلَّيۡلِ إِذَا يَغۡشَىٰ</span><span data-script="indopak">وَالَّيْلِ اِذَا يَغْشٰي ۝١ۙ</span></span>
   <span lang="en">By the night when it covers</span>
   <span lang="ur">قسم ہے رات کی جبکہ وہ چھا جائے</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]] · [[tags/time|Time]]
-- [[92_2|2]] <span lang="ar" id="2">وَٱلنَّهَارِ إِذَا تَجَلَّىٰ</span>
+- [[92_2|2]] <span lang="ar" id="2"><span data-script="madani">وَٱلنَّهَارِ إِذَا تَجَلَّىٰ</span><span data-script="indopak">وَالنَّهَارِ اِذَا تَجَلّٰي ۝٢ۙ</span></span>
   <span lang="en">And [by] the day when it appears</span>
   <span lang="ur">اور دن کی جبکہ وہ روشن ہو</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]] · [[tags/time|Time]]
-- [[92_3|3]] <span lang="ar" id="3">وَمَا خَلَقَ ٱلذَّكَرَ وَٱلۡأُنثَىٰٓ</span>
+- [[92_3|3]] <span lang="ar" id="3"><span data-script="madani">وَمَا خَلَقَ ٱلذَّكَرَ وَٱلۡأُنثَىٰٓ</span><span data-script="indopak">وَمَا خَلَقَ الذَّكَرَ وَالْاُنْثٰٓي ۝٣ۙ</span></span>
   <span lang="en">And [by] He who created the male and female</span>
   <span lang="ur">اور اُس ذات کی جس نے نر اور مادہ کو پیدا کیا</span>
   [[tags/oaths|Divine Oaths]] · [[tags/human_creation|Creation of Mankind]] · [[tags/tawheed|Tawheed]]
-- [[92_4|4]] <span lang="ar" id="4">إِنَّ سَعۡيَكُمۡ لَشَتَّىٰ</span>
+- [[92_4|4]] <span lang="ar" id="4"><span data-script="madani">إِنَّ سَعۡيَكُمۡ لَشَتَّىٰ</span><span data-script="indopak">اِنَّ سَعْيَكُمْ لَشَتّٰي ۝٤ؕ</span></span>
   <span lang="en">Indeed, your efforts are diverse</span>
   <span lang="ur">درحقیقت تم لوگوں کی کوششیں مختلف قسم کی ہیں</span>
   [[tags/work_ethics|Work & Effort]] · [[tags/qadr|Qadr]]
-- [[92_5|5]] <span lang="ar" id="5">فَأَمَّا مَنۡ أَعۡطَىٰ وَٱتَّقَىٰ</span>
+- [[92_5|5]] <span lang="ar" id="5"><span data-script="madani">فَأَمَّا مَنۡ أَعۡطَىٰ وَٱتَّقَىٰ</span><span data-script="indopak">فَاَمَّا مَنْ اَعْطٰي وَاتَّقٰي ۝٥ۙ</span></span>
   <span lang="en">As for he who gives and fears Allah</span>
   <span lang="ur">تو جس نے (راہ خدا میں) مال دیا اور (خدا کی نافرمانی سے) پرہیز کیا</span>
   [[tags/zakat|Zakat & Sadaqah]] · [[tags/taqwa|Taqwa]] · [[tags/wealth|Wealth & Spending]]
-- [[92_6|6]] <span lang="ar" id="6">وَصَدَّقَ بِٱلۡحُسۡنَىٰ</span>
+- [[92_6|6]] <span lang="ar" id="6"><span data-script="madani">وَصَدَّقَ بِٱلۡحُسۡنَىٰ</span><span data-script="indopak">وَصَدَّقَ بِالْحُسْنٰي ۝٦ۙ</span></span>
   <span lang="en">And believes in the best [reward]</span>
   <span lang="ur">اور بھلائی کو سچ مانا</span>
   [[tags/iman|Iman]] · [[tags/glad_tidings|Glad Tidings]]
-- [[92_7|7]] <span lang="ar" id="7">فَسَنُيَسِّرُهُۥ لِلۡيُسۡرَىٰ</span>
+- [[92_7|7]] <span lang="ar" id="7"><span data-script="madani">فَسَنُيَسِّرُهُۥ لِلۡيُسۡرَىٰ</span><span data-script="indopak">فَسَنُيَسِّرُهٗ لِلْيُسْرٰي ۝٧ؕ</span></span>
   <span lang="en">We will ease him toward ease</span>
   <span lang="ur">اس کو ہم آسان راستے کے لیے سہولت دیں گے</span>
   [[tags/hidayah|Guidance]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/glad_tidings|Glad Tidings]]
-- [[92_8|8]] <span lang="ar" id="8">وَأَمَّا مَنۢ بَخِلَ وَٱسۡتَغۡنَىٰ</span>
+- [[92_8|8]] <span lang="ar" id="8"><span data-script="madani">وَأَمَّا مَنۢ بَخِلَ وَٱسۡتَغۡنَىٰ</span><span data-script="indopak">وَاَمَّا مَنْۢ بَخِلَ وَاسْتَغْنٰي ۝٨ۙ</span></span>
   <span lang="en">But as for he who withholds and considers himself free of need</span>
   <span lang="ur">اور جس نے بخل کیا اور (اپنے خدا سے) بے نیازی برتی</span>
   [[tags/wealth|Wealth & Spending]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]]
-- [[92_9|9]] <span lang="ar" id="9">وَكَذَّبَ بِٱلۡحُسۡنَىٰ</span>
+- [[92_9|9]] <span lang="ar" id="9"><span data-script="madani">وَكَذَّبَ بِٱلۡحُسۡنَىٰ</span><span data-script="indopak">وَكَذَّبَ بِالْحُسْنٰي ۝٩ۙ</span></span>
   <span lang="en">And denies the best [reward]</span>
   <span lang="ur">اور بھلائی کو جھٹلایا</span>
   [[tags/kufr|Kufr]] · [[tags/akhirah|Akhirah & Judgment Day]]
-- [[92_10|10]] <span lang="ar" id="10">فَسَنُيَسِّرُهُۥ لِلۡعُسۡرَىٰ</span>
+- [[92_10|10]] <span lang="ar" id="10"><span data-script="madani">فَسَنُيَسِّرُهُۥ لِلۡعُسۡرَىٰ</span><span data-script="indopak">فَسَنُيَسِّرُهٗ لِلْعُسْرٰي ۝١٠ؕ</span></span>
   <span lang="en">We will ease him toward difficulty</span>
   <span lang="ur">اس کو ہم سخت راستے کے لیے سہولت دیں گے</span>
   [[tags/hidayah|Guidance]] · [[tags/warnings|Warnings]]
-- [[92_11|11]] <span lang="ar" id="11">وَمَا يُغۡنِي عَنۡهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ</span>
+- [[92_11|11]] <span lang="ar" id="11"><span data-script="madani">وَمَا يُغۡنِي عَنۡهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ</span><span data-script="indopak">وَمَا يُغْنِيْ عَنْهُ مَالُهٗٓ اِذَا تَرَدّٰي ۝١١ؕ</span></span>
   <span lang="en">And what will his wealth avail him when he falls</span>
   <span lang="ur">اور اُس کا مال آخر اُس کے کس کام آئے گا جبکہ وہ ہلاک ہو جائے؟</span>
   [[tags/wealth|Wealth & Spending]] · [[tags/death_reminder|Death & the Grave]] · [[tags/dunya|Dunya]]
-- [[92_12|12]] <span lang="ar" id="12">إِنَّ عَلَيۡنَا لَلۡهُدَىٰ</span>
+- [[92_12|12]] <span lang="ar" id="12"><span data-script="madani">إِنَّ عَلَيۡنَا لَلۡهُدَىٰ</span><span data-script="indopak">اِنَّ عَلَيْنَا لَلْهُدٰي ۝١٢ؗۖ</span></span>
   <span lang="en">Indeed, [incumbent] upon Us is guidance</span>
   <span lang="ur">بے شک راستہ بتانا ہمارے ذمہ ہے</span>
   [[tags/hidayah|Guidance]] · [[tags/rahmah|Mercy & Forgiveness]]
-- [[92_13|13]] <span lang="ar" id="13">وَإِنَّ لَنَا لَلۡأٓخِرَةَ وَٱلۡأُولَىٰ</span>
+- [[92_13|13]] <span lang="ar" id="13"><span data-script="madani">وَإِنَّ لَنَا لَلۡأٓخِرَةَ وَٱلۡأُولَىٰ</span><span data-script="indopak">وَاِنَّ لَنَا لَلْاٰخِرَةَ وَالْاُوْلٰي ۝١٣</span></span>
   <span lang="en">And indeed, to Us belongs the Hereafter and the first [life]</span>
   <span lang="ur">اور درحقیقت آخرت اور دنیا، دونوں کے ہم ہی مالک ہیں</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/dunya|Dunya]] · [[tags/tawheed|Tawheed]]
-- [[92_14|14]] <span lang="ar" id="14">فَأَنذَرۡتُكُمۡ نَارٗا تَلَظَّىٰ</span>
+- [[92_14|14]] <span lang="ar" id="14"><span data-script="madani">فَأَنذَرۡتُكُمۡ نَارٗا تَلَظَّىٰ</span><span data-script="indopak">فَاَنْذَرْتُكُمْ نَارًا تَلَظّٰي ۝١٤ۚ</span></span>
   <span lang="en">So I have warned you of a Fire which is blazing</span>
   <span lang="ur">پس میں نے تم کو خبردار کر دیا ہے بھڑکتی ہوئی آگ سے</span>
   [[tags/jahannam|Jahannam]] · [[tags/warnings|Warnings]]
-- [[92_15|15]] <span lang="ar" id="15">لَا يَصۡلَىٰهَآ إِلَّا ٱلۡأَشۡقَى</span>
+- [[92_15|15]] <span lang="ar" id="15"><span data-script="madani">لَا يَصۡلَىٰهَآ إِلَّا ٱلۡأَشۡقَى</span><span data-script="indopak">لَا يَصْلٰىهَا͏ٓ اِلَّا الْاَشْقَي ۝١٥ۙ</span></span>
   <span lang="en">None will [enter to] burn therein except the most wretched one</span>
   <span lang="ur">اُس میں نہیں جھلسے گا مگر وہ انتہائی بد بخت</span>
   [[tags/jahannam|Jahannam]] · [[tags/kufr|Kufr]] · [[tags/success_failure|Success & Failure]]
-- [[92_16|16]] <span lang="ar" id="16">ٱلَّذِي كَذَّبَ وَتَوَلَّىٰ</span>
+- [[92_16|16]] <span lang="ar" id="16"><span data-script="madani">ٱلَّذِي كَذَّبَ وَتَوَلَّىٰ</span><span data-script="indopak">الَّذِيْ كَذَّبَ وَتَوَلّٰي ۝١٦ؕ</span></span>
   <span lang="en">Who had denied and turned away</span>
   <span lang="ur">جس نے جھٹلایا اور منہ پھیرا</span>
   [[tags/kufr|Kufr]] · [[tags/jahannam|Jahannam]]
-- [[92_17|17]] <span lang="ar" id="17">وَسَيُجَنَّبُهَا ٱلۡأَتۡقَى</span>
+- [[92_17|17]] <span lang="ar" id="17"><span data-script="madani">وَسَيُجَنَّبُهَا ٱلۡأَتۡقَى</span><span data-script="indopak">وَسَيُجَنَّبُهَا الْاَتْقَي ۝١٧ۙ</span></span>
   <span lang="en">But the righteous one will avoid it</span>
   <span lang="ur">اور اُس سے دور رکھا جائیگا وہ نہایت پرہیزگار</span>
   [[tags/taqwa|Taqwa]] · [[tags/jannah|Jannah]]
-- [[92_18|18]] <span lang="ar" id="18">ٱلَّذِي يُؤۡتِي مَالَهُۥ يَتَزَكَّىٰ</span>
+- [[92_18|18]] <span lang="ar" id="18"><span data-script="madani">ٱلَّذِي يُؤۡتِي مَالَهُۥ يَتَزَكَّىٰ</span><span data-script="indopak">الَّذِيْ يُو͏ٔ͏ْتِيْ مَالَهٗ يَتَزَكّٰي ۝١٨ۚ</span></span>
   <span lang="en">[He] who gives [from] his wealth to purify himself</span>
   <span lang="ur">جو پاکیزہ ہونے کی خاطر اپنا مال دیتا ہے</span>
   [[tags/zakat|Zakat & Sadaqah]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/wealth|Wealth & Spending]]
-- [[92_19|19]] <span lang="ar" id="19">وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعۡمَةٖ تُجۡزَىٰٓ</span>
+- [[92_19|19]] <span lang="ar" id="19"><span data-script="madani">وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعۡمَةٖ تُجۡزَىٰٓ</span><span data-script="indopak">وَمَا لِاَحَدٍ عِنْدَهٗ مِنْ نِّعْمَةٍ تُجْزٰٓي ۝١٩ۙ</span></span>
   <span lang="en">And not [giving] for anyone who has [done him] a favor to be rewarded</span>
   <span lang="ur">اُس پر کسی کا کوئی احسان نہیں ہے جس کا بدلہ اُسے دینا ہو</span>
   [[tags/ikhlas|Ikhlas]] · [[tags/zakat|Zakat & Sadaqah]]
-- [[92_20|20]] <span lang="ar" id="20">إِلَّا ٱبۡتِغَآءَ وَجۡهِ رَبِّهِ ٱلۡأَعۡلَىٰ</span>
+- [[92_20|20]] <span lang="ar" id="20"><span data-script="madani">إِلَّا ٱبۡتِغَآءَ وَجۡهِ رَبِّهِ ٱلۡأَعۡلَىٰ</span><span data-script="indopak">اِلَّا ابْتِغَا࢜ءَ وَجْهِ رَبِّهِ الْاَعْلٰي ۝٢٠ۚ</span></span>
   <span lang="en">But only seeking the countenance of his Lord, Most High</span>
   <span lang="ur">وہ تو صرف اپنے رب برتر کی رضا جوئی کے لیے یہ کام کرتا ہے</span>
   [[tags/ikhlas|Ikhlas]] · [[tags/love_of_allah|Love of Allah]]
-- [[92_21|21]] <span lang="ar" id="21">وَلَسَوۡفَ يَرۡضَىٰ</span>
+- [[92_21|21]] <span lang="ar" id="21"><span data-script="madani">وَلَسَوۡفَ يَرۡضَىٰ</span><span data-script="indopak">وَلَسَوْفَ يَرْضٰي ۝٢١ࣖ</span></span>
   <span lang="en">And he is going to be satisfied</span>
   <span lang="ur">اور ضرور وہ (اُس سے) خوش ہوگا</span>
   [[tags/glad_tidings|Glad Tidings]] · [[tags/jannah|Jannah]]

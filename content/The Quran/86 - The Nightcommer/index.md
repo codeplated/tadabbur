@@ -43,73 +43,73 @@ The Nightcommer · <span lang="ur">رات کو آنے والا</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[86_1|1]] <span lang="ar" id="1">وَٱلسَّمَآءِ وَٱلطَّارِقِ</span>
+- [[86_1|1]] <span lang="ar" id="1"><span data-script="madani">وَٱلسَّمَآءِ وَٱلطَّارِقِ</span><span data-script="indopak">وَالسَّمَا࢜ءِ وَالطَّارِقِ ۝١ۙ</span></span>
   <span lang="en">By the sky and the night comer</span>
   <span lang="ur">قسم ہے آسمان کی اور رات کو نمودار ہونے والے کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[86_2|2]] <span lang="ar" id="2">وَمَآ أَدۡرَىٰكَ مَا ٱلطَّارِقُ</span>
+- [[86_2|2]] <span lang="ar" id="2"><span data-script="madani">وَمَآ أَدۡرَىٰكَ مَا ٱلطَّارِقُ</span><span data-script="indopak">وَمَا͏ٓ اَدْرٰىكَ مَا الطَّارِقُ ۝٢ۙ</span></span>
   <span lang="en">And what can make you know what is the night comer</span>
   <span lang="ur">اور تم کیا جانو کہ وہ رات کو نمودار ہونے والا کیا ہے؟</span>
   [[tags/nature_signs|Signs in Creation]]
-- [[86_3|3]] <span lang="ar" id="3">ٱلنَّجۡمُ ٱلثَّاقِبُ</span>
+- [[86_3|3]] <span lang="ar" id="3"><span data-script="madani">ٱلنَّجۡمُ ٱلثَّاقِبُ</span><span data-script="indopak">النَّجْمُ الثَّاقِبُ ۝٣ۙ</span></span>
   <span lang="en">It is the piercing star</span>
   <span lang="ur">چمکتا ہوا تارا</span>
   [[tags/nature_signs|Signs in Creation]]
-- [[86_4|4]] <span lang="ar" id="4">إِن كُلُّ نَفۡسٖ لَّمَّا عَلَيۡهَا حَافِظٞ</span>
+- [[86_4|4]] <span lang="ar" id="4"><span data-script="madani">إِن كُلُّ نَفۡسٖ لَّمَّا عَلَيۡهَا حَافِظٞ</span><span data-script="indopak">اِنْ كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ ۝٤ؕ</span></span>
   <span lang="en">There is no soul but that it has over it a protector</span>
   <span lang="ur">کوئی جان ایسی نہیں ہے جس کے اوپر کوئی نگہبان نہ ہو</span>
   [[tags/angels|Angels]] · [[tags/qadr|Qadr]] · [[tags/human_creation|Creation of Mankind]]
-- [[86_5|5]] <span lang="ar" id="5">فَلۡيَنظُرِ ٱلۡإِنسَٰنُ مِمَّ خُلِقَ</span>
+- [[86_5|5]] <span lang="ar" id="5"><span data-script="madani">فَلۡيَنظُرِ ٱلۡإِنسَٰنُ مِمَّ خُلِقَ</span><span data-script="indopak">فَلْيَنْظُرِ الْاِنْسَانُ مِمَّ خُلِقَ ۝٥ؕ</span></span>
   <span lang="en">So let man observe from what he was created</span>
   <span lang="ur">پھر ذرا انسان یہی دیکھ لے کہ وہ کس چیز سے پیدا کیا گیا ہے</span>
   [[tags/human_creation|Creation of Mankind]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[86_6|6]] <span lang="ar" id="6">خُلِقَ مِن مَّآءٖ دَافِقٖ</span>
+- [[86_6|6]] <span lang="ar" id="6"><span data-script="madani">خُلِقَ مِن مَّآءٖ دَافِقٖ</span><span data-script="indopak">خُلِقَ مِنْ مَّا࢜ءٍ دَافِقٍ ۝٦ۙ</span></span>
   <span lang="en">He was created from a fluid, ejected</span>
   <span lang="ur">ایک اچھلنے والے پانی سے پیدا کیا گیا ہے</span>
   [[tags/human_creation|Creation of Mankind]]
-- [[86_7|7]] <span lang="ar" id="7">يَخۡرُجُ مِنۢ بَيۡنِ ٱلصُّلۡبِ وَٱلتَّرَآئِبِ</span>
+- [[86_7|7]] <span lang="ar" id="7"><span data-script="madani">يَخۡرُجُ مِنۢ بَيۡنِ ٱلصُّلۡبِ وَٱلتَّرَآئِبِ</span><span data-script="indopak">يَّخْرُجُ مِنْۢ بَيْنِ الصُّلْبِ وَالتَّرَا࢜ىِٕبِ ۝٧ؕ</span></span>
   <span lang="en">Emerging from between the backbone and the ribs</span>
   <span lang="ur">جو پیٹھ اور سینے کی ہڈیوں کے درمیان سے نکلتا ہے</span>
   [[tags/human_creation|Creation of Mankind]]
-- [[86_8|8]] <span lang="ar" id="8">إِنَّهُۥ عَلَىٰ رَجۡعِهِۦ لَقَادِرٞ</span>
+- [[86_8|8]] <span lang="ar" id="8"><span data-script="madani">إِنَّهُۥ عَلَىٰ رَجۡعِهِۦ لَقَادِرٞ</span><span data-script="indopak">اِنَّهٗ عَلٰي رَجْعِهٖ لَقَادِرٌ ۝٨ؕ</span></span>
   <span lang="en">Indeed, Allah, to return him [to life], is Able</span>
   <span lang="ur">یقیناً وہ (خالق) اُسے دوبارہ پیدا کرنے پر قادر ہے</span>
   [[tags/resurrection|Resurrection]] · [[tags/qadr|Qadr]] · [[tags/human_creation|Creation of Mankind]]
-- [[86_9|9]] <span lang="ar" id="9">يَوۡمَ تُبۡلَى ٱلسَّرَآئِرُ</span>
+- [[86_9|9]] <span lang="ar" id="9"><span data-script="madani">يَوۡمَ تُبۡلَى ٱلسَّرَآئِرُ</span><span data-script="indopak">يَوْمَ تُبْلَي السَّرَا࢜ىِٕرُ ۝٩ۙ</span></span>
   <span lang="en">The Day when secrets will be put on trial</span>
   <span lang="ur">جس روز پوشیدہ اسرار کی جانچ پڑتال ہوگی</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tazkiyah|Tazkiyah]]
-- [[86_10|10]] <span lang="ar" id="10">فَمَا لَهُۥ مِن قُوَّةٖ وَلَا نَاصِرٖ</span>
+- [[86_10|10]] <span lang="ar" id="10"><span data-script="madani">فَمَا لَهُۥ مِن قُوَّةٖ وَلَا نَاصِرٖ</span><span data-script="indopak">فَمَا لَهٗ مِنْ قُوَّةٍ وَّلَا نَاصِرٍ ۝١٠ؕ</span></span>
   <span lang="en">Then man will have no power or any helper</span>
   <span lang="ur">اُس وقت انسان کے پاس نہ خود اپنا کوئی زور ہوگا اور نہ کوئی اس کی مدد کرنے والا ہوگا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/wala_bara|Alliances & Loyalty]]
-- [[86_11|11]] <span lang="ar" id="11">وَٱلسَّمَآءِ ذَاتِ ٱلرَّجۡعِ</span>
+- [[86_11|11]] <span lang="ar" id="11"><span data-script="madani">وَٱلسَّمَآءِ ذَاتِ ٱلرَّجۡعِ</span><span data-script="indopak">وَالسَّمَا࢜ءِ ذَاتِ الرَّجْعِ ۝١١ۙ</span></span>
   <span lang="en">By the sky which returns [rain]</span>
   <span lang="ur">قسم ہے بارش برسانے والے آسمان کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[86_12|12]] <span lang="ar" id="12">وَٱلۡأَرۡضِ ذَاتِ ٱلصَّدۡعِ</span>
+- [[86_12|12]] <span lang="ar" id="12"><span data-script="madani">وَٱلۡأَرۡضِ ذَاتِ ٱلصَّدۡعِ</span><span data-script="indopak">وَالْاَرْضِ ذَاتِ الصَّدْعِ ۝١٢ۙ</span></span>
   <span lang="en">And [by] the earth which cracks open</span>
   <span lang="ur">اور (نباتات اگتے وقت) پھٹ جانے والی زمین کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[86_13|13]] <span lang="ar" id="13">إِنَّهُۥ لَقَوۡلٞ فَصۡلٞ</span>
+- [[86_13|13]] <span lang="ar" id="13"><span data-script="madani">إِنَّهُۥ لَقَوۡلٞ فَصۡلٞ</span><span data-script="indopak">اِنَّهٗ لَقَوْلٌ فَصْلٌ ۝١٣ۙ</span></span>
   <span lang="en">Indeed, the Qur'an is a decisive statement</span>
   <span lang="ur">یہ ایک جچی تلی بات ہے</span>
   [[tags/revelation|Revelation]] · [[tags/adl|Adl]]
-- [[86_14|14]] <span lang="ar" id="14">وَمَا هُوَ بِٱلۡهَزۡلِ</span>
+- [[86_14|14]] <span lang="ar" id="14"><span data-script="madani">وَمَا هُوَ بِٱلۡهَزۡلِ</span><span data-script="indopak">وَّمَا هُوَ بِالْهَزْلِ ۝١٤ؕ</span></span>
   <span lang="en">And it is not amusement</span>
   <span lang="ur">ہنسی مذاق نہیں ہے</span>
   [[tags/revelation|Revelation]]
-- [[86_15|15]] <span lang="ar" id="15">إِنَّهُمۡ يَكِيدُونَ كَيۡدٗا</span>
+- [[86_15|15]] <span lang="ar" id="15"><span data-script="madani">إِنَّهُمۡ يَكِيدُونَ كَيۡدٗا</span><span data-script="indopak">اِنَّهُمْ يَكِيْدُوْنَ كَيْدًا ۝١٥ۙ</span></span>
   <span lang="en">Indeed, they are planning a plan</span>
   <span lang="ur">یہ لوگ چالیں چل رہے ہیں</span>
   [[tags/kufr|Kufr]] · [[tags/qadr|Qadr]]
-- [[86_16|16]] <span lang="ar" id="16">وَأَكِيدُ كَيۡدٗا</span>
+- [[86_16|16]] <span lang="ar" id="16"><span data-script="madani">وَأَكِيدُ كَيۡدٗا</span><span data-script="indopak">وَّاَكِيْدُ كَيْدًا ۝١٦ۚۖ</span></span>
   <span lang="en">But I am planning a plan</span>
   <span lang="ur">اور میں بھی ایک چال چل رہا ہوں</span>
   [[tags/qadr|Qadr]]
-- [[86_17|17]] <span lang="ar" id="17">فَمَهِّلِ ٱلۡكَٰفِرِينَ أَمۡهِلۡهُمۡ رُوَيۡدَۢا</span>
+- [[86_17|17]] <span lang="ar" id="17"><span data-script="madani">فَمَهِّلِ ٱلۡكَٰفِرِينَ أَمۡهِلۡهُمۡ رُوَيۡدَۢا</span><span data-script="indopak">فَمَهِّلِ الْكٰفِرِيْنَ اَمْهِلْهُمْ رُوَيْدًا ۝١٧ࣖ</span></span>
   <span lang="en">So allow time for the disbelievers. Leave them awhile</span>
   <span lang="ur">پس چھوڑ دو اے نبیؐ، اِن کافروں کو اک ذرا کی ذرا اِن کے حال پر چھوڑ دو</span>
   [[tags/sabr|Sabr]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/commands|Direct Commands]]

@@ -41,37 +41,37 @@ The Fig · <span lang="ur">انجیر</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[95_1|1]] <span lang="ar" id="1">وَٱلتِّينِ وَٱلزَّيۡتُونِ</span>
+- [[95_1|1]] <span lang="ar" id="1"><span data-script="madani">وَٱلتِّينِ وَٱلزَّيۡتُونِ</span><span data-script="indopak">وَالتِّيْنِ وَالزَّيْتُوْنِ ۝١ۙ</span></span>
   <span lang="en">By the fig and the olive</span>
   <span lang="ur">قسم ہے انجیر اور زیتون کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[95_2|2]] <span lang="ar" id="2">وَطُورِ سِينِينَ</span>
+- [[95_2|2]] <span lang="ar" id="2"><span data-script="madani">وَطُورِ سِينِينَ</span><span data-script="indopak">وَطُوْرِ سِيْنِيْنَ ۝٢ۙ</span></span>
   <span lang="en">And [by] Mount Sinai</span>
   <span lang="ur">اور طور سینا کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/story_musa|Prophet Musa]] · [[tags/nature_signs|Signs in Creation]]
-- [[95_3|3]] <span lang="ar" id="3">وَهَٰذَا ٱلۡبَلَدِ ٱلۡأَمِينِ</span>
+- [[95_3|3]] <span lang="ar" id="3"><span data-script="madani">وَهَٰذَا ٱلۡبَلَدِ ٱلۡأَمِينِ</span><span data-script="indopak">وَهٰذَا الْبَلَدِ الْاَمِيْنِ ۝٣ۙ</span></span>
   <span lang="en">And [by] this secure city [Makkah]</span>
   <span lang="ur">اور اِس پرامن شہر (مکہ) کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/kaaba|Kaaba & Qiblah]]
-- [[95_4|4]] <span lang="ar" id="4">لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ</span>
+- [[95_4|4]] <span lang="ar" id="4"><span data-script="madani">لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ</span><span data-script="indopak">لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْٓ اَحْسَنِ تَقْوِيْمٍ ۝٤ؗ</span></span>
   <span lang="en">We have certainly created man in the best of stature</span>
   <span lang="ur">ہم نے انسان کو بہترین ساخت پر پیدا کیا</span>
   [[tags/human_creation|Creation of Mankind]] · [[tags/purpose_of_life|Purpose of Life]] · [[tags/nature_signs|Signs in Creation]]
-- [[95_5|5]] <span lang="ar" id="5">ثُمَّ رَدَدۡنَٰهُ أَسۡفَلَ سَٰفِلِينَ</span>
+- [[95_5|5]] <span lang="ar" id="5"><span data-script="madani">ثُمَّ رَدَدۡنَٰهُ أَسۡفَلَ سَٰفِلِينَ</span><span data-script="indopak">ثُمَّ رَدَدْنٰهُ اَسْفَلَ سٰفِلِيْنَ ۝٥ۙ</span></span>
   <span lang="en">Then We return him to the lowest of the low</span>
   <span lang="ur">پھر اُسے الٹا پھیر کر ہم نے سب نیچوں سے نیچ کر دیا</span>
   [[tags/human_creation|Creation of Mankind]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/warnings|Warnings]]
-- [[95_6|6]] <span lang="ar" id="6">إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ فَلَهُمۡ أَجۡرٌ غَيۡرُ مَمۡنُونٖ</span>
+- [[95_6|6]] <span lang="ar" id="6"><span data-script="madani">إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ فَلَهُمۡ أَجۡرٌ غَيۡرُ مَمۡنُونٖ</span><span data-script="indopak">اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ فَلَهُمْ اَجْرٌ غَيْرُ مَمْنُوْنٍ ۝٦ؕ</span></span>
   <span lang="en">Except for those who believe and do righteous deeds, for they will have a reward uninterrupted</span>
   <span lang="ur">سوائے اُن لوگوں کے جو ایمان لائے اور نیک عمل کرتے رہے کہ ان کے لیے کبھی ختم نہ ہونے والا اجر ہے</span>
   [[tags/iman|Iman]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/jannah|Jannah]]
-- [[95_7|7]] <span lang="ar" id="7">فَمَا يُكَذِّبُكَ بَعۡدُ بِٱلدِّينِ</span>
+- [[95_7|7]] <span lang="ar" id="7"><span data-script="madani">فَمَا يُكَذِّبُكَ بَعۡدُ بِٱلدِّينِ</span><span data-script="indopak">فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّيْنِ ۝٧ؕ</span></span>
   <span lang="en">So what yet causes you to deny the Recompense</span>
   <span lang="ur">پس (اے نبیؐ) اس کے بعد کون جزا و سزا کے معاملہ میں تم کو جھٹلا سکتا ہے؟</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/kufr|Kufr]]
-- [[95_8|8]] <span lang="ar" id="8">أَلَيۡسَ ٱللَّهُ بِأَحۡكَمِ ٱلۡحَٰكِمِينَ</span>
+- [[95_8|8]] <span lang="ar" id="8"><span data-script="madani">أَلَيۡسَ ٱللَّهُ بِأَحۡكَمِ ٱلۡحَٰكِمِينَ</span><span data-script="indopak">اَلَيْسَ اللّٰهُ بِاَحْكَمِ الْحٰكِمِيْنَ ۝٨ࣖ</span></span>
   <span lang="en">Is not Allah the most just of judges</span>
   <span lang="ur">کیا اللہ سب حاکموں سے بڑا حاکم نہیں ہے؟</span>
   [[tags/adl|Adl]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/akhirah|Akhirah & Judgment Day]]

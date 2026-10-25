@@ -36,17 +36,17 @@ The Abundance · <span lang="ur">جنت کی نہر</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[108_1|1]] <span lang="ar" id="1">إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ</span>
+- [[108_1|1]] <span lang="ar" id="1"><span data-script="madani">إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ</span><span data-script="indopak">اِنَّا͏ٓ اَعْطَيْنٰكَ الْكَوْثَرَ ۝١ؕ</span></span>
   <span lang="en">Indeed, We have granted you, [O Muhammad], al-Kawthar</span>
   <span lang="ur">(اے نبیؐ) ہم نے تمہیں کوثر عطا کر دیا</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/jannah|Jannah]] · [[tags/shukr|Shukr]]
-- [[108_2|2]] <span lang="ar" id="2">فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ</span>
+- [[108_2|2]] <span lang="ar" id="2"><span data-script="madani">فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ</span><span data-script="indopak">فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝٢ؕ</span></span>
   <span lang="en">So pray to your Lord and sacrifice [to Him alone]</span>
   <span lang="ur">پس تم اپنے رب ہی کے لیے نماز پڑھو اور قربانی کرو</span>
   [[tags/salah|Salah]] · [[tags/hajj|Hajj & Umrah]] · [[tags/ikhlas|Ikhlas]] · [[tags/commands|Direct Commands]]
-- [[108_3|3]] <span lang="ar" id="3">إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ</span>
+- [[108_3|3]] <span lang="ar" id="3"><span data-script="madani">إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ</span><span data-script="indopak">اِنَّ شَانِي͏ٔ͏َكَ هُوَ الْاَبْتَرُ ۝٣ࣖ</span></span>
   <span lang="en">Indeed, your enemy is the one cut off</span>
   <span lang="ur">تمہارا دشمن ہی جڑ کٹا ہے</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/kufr|Kufr]]

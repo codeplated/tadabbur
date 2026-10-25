@@ -36,25 +36,25 @@ The Daybreak · <span lang="ur">صبح</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[113_1|1]] <span lang="ar" id="1">قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ</span>
+- [[113_1|1]] <span lang="ar" id="1"><span data-script="madani">قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ</span><span data-script="indopak">قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِ ۝١ۙ</span></span>
   <span lang="en">Say, "I seek refuge in the Lord of daybreak</span>
   <span lang="ur">کہو، میں پناہ مانگتا ہوں صبح کے رب کی</span>
   [[tags/dua|Dua]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/commands|Direct Commands]]
-- [[113_2|2]] <span lang="ar" id="2">مِن شَرِّ مَا خَلَقَ</span>
+- [[113_2|2]] <span lang="ar" id="2"><span data-script="madani">مِن شَرِّ مَا خَلَقَ</span><span data-script="indopak">مِنْ شَرِّ مَا خَلَقَ ۝٢ۙ</span></span>
   <span lang="en">From the evil of that which He created</span>
   <span lang="ur">ہر اُس چیز کے شر سے جو اُس نے پیدا کی ہے</span>
   [[tags/dua|Dua]] · [[tags/tawheed|Tawheed]] · [[tags/qadr|Qadr]]
-- [[113_3|3]] <span lang="ar" id="3">وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ</span>
+- [[113_3|3]] <span lang="ar" id="3"><span data-script="madani">وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ</span><span data-script="indopak">وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَ ۝٣ۙ</span></span>
   <span lang="en">And from the evil of darkness when it settles</span>
   <span lang="ur">اور رات کی تاریکی کے شر سے جب کہ وہ چھا جائے</span>
   [[tags/dua|Dua]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/nature_signs|Signs in Creation]]
-- [[113_4|4]] <span lang="ar" id="4">وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ</span>
+- [[113_4|4]] <span lang="ar" id="4"><span data-script="madani">وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ</span><span data-script="indopak">وَمِنْ شَرِّ النَّفّٰثٰتِ فِي الْعُقَدِ ۝٤ۙ</span></span>
   <span lang="en">And from the evil of the blowers in knots</span>
   <span lang="ur">اور گرہوں میں پھونکنے والوں (یا والیوں) کے شر سے</span>
   [[tags/dua|Dua]] · [[tags/shaytan|Shaytan]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
-- [[113_5|5]] <span lang="ar" id="5">وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ</span>
+- [[113_5|5]] <span lang="ar" id="5"><span data-script="madani">وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ</span><span data-script="indopak">وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ۝٥ࣖ</span></span>
   <span lang="en">And from the evil of an envier when he envies</span>
   <span lang="ur">اور حاسد کے شر سے جب کہ وہ حسد کرے</span>
   [[tags/dua|Dua]] · [[tags/hasad|Hasad]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]

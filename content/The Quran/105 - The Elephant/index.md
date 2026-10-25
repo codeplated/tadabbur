@@ -21,25 +21,25 @@ The Elephant · <span lang="ur">ہاتھی</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[105_1|1]] <span lang="ar" id="1">أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ</span>
+- [[105_1|1]] <span lang="ar" id="1"><span data-script="madani">أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ</span><span data-script="indopak">اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِيْلِ ۝١ؕ</span></span>
   <span lang="en">Have you not considered, [O Muhammad], how your Lord dealt with the companions of the elephant</span>
   <span lang="ur">تم نے دیکھا نہیں کہ تمہارے رب نے ہاتھی والوں کے ساتھ کیا کیا؟</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
-- [[105_2|2]] <span lang="ar" id="2">أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلٖ</span>
+- [[105_2|2]] <span lang="ar" id="2"><span data-script="madani">أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلٖ</span><span data-script="indopak">اَلَمْ يَجْعَلْ كَيْدَهُمْ فِيْ تَضْلِيْلٍ ۝٢ۙ</span></span>
   <span lang="en">Did He not make their plan into misguidance</span>
   <span lang="ur">کیا اُس نے اُن کی تدبیر کو اکارت نہیں کر دیا؟</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]] · [[tags/kaaba|Kaaba & Qiblah]]
-- [[105_3|3]] <span lang="ar" id="3">وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ</span>
+- [[105_3|3]] <span lang="ar" id="3"><span data-script="madani">وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ</span><span data-script="indopak">وَّاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَابِيْلَ ۝٣ۙ</span></span>
   <span lang="en">And He sent against them birds in flocks</span>
   <span lang="ur">اور اُن پر پرندوں کے جھنڈ کے جھنڈ بھیج دیے</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/animals|Animals]] · [[tags/miracles|Miracles]]
-- [[105_4|4]] <span lang="ar" id="4">تَرۡمِيهِم بِحِجَارَةٖ مِّن سِجِّيلٖ</span>
+- [[105_4|4]] <span lang="ar" id="4"><span data-script="madani">تَرۡمِيهِم بِحِجَارَةٖ مِّن سِجِّيلٖ</span><span data-script="indopak">تَرْمِيْهِمْ بِحِجَارَةٍ مِّنْ سِجِّيْلٍ ۝٤ࣕۙ</span></span>
   <span lang="en">Striking them with stones of hard clay</span>
   <span lang="ur">جو اُن پر پکی ہوئی مٹی کے پتھر پھینک رہے تھے</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/miracles|Miracles]]
-- [[105_5|5]] <span lang="ar" id="5">فَجَعَلَهُمۡ كَعَصۡفٖ مَّأۡكُولِۭ</span>
+- [[105_5|5]] <span lang="ar" id="5"><span data-script="madani">فَجَعَلَهُمۡ كَعَصۡفٖ مَّأۡكُولِۭ</span><span data-script="indopak">فَجَعَلَهُمْ كَعَصْفٍ مَّاْكُوْلٍ ۝٥ࣖ</span></span>
   <span lang="en">And He made them like eaten straw</span>
   <span lang="ur">پھر اُن کا یہ حال کر دیا جیسے جانوروں کا کھایا ہوا بھوسا</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]

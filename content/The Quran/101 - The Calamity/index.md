@@ -21,49 +21,49 @@ The Calamity · <span lang="ur">کھڑکھڑاہٹ</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[101_1|1]] <span lang="ar" id="1">ٱلۡقَارِعَةُ</span>
+- [[101_1|1]] <span lang="ar" id="1"><span data-script="madani">ٱلۡقَارِعَةُ</span><span data-script="indopak">اَلْقَارِعَةُ ۝١ۙ</span></span>
   <span lang="en">The Striking Calamity</span>
   <span lang="ur">عظیم حادثہ</span>
   [[tags/akhirah|Akhirah & Judgment Day]]
-- [[101_2|2]] <span lang="ar" id="2">مَا ٱلۡقَارِعَةُ</span>
+- [[101_2|2]] <span lang="ar" id="2"><span data-script="madani">مَا ٱلۡقَارِعَةُ</span><span data-script="indopak">مَا الْقَارِعَةُ ۝٢ۚ</span></span>
   <span lang="en">What is the Striking Calamity</span>
   <span lang="ur">کیا ہے وہ عظیم حادثہ؟</span>
   [[tags/akhirah|Akhirah & Judgment Day]]
-- [[101_3|3]] <span lang="ar" id="3">وَمَآ أَدۡرَىٰكَ مَا ٱلۡقَارِعَةُ</span>
+- [[101_3|3]] <span lang="ar" id="3"><span data-script="madani">وَمَآ أَدۡرَىٰكَ مَا ٱلۡقَارِعَةُ</span><span data-script="indopak">وَمَا͏ٓ اَدْرٰىكَ مَا الْقَارِعَةُ ۝٣ؕ</span></span>
   <span lang="en">And what can make you know what is the Striking Calamity</span>
   <span lang="ur">تم کیا جانو کہ وہ عظیم حادثہ کیا ہے؟</span>
   [[tags/akhirah|Akhirah & Judgment Day]]
-- [[101_4|4]] <span lang="ar" id="4">يَوۡمَ يَكُونُ ٱلنَّاسُ كَٱلۡفَرَاشِ ٱلۡمَبۡثُوثِ</span>
+- [[101_4|4]] <span lang="ar" id="4"><span data-script="madani">يَوۡمَ يَكُونُ ٱلنَّاسُ كَٱلۡفَرَاشِ ٱلۡمَبۡثُوثِ</span><span data-script="indopak">يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِ ۝٤ۙ</span></span>
   <span lang="en">It is the Day when people will be like moths, dispersed</span>
   <span lang="ur">وہ دن جب لوگ بکھرے ہوئے پروانوں کی طرح</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/resurrection|Resurrection]]
-- [[101_5|5]] <span lang="ar" id="5">وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ</span>
+- [[101_5|5]] <span lang="ar" id="5"><span data-script="madani">وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ</span><span data-script="indopak">وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِ ۝٥ؕ</span></span>
   <span lang="en">And the mountains will be like wool, fluffed up</span>
   <span lang="ur">اور پہاڑ رنگ برنگ کے دھنکے ہوئے اون کی طرح ہوں گے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/nature_signs|Signs in Creation]]
-- [[101_6|6]] <span lang="ar" id="6">فَأَمَّا مَن ثَقُلَتۡ مَوَٰزِينُهُۥ</span>
+- [[101_6|6]] <span lang="ar" id="6"><span data-script="madani">فَأَمَّا مَن ثَقُلَتۡ مَوَٰزِينُهُۥ</span><span data-script="indopak">فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗ ۝٦ۙ</span></span>
   <span lang="en">Then as for one whose scales are heavy [with good deeds]</span>
   <span lang="ur">پھر جس کے پلڑے بھاری ہوں گے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/adl|Adl]]
-- [[101_7|7]] <span lang="ar" id="7">فَهُوَ فِي عِيشَةٖ رَّاضِيَةٖ</span>
+- [[101_7|7]] <span lang="ar" id="7"><span data-script="madani">فَهُوَ فِي عِيشَةٖ رَّاضِيَةٖ</span><span data-script="indopak">فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍ ۝٧ؕ</span></span>
   <span lang="en">He will be in a pleasant life</span>
   <span lang="ur">وہ دل پسند عیش میں ہوگا</span>
   [[tags/jannah|Jannah]] · [[tags/glad_tidings|Glad Tidings]]
-- [[101_8|8]] <span lang="ar" id="8">وَأَمَّا مَنۡ خَفَّتۡ مَوَٰزِينُهُۥ</span>
+- [[101_8|8]] <span lang="ar" id="8"><span data-script="madani">وَأَمَّا مَنۡ خَفَّتۡ مَوَٰزِينُهُۥ</span><span data-script="indopak">وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗ ۝٨ۙ</span></span>
   <span lang="en">But as for one whose scales are light</span>
   <span lang="ur">اور جس کے پلڑے ہلکے ہوں گے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/adl|Adl]]
-- [[101_9|9]] <span lang="ar" id="9">فَأُمُّهُۥ هَاوِيَةٞ</span>
+- [[101_9|9]] <span lang="ar" id="9"><span data-script="madani">فَأُمُّهُۥ هَاوِيَةٞ</span><span data-script="indopak">فَاُمُّهٗ هَاوِيَةٌ ۝٩ؕ</span></span>
   <span lang="en">His refuge will be an abyss</span>
   <span lang="ur">اس کی جائے قرار گہری کھائی ہوگی</span>
   [[tags/jahannam|Jahannam]]
-- [[101_10|10]] <span lang="ar" id="10">وَمَآ أَدۡرَىٰكَ مَا هِيَهۡ</span>
+- [[101_10|10]] <span lang="ar" id="10"><span data-script="madani">وَمَآ أَدۡرَىٰكَ مَا هِيَهۡ</span><span data-script="indopak">وَمَا͏ٓ اَدْرٰىكَ مَا هِيَهْ ۝١٠ؕ</span></span>
   <span lang="en">And what can make you know what that is</span>
   <span lang="ur">اور تمہیں کیا خبر کہ وہ کیا چیز ہے؟</span>
   [[tags/jahannam|Jahannam]]
-- [[101_11|11]] <span lang="ar" id="11">نَارٌ حَامِيَةُۢ</span>
+- [[101_11|11]] <span lang="ar" id="11"><span data-script="madani">نَارٌ حَامِيَةُۢ</span><span data-script="indopak">نَارٌ حَامِيَةٌ ۝١١ࣖ</span></span>
   <span lang="en">It is a Fire, intensely hot</span>
   <span lang="ur">بھڑکتی ہوئی آگ</span>
   [[tags/jahannam|Jahannam]]

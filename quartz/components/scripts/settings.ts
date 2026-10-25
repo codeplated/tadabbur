@@ -30,6 +30,23 @@ export type Setting = {
 const systemTheme = () =>
   window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
 
+const SOUTH_ASIA_ZONES = ["Asia/Karachi", "Asia/Kolkata", "Asia/Calcutta", "Asia/Dhaka"]
+const SOUTH_ASIA_LANGUAGES = ["ur", "hi", "bn"]
+const SOUTH_ASIA_REGIONS = ["PK", "IN", "BD"]
+
+function southAsian(): boolean {
+  try {
+    if (SOUTH_ASIA_ZONES.includes(Intl.DateTimeFormat().resolvedOptions().timeZone)) return true
+  } catch {}
+  return (navigator.languages ?? [navigator.language]).some((tag) => {
+    const [language, ...rest] = tag.split("-")
+    return (
+      SOUTH_ASIA_LANGUAGES.includes(language.toLowerCase()) ||
+      rest.some((part) => SOUTH_ASIA_REGIONS.includes(part.toUpperCase()))
+    )
+  })
+}
+
 export const SETTINGS: Setting[] = [
   {
     key: "theme",
@@ -52,6 +69,22 @@ export const SETTINGS: Setting[] = [
       // The graph redraws its colours on this, as it did for the darkmode plugin.
       document.dispatchEvent(new CustomEvent("themechange", { detail: { theme } }))
     },
+  },
+  {
+    key: "script",
+    group: "Quran text",
+    label: "Script",
+    kind: "one",
+    options: [
+      { value: "madani", label: "Madani" },
+      { value: "indopak", label: "Indo-Pak" },
+    ],
+    storage: "tadabbur:mushaf",
+    // Where Indo-Pak mushafs are what readers learned from: Pakistan, India and
+    // Bangladesh, by the device's time zone, then by its languages. A guess,
+    // never stored; the reader's choice replaces it.
+    fallback: () => [southAsian() ? "indopak" : "madani"],
+    apply: ([value]) => document.documentElement.setAttribute("data-mushaf", value),
   },
   {
     key: "show",

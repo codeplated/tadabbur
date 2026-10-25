@@ -61,125 +61,125 @@ The Dawn · <span lang="ur">فجر</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[89_1|1]] <span lang="ar" id="1">وَٱلۡفَجۡرِ</span>
+- [[89_1|1]] <span lang="ar" id="1"><span data-script="madani">وَٱلۡفَجۡرِ</span><span data-script="indopak">وَالْفَجْرِ ۝١ۙ</span></span>
   <span lang="en">By the dawn</span>
   <span lang="ur">قسم ہے فجر کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/time|Time]] · [[tags/nature_signs|Signs in Creation]]
-- [[89_2|2]] <span lang="ar" id="2">وَلَيَالٍ عَشۡرٖ</span>
+- [[89_2|2]] <span lang="ar" id="2"><span data-script="madani">وَلَيَالٍ عَشۡرٖ</span><span data-script="indopak">وَلَيَالٍ عَشْرٍ ۝٢ۙ</span></span>
   <span lang="en">And [by] ten nights</span>
   <span lang="ur">اور دس راتوں کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/time|Time]] · [[tags/hajj|Hajj & Umrah]]
-- [[89_3|3]] <span lang="ar" id="3">وَٱلشَّفۡعِ وَٱلۡوَتۡرِ</span>
+- [[89_3|3]] <span lang="ar" id="3"><span data-script="madani">وَٱلشَّفۡعِ وَٱلۡوَتۡرِ</span><span data-script="indopak">وَّالشَّفْعِ وَالْوَتْرِ ۝٣ۙ</span></span>
   <span lang="en">And [by] the even [number] and the odd</span>
   <span lang="ur">اور جفت اور طاق کی</span>
   [[tags/oaths|Divine Oaths]] · [[tags/nature_signs|Signs in Creation]]
-- [[89_4|4]] <span lang="ar" id="4">وَٱلَّيۡلِ إِذَا يَسۡرِ</span>
+- [[89_4|4]] <span lang="ar" id="4"><span data-script="madani">وَٱلَّيۡلِ إِذَا يَسۡرِ</span><span data-script="indopak">وَالَّيْلِ اِذَا يَسْرِ ۝٤ۚ</span></span>
   <span lang="en">And [by] the night when it passes</span>
   <span lang="ur">اور رات کی جبکہ وہ رخصت ہو رہی ہو</span>
   [[tags/oaths|Divine Oaths]] · [[tags/time|Time]]
-- [[89_5|5]] <span lang="ar" id="5">هَلۡ فِي ذَٰلِكَ قَسَمٞ لِّذِي حِجۡرٍ</span>
+- [[89_5|5]] <span lang="ar" id="5"><span data-script="madani">هَلۡ فِي ذَٰلِكَ قَسَمٞ لِّذِي حِجۡرٍ</span><span data-script="indopak">هَلْ فِيْ ذٰلِكَ قَسَمٌ لِّذِيْ حِجْرٍ ۝٥ؕ</span></span>
   <span lang="en">Is there [not] in [all] that an oath [sufficient] for one of perception</span>
   <span lang="ur">کیا اِس میں کسی صاحب عقل کے لیے کوئی قسم ہے؟</span>
   [[tags/oaths|Divine Oaths]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[89_6|6]] <span lang="ar" id="6">أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِعَادٍ</span>
+- [[89_6|6]] <span lang="ar" id="6"><span data-script="madani">أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِعَادٍ</span><span data-script="indopak">اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ ۝٦ࣕۙ</span></span>
   <span lang="en">Have you not considered how your Lord dealt with 'Aad</span>
   <span lang="ur">تم نے دیکھا نہیں کہ تمہارے رب نے کیا برتاؤ کیا</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
-- [[89_7|7]] <span lang="ar" id="7">إِرَمَ ذَاتِ ٱلۡعِمَادِ</span>
+- [[89_7|7]] <span lang="ar" id="7"><span data-script="madani">إِرَمَ ذَاتِ ٱلۡعِمَادِ</span><span data-script="indopak">اِرَمَ ذَاتِ الْعِمَادِ ۝٧ࣕۙ</span></span>
   <span lang="en">[With] Iram - who had lofty pillars</span>
   <span lang="ur">اونچے ستونوں والے عاد ارم کے ساتھ</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
-- [[89_8|8]] <span lang="ar" id="8">ٱلَّتِي لَمۡ يُخۡلَقۡ مِثۡلُهَا فِي ٱلۡبِلَٰدِ</span>
+- [[89_8|8]] <span lang="ar" id="8"><span data-script="madani">ٱلَّتِي لَمۡ يُخۡلَقۡ مِثۡلُهَا فِي ٱلۡبِلَٰدِ</span><span data-script="indopak">الَّتِيْ لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ ۝٨ࣕۙ</span></span>
   <span lang="en">The likes of whom had never been created in the land</span>
   <span lang="ur">جن کے مانند کوئی قوم دنیا کے ملکوں میں پیدا نہیں کی گئی تھی؟</span>
   [[tags/story_hud|Prophet Hud]] · [[tags/history_lessons|Lessons from History]]
-- [[89_9|9]] <span lang="ar" id="9">وَثَمُودَ ٱلَّذِينَ جَابُواْ ٱلصَّخۡرَ بِٱلۡوَادِ</span>
+- [[89_9|9]] <span lang="ar" id="9"><span data-script="madani">وَثَمُودَ ٱلَّذِينَ جَابُواْ ٱلصَّخۡرَ بِٱلۡوَادِ</span><span data-script="indopak">وَثَمُوْدَ الَّذِيْنَ جَابُوا الصَّخْرَ بِالْوَادِ ۝٩ࣕۙ</span></span>
   <span lang="en">And [with] Thamud, who carved out the rocks in the valley</span>
   <span lang="ur">اور ثمود کے ساتھ جنہوں نے وادی میں چٹانیں تراشی تھیں؟</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/history_lessons|Lessons from History]]
-- [[89_10|10]] <span lang="ar" id="10">وَفِرۡعَوۡنَ ذِي ٱلۡأَوۡتَادِ</span>
+- [[89_10|10]] <span lang="ar" id="10"><span data-script="madani">وَفِرۡعَوۡنَ ذِي ٱلۡأَوۡتَادِ</span><span data-script="indopak">وَفِرْعَوْنَ ذِي الْاَوْتَادِ ۝١٠ࣕۙ</span></span>
   <span lang="en">And [with] Pharaoh, owner of the stakes</span>
   <span lang="ur">اور میخوں والے فرعون کے ساتھ؟</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/history_lessons|Lessons from History]] · [[tags/oppression|Oppression]]
-- [[89_11|11]] <span lang="ar" id="11">ٱلَّذِينَ طَغَوۡاْ فِي ٱلۡبِلَٰدِ</span>
+- [[89_11|11]] <span lang="ar" id="11"><span data-script="madani">ٱلَّذِينَ طَغَوۡاْ فِي ٱلۡبِلَٰدِ</span><span data-script="indopak">الَّذِيْنَ طَغَوْا فِي الْبِلَادِ ۝١١ࣕۙ</span></span>
   <span lang="en">[All of] whom oppressed within the lands</span>
   <span lang="ur">یہ وہ لوگ تھے جنہوں نے دنیا کے ملکوں میں بڑی سرکشی کی تھی</span>
   [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
-- [[89_12|12]] <span lang="ar" id="12">فَأَكۡثَرُواْ فِيهَا ٱلۡفَسَادَ</span>
+- [[89_12|12]] <span lang="ar" id="12"><span data-script="madani">فَأَكۡثَرُواْ فِيهَا ٱلۡفَسَادَ</span><span data-script="indopak">فَاَكْثَرُوْا فِيْهَا الْفَسَادَ ۝١٢ࣕۙ</span></span>
   <span lang="en">And increased therein the corruption</span>
   <span lang="ur">اور ان میں بہت فساد پھیلایا تھا</span>
   [[tags/environment|Earth & Corruption]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
-- [[89_13|13]] <span lang="ar" id="13">فَصَبَّ عَلَيۡهِمۡ رَبُّكَ سَوۡطَ عَذَابٍ</span>
+- [[89_13|13]] <span lang="ar" id="13"><span data-script="madani">فَصَبَّ عَلَيۡهِمۡ رَبُّكَ سَوۡطَ عَذَابٍ</span><span data-script="indopak">فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍ ۝١٣ۚۙ</span></span>
   <span lang="en">So your Lord poured upon them a scourge of punishment</span>
   <span lang="ur">آخرکار تمہارے رب نے ان پر عذاب کا کوڑا برسا دیا</span>
   [[tags/history_lessons|Lessons from History]] · [[tags/warnings|Warnings]]
-- [[89_14|14]] <span lang="ar" id="14">إِنَّ رَبَّكَ لَبِٱلۡمِرۡصَادِ</span>
+- [[89_14|14]] <span lang="ar" id="14"><span data-script="madani">إِنَّ رَبَّكَ لَبِٱلۡمِرۡصَادِ</span><span data-script="indopak">اِنَّ رَبَّكَ لَبِالْمِرْصَادِ ۝١٤ؕ</span></span>
   <span lang="en">Indeed, your Lord is in observation</span>
   <span lang="ur">حقیقت یہ ہے کہ تمہارا رب گھات لگائے ہوئے ہے</span>
   [[tags/qadr|Qadr]] · [[tags/taqwa|Taqwa]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[89_15|15]] <span lang="ar" id="15">فَأَمَّا ٱلۡإِنسَٰنُ إِذَا مَا ٱبۡتَلَىٰهُ رَبُّهُۥ فَأَكۡرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّيٓ أَكۡرَمَنِ</span>
+- [[89_15|15]] <span lang="ar" id="15"><span data-script="madani">فَأَمَّا ٱلۡإِنسَٰنُ إِذَا مَا ٱبۡتَلَىٰهُ رَبُّهُۥ فَأَكۡرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّيٓ أَكۡرَمَنِ</span><span data-script="indopak">فَاَمَّا الْاِنْسَانُ اِذَا مَا ابْتَلٰىهُ رَبُّهٗ فَاَكْرَمَهٗ وَنَعَّمَهٗ࣢ۙ فَيَقُوْلُ رَبِّيْٓ اَكْرَمَنِ ۝١٥ؕ</span></span>
   <span lang="en">And as for man, when his Lord tries him and [thus] is generous to him and favors him, he says, "My Lord has honored me</span>
   <span lang="ur">مگر انسان کا حال یہ ہے کہ اس کا رب جب اُس کو آزمائش میں ڈالتا ہے اور اُسے عزت اور نعمت دیتا ہے تو وہ کہتا ہے کہ میرے رب نے مجھے عزت دار بنا دیا</span>
   [[tags/trial_test|Trials & Tests]] · [[tags/wealth|Wealth & Spending]] · [[tags/kibr|Arrogance & Humility]]
-- [[89_16|16]] <span lang="ar" id="16">وَأَمَّآ إِذَا مَا ٱبۡتَلَىٰهُ فَقَدَرَ عَلَيۡهِ رِزۡقَهُۥ فَيَقُولُ رَبِّيٓ أَهَٰنَنِ</span>
+- [[89_16|16]] <span lang="ar" id="16"><span data-script="madani">وَأَمَّآ إِذَا مَا ٱبۡتَلَىٰهُ فَقَدَرَ عَلَيۡهِ رِزۡقَهُۥ فَيَقُولُ رَبِّيٓ أَهَٰنَنِ</span><span data-script="indopak">وَاَمَّا͏ٓ اِذَا مَا ابْتَلٰىهُ فَقَدَرَ عَلَيْهِ رِزْقَهٗ࣢ۙ فَيَقُوْلُ رَبِّيْٓ اَهَانَنِ ۝١٦ۚ</span></span>
   <span lang="en">But when He tries him and restricts his provision, he says, "My Lord has humiliated me</span>
   <span lang="ur">اور جب وہ اُس کو آزمائش میں ڈالتا ہے اور اُس کا رزق اُس پر تنگ کر دیتا ہے تو وہ کہتا ہے کہ میرے رب نے مجھے ذلیل کر دیا</span>
   [[tags/trial_test|Trials & Tests]] · [[tags/rizq|Rizq]] · [[tags/kufr|Kufr]]
-- [[89_17|17]] <span lang="ar" id="17">كَلَّاۖ بَل لَّا تُكۡرِمُونَ ٱلۡيَتِيمَ</span>
+- [[89_17|17]] <span lang="ar" id="17"><span data-script="madani">كَلَّاۖ بَل لَّا تُكۡرِمُونَ ٱلۡيَتِيمَ</span><span data-script="indopak">كَلَّا بَلْ لَّا تُكْرِمُوْنَ الْيَتِيْمَ ۝١٧ۙ</span></span>
   <span lang="en">No! But you do not honor the orphan</span>
   <span lang="ur">ہرگز نہیں، بلکہ تم یتیم سے عزت کا سلوک نہیں کرتے</span>
   [[tags/orphans|Orphans & the Vulnerable]] · [[tags/oppression|Oppression]] · [[tags/prohibitions|Prohibitions]]
-- [[89_18|18]] <span lang="ar" id="18">وَلَا تَحَـٰٓضُّونَ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</span>
+- [[89_18|18]] <span lang="ar" id="18"><span data-script="madani">وَلَا تَحَـٰٓضُّونَ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</span><span data-script="indopak">وَلَا تَحٰ࢜ضُّوْنَ عَلٰي طَعَامِ الْمِسْكِيْنِ ۝١٨ۙ</span></span>
   <span lang="en">And you do not encourage one another to feed the poor</span>
   <span lang="ur">اور مسکین کو کھانا کھلانے پر ایک دوسرے کو نہیں اکساتے</span>
   [[tags/social_justice|Social Justice]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/prohibitions|Prohibitions]]
-- [[89_19|19]] <span lang="ar" id="19">وَتَأۡكُلُونَ ٱلتُّرَاثَ أَكۡلٗا لَّمّٗا</span>
+- [[89_19|19]] <span lang="ar" id="19"><span data-script="madani">وَتَأۡكُلُونَ ٱلتُّرَاثَ أَكۡلٗا لَّمّٗا</span><span data-script="indopak">وَتَاْكُلُوْنَ التُّرَاثَ اَكْلًا لَّمًّا ۝١٩ۙ</span></span>
   <span lang="en">And you consume inheritance, devouring [it] altogether</span>
   <span lang="ur">اور میراث کا سارا مال سمیٹ کر کھا جاتے ہو</span>
   [[tags/inheritance|Inheritance & Wills]] · [[tags/wealth|Wealth & Spending]] · [[tags/prohibitions|Prohibitions]]
-- [[89_20|20]] <span lang="ar" id="20">وَتُحِبُّونَ ٱلۡمَالَ حُبّٗا جَمّٗا</span>
+- [[89_20|20]] <span lang="ar" id="20"><span data-script="madani">وَتُحِبُّونَ ٱلۡمَالَ حُبّٗا جَمّٗا</span><span data-script="indopak">وَّتُحِبُّوْنَ الْمَالَ حُبًّا جَمًّا ۝٢٠ؕ</span></span>
   <span lang="en">And you love wealth with immense love</span>
   <span lang="ur">اور مال کی محبت میں بری طرح گرفتار ہو</span>
   [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]] · [[tags/prohibitions|Prohibitions]]
-- [[89_21|21]] <span lang="ar" id="21">كَلَّآۖ إِذَا دُكَّتِ ٱلۡأَرۡضُ دَكّٗا دَكّٗا</span>
+- [[89_21|21]] <span lang="ar" id="21"><span data-script="madani">كَلَّآۖ إِذَا دُكَّتِ ٱلۡأَرۡضُ دَكّٗا دَكّٗا</span><span data-script="indopak">كَلَّا͏ٓ اِذَا دُكَّتِ الْاَرْضُ دَكًّا دَكًّا ۝٢١ۙ</span></span>
   <span lang="en">No! When the earth has been leveled - pounded and crushed</span>
   <span lang="ur">ہرگز نہیں، جب زمین پے در پے کوٹ کوٹ کر ریگ زار بنا دی جائے گی</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/nature_signs|Signs in Creation]]
-- [[89_22|22]] <span lang="ar" id="22">وَجَآءَ رَبُّكَ وَٱلۡمَلَكُ صَفّٗا صَفّٗا</span>
+- [[89_22|22]] <span lang="ar" id="22"><span data-script="madani">وَجَآءَ رَبُّكَ وَٱلۡمَلَكُ صَفّٗا صَفّٗا</span><span data-script="indopak">وَّجَا࢜ءَ رَبُّكَ وَالْمَلَكُ صَفًّا صَفًّا ۝٢٢ۚ</span></span>
   <span lang="en">And your Lord has come and the angels, rank upon rank</span>
   <span lang="ur">اور تمہارا رب جلوہ فرما ہوگا اِس حال میں کہ فرشتے صف در صف کھڑے ہوں گے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/angels|Angels]]
-- [[89_23|23]] <span lang="ar" id="23">وَجِاْيٓءَ يَوۡمَئِذِۭ بِجَهَنَّمَۚ يَوۡمَئِذٖ يَتَذَكَّرُ ٱلۡإِنسَٰنُ وَأَنَّىٰ لَهُ ٱلذِّكۡرَىٰ</span>
+- [[89_23|23]] <span lang="ar" id="23"><span data-script="madani">وَجِاْيٓءَ يَوۡمَئِذِۭ بِجَهَنَّمَۚ يَوۡمَئِذٖ يَتَذَكَّرُ ٱلۡإِنسَٰنُ وَأَنَّىٰ لَهُ ٱلذِّكۡرَىٰ</span><span data-script="indopak">وَجِايْ࢜ءَ يَوْمَىِٕذٍۭ بِجَهَنَّمَ࣢ۙ يَوْمَىِٕذٍ يَّتَذَكَّرُ الْاِنْسَانُ وَاَنّٰي لَهُ الذِّكْرٰي ۝٢٣ؕ</span></span>
   <span lang="en">And brought [within view], that Day, is Hell - that Day, man will remember, but what good to him will be the remembrance</span>
   <span lang="ur">اور جہنم اُس روز سامنے لے آئی جائے گی، اُس دن انسان کو سمجھ آئے گی اور اس وقت اُس کے سمجھنے کا کیا حاصل؟</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/jahannam|Jahannam]] · [[tags/dhikr|Dhikr & Tasbih]]
-- [[89_24|24]] <span lang="ar" id="24">يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي</span>
+- [[89_24|24]] <span lang="ar" id="24"><span data-script="madani">يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي</span><span data-script="indopak">يَقُوْلُ يٰلَيْتَنِيْ قَدَّمْتُ لِحَيَاتِيْ ۝٢٤ۚ</span></span>
   <span lang="en">He will say, "Oh, I wish I had sent ahead [some good] for my life</span>
   <span lang="ur">وہ کہے گا کہ کاش میں نے اپنی اِس زندگی کے لیے کچھ پیشگی سامان کیا ہوتا</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/dunya|Dunya]] · [[tags/work_ethics|Work & Effort]]
-- [[89_25|25]] <span lang="ar" id="25">فَيَوۡمَئِذٖ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدٞ</span>
+- [[89_25|25]] <span lang="ar" id="25"><span data-script="madani">فَيَوۡمَئِذٖ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدٞ</span><span data-script="indopak">فَيَوْمَىِٕذٍ لَّا يُعَذِّبُ عَذَابَهٗٓ اَحَدٌ ۝٢٥ۙ</span></span>
   <span lang="en">So on that Day, none will punish [as severely] as His punishment</span>
   <span lang="ur">پھر اُس دن اللہ جو عذاب دے گا ویسا عذاب دینے والا کوئی نہیں</span>
   [[tags/jahannam|Jahannam]] · [[tags/akhirah|Akhirah & Judgment Day]]
-- [[89_26|26]] <span lang="ar" id="26">وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٞ</span>
+- [[89_26|26]] <span lang="ar" id="26"><span data-script="madani">وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٞ</span><span data-script="indopak">وَّلَا يُوْثِقُ وَثَاقَهٗٓ اَحَدٌ ۝٢٦ؕ</span></span>
   <span lang="en">And none will bind [as severely] as His binding [of the evildoers]</span>
   <span lang="ur">اور اللہ جیسا باندھے گا ویسا باندھنے والا کوئی نہیں</span>
   [[tags/jahannam|Jahannam]] · [[tags/akhirah|Akhirah & Judgment Day]]
-- [[89_27|27]] <span lang="ar" id="27">يَـٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ</span>
+- [[89_27|27]] <span lang="ar" id="27"><span data-script="madani">يَـٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ</span><span data-script="indopak">يٰٓاَيَّتُهَا النَّفْسُ الْمُطْمَىِٕنَّةُ ۝٢٧ࣗۖ</span></span>
   <span lang="en">[To the righteous it will be said], "O reassured soul</span>
   <span lang="ur">(دوسری طرف ارشاد ہوگا) اے نفس مطمئن</span>
   [[tags/tazkiyah|Tazkiyah]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/glad_tidings|Glad Tidings]]
-- [[89_28|28]] <span lang="ar" id="28">ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ</span>
+- [[89_28|28]] <span lang="ar" id="28"><span data-script="madani">ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ</span><span data-script="indopak">ارْجِعِيْٓ اِلٰي رَبِّكِ رَاضِيَةً مَّرْضِيَّةً ۝٢٨ۚ</span></span>
   <span lang="en">Return to your Lord, well-pleased and pleasing [to Him]</span>
   <span lang="ur">چل اپنے رب کی طرف، اِس حال میں کہ تو (اپنے انجام نیک سے) خوش (اور اپنے رب کے نزدیک) پسندیدہ ہے</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/jannah|Jannah]]
-- [[89_29|29]] <span lang="ar" id="29">فَٱدۡخُلِي فِي عِبَٰدِي</span>
+- [[89_29|29]] <span lang="ar" id="29"><span data-script="madani">فَٱدۡخُلِي فِي عِبَٰدِي</span><span data-script="indopak">فَادْخُلِيْ فِيْ عِبٰدِيْ ۝٢٩ۙ</span></span>
   <span lang="en">And enter among My [righteous] servants</span>
   <span lang="ur">شامل ہو جا میرے (نیک) بندوں میں</span>
   [[tags/jannah|Jannah]] · [[tags/glad_tidings|Glad Tidings]]
-- [[89_30|30]] <span lang="ar" id="30">وَٱدۡخُلِي جَنَّتِي</span>
+- [[89_30|30]] <span lang="ar" id="30"><span data-script="madani">وَٱدۡخُلِي جَنَّتِي</span><span data-script="indopak">وَادْخُلِيْ جَنَّتِيْ ۝٣٠ࣖ</span></span>
   <span lang="en">And enter My Paradise</span>
   <span lang="ur">اور داخل ہو جا میری جنت میں</span>
   [[tags/jannah|Jannah]] · [[tags/glad_tidings|Glad Tidings]]

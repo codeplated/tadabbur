@@ -46,37 +46,37 @@ The Clear Proof · <span lang="ur">ثبوت</span>
 
 ## Ayaat
 
-<p class="bismillah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="bismillah" lang="ar"><span data-script="madani">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span data-script="indopak">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝</span></p>
 
-- [[98_1|1]] <span lang="ar" id="1">لَمۡ يَكُنِ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ وَٱلۡمُشۡرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأۡتِيَهُمُ ٱلۡبَيِّنَةُ</span>
+- [[98_1|1]] <span lang="ar" id="1"><span data-script="madani">لَمۡ يَكُنِ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ وَٱلۡمُشۡرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأۡتِيَهُمُ ٱلۡبَيِّنَةُ</span><span data-script="indopak">لَمْ يَكُنِ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ مُنْفَكِّيْنَ حَتّٰي تَاْتِيَهُمُ الْبَيِّنَةُ ۝١ۙ</span></span>
   <span lang="en">Those who disbelieved among the People of the Scripture and the polytheists were not to be parted [from misbelief] until there came to them clear evidence</span>
   <span lang="ur">اہل کتاب اور مشرکین میں سے جو لوگ کافر تھے (وہ اپنے کفر سے) باز آنے والے نہ تھے جب تک کہ ان کے پاس دلیل روشن نہ آ جائے</span>
   [[tags/ahl_al_kitab|People of the Book]] · [[tags/shirk|Shirk]] · [[tags/kufr|Kufr]] · [[tags/revelation|Revelation]]
-- [[98_2|2]] <span lang="ar" id="2">رَسُولٞ مِّنَ ٱللَّهِ يَتۡلُواْ صُحُفٗا مُّطَهَّرَةٗ</span>
+- [[98_2|2]] <span lang="ar" id="2"><span data-script="madani">رَسُولٞ مِّنَ ٱللَّهِ يَتۡلُواْ صُحُفٗا مُّطَهَّرَةٗ</span><span data-script="indopak">رَسُوْلٌ مِّنَ اللّٰهِ يَتْلُوْا صُحُفًا مُّطَهَّرَةً ۝٢ۙ</span></span>
   <span lang="en">A Messenger from Allah, reciting purified scriptures</span>
   <span lang="ur">(یعنی) اللہ کی طرف سے ایک رسول جو پاک صحیفے پڑھ کر سنائے</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/revelation|Revelation]] · [[tags/taharah|Taharah]]
-- [[98_3|3]] <span lang="ar" id="3">فِيهَا كُتُبٞ قَيِّمَةٞ</span>
+- [[98_3|3]] <span lang="ar" id="3"><span data-script="madani">فِيهَا كُتُبٞ قَيِّمَةٞ</span><span data-script="indopak">فِيْهَا كُتُبٌ قَيِّمَةٌ ۝٣ؕ</span></span>
   <span lang="en">Within which are correct writings</span>
   <span lang="ur">جن میں بالکل راست اور درست تحریریں لکھی ہوئی ہوں</span>
   [[tags/revelation|Revelation]]
-- [[98_4|4]] <span lang="ar" id="4">وَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ إِلَّا مِنۢ بَعۡدِ مَا جَآءَتۡهُمُ ٱلۡبَيِّنَةُ</span>
+- [[98_4|4]] <span lang="ar" id="4"><span data-script="madani">وَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ إِلَّا مِنۢ بَعۡدِ مَا جَآءَتۡهُمُ ٱلۡبَيِّنَةُ</span><span data-script="indopak">وَمَا تَفَرَّقَ الَّذِيْنَ اُوْتُوا الْكِتٰبَ اِلَّا مِنْۢ بَعْدِ مَا جَا࢜ءَتْهُمُ الْبَيِّنَةُ ۝٤ؕ</span></span>
   <span lang="en">Nor did those who were given the Scripture become divided until after there had come to them clear evidence</span>
   <span lang="ur">پہلے جن لوگوں کو کتاب دی گئی تھی اُن میں تفرقہ برپا نہیں ہوا مگر اِس کے بعد کہ اُن کے پاس (راہ راست) کا بیان واضح آ چکا تھا</span>
   [[tags/ahl_al_kitab|People of the Book]] · [[tags/community|Ummah & Brotherhood]] · [[tags/knowledge|Knowledge & Wisdom]]
-- [[98_5|5]] <span lang="ar" id="5">وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ</span>
+- [[98_5|5]] <span lang="ar" id="5"><span data-script="madani">وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ</span><span data-script="indopak">وَمَا͏ٓ اُمِرُوْٓا اِلَّا لِيَعْبُدُوا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ࣢ۙ حُنَفَا࢜ءَ وَيُقِيْمُوا الصَّلٰوةَ وَيُو͏ٔ͏ْتُوا الزَّكٰوةَ وَذٰلِكَ دِيْنُ الْقَيِّمَةِ ۝٥ؕ</span></span>
   <span lang="en">And they were not commanded except to worship Allah, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakah. And that is the correct religion</span>
   <span lang="ur">اور اُن کو اِس کے سوا کوئی علم نہیں دیا گیا تھا کہ اللہ کی بندگی کریں اپنے دین کو اُس کے لیے خالص کر کے، بالکل یکسو ہو کر، اور نماز قائم کریں اور زکوٰۃ دیں یہی نہایت صحیح و درست دین ہے</span>
   [[tags/ikhlas|Ikhlas]] · [[tags/salah|Salah]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/iman|Iman]] · [[tags/commands|Direct Commands]]
-- [[98_6|6]] <span lang="ar" id="6">إِنَّ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ وَٱلۡمُشۡرِكِينَ فِي نَارِ جَهَنَّمَ خَٰلِدِينَ فِيهَآۚ أُوْلَـٰٓئِكَ هُمۡ شَرُّ ٱلۡبَرِيَّةِ</span>
+- [[98_6|6]] <span lang="ar" id="6"><span data-script="madani">إِنَّ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ وَٱلۡمُشۡرِكِينَ فِي نَارِ جَهَنَّمَ خَٰلِدِينَ فِيهَآۚ أُوْلَـٰٓئِكَ هُمۡ شَرُّ ٱلۡبَرِيَّةِ</span><span data-script="indopak">اِنَّ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَالْمُشْرِكِيْنَ فِيْ نَارِ جَهَنَّمَ خٰلِدِيْنَ فِيْهَاؕ اُولٰ࢜ىِٕكَ هُمْ شَرُّ الْبَرِيَّةِ ۝٦ؕ</span></span>
   <span lang="en">Indeed, they who disbelieved among the People of the Scripture and the polytheists will be in the fire of Hell, abiding eternally therein. Those are the worst of creatures</span>
   <span lang="ur">اہل کتاب اور مشرکین میں سے جن لوگوں نے کفر کیا ہے وہ یقیناً جہنم کی آگ میں جائیں گے اور ہمیشہ اس میں رہیں گے، یہ لوگ بد ترین خلائق ہیں</span>
   [[tags/ahl_al_kitab|People of the Book]] · [[tags/shirk|Shirk]] · [[tags/jahannam|Jahannam]] · [[tags/kufr|Kufr]]
-- [[98_7|7]] <span lang="ar" id="7">إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ أُوْلَـٰٓئِكَ هُمۡ خَيۡرُ ٱلۡبَرِيَّةِ</span>
+- [[98_7|7]] <span lang="ar" id="7"><span data-script="madani">إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ أُوْلَـٰٓئِكَ هُمۡ خَيۡرُ ٱلۡبَرِيَّةِ</span><span data-script="indopak">اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِۙ اُولٰ࢜ىِٕكَ هُمْ خَيْرُ الْبَرِيَّةِ ۝٧ؕ</span></span>
   <span lang="en">Indeed, they who have believed and done righteous deeds - those are the best of creatures</span>
   <span lang="ur">جو لوگ ایمان لے آئے اور جنہوں نے نیک عمل کیے، وہ یقیناً بہترین خلائق ہیں</span>
   [[tags/iman|Iman]] · [[tags/ihsan|Ihsan]] · [[tags/glad_tidings|Glad Tidings]]
-- [[98_8|8]] <span lang="ar" id="8">جَزَآؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّـٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ</span>
+- [[98_8|8]] <span lang="ar" id="8"><span data-script="madani">جَزَآؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّـٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ</span><span data-script="indopak">جَزَا࢜و͏ٔ͏ُهُمْ عِنْدَ رَبِّهِمْ جَنّٰتُ عَدْنٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَا͏ٓ اَبَدًاؕ رَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوْا عَنْهُؕ ذٰلِكَ لِمَنْ خَشِيَ رَبَّهٗ ۝٨ࣖ</span></span>
   <span lang="en">Their reward with Allah will be gardens of perpetual residence beneath which rivers flow, wherein they will abide forever, Allah being pleased with them and they with Him. That is for whoever has feared his Lord</span>
   <span lang="ur">اُن کی جزا اُن کے رب کے ہاں دائمی قیام کی جنتیں ہیں جن کے نیچے نہریں بہ رہی ہوں گی، وہ ان میں ہمیشہ ہمیشہ رہیں گے اللہ ان سے راضی ہوا اور وہ اللہ سے راضی ہوئے یہ کچھ ہے اُس شخص کے لیے جس نے اپنے رب کا خوف کیا ہو</span>
   [[tags/jannah|Jannah]] · [[tags/taqwa|Taqwa]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/love_of_allah|Love of Allah]]

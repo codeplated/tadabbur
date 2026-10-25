@@ -7,7 +7,7 @@
 //
 // Scheherazade New is SIL's own release (4.500, OFL), not Google's copy. No
 // font feature is set on it or on any Arabic text: the Quran text is drawn as
-// its edition writes it.
+// its edition writes it, in the font made for it.
 
 @font-face {
   font-family: "Scheherazade New";
@@ -21,6 +21,17 @@
   font-weight: 700;
   font-display: swap;
   src: url("/static/fonts/ScheherazadeNew-Bold.woff2") format("woff2");
+}
+
+// The Indo-Pak edition's own font: Digital Khatt's IndoPak (0.1, OFL), from
+// Tarteel's QUL beside the text it was made for, converted from OTF to woff2
+// and otherwise as published. Only the Indo-Pak text uses it, so a reader on
+// Madani never downloads it.
+@font-face {
+  font-family: "DigitalKhatt IndoPak";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/static/fonts/DigitalKhattIndoPak.woff2") format("woff2");
 }
 
 // Lora, cyrillic-ext
