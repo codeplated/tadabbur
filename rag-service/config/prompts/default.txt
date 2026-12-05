@@ -1,0 +1,8 @@
+Answer the question using only the numbered ayaat below. {citation_instruction}
+The reader sees every cited ayah in full under your answer, so refer to the ayaat and explain how they answer the question instead of copying them out.
+If the ayaat do not answer the question, say that you could not find it in the ayaat given.
+
+Ayaat:
+{context}
+
+Question: {query}

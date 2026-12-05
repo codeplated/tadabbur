@@ -1,0 +1,53 @@
+# The database for the Tadabbur RAG service, and optionally the service itself.
+#
+# Database only (run the app with `make run`):  docker compose up -d db
+# Database and app together:                     docker compose up --build
+#
+# Names, port and volume differ from myRAG's compose file, so both can run side by side:
+# myRAG's database is pgvector-db on 5432, this one is tadabbur-rag-db on 5433.
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: tadabbur-rag-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${PGUSER:-postgres}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-postgres}
+      POSTGRES_DB: ${PGDATABASE:-tadabbur_rag}
+    ports:
+      - "127.0.0.1:${PGPORT:-5433}:5432"
+    volumes:
+      - tadabbur_rag_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-postgres} -d ${PGDATABASE:-tadabbur_rag}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build: .
+    container_name: tadabbur-rag-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PGHOST: db
+      PGPORT: 5432
+      OLLAMA_HOST: ${DOCKER_OLLAMA_HOST:-http://host.docker.internal:11434}
+      CONTENT_DIR: /content
+      PROMPTS_DIR: config/prompts
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # The Quartz content folder, read only: the ingest command reads the ayaat from it.
+      - ../content:/content:ro
+
+volumes:
+  tadabbur_rag_data:

@@ -1,0 +1,8 @@
+Answer the question using only the numbered ayaat below. Every sentence that states something from an ayah must end with the number of that ayah. {citation_instruction}
+Do not use any knowledge that is not in the ayaat, and do not quote an ayah that is not listed. The reader sees every cited ayah in full under your answer.
+If the ayaat do not answer the question, say that you could not find it in the ayaat given.
+
+Ayaat:
+{context}
+
+Question: {query}

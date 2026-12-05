@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ask · Tadabbur</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml" />
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.3/dist/cdn.min.js"></script>
+  <style>
+    /* Fonts and colours are Tadabbur's (DESIGN.md in the Quartz repo). The fonts are variable, one file per range. */
+    @font-face { font-family: "Lora"; font-weight: 400 700; font-display: swap; src: url("/static/fonts/Lora-latin-normal-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: "Lora"; font-weight: 400 700; font-display: swap; src: url("/static/fonts/Lora-latin-ext-normal-400.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Literata"; font-weight: 400 700; font-display: swap; src: url("/static/fonts/Literata-latin-normal-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: "Literata"; font-weight: 400 700; font-display: swap; src: url("/static/fonts/Literata-latin-ext-normal-400.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Literata"; font-style: italic; font-weight: 400 700; font-display: swap; src: url("/static/fonts/Literata-latin-italic-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+    :root {
+      --page: #f7f3ea;          /* Parchment */
+      --edge: #e4ddcf;          /* Parchment Edge: lines around containers */
+      --control: #7f7768;       /* Faded Ink: the outline of a control */
+      --small: #5f594e;         /* Faded Ink Strong: small secondary text */
+      --text: #3b3833;          /* Soft Ink: body text */
+      --heading: #24221e;       /* Black Ink: headings */
+      --link: #2c6461;          /* Ink Teal: leads somewhere */
+      --point: #607300;         /* Olive Leaf: hover, pressed, focus */
+      --wash: rgba(44, 100, 97, 0.08);
+      --on-fill: #f7f3ea;
+      --bad: #9b2c1f;
+      --ok: #2c6461;
+      --control-height: 2.5rem;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #1c1b19; --edge: #33312c; --control: #8a8478; --small: #aba599; --text: #cfc8bb;
+        --heading: #e8e2d6; --link: #8fbfb5; --point: #94a636; --wash: rgba(143, 191, 181, 0.1);
+        --on-fill: #1c1b19; --bad: #e08a7e; --ok: #8fbfb5; color-scheme: dark;
+      }
+    }
+    @media (pointer: coarse) { :root { --control-height: 2.75rem; } }
+
+    * { box-sizing: border-box; }
+    body { font-family: "Literata", Georgia, serif; font-size: 1.05rem; line-height: 1.8; background: var(--page); color: var(--text); margin: 0; padding: 2rem 1rem 4rem; }
+    .container { max-width: 46rem; margin: 0 auto; }
+    h1, h2, .brand { font-family: "Lora", Georgia, serif; color: var(--heading); }
+    a { color: var(--link); }
+    a:hover { color: var(--point); }
+    :focus-visible { outline: 2px solid var(--point); outline-offset: 2px; }
+
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem 1rem; margin-bottom: 1.75rem; }
+    .brand { display: flex; align-items: center; gap: 0.6rem; font-size: 1.4rem; font-weight: 700; text-decoration: none; color: var(--heading); }
+    .brand img { width: 2.25rem; height: 2.25rem; }
+    .brand:hover { color: var(--point); }
+    .status { font-size: 0.8rem; color: var(--small); font-variant-numeric: tabular-nums; }
+    .dot { display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 50%; margin-right: 0.35rem; background: var(--control); }
+    .dot.ok { background: var(--ok); } .dot.bad { background: var(--bad); }
+
+    h1 { font-size: 1.75rem; font-weight: 700; line-height: 1.3; margin: 0 0 0.25rem; }
+    .lede { margin: 0 0 1.5rem; color: var(--small); font-size: 0.95rem; line-height: 1.6; }
+    h2 { font-size: 1.4rem; font-weight: 600; letter-spacing: 0.01em; margin: 0 0 0.75rem; }
+
+    section { border: 1px solid var(--edge); border-radius: 16px; padding: 1.25rem; margin-bottom: 1.25rem; }
+    label.visually-hidden, .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    textarea { width: 100%; padding: 0.6rem 0.75rem; border: 1px solid var(--control); border-radius: 10px; background: transparent; color: var(--text); font: inherit; line-height: 1.6; min-height: 5.5rem; resize: vertical; }
+    textarea::placeholder { color: var(--small); }
+    .row { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; margin-top: 0.75rem; }
+    button { min-height: var(--control-height); background: var(--link); color: var(--on-fill); border: 1px solid var(--link); padding: 0 1.1rem; border-radius: 10px; font-family: "Lora", Georgia, serif; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
+    button:hover:not(:disabled) { background: var(--point); border-color: var(--point); }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .tries { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
+    .tries button { background: var(--wash); color: var(--link); border-color: transparent; font-family: "Literata", Georgia, serif; font-weight: 400; font-size: 0.9rem; padding: 0 0.75rem; border-radius: 6px; }
+    .tries button:hover:not(:disabled) { background: var(--wash); color: var(--point); border-color: var(--point); }
+    .note { color: var(--small); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+
+    .answer { white-space: pre-wrap; margin-top: 1.25rem; overflow-wrap: anywhere; color: var(--text); }
+    .cite { color: var(--link); font-weight: 600; text-decoration: none; background: var(--wash); border-radius: 6px; padding: 0 0.15rem; }
+    .cite:hover { color: var(--point); text-decoration: underline; }
+    .error { color: var(--bad); font-size: 0.95rem; margin: 0.75rem 0 0; }
+
+    .sources { margin-top: 1.75rem; }
+    .sources ol { list-style: none; margin: 0; padding: 0; }
+    .source { padding: 0.75rem 0; border-top: 1px solid var(--edge); }
+    .source:first-child { border-top: 0; padding-top: 0; }
+    .source-head { display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+    .source-num { font-size: 0.8rem; color: var(--small); font-variant-numeric: tabular-nums; min-width: 1.6rem; }
+    .source-head a { font-weight: 600; text-decoration: none; }
+    .source-head a:hover { text-decoration: underline; }
+    .source-head svg { width: 0.8em; height: 0.8em; margin-left: 0.2em; vertical-align: -0.05em; fill: none; stroke: currentColor; stroke-width: 2; }
+    .source-surah { font-size: 0.8rem; color: var(--small); }
+    .source p { margin: 0.25rem 0 0 2.1rem; font-size: 1rem; line-height: 1.7; }
+    footer { margin-top: 2rem; font-size: 0.8rem; color: var(--small); line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="container" x-data="askApp()" x-init="init()">
+    <header>
+      <a class="brand" :href="siteUrl" title="Back to Tadabbur">
+        <img src="/static/logo.svg" alt="" />
+        <span>Tadabbur</span>
+      </a>
+      <div class="status" role="status">
+        <span class="dot" :class="health ? (health.database === 'ok' ? 'ok' : 'bad') : ''"></span>
+        <span x-text="statusText()"></span>
+      </div>
+    </header>
+
+    <h1>Ask</h1>
+    <p class="lede">Ask in English. The answer comes only from the ayaat (Sahih International translation),
+      and every ayah it uses is cited and opens on Tadabbur.</p>
+
+    <section>
+      <h2 class="visually-hidden">Your question</h2>
+      <label class="visually-hidden" for="question">Question</label>
+      <textarea id="question" x-model="query" maxlength="1000"
+                placeholder="What does the Quran say about patience in hardship?"
+                @keydown.enter.prevent="if (!$event.shiftKey) submitQuery()"></textarea>
+      <div class="row">
+        <button @click="submitQuery()" :disabled="querying || !query.trim()"
+                x-text="querying ? 'Working...' : 'Ask'"></button>
+        <span class="note" x-show="querying && !answer" x-text="stage"></span>
+        <span class="note" x-show="timings" x-text="timingText()"></span>
+      </div>
+      <div class="tries" x-show="!answer && !querying">
+        <template x-for="t in examples" :key="t">
+          <button type="button" @click="query = t; submitQuery()" x-text="t"></button>
+        </template>
+      </div>
+
+      <template x-if="queryError"><p class="error" role="alert" x-text="queryError"></p></template>
+      <div class="answer" x-show="answer" x-html="answerHtml()" aria-live="polite"></div>
+
+      <div class="sources" x-show="sources.length > 0">
+        <h2>Ayaat cited</h2>
+        <ol>
+          <template x-for="s in sources" :key="s.number">
+            <li class="source" :id="'source-' + s.number">
+              <div class="source-head">
+                <span class="source-num" x-text="'[' + s.number + ']'"></span>
+                <a :href="s.url" target="_blank" rel="noopener">
+                  <span x-text="s.title"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="visually-hidden">(opens in a new tab)</span>
+                </a>
+                <span class="source-surah" x-text="s.surah_name"></span>
+              </div>
+              <p x-text="s.text"></p>
+            </li>
+          </template>
+        </ol>
+      </div>
+    </section>
+
+    <footer>
+      Answers are written by a language model from the ayaat it is given. Read the cited ayaat on
+      Tadabbur, with their tafsir, before relying on an answer.
+    </footer>
+  </div>
+
+  <script>
+    function askApp() {
+      return {
+        health: null, siteUrl: 'http://localhost:8080',
+        query: '', answer: '', sources: [], timings: null, queryError: null, querying: false, stage: '',
+        examples: [
+          'What does the Quran say about patience in hardship?',
+          'How should orphans be treated?',
+          'What happened when Musa met Pharaoh?',
+        ],
+
+        async init() {
+          try {
+            this.health = await (await fetch('/health')).json();
+            if (this.health.site_url) this.siteUrl = this.health.site_url;
+          } catch (e) { this.health = null; }
+          // A link such as /?q=What+is+patience asks the question right away.
+          const linked = new URLSearchParams(window.location.search).get('q');
+          if (linked) { this.query = linked; this.submitQuery(); }
+        },
+
+        statusText() {
+          if (!this.health) return 'Connecting...';
+          if (this.health.database !== 'ok') return 'Database not reachable';
+          return this.health.llm_provider + ' / ' + this.health.llm_model;
+        },
+
+        timingText() {
+          const t = this.timings || {};
+          const total = (t.retrieval_seconds || 0) + (t.rerank_seconds || 0) + (t.generation_seconds || 0);
+          return 'Search ' + (t.retrieval_seconds || 0).toFixed(1) + 's, rerank ' + (t.rerank_seconds || 0).toFixed(1)
+            + 's, answer ' + (t.generation_seconds || 0).toFixed(1) + 's, total ' + total.toFixed(1) + 's';
+        },
+
+        // The answer is shown as HTML so that a citation like [2] can link to its ayah's page on Tadabbur.
+        // Everything is escaped first, so text from the model cannot inject markup.
+        answerHtml() {
+          const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+          const byNumber = new Map(this.sources.map(s => [String(s.number), s]));
+          return esc(this.answer).replace(/\[(\d+)\]/g, (m, n) => {
+            const s = byNumber.get(n);
+            if (!s) return m;
+            return '<a class="cite" href="' + esc(s.url) + '" target="_blank" rel="noopener" title="' + esc(s.title)
+              + ' (opens on Tadabbur in a new tab)">[' + n + ']</a>';
+          });
+        },
+
+        handleEvent(event) {
+          if (event.type === 'sources') { this.sources = event.sources; this.stage = 'Writing the answer...'; }
+          else if (event.type === 'token') { this.answer += event.text; }
+          else if (event.type === 'done') { this.timings = event.timings; }
+          else if (event.type === 'error') { this.queryError = event.message; }
+        },
+
+        async submitQuery() {
+          if (!this.query.trim() || this.querying) return;
+          this.querying = true;
+          this.answer = ''; this.sources = []; this.timings = null; this.queryError = null;
+          this.stage = 'Searching the ayaat...';
+          try {
+            const r = await fetch('/query/stream', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ query: this.query }),
+            });
+            if (!r.ok) throw new Error((await r.json()).detail || 'The question could not be answered');
+
+            // The server sends events as "data: {...}" blocks separated by a blank line.
+            const reader = r.body.getReader();
+            const decoder = new TextDecoder();
+            let buffer = '';
+            while (true) {
+              const { value, done } = await reader.read();
+              if (done) break;
+              buffer += decoder.decode(value, { stream: true });
+              const blocks = buffer.split('\n\n');
+              buffer = blocks.pop();
+              for (const block of blocks) {
+                if (block.startsWith('data: ')) this.handleEvent(JSON.parse(block.slice(6)));
+              }
+            }
+          } catch (err) {
+            this.queryError = err.message || 'The question could not be answered';
+          }
+          this.querying = false;
+        },
+      };
+    }
+  </script>
+</body>
+</html>

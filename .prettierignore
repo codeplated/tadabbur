@@ -5,3 +5,5 @@ content
 .wrangler
 .claude
 .impeccable
+# A Python service with its own linter (ruff); see rag-service/README.md
+rag-service
