@@ -8,6 +8,7 @@
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
     "dev": "npx quartz build --serve --watch -d content",
+    "dev:ask": "TADABBUR_ASK_URL=http://localhost:8000 npx quartz build --serve --watch -d content",
     "build": "npx quartz build -d content",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",

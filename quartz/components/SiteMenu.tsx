@@ -14,7 +14,14 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
  *
  * Added to the left sidebar of every page type by loadQuartzLayout in
  * quartz/plugins/loader/config-loader.ts. Styling: "Site menu" in custom.scss.
+ *
+ * Under the sections, a build with TADABBUR_ASK_URL set gets a link to the
+ * question page of the RAG service in rag-service/ (`npm run dev:ask`). The
+ * deploy does not set it, so the live site has no such link until the service
+ * runs somewhere public.
  */
+const askUrl = process.env.TADABBUR_ASK_URL?.trim() || ""
+
 export default (() => {
   const SiteMenu: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
     const { sections } = buildMenu(allFiles)
@@ -47,6 +54,15 @@ export default (() => {
             </li>
           ))}
         </ul>
+        {askUrl && (
+          <a class="sm-ask" href={askUrl} target="_blank" rel="noopener" data-no-popover="true">
+            Ask a question
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+            </svg>
+            <span class="sm-ask-note">(opens in a new tab)</span>
+          </a>
+        )}
       </nav>
     )
   }

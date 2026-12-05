@@ -1714,6 +1714,46 @@ article.index-page {
   }
 }
 
+// The link to the question page of rag-service, under the sections. Only a
+// build with TADABBUR_ASK_URL set draws it (see SiteMenu.tsx).
+.sm-ask {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.5rem;
+  margin-top: 0.5rem;
+  padding: 0.3rem 0 0;
+  border-top: 1px solid var(--lightgray);
+  background: none;
+  color: var(--secondary);
+  font-family: var(--headerFont);
+  font-weight: 600;
+
+  svg {
+    width: 0.85rem;
+    height: 0.85rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  &:hover {
+    color: var(--tertiary);
+  }
+}
+
+.sm-ask-note {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 // A section: its name goes to its page, the arrow opens its list here.
 .sm-head {
   display: flex;

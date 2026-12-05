@@ -23,6 +23,7 @@ quartz/                          ← repo root
 ├── package.json / package-lock.json
 ├── patches/                     ← patch-package fixes for community plugins
 ├── feedback-worker/             ← Cloudflare Worker: feedback form → Telegram (own package.json, deployed with wrangler)
+├── rag-service/                 ← Python service: questions answered from the ayaat (a copy of myRAG; own README, own database on 5433; local only, linked from the menu by `npm run dev:ask`)
 ├── assets-src/                  ← source art (Keffiyeh.svg); not published
 ├── quartz/                      ← Quartz core (see "Local changes to Quartz core")
 │   ├── static/                  ← icon.png, logo.svg, og-image.png … (served at /static/)
@@ -475,6 +476,53 @@ discussion.
 
 ---
 
+## RAG Service (local only)
+
+`rag-service/` answers questions about the Quran in English from the ayaat,
+with every ayah cited and linked to its page here. Built 2026-12-05 as a copy
+of myRAG (`/home/bee/Documents/projects/ragSystem`, GitHub codeplated/myRAG),
+which must stay unchanged: Tadabbur work goes into this copy only. Setup,
+commands and the diagram are in `rag-service/README.md`.
+
+**Why a separate service and not part of Quartz** (owner's question, answered
+2026-12-05): Quartz is a static build on Cloudflare Pages with no server at
+request time, while RAG needs Python, Postgres with pgvector and model calls.
+The only way to put it "inside" would be a rewrite in TypeScript on Workers
+with Vectorize and Workers AI bindings, which the Feedback Worker rule above
+rules out without discussion. Kept apart, the site stays free and up when the
+service is down, re-embedding never redeploys the site, and API keys and rate
+limits live on the service. The code lives in this repo because it reads
+`content/`: the ingest follows what the generator writes.
+
+**How it is wired:**
+
+- Its own Postgres container `tadabbur-rag-db` on port 5433, database
+  `tadabbur_rag`, volume `rag-service_tadabbur_rag_data`. myRAG's database is
+  `pgvector-db` on 5432 and its app `myrag-app` on 8000. Stop `myrag-app` to
+  run this service on 8000.
+- The menu link "Ask a question" is drawn by `SiteMenu.tsx` only when the
+  build has `TADABBUR_ASK_URL` set (`npm run dev:ask`). The deploy does not set
+  it, so the live site shows no link. Never set it in Cloudflare until the
+  service runs somewhere public.
+- Citations open the ayah's page in a new tab. `quartz_slug()` in
+  `rag-service/src/rag_pipeline/corpus.py` copies Quartz's slug rule and was
+  checked against all 6,236 built ayah pages. If the generator renames
+  surah folders, re-check it.
+- `rag-service` is in `.prettierignore`; it is linted with ruff.
+
+**Rules for it:**
+
+- English (Sahih International) only for now. Arabic, Urdu and tafsir come
+  later, for production; the `chunks` table already has `source`, `lang` and
+  `part` columns for them.
+- Theme tags must never go into the searched text: the test set is built from
+  them.
+- Local only. Nothing about it goes live without the owner's GO.
+- Before the first push that includes `rag-service/`, set the Pages build watch
+  paths so changes there do not trigger site builds (500 a month).
+
+---
+
 ## Configuration — `quartz.config.yaml`
 
 ```yaml
@@ -724,6 +772,9 @@ numbers above only ever apply to a desktop browser with a pointer.
 - Do not change `baseUrl` without also updating DNS and Cloudflare settings
 - Do not edit `quartz.ts`
 - Do not add a `prebuild` npm hook
+- Do not change myRAG (`/home/bee/Documents/projects/ragSystem`) for Tadabbur;
+  change the copy in `rag-service/`
+- Do not set `TADABBUR_ASK_URL` in the Cloudflare build
 - Do not use `100vh` for full-screen mobile UI — use `100dvh`
 - Do not add chrome above the article on mobile without checking what it
   costs above the fold; the app bar and page header are already most of a
