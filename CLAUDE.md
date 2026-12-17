@@ -325,12 +325,19 @@ Existing patches:
   plugin renders it and this plugin's own A–Z grid of tags is only what `/tags`
   would fall back to without that note.
 
-- `@quartz-community+footer+0.1.1.patch` — the "Created with Quartz vX" line
-  is hardcoded in the plugin, so the patch replaces it with "Created with a heart
-  by Belambo" (links to https://belambo.com). The `footer` option links sit
-  on the same row, and a link named `GitHub` renders as the GitHub icon
-  instead of text. A link to another site opens in a new tab; one that starts
-  with `/` opens in the same tab, like `Sources: /sources` (added 2026-12-17).
+- `@quartz-community+footer+0.1.1.patch` — the footer is one row, redesigned
+  2026-12-17 at the owner's request: `Sources │ GitHub │ by Belambo © 2026`.
+  The plugin hardcodes "Created with Quartz vX"; the patch drops it and puts
+  the credit (Belambo links to https://belambo.com) last in the same list as
+  the `footer` option links. The footer is Label size (0.9rem) in Faded Ink
+  Strong with Ink Teal links at 400, under a Parchment Edge rule; the old
+  `opacity: 0.7` is gone, since it took small text below the Readable Small
+  Text Rule. The separators are drawn 1px rules, not characters, so a screen
+  reader does not read them. When the row wraps (the footer is 272px wide at
+  800px), a separator at the start of a line falls in a gutter that
+  `clip-path` hides; the clip stops 0.5rem short so a focus ring is not cut.
+  A link to another site opens in a new tab; one that starts with `/` opens
+  in the same tab, like `Sources: /sources`.
   The Sources page credits every text, recording and font. The generator
   writes it (`tadabbur/sources.py`), so change it there, not in `content/`.
 - `@quartz-community+search+0.1.0.patch` — the search button worked only
