@@ -1,0 +1,79 @@
+---
+title: "Sources"
+cssclasses: [sources]
+---
+Tadabbur is built on the work of others. This page names every text, recording and tool the site uses: who made it, who publishes it and where we took it from, so that you can always go back to the source.
+
+If you made or publish one of these works and something here is wrong, please tell us with the Feedback button on any page.
+
+## The Quran
+
+### Arabic text, Madani script
+
+- **Published by** [King Fahd Glorious Quran Printing Complex](https://qurancomplex.gov.sa), Madinah: the Uthmani text, in the narration of Hafs from Asim
+- **Taken from** [Quran.com](https://quran.com)
+- **Used for** the Arabic of every ayah
+
+### Arabic text, Indo-Pak script
+
+- **By** [Digital Khatt](https://digitalkhatt.org), Amine Anane
+- **Published by** Digital Khatt and Tarteel
+- **Taken from** [Tarteel's Quranic Universal Library](https://qul.tarteel.ai), resource 566
+- **Used for** the Arabic of every ayah, when the Indo-Pak script is chosen
+
+## Translations
+
+### English: Sahih International
+
+- **By** Saheeh International
+- **Published by** Dar Abul-Qasim, Jeddah
+- **Taken from** [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api)
+- **Used for** the English under every ayah
+
+### Urdu: Syed Abul A'la Maududi
+
+- **By** Syed Abul A'la Maududi, from Tafheem ul Quran
+- **Published by** Idara Tarjuman-ul-Quran, Lahore
+- **Taken from** [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api)
+- **Used for** the Urdu under every ayah
+
+## Tafsir
+
+### Bayan ul Quran (Urdu)
+
+- **By** Dr. Israr Ahmad
+- **Published by** Markazi Anjuman Khuddam-ul-Quran, Lahore
+- **Taken from** the [Quran.com API](https://api.quran.com), tafsir 159
+- **Used for** the tafsir on every ayah's page
+
+### Tazkirul Quran (Urdu)
+
+- **By** Maulana Wahiduddin Khan
+- **Published by** CPS International and Goodword Books, New Delhi
+- **Taken from** [spa5k/tafsir_api](https://github.com/spa5k/tafsir_api)
+- **Used for** the tafsir on every ayah's page
+
+## Recitation
+
+### Recitation by Mishary Rashid Alafasy
+
+- **By** Mishary Rashid Alafasy
+- **Taken from** cdn.islamic.app, run by [Islamic Network](https://islamic.network), streamed
+- **Used for** the player on every ayah's page
+
+## How the site is made
+
+The pages are generated from the sources above into an Obsidian vault, and the site is built from that vault with [Quartz](https://quartz.jzhao.xyz) (MIT License). The code is open, on [GitHub](https://github.com/codeplated/tadabbur).
+
+### Fonts
+
+All under the [SIL Open Font License 1.1](https://openfontlicense.org):
+
+- **Lora** by Cyreal, for headings
+- **Literata** by TypeTogether, for English text
+- **Scheherazade New** by SIL International, for Arabic, Madani script
+- **DigitalKhatt IndoPak** by Amine Anane and Tarteel, for Arabic, Indo-Pak script
+- **Noto Nastaliq Urdu** by Google, for Urdu
+- **Noto Naskh Arabic** by Google, for Arabic and Urdu, where the fonts above lack a letter
+- **IBM Plex Mono** by IBM, for code
+- **Noto Emoji** by Google, for symbols

@@ -328,8 +328,11 @@ Existing patches:
 - `@quartz-community+footer+0.1.1.patch` — the "Created with Quartz vX" line
   is hardcoded in the plugin, so the patch replaces it with "Created with a heart
   by Belambo" (links to https://belambo.com). The `footer` option links sit
-  on the same row, open in a new tab, and a link named `GitHub` renders as
-  the GitHub icon instead of text.
+  on the same row, and a link named `GitHub` renders as the GitHub icon
+  instead of text. A link to another site opens in a new tab; one that starts
+  with `/` opens in the same tab, like `Sources: /sources` (added 2026-12-17).
+  The Sources page credits every text, recording and font. The generator
+  writes it (`tadabbur/sources.py`), so change it there, not in `content/`.
 - `@quartz-community+search+0.1.0.patch` — the search button worked only
   once the whole search index was built. On every page load the plugin
   fetched `contentIndex.json` and indexed all 6,700 pages before it bound the
