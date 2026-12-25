@@ -48,8 +48,8 @@ If you made or publish one of these works and something here is wrong, please te
 
 ### Tazkirul Quran (Urdu)
 
-- **By** Maulana Wahiduddin Khan
-- **Published by** CPS International and Goodword Books, New Delhi
+- **By** Maulana Wahiduddin Khan and Prof. Farida Khanam
+- **Published by** Goodword Books and CPS International, New Delhi
 - **Taken from** [spa5k/tafsir_api](https://github.com/spa5k/tafsir_api)
 - **Used for** the tafsir on every ayah's page
 
