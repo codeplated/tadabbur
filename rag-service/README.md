@@ -79,8 +79,23 @@ All settings are environment variables with working defaults. The full list with
 | `SITE_URL` | `http://localhost:8080` | Where the site runs; sources link to it |
 | `PGPORT` / `PGDATABASE` | `5433` / `tadabbur_rag` | The service's own database |
 
+## How well the search works
+
+`eval/questions.jsonl` has 75 questions: 40 English and 20 Urdu ones on a theme (relevant: the ayaat tagged with it), and 15 on a Quranic word (relevant: all ayaat with its lemma, from the generator's word table). Run `python -m rag_pipeline.evaluate`; add `--modes hybrid+rerank` for the reranker, which takes about two minutes.
+
+Baseline, 2026-12-25, English ayaat only. Hit@5 / MRR@5 / precision@5:
+
+| Search | English themes (40) | Urdu themes (20) | Words (15) | All (75) | Median s |
+|---|---|---|---|---|---|
+| vector | 0.97 / 0.87 / 0.63 | 0.80 / 0.72 / 0.60 | 0.47 / 0.32 / 0.15 | 0.83 / 0.72 / 0.53 | 0.20 |
+| keyword | 0.75 / 0.56 / 0.36 | 0.00 / 0.00 / 0.00 | 0.20 / 0.10 / 0.09 | 0.44 / 0.32 / 0.21 | 0.01 |
+| hybrid | 0.95 / 0.88 / 0.61 | 0.80 / 0.72 / 0.60 | 0.33 / 0.17 / 0.17 | 0.79 / 0.69 / 0.52 | 0.19 |
+| hybrid + rerank (qwen3:8b) | 0.90 / 0.88 / 0.69 | 0.80 / 0.80 / 0.69 | 0.47 / 0.38 / 0.21 | 0.79 / 0.76 / 0.59 | 1.28 |
+
+With 15 to 40 questions a group, one question moves hit@5 by 0.03 to 0.07: small differences mean nothing.
+
 ## Not done yet
 
-- A test set from the theme tags, and measured hit rate and MRR.
+- A search that finds ayaat by a Quranic term: see the word questions below.
 - Urdu, Arabic and tafsir.
 - Anything public. The live site has no link to this service.

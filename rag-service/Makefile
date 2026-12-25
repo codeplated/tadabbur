@@ -1,7 +1,7 @@
 # Common commands. Run `make help` to list them.
 export PYTHONPATH := src
 
-.PHONY: help install db up down run ingest ingest-reset test test-db lint
+.PHONY: help install db up down run ingest ingest-reset evaluate test test-db lint
 
 help:
 	@grep -E '^[a-z-]+:.*##' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  %-14s %s\n", $$1, $$2}'
@@ -26,6 +26,9 @@ ingest: ## Load new and changed ayaat from ../content into the database
 
 ingest-reset: ## Drop the table and embed every ayah again
 	python -m rag_pipeline.ingest_tadabbur --reset
+
+evaluate: ## Measure the search on eval/questions.jsonl (needs the database and Ollama)
+	python -m rag_pipeline.evaluate
 
 test: ## Run the unit tests (no database, no network, no API keys needed)
 	pytest
