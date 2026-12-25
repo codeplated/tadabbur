@@ -113,7 +113,7 @@ components:
     backgroundColor: "transparent"
     textColor: "{colors.ink-teal}"
     rounded: "{rounded.pill}"
-    height: "{spacing.tap-target}"
+    height: "2.25rem"
   card-section:
     backgroundColor: "transparent"
     textColor: "{colors.soft-ink}"
@@ -408,7 +408,8 @@ it is.
 
 ### Step buttons (an ayah's page)
 
-- **Style:** outlined in Faded Ink, a pill, Ink Teal text at weight 600,
+- **Style:** outlined in Faded Ink, a pill 2.25rem tall (its touch area is
+  2.75rem), Ink Teal text at 0.9rem and weight 600,
   a chevron on the outer side. Prev sits left of the player, Next right, in
   reading order; on a phone the player takes its own row and the two sit
   under it at either end.
