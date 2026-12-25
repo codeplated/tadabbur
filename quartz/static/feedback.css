@@ -7,8 +7,8 @@
  * the search overlay (999): both of those should cover it when open.
  */
 
-/* A filled circle in the link colour, --secondary: easy to find, but not the
-   olive of the Send button inside the form. The icon takes --light, the page
+/* A filled pill in the link colour, --secondary, as "Tell us" and Send are;
+   olive is for hovering. The icon takes --light, the page
    background, so it stays readable against the teal in both themes (dark
    teal + light icon, light teal + dark icon). */
 /* It says what it is: a round envelope alone sat in the corner and was taken
@@ -103,6 +103,7 @@
 }
 
 #fb-nudge-open {
+  flex: none;
   padding: 0.35rem 0.7rem;
   border: 0;
   border-radius: 999px;
@@ -119,6 +120,7 @@
 }
 
 #fb-nudge-close {
+  flex: none;
   display: grid;
   place-items: center;
   width: 2rem;
@@ -379,7 +381,7 @@
   padding: 0 1.25rem;
   border: none;
   border-radius: 999px;
-  background: var(--tertiary);
+  background: var(--secondary);
   color: var(--light);
   font-family: var(--bodyFont);
   font-size: 0.95rem;
@@ -391,7 +393,7 @@
 }
 
 #fb-send:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--tertiary) 85%, #000);
+  background: var(--tertiary);
 }
 
 #fb-send:active:not(:disabled) {
@@ -505,6 +507,16 @@
   }
 
   #fb-send {
+    height: var(--tap-target, 2.75rem);
+  }
+
+  #fb-nudge-open {
+    min-height: var(--tap-target, 2.75rem);
+    padding: 0 1rem;
+  }
+
+  #fb-nudge-close {
+    width: var(--tap-target, 2.75rem);
     height: var(--tap-target, 2.75rem);
   }
 

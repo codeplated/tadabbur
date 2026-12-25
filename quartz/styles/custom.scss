@@ -8,6 +8,9 @@
   --radius-sm: 6px;
   --radius: 10px;
   --radius-lg: 16px;
+  // A button that stands alone. A field and a row of joined buttons are
+  // --radius: a pill is pressed, a rounded box is typed in or chosen from.
+  --radius-pill: 999px;
 }
 
 // Core Quartz styles live in @layer quartz-base, so these win without
@@ -2251,7 +2254,7 @@ article.index-page {
   left: 0.5rem;
   z-index: 1000;
   padding: 0.5rem 1rem;
-  border-radius: var(--radius);
+  border-radius: var(--radius-pill);
   background: var(--secondary);
   color: var(--light) !important;
   font-weight: 600;
@@ -2906,7 +2909,7 @@ article.surah {
     margin-left: auto;
     padding: 0 0.75rem;
     border: 1px solid transparent;
-    border-radius: var(--radius);
+    border-radius: var(--radius-pill);
     background: none;
     color: var(--qp-faded);
     font-size: 0.9rem;
@@ -2983,7 +2986,7 @@ article.surah {
     height: 2.5rem;
     padding: 0 0.75rem;
     border: 1px solid var(--qp-line);
-    border-radius: var(--radius);
+    border-radius: var(--radius-pill);
     background: transparent;
     color: var(--darkgray);
     font-family: var(--bodyFont);
@@ -3480,7 +3483,7 @@ article.ayah {
       min-height: var(--tap-target);
       padding: 0 0.8rem;
       border: 1px solid var(--qp-line);
-      border-radius: var(--radius);
+      border-radius: var(--radius-pill);
       background: none;
       font-weight: 600;
       font-variant-numeric: tabular-nums;
@@ -3493,11 +3496,11 @@ article.ayah {
     }
 
     > a.internal:first-child {
-      padding-left: 0.5rem;
+      padding-left: 0.7rem;
     }
 
     > a.internal:last-child {
-      padding-right: 0.5rem;
+      padding-right: 0.7rem;
     }
 
     > a.internal:first-child::before,
@@ -3737,6 +3740,8 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
 // (Doubled classes outrank the phone rules further down.)
 @media all and (max-width: 380px) {
   article.surah .sp-bar {
+    column-gap: 0.5rem;
+
     .sp-goto input {
       width: 5rem;
     }
@@ -3852,6 +3857,8 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
   }
 
   article.surah .sp-top {
+    justify-content: center;
+    min-width: var(--tap-target);
     height: var(--tap-target);
   }
 
@@ -3947,7 +3954,7 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
     width: 2.5rem;
     height: 2.5rem;
     border: 1px solid var(--tt-line);
-    border-radius: var(--radius);
+    border-radius: var(--radius-pill);
     color: var(--darkgray);
 
     &:hover {

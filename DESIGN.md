@@ -69,6 +69,7 @@ rounded:
   sm: "6px"
   md: "10px"
   lg: "16px"
+  pill: "999px"
 spacing:
   grid-gap: "5px"
   gutter: "1rem"
@@ -111,7 +112,7 @@ components:
   button-step:
     backgroundColor: "transparent"
     textColor: "{colors.ink-teal}"
-    rounded: "{rounded.md}"
+    rounded: "{rounded.pill}"
     height: "{spacing.tap-target}"
   card-section:
     backgroundColor: "transparent"
@@ -310,15 +311,19 @@ shadow, were replaced by a listing on 2026-10-16.)
 
 ## Shapes
 
-Corners are rounded at three sizes. The feedback form's buttons are the one
-exception: pills, and circles where a button is only an icon (owner's choice,
-2026-12-25).
+**A pill is pressed; a rounded box is typed in or chosen from** (owner's
+choice, 2026-12-25). A button that stands alone is a pill, or a circle where it
+is only an icon. Fields and rows of joined buttons keep rounded corners.
+
+Corners have four sizes:
 
 - **Small (6px):** inline things: a link's fill, a tag chip, a quotation's
   edge, a row in the menu or on a front page card.
-- **Medium (10px):** controls and media: buttons, the filter field, the
-  arrangement buttons, the search field, the audio player, images.
+- **Medium (10px):** fields, joined buttons and media: the filter and search
+  fields, a select, the arrangement buttons, the audio player, images.
 - **Large (16px):** containers: cards, the properties box, pop-ups.
+- **Pill (999px):** buttons that stand alone: Prev and Next, Show, the ways
+  back to the top, the skip link, Feedback, "Tell us", Send.
 
 Borders are always 1px. Around a container the line is Parchment Edge; around
 a control it is Faded Ink.
@@ -403,7 +408,7 @@ it is.
 
 ### Step buttons (an ayah's page)
 
-- **Style:** outlined in Faded Ink, 10px corners, Ink Teal text at weight 600,
+- **Style:** outlined in Faded Ink, a pill, Ink Teal text at weight 600,
   a chevron on the outer side. Prev sits left of the player, Next right, in
   reading order; on a phone the player takes its own row and the two sit
   under it at either end.
