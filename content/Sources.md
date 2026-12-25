@@ -61,6 +61,18 @@ If you made or publish one of these works and something here is wrong, please te
 - **Taken from** cdn.islamic.app, run by [Islamic Network](https://islamic.network), streamed
 - **Used for** the player on every ayah's page
 
+## Made with AI
+
+Some of what you read here comes from none of the works above. It was written for this site by [Claude](https://claude.com), an AI model made by Anthropic, and not by a scholar:
+
+- the themes, and the choice of ayaat under each one
+- the explanations of the Names of Allah
+- the stories of the personalities
+
+The pictures of the surahs are also made by AI, with [ComfyUI](https://www.comfy.org).
+
+AI makes mistakes. Where something here differs from the Quran's text or from the tafsir, follow those, and please tell us with the Feedback button.
+
 ## How the site is made
 
 The pages are generated from the sources above into an Obsidian vault, and the site is built from that vault with [Quartz](https://quartz.jzhao.xyz) (MIT License). The code is open, on [GitHub](https://github.com/codeplated/tadabbur).
