@@ -26,8 +26,8 @@ If you made or publish one of these works and something here is wrong, please te
 ### English: Sahih International
 
 - **By** Saheeh International
-- **Published by** Dar Abul-Qasim, Jeddah
-- **Taken from** [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api)
+- **Published by** Noor International Center; first published by Dar Abul-Qasim, Jeddah
+- **Taken from** [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh), version 1.1.2, unchanged, with its footnotes
 - **Used for** the English under every ayah
 
 ### Urdu: Syed Abul A'la Maududi

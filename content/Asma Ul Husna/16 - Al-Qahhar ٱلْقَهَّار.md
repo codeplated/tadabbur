@@ -61,39 +61,39 @@ When you witness injustice going unpunished, Al-Qahhar will ultimately subdue ev
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[6_18|6:18]] <span lang="en">And He is the subjugator over His servants. And He is the Wise, the Acquainted [with all]</span>
+- [[6_18|6:18]] <span lang="en">And He is the subjugator over His servants. And He is the Wise,<sup>[296]</sup> the Aware.<sup>[297]</sup></span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]]
-- [[6_61|6:61]] <span lang="en">And He is the subjugator over His servants, and He sends over you guardian-angels until, when death comes to one of you, Our messengers take him, and they do not fail [in their duties]</span>
+- [[6_61|6:61]] <span lang="en">And He is the subjugator over His servants, and He sends over you guardian-angels until, when death comes to one of you, Our messengers [i.e., angels of death] take him, and they do not fail [in their duties].</span>
   [[tags/angels|Angels]] · [[tags/death_reminder|Death & the Grave]]
 
 ### <span class="num">12</span> Joseph <span lang="ar">يوسف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[12_39|12:39]] <span lang="en">O [my] two companions of prison, are separate lords better or Allah, the One, the Prevailing</span>
+- [[12_39|12:39]] <span lang="en">O [my] two companions of prison, are separate lords better or Allāh, the One,<sup>[597]</sup> the Prevailing?<sup>[598]</sup></span>
   [[tags/story_yusuf|Prophet Yusuf]] · [[tags/tawheed|Tawheed]] · [[tags/dawah|Da'wah]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">13</span> The Thunder <span lang="ar">الرعد</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[13_16|13:16]] <span lang="en">Say, "Who is Lord of the heavens and earth?" Say, "Allah." Say, "Have you then taken besides Him allies not possessing [even] for themselves any benefit or any harm?" Say, "Is the blind equivalent to the seeing? Or is darkness equivalent to light? Or have they attributed to Allah partners who created like His creation so that the creation [of each] seemed similar to them?" Say, "Allah is the Creator of all things, and He is the One, the Prevailing</span>
+- [[13_16|13:16]] <span lang="en">Say, "Who is Lord of the heavens and earth?" Say, "Allāh." Say, "Have you then taken besides Him allies not possessing [even] for themselves any benefit or any harm?" Say, "Is the blind equivalent to the seeing? Or is darkness equivalent to light? Or have they attributed to Allāh partners who created like His creation so that the creation [of each] seemed similar to them?"<sup>[635]</sup> Say, "Allāh is the Creator of all things, and He is the One, the Prevailing."<sup>[636]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/shirk|Shirk]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/hidayah|Guidance]]
 
 ### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[14_48|14:48]] <span lang="en">[It will be] on the Day the earth will be replaced by another earth, and the heavens [as well], and all creatures will come out before Allah, the One, the Prevailing</span>
+- [[14_48|14:48]] <span lang="en">[It will be] on the Day the earth will be replaced by another earth, and the heavens [as well], and they [i.e., all creatures] will come out before Allāh, the One, the Prevailing,</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[38_65|38:65]] <span lang="en">Say, [O Muhammad], "I am only a warner, and there is not any deity except Allah, the One, the Prevailing</span>
+- [[38_65|38:65]] <span lang="en">Say, [O Muḥammad], "I am only a warner, and there is not any deity except Allāh, the One, the Prevailing,<sup>[1332]</sup></span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">39</span> The Troops <span lang="ar">الزمر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[39_4|39:4]] <span lang="en">If Allah had intended to take a son, He could have chosen from what He creates whatever He willed. Exalted is He; He is Allah, the One, the Prevailing</span>
+- [[39_4|39:4]] <span lang="en">If Allāh had intended to take a son, He could have chosen from what He creates whatever He willed. Exalted is He; He is Allāh, the One, the Prevailing.<sup>[1340]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/shirk|Shirk]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[40_16|40:16]] <span lang="en">The Day they come forth nothing concerning them will be concealed from Allah. To whom belongs [all] sovereignty this Day? To Allah, the One, the Prevailing</span>
+- [[40_16|40:16]] <span lang="en">The Day they come forth nothing concerning them will be concealed from Allāh. To whom belongs [all] sovereignty this Day? To Allāh, the One, the Prevailing.<sup>[1365]</sup></span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/tawheed|Tawheed]]
 
 <!-- GENERATED:END -->

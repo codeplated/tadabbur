@@ -61,24 +61,24 @@ Whatever seems enormous in your life shrinks in comparison to Al-Azim. Your bigg
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_255|2:255]] <span lang="en">Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great</span>
+- [[2_255|2:255]] <span lang="en">Allāh - there is no deity except Him, the Ever-Living,<sup>[98]</sup> the Self-Sustaining.<sup>[99]</sup> Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them,<sup>[100]</sup> and they encompass not a thing of His knowledge except for what He wills. His Kursī<sup>[101]</sup> extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High,<sup>[102]</sup> the Most Great.<sup>[103]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">42</span> The Consultation <span lang="ar">الشورى</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[42_4|42:4]] <span lang="en">To Him belongs whatever is in the heavens and whatever is in the earth, and He is the Most High, the Most Great</span>
+- [[42_4|42:4]] <span lang="en">To Him belongs whatever is in the heavens and whatever is in the earth, and He is the Most High, the Most Great.<sup>[1406]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">56</span> The Inevitable <span lang="ar">الواقعة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[56_74|56:74]] <span lang="en">So exalt the name of your Lord, the Most Great</span>
+- [[56_74|56:74]] <span lang="en">So exalt the name of your Lord, the Most Great.</span>
   [[tags/dhikr|Dhikr & Tasbih]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/commands|Direct Commands]]
-- [[56_96|56:96]] <span lang="en">So exalt the name of your Lord, the Most Great</span>
+- [[56_96|56:96]] <span lang="en">So exalt the name of your Lord, the Most Great.</span>
   [[tags/dhikr|Dhikr & Tasbih]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/commands|Direct Commands]]
 
 ### <span class="num">69</span> The Reality <span lang="ar">الحاقة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[69_33|69:33]] <span lang="en">Indeed, he did not used to believe in Allah, the Most Great</span>
+- [[69_33|69:33]] <span lang="en">Indeed, he did not used to believe in Allāh, the Most Great,</span>
   [[tags/jahannam|Jahannam]] · [[tags/iman|Iman]] · [[tags/kufr|Kufr]]
 
 <!-- GENERATED:END -->

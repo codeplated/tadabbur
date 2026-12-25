@@ -60,14 +60,14 @@ None of these ayaat names Nimrod in the Arabic.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_258|2:258]] <span lang="en">Have you not considered the one who argued with Abraham about his Lord [merely] because Allah had given him kingship? When Abraham said, "My Lord is the one who gives life and causes death," he said, "I give life and cause death." Abraham said, "Indeed, Allah brings up the sun from the east, so bring it up from the west." So the disbeliever was overwhelmed [by astonishment], and Allah does not guide the wrongdoing people</span>
+- [[2_258|2:258]] <span lang="en">Have you not considered the one who argued with Abraham about his Lord [merely] because Allāh had given him kingship? When Abraham said, "My Lord is the one who gives life and causes death," he said, "I give life and cause death." Abraham said, "Indeed, Allāh brings up the sun from the east, so bring it up from the west." So the disbeliever was overwhelmed [by astonishment], and Allāh does not guide the wrongdoing people.</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/tawheed|Tawheed]] · [[tags/kibr|Arrogance & Humility]] · [[tags/leadership|Leadership & Authority]]
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[21_68|21:68]] <span lang="en">They said, "Burn him and support your gods - if you are to act</span>
+- [[21_68|21:68]] <span lang="en">They said, "Burn him and support your gods - if you are to act."</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/oppression|Oppression]]
-- [[21_69|21:69]] <span lang="en">Allah said, "O fire, be coolness and safety upon Abraham</span>
+- [[21_69|21:69]] <span lang="en">We [i.e., Allāh] said, "O fire, be coolness and safety upon Abraham."</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/miracles|Miracles]] · [[tags/tawakkul|Tawakkul]]
 
 <!-- GENERATED:END -->

@@ -61,7 +61,7 @@ The specific form of sustenance you need — the exact nourishment your soul, bo
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_85|4:85]] <span lang="en">Whoever intercedes for a good cause will have a reward therefrom; and whoever intercedes for an evil cause will have a burden therefrom. And ever is Allah, over all things, a Keeper</span>
+- [[4_85|4:85]] <span lang="en">Whoever intercedes for a good cause will have a share [i.e., reward] therefrom; and whoever intercedes for an evil cause will have a portion [i.e., burden] therefrom. And ever is Allāh, over all things, a Keeper.<sup>[205]</sup></span>
   [[tags/community|Ummah & Brotherhood]] · [[tags/ihsan|Ihsan]]
 
 <!-- GENERATED:END -->

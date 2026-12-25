@@ -59,7 +59,7 @@ This ayah names Zayd ibn Harithah in the Arabic.
 
 ### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[33_37|33:37]] <span lang="en">And [remember, O Muhammad], when you said to the one on whom Allah bestowed favor and you bestowed favor, "Keep your wife and fear Allah," while you concealed within yourself that which Allah is to disclose. And you feared the people, while Allah has more right that you fear Him. So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort concerning the wives of their adopted sons when they no longer have need of them. And ever is the command of Allah accomplished</span>
+- [[33_37|33:37]] <span lang="en">And [remember, O Muḥammad], when you said to the one on whom Allāh bestowed favor and you bestowed favor,<sup>[1198]</sup> "Keep your wife and fear Allāh," while you concealed within yourself that which Allāh is to disclose.<sup>[1199]</sup> And you feared the people,<sup>[1200]</sup> while Allāh has more right that you fear Him.<sup>[1201]</sup> So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort [i.e., guilt] concerning the wives of their claimed [i.e., adopted] sons when they no longer have need of them. And ever is the command [i.e., decree] of Allāh accomplished.</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/prophets_household|Prophet's Household]] · [[tags/marriage|Marriage & Nikah]] · [[tags/divorce|Divorce & Iddah]] · [[tags/family|Family & Kinship]] · [[tags/taqwa|Taqwa]]
 
 <!-- GENERATED:END -->

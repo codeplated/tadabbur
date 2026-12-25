@@ -61,7 +61,7 @@ When you compromise your values to gain people's approval, you are seeking honor
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_26|3:26]] <span lang="en">Say, "O Allah, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent</span>
+- [[3_26|3:26]] <span lang="en">Say, "O Allāh, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand<sup>[121]</sup> is [all] good. Indeed, You are over all things competent.</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/leadership|Leadership & Authority]] · [[tags/qadr|Qadr]] · [[tags/dua|Dua]]
 
 <!-- GENERATED:END -->

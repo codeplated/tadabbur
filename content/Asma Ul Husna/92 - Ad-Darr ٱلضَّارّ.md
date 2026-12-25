@@ -61,27 +61,27 @@ Every hardship passed through Al-Darr's permission. It was not imposed by an ind
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_17|6:17]] <span lang="en">And if Allah should touch you with adversity, there is no remover of it except Him. And if He touches you with good - then He is over all things competent</span>
+- [[6_17|6:17]] <span lang="en">And if Allāh should touch you with adversity, there is no remover of it except Him. And if He touches you with good - then He is over all things competent.</span>
   [[tags/qadr|Qadr]] · [[tags/tawakkul|Tawakkul]] · [[tags/trial_test|Trials & Tests]]
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[7_188|7:188]] <span lang="en">Say, "I hold not for myself [the power of] benefit or harm, except what Allah has willed. And if I knew the unseen, I could have acquired much wealth, and no harm would have touched me. I am not except a warner and a bringer of good tidings to a people who believe</span>
+- [[7_188|7:188]] <span lang="en">Say, "I hold not for myself [the power of] benefit or harm, except what Allāh has willed. And if I knew the unseen, I could have acquired much wealth, and no harm would have touched me. I am not except a warner and a bringer of good tidings to a people who believe."</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/qadr|Qadr]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/prophethood|Prophethood]]
 
 ### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[10_107|10:107]] <span lang="en">And if Allah should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful</span>
+- [[10_107|10:107]] <span lang="en">And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful.</span>
   [[tags/tawakkul|Tawakkul]] · [[tags/tawheed|Tawheed]] · [[tags/qadr|Qadr]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">13</span> The Thunder <span lang="ar">الرعد</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[13_11|13:11]] <span lang="en">For each one are successive [angels] before and behind him who protect him by the decree of Allah. Indeed, Allah will not change the condition of a people until they change what is in themselves. And when Allah intends for a people ill, there is no repelling it. And there is not for them besides Him any patron</span>
+- [[13_11|13:11]] <span lang="en">For him [i.e., each one] are successive [angels]<sup>[631]</sup> before and behind him who protect him by the decree of Allāh.<sup>[632]</sup> Indeed, Allāh will not change the condition of a people until they change what is in themselves. And when Allāh intends for a people ill,<sup>[633]</sup> there is no repelling it. And there is not for them besides Him any patron.</span>
   [[tags/tazkiyah|Tazkiyah]] · [[tags/qadr|Qadr]] · [[tags/community|Ummah & Brotherhood]] · [[tags/angels|Angels]] · [[tags/tawakkul|Tawakkul]]
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[21_83|21:83]] <span lang="en">And [mention] Job, when he called to his Lord, "Indeed, adversity has touched me, and you are the Most Merciful of the merciful</span>
+- [[21_83|21:83]] <span lang="en">And [mention] Job, when he called to his Lord, "Indeed, adversity has touched me, and You are the most merciful of the merciful."</span>
   [[tags/story_ayyub|Prophet Ayyub]] · [[tags/dua|Dua]] · [[tags/health|Health & Healing]] · [[tags/rahmah|Mercy & Forgiveness]]
 
 <!-- GENERATED:END -->

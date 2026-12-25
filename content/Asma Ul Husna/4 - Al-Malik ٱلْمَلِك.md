@@ -61,27 +61,27 @@ When you feel powerless before worldly authorities, Al-Malik reminds you that th
 
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[20_114|20:114]] <span lang="en">So high [above all] is Allah, the Sovereign, the Truth. And, [O Muhammad], do not hasten with [recitation of] the Qur'an before its revelation is completed to you, and say, "My Lord, increase me in knowledge</span>
+- [[20_114|20:114]] <span lang="en">So high [above all] is Allāh, the Sovereign,<sup>[861]</sup> the Truth.<sup>[862]</sup> And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, "My Lord, increase me in knowledge."</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/dua|Dua]] · [[tags/quran_recitation|Tilawah & Tadabbur]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">23</span> The Believers <span lang="ar">المؤمنون</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[23_116|23:116]] <span lang="en">So exalted is Allah, the Sovereign, the Truth; there is no deity except Him, Lord of the Noble Throne</span>
+- [[23_116|23:116]] <span lang="en">So exalted is Allāh, the Sovereign,<sup>[969]</sup> the Truth;<sup>[970]</sup> there is no deity except Him, Lord of the Noble Throne.</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">59</span> The Exile <span lang="ar">الحشر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[59_23|59:23]] <span lang="en">He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him</span>
+- [[59_23|59:23]] <span lang="en">He is Allāh, other than whom there is no deity, the Sovereign,<sup>[1658]</sup> the Pure,<sup>[1659]</sup> the Perfection,<sup>[1660]</sup> the Grantor of Security,<sup>[1661]</sup> the Overseer,<sup>[1662]</sup> the Exalted in Might,<sup>[1663]</sup> the Compeller,<sup>[1664]</sup> the Superior.<sup>[1665]</sup> Exalted is Allāh above whatever they associate with Him.</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/shirk|Shirk]]
 
 ### <span class="num">62</span> The Congregation, Friday <span lang="ar">الجمعة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[62_1|62:1]] <span lang="en">Whatever is in the heavens and whatever is on the earth is exalting Allah, the Sovereign, the Pure, the Exalted in Might, the Wise</span>
+- [[62_1|62:1]] <span lang="en">Whatever is in the heavens and whatever is on the earth is exalting Allāh,<sup>[1685]</sup> the Sovereign, the Pure, the Exalted in Might, the Wise.<sup>[1686]</sup></span>
   [[tags/dhikr|Dhikr & Tasbih]] · [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">114</span> Mankind <span lang="ar">الناس</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[114_2|114:2]] <span lang="en">The Sovereign of mankind</span>
+- [[114_2|114:2]] <span lang="en">The Sovereign of mankind,</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 <!-- GENERATED:END -->

@@ -56,14 +56,14 @@ _No connections recorded._
 
 ### <span class="num">21</span> The Prophets <span lang="ar">الأنبياء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[21_85|21:85]] <span class="named">Named</span> <span lang="en">And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient</span>
+- [[21_85|21:85]] <span class="named">Named</span> <span lang="en">And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient.</span>
   [[tags/story_ismail|Prophet Ismail]] · [[tags/story_idris|Prophet Idris]] · [[tags/story_dhulkifl|Prophet Dhul-Kifl]] · [[tags/sabr|Sabr]]
-- [[21_86|21:86]] <span lang="en">And We admitted them into Our mercy. Indeed, they were of the righteous</span>
+- [[21_86|21:86]] <span lang="en">And We admitted them into Our mercy. Indeed, they were of the righteous.</span>
   [[tags/rahmah|Mercy & Forgiveness]] · [[tags/prophethood|Prophethood]]
 
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[38_48|38:48]] <span class="named">Named</span> <span lang="en">And remember Ishmael, Elisha and Dhul-Kifl, and all are among the outstanding</span>
+- [[38_48|38:48]] <span class="named">Named</span> <span lang="en">And remember Ishmael, Elisha and Dhul-Kifl, and all are among the outstanding.</span>
   [[tags/story_ismail|Prophet Ismail]] · [[tags/story_alyasa|Prophet Al-Yasa]] · [[tags/story_dhulkifl|Prophet Dhul-Kifl]] · [[tags/prophethood|Prophethood]]
 
 <!-- GENERATED:END -->

@@ -57,7 +57,7 @@ This ayah does not name Ammar ibn Yasir in the Arabic.
 
 ### <span class="num">16</span> The Bee <span lang="ar">النحل</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[16_106|16:106]] <span lang="en">Whoever disbelieves in Allah after his belief... except for one who is forced [to renounce his religion] while his heart is secure in faith. But those who [willingly] open their breasts to disbelief, upon them is wrath from Allah, and for them is a great punishment</span>
+- [[16_106|16:106]] <span lang="en">Whoever disbelieves in [i.e., denies] Allāh after his belief...<sup>[716]</sup> except for one who is forced [to renounce his religion] while his heart is secure in faith. But those who [willingly] open their breasts to disbelief, upon them is wrath from Allāh, and for them is a great punishment;</span>
   [[tags/kufr|Kufr]] · [[tags/iman|Iman]] · [[tags/oppression|Oppression]]
 
 <!-- GENERATED:END -->

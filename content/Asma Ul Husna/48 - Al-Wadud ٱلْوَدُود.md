@@ -61,12 +61,12 @@ When you feel unloved or abandoned by people — the One whose love is most real
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[11_90|11:90]] <span lang="en">And ask forgiveness of your Lord and then repent to Him. Indeed, my Lord is Merciful and Affectionate</span>
+- [[11_90|11:90]] <span lang="en">And ask forgiveness of your Lord and then repent to Him. Indeed, my Lord is Merciful and Affectionate."</span>
   [[tags/story_shuayb|Prophet Shuayb]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/love_of_allah|Love of Allah]]
 
 ### <span class="num">85</span> The Mansions of the Stars <span lang="ar">البروج</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[85_14|85:14]] <span lang="en">And He is the Forgiving, the Affectionate</span>
+- [[85_14|85:14]] <span lang="en">And He is the Forgiving, the Affectionate,</span>
   [[tags/rahmah|Mercy & Forgiveness]] · [[tags/love_of_allah|Love of Allah]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 <!-- GENERATED:END -->

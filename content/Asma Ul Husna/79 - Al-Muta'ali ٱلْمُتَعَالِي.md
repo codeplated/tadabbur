@@ -61,7 +61,7 @@ Intellectual humility before Al-Muta'ali: your understanding, your mental image 
 
 ### <span class="num">13</span> The Thunder <span lang="ar">الرعد</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[13_9|13:9]] <span lang="en">[He is] Knower of the unseen and the witnessed, the Grand, the Exalted</span>
+- [[13_9|13:9]] <span lang="en">[He is] Knower of the unseen and the witnessed, the Grand, the Exalted.</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/knowledge|Knowledge & Wisdom]]
 
 <!-- GENERATED:END -->

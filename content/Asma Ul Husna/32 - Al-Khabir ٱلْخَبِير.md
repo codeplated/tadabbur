@@ -61,42 +61,42 @@ You cannot hide your true intentions from Al-Khabir. But also: He knows the true
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_234|2:234]] <span lang="en">And those who are taken in death among you and leave wives behind - they, [the wives, shall] wait four months and ten [days]. And when they have fulfilled their term, then there is no blame upon you for what they do with themselves in an acceptable manner. And Allah is [fully] Acquainted with what you do</span>
+- [[2_234|2:234]] <span lang="en">And those who are taken in death among you and leave wives behind - they, [the wives, shall] wait four months and ten [days]. And when they have fulfilled their term, then there is no blame upon you for what they do with themselves in an acceptable manner.<sup>[92]</sup> And Allāh is [fully] Aware of what you do.</span>
   [[tags/divorce|Divorce & Iddah]] · [[tags/women|Women]] · [[tags/commands|Direct Commands]]
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_153|3:153]] <span lang="en">[Remember] when you [fled and] climbed [the mountain] without looking aside at anyone while the Messenger was calling you from behind. So Allah repaid you with distress upon distress so you would not grieve for that which had escaped you [of victory and spoils of war] or [for] that which had befallen you [of injury and death]. And Allah is [fully] Acquainted with what you do</span>
+- [[3_153|3:153]] <span lang="en">[Remember] when you [fled and] climbed [the mountain] without looking aside at anyone while the Messenger was calling you from behind. So Allāh repaid you with distress upon distress so you would not grieve for that which had escaped you [of victory and spoils of war] or [for] that which had befallen you [of injury and death]. And Allāh is [fully] Aware of what you do.</span>
   [[tags/battle_uhud|Battle of Uhud]] · [[tags/grief_loss|Grief & Loss]] · [[tags/trial_test|Trials & Tests]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_35|4:35]] <span lang="en">And if you fear dissension between the two, send an arbitrator from his people and an arbitrator from her people. If they both desire reconciliation, Allah will cause it between them. Indeed, Allah is ever Knowing and Acquainted [with all things]</span>
+- [[4_35|4:35]] <span lang="en">And if you fear dissension between the two, send an arbitrator from his people and an arbitrator from her people. If they both desire reconciliation, Allāh will cause it between them. Indeed, Allāh is ever Knowing and Aware.</span>
   [[tags/marriage|Marriage & Nikah]] · [[tags/family|Family & Kinship]] · [[tags/adl|Adl]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_18|6:18]] <span lang="en">And He is the subjugator over His servants. And He is the Wise, the Acquainted [with all]</span>
+- [[6_18|6:18]] <span lang="en">And He is the subjugator over His servants. And He is the Wise,<sup>[296]</sup> the Aware.<sup>[297]</sup></span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]]
 
 ### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[9_16|9:16]] <span lang="en">Do you think that you will be left [as you are] while Allah has not yet made evident those among you who strive [for His cause] and do not take other than Allah, His Messenger and the believers as intimates? And Allah is Acquainted with what you do</span>
+- [[9_16|9:16]] <span lang="en">Do you think that you will be left [as you are] while Allāh has not yet made evident those among you who strive [for His cause] and do not take other than Allāh, His Messenger and the believers as intimates? And Allāh is [fully] Aware of what you do.</span>
   [[tags/trial_test|Trials & Tests]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/jihad|Jihad & Striving]]
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[11_1|11:1]] <span lang="en">Alif, Lam, Ra. [This is] a Book whose verses are perfected and then presented in detail from [one who is] Wise and Acquainted</span>
+- [[11_1|11:1]] <span lang="en">Alif, Lām, Rā.<sup>[546]</sup> [This is] a Book whose verses are perfected and then presented in detail from [one who is] Wise and Aware<sup>[547]</sup></span>
   [[tags/muqattaat|Muqatta'at]] · [[tags/revelation|Revelation]]
 
 ### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[17_17|17:17]] <span lang="en">And how many have We destroyed from the generations after Noah. And sufficient is your Lord, concerning the sins of His servants, as Acquainted and Seeing</span>
+- [[17_17|17:17]] <span lang="en">And how many have We destroyed from the generations after Noah. And sufficient is your Lord, concerning the sins of His servants, as Aware and Seeing.</span>
   [[tags/history_lessons|Lessons from History]]
 
 ### <span class="num">31</span> Luqman <span lang="ar">لقمان</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[31_34|31:34]] <span lang="en">Indeed, Allah [alone] has knowledge of the Hour and sends down the rain and knows what is in the wombs. And no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die. Indeed, Allah is Knowing and Acquainted</span>
+- [[31_34|31:34]] <span lang="en">Indeed, Allāh [alone] has knowledge of the Hour and sends down the rain and knows what is in the wombs.<sup>[1168]</sup> And no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die. Indeed, Allāh is Knowing and Aware.</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/qadr|Qadr]] · [[tags/death_reminder|Death & the Grave]]
 
 <!-- GENERATED:END -->

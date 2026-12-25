@@ -61,27 +61,27 @@ When you feel spiritually lost or in darkness, An-Nur is the direct source of il
 
 ### <span class="num">24</span> The Light <span lang="ar">النور</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[24_35|24:35]] <span lang="en">Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp, the lamp is within glass, the glass as if it were a pearly [white] star lit from [the oil of] a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire. Light upon light. Allah guides to His light whom He wills. And Allah presents examples for the people, and Allah is Knowing of all things</span>
+- [[24_35|24:35]] <span lang="en">Allāh is the Light<sup>[996]</sup> of the heavens and the earth. The example of His light<sup>[997]</sup> is like a niche within which is a lamp;<sup>[998]</sup> the lamp is within glass, the glass as if it were a pearly [white] star lit from [the oil of] a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire. Light upon light. Allāh guides to His light whom He wills. And Allāh presents examples for the people, and Allāh is Knowing of all things.</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/parables|Parables & Amthal]] · [[tags/hidayah|Guidance]] · [[tags/tawheed|Tawheed]]
 
 ### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[33_46|33:46]] <span lang="en">And one who invites to Allah, by His permission, and an illuminating lamp</span>
+- [[33_46|33:46]] <span lang="en">And one who invites to Allāh, by His permission, and an illuminating lamp.</span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/dawah|Da'wah]] · [[tags/hidayah|Guidance]]
 
 ### <span class="num">39</span> The Troops <span lang="ar">الزمر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[39_22|39:22]] <span lang="en">So is one whose breast Allah has expanded to [accept] Islam and he is upon a light from his Lord [like one whose heart rejects it]? Then woe to those whose hearts are hardened against the remembrance of Allah. Those are in manifest error</span>
+- [[39_22|39:22]] <span lang="en">So is one whose breast Allāh has expanded to [accept] Islām and he is upon [i.e., guided by] a light from his Lord [like one whose heart rejects it]? Then woe to those whose hearts are hardened against the remembrance of Allāh. Those are in manifest error.</span>
   [[tags/hidayah|Guidance]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/iman|Iman]]
 
 ### <span class="num">57</span> The Iron <span lang="ar">الحديد</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[57_28|57:28]] <span lang="en">O you who have believed, fear Allah and believe in His Messenger; He will [then] give you a double portion of His mercy and make for you a light by which you will walk and forgive you; and Allah is Forgiving and Merciful</span>
+- [[57_28|57:28]] <span lang="en">O you who have believed, fear Allāh and believe in His Messenger; He will [then] give you a double portion of His mercy and make for you a light by which you will walk and forgive you; and Allāh is Forgiving and Merciful.</span>
   [[tags/o_believers|O You Who Believe]] · [[tags/taqwa|Taqwa]] · [[tags/iman|Iman]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/hidayah|Guidance]]
 
 ### <span class="num">64</span> The Mutual Disillusion <span lang="ar">التغابن</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[64_8|64:8]] <span lang="en">So believe in Allah and His Messenger and the Qur'an which We have sent down. And Allah is Acquainted with what you do</span>
+- [[64_8|64:8]] <span lang="en">So believe in Allāh and His Messenger and the light [i.e., the Qur’ān] which We have sent down. And Allāh is Aware of what you do.</span>
   [[tags/iman|Iman]] · [[tags/revelation|Revelation]] · [[tags/commands|Direct Commands]]
 
 <!-- GENERATED:END -->

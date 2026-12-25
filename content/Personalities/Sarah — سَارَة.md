@@ -58,16 +58,16 @@ None of these ayaat names Sarah in the Arabic.
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[11_71|11:71]] <span lang="en">And his Wife was standing, and she smiled. Then We gave her good tidings of Isaac and after Isaac, Jacob</span>
+- [[11_71|11:71]] <span lang="en">And his wife was standing, and she smiled.<sup>[564]</sup> Then We gave her good tidings of Isaac and after Isaac, Jacob.</span>
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/glad_tidings|Glad Tidings]] · [[tags/women|Women]]
-- [[11_72|11:72]] <span lang="en">She said, "Woe to me! Shall I give birth while I am an old woman and this, my husband, is an old man? Indeed, this is an amazing thing</span>
+- [[11_72|11:72]] <span lang="en">She said, "Woe to me!<sup>[565]</sup> Shall I give birth while I am an old woman and this, my husband, is an old man? Indeed, this is an amazing thing!"</span>
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/miracles|Miracles]] · [[tags/women|Women]]
 
 ### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[51_29|51:29]] <span lang="en">And his wife approached with a cry [of alarm] and struck her face and said, "[I am] a barren old woman</span>
+- [[51_29|51:29]] <span lang="en">And his wife approached with a cry [of alarm] and struck her face and said, "[I am] a barren old woman!"</span>
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/women|Women]] · [[tags/miracles|Miracles]]
-- [[51_30|51:30]] <span lang="en">They said, "Thus has said your Lord; indeed, He is the Wise, the Knowing</span>
+- [[51_30|51:30]] <span lang="en">They said, "Thus has said your Lord; indeed, He is the Wise, the Knowing."</span>
   [[tags/story_ishaq|Prophet Ishaq]] · [[tags/qadr|Qadr]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 <!-- GENERATED:END -->

@@ -61,19 +61,19 @@ When the opposition you face seems overwhelming, Al-Muqtadir's prevailing power 
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_65|6:65]] <span lang="en">Say, "He is the [one] Able to send upon you affliction from above you or from beneath your feet or to confuse you [so you become] sects and make you taste the violence of one another." Look how We diversify the signs that they might understand</span>
+- [[6_65|6:65]] <span lang="en">Say, "He is the [one] Able to send upon you affliction from above you or from beneath your feet or to confuse you [so you become] sects<sup>[314]</sup> and make you taste the violence of one another." Look how We diversify the signs that they might understand.</span>
   [[tags/warnings|Warnings]] · [[tags/community|Ummah & Brotherhood]] · [[tags/qadr|Qadr]]
 
 ### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[18_45|18:45]] <span lang="en">And present to them the example of the life of this world, [its being] like rain which We send down from the sky, and the vegetation of the earth mingles with it and [then] it becomes dry remnants, scattered by the winds. And Allah is ever, over all things, Perfect in Ability</span>
+- [[18_45|18:45]] <span lang="en">And present to them the example of the life of this world, [its being] like rain which We send down from the sky, and the vegetation of the earth mingles with it<sup>[791]</sup> and [then] it becomes dry remnants, scattered by the winds. And Allāh is ever, over all things, Perfect in Ability.</span>
   [[tags/parables|Parables & Amthal]] · [[tags/dunya|Dunya]] · [[tags/nature_signs|Signs in Creation]]
 
 ### <span class="num">54</span> The Moon <span lang="ar">القمر</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[54_42|54:42]] <span lang="en">They denied Our signs, all of them, so We seized them with a seizure of one Exalted in Might and Perfect in Ability</span>
+- [[54_42|54:42]] <span lang="en">They denied Our signs, all of them, so We seized them with a seizure of one Exalted in Might and Perfect in Ability.</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/history_lessons|Lessons from History]] · [[tags/qadr|Qadr]]
-- [[54_55|54:55]] <span lang="en">In a seat of honor near a Sovereign, Perfect in Ability</span>
+- [[54_55|54:55]] <span lang="en">In a seat of honor near a Sovereign, Perfect in Ability.<sup>[1591]</sup></span>
   [[tags/jannah|Jannah]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 <!-- GENERATED:END -->

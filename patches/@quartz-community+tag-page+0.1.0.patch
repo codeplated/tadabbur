@@ -1,5 +1,5 @@
 diff --git a/node_modules/@quartz-community/tag-page/dist/components/index.js b/node_modules/@quartz-community/tag-page/dist/components/index.js
-index c58e177..e30f8ce 100644
+index c58e177..aed47d3 100644
 --- a/node_modules/@quartz-community/tag-page/dist/components/index.js
 +++ b/node_modules/@quartz-community/tag-page/dist/components/index.js
 @@ -2795,6 +2795,7 @@ function i18n(locale) {
@@ -10,7 +10,7 @@ index c58e177..e30f8ce 100644
  var defaultOptions = {
    numPages: 10
  };
-@@ -2807,91 +2808,215 @@ function isListed(file) {
+@@ -2807,91 +2808,217 @@ function isListed(file) {
  }
  var TagContent_default = ((opts) => {
    const options = { ...defaultOptions, ...opts };
@@ -20,6 +20,8 @@ index c58e177..e30f8ce 100644
 +    const n2 = parseInt(String(v ?? "").split("/")[0], 10);
 +    return Number.isFinite(n2) ? n2 : null;
 +  };
++  // A footnote's marker in the translation ("[8]"), raised as on the ayah's page.
++  const raised = (text) => text.split(/(\[\d+\])/).map((part, i) => i % 2 ? u2("sup", { children: part }) : part);
 +  const englishOf = (file) => {
 +    const desc = file.frontmatter?.description;
 +    if (typeof desc === "string" && desc.trim()) return desc.trim();
@@ -267,7 +269,7 @@ index c58e177..e30f8ce 100644
 +            return u2("li", { class: "tt-item", children: [
 +              u2("a", { class: "internal tt-ref", href: resolveRelative(slug2, file.slug), children: `${surah}:${ayah}` }),
 +              u2("div", { class: "tt-body", children: [
-+                english ? u2("a", { class: "internal tt-text", href: resolveRelative(slug2, file.slug), children: english }) : u2("a", { class: "internal tt-title", href: resolveRelative(slug2, file.slug), children: file.frontmatter?.title }),
++                english ? u2("a", { class: "internal tt-text", href: resolveRelative(slug2, file.slug), children: raised(english) }) : u2("a", { class: "internal tt-title", href: resolveRelative(slug2, file.slug), children: file.frontmatter?.title }),
 +                u2(TagChips, { tags: file.frontmatter?.tags ?? [], current: tag, slug: slug2 })
 +              ] })
 +            ] });
@@ -294,7 +296,7 @@ index c58e177..e30f8ce 100644
  });
  
 diff --git a/node_modules/@quartz-community/tag-page/dist/index.js b/node_modules/@quartz-community/tag-page/dist/index.js
-index 9a9ecda..329c4dc 100644
+index 9a9ecda..6615cdb 100644
 --- a/node_modules/@quartz-community/tag-page/dist/index.js
 +++ b/node_modules/@quartz-community/tag-page/dist/index.js
 @@ -2779,6 +2779,7 @@ function i18n(locale) {
@@ -305,7 +307,7 @@ index 9a9ecda..329c4dc 100644
  var defaultOptions = {
    numPages: 10
  };
-@@ -2791,91 +2792,215 @@ function isListed(file) {
+@@ -2791,91 +2792,217 @@ function isListed(file) {
  }
  var TagContent_default = ((opts) => {
    const options = { ...defaultOptions, ...opts };
@@ -315,6 +317,8 @@ index 9a9ecda..329c4dc 100644
 +    const n2 = parseInt(String(v ?? "").split("/")[0], 10);
 +    return Number.isFinite(n2) ? n2 : null;
 +  };
++  // A footnote's marker in the translation ("[8]"), raised as on the ayah's page.
++  const raised = (text) => text.split(/(\[\d+\])/).map((part, i) => i % 2 ? u2("sup", { children: part }) : part);
 +  const englishOf = (file) => {
 +    const desc = file.frontmatter?.description;
 +    if (typeof desc === "string" && desc.trim()) return desc.trim();
@@ -562,7 +566,7 @@ index 9a9ecda..329c4dc 100644
 +            return u2("li", { class: "tt-item", children: [
 +              u2("a", { class: "internal tt-ref", href: resolveRelative(slug2, file.slug), children: `${surah}:${ayah}` }),
 +              u2("div", { class: "tt-body", children: [
-+                english ? u2("a", { class: "internal tt-text", href: resolveRelative(slug2, file.slug), children: english }) : u2("a", { class: "internal tt-title", href: resolveRelative(slug2, file.slug), children: file.frontmatter?.title }),
++                english ? u2("a", { class: "internal tt-text", href: resolveRelative(slug2, file.slug), children: raised(english) }) : u2("a", { class: "internal tt-title", href: resolveRelative(slug2, file.slug), children: file.frontmatter?.title }),
 +                u2(TagChips, { tags: file.frontmatter?.tags ?? [], current: tag, slug: slug2 })
 +              ] })
 +            ] });

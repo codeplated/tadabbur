@@ -61,7 +61,7 @@ Every need — spiritual, emotional, material — ultimately resolves only at As
 
 ### <span class="num">112</span> The Sincerity <span lang="ar">الإخلاص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[112_2|112:2]] <span lang="en">Allah, the Eternal Refuge</span>
+- [[112_2|112:2]] <span lang="en">Allāh, the Eternal Refuge.<sup>[2012]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawakkul|Tawakkul]]
 
 <!-- GENERATED:END -->

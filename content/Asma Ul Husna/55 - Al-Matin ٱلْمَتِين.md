@@ -61,7 +61,7 @@ When the world feels unstable — relationships, institutions, economies all shi
 
 ### <span class="num">51</span> The Winnowing Winds <span lang="ar">الذاريات</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[51_58|51:58]] <span lang="en">Indeed, it is Allah who is the [continual] Provider, the firm possessor of strength</span>
+- [[51_58|51:58]] <span lang="en">Indeed, it is Allāh who is the [continual] Provider,<sup>[1548]</sup> the firm possessor of strength.</span>
   [[tags/rizq|Rizq]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawakkul|Tawakkul]]
 
 <!-- GENERATED:END -->

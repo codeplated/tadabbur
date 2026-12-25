@@ -61,22 +61,22 @@ What did not come to you — the job, the relationship, the thing you wanted —
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_160|3:160]] <span lang="en">If Allah should aid you, no one can overcome you; but if He should forsake you, who is there that can aid you after Him? And upon Allah let the believers rely</span>
+- [[3_160|3:160]] <span lang="en">If Allāh should aid you, no one can overcome you; but if He should forsake you, who is there that can aid you after Him? And upon Allāh let the believers rely.</span>
   [[tags/tawakkul|Tawakkul]] · [[tags/tawheed|Tawheed]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_45|4:45]] <span lang="en">And Allah is most knowing of your enemies; and sufficient is Allah as an ally, and sufficient is Allah as a helper</span>
+- [[4_45|4:45]] <span lang="en">And Allāh is most knowing of your enemies; and sufficient is Allāh as an ally, and sufficient is Allāh as a helper.</span>
   [[tags/wala_bara|Alliances & Loyalty]] · [[tags/tawakkul|Tawakkul]]
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[11_57|11:57]] <span lang="en">But if they turn away, [say], "I have already conveyed that with which I was sent to you. My Lord will give succession to a people other than you, and you will not harm Him at all. Indeed my Lord is, over all things, Guardian</span>
+- [[11_57|11:57]] <span lang="en">But if you turn away, then I have already conveyed that with which I was sent to you. My Lord will give succession to a people other than you, and you will not harm Him at all. Indeed my Lord is, over all things, Guardian."<sup>[560]</sup></span>
   [[tags/story_hud|Prophet Hud]] · [[tags/dawah|Da'wah]]
 
 ### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[17_65|17:65]] <span lang="en">Indeed, over My [believing] servants there is for you no authority. And sufficient is your Lord as Disposer of affairs</span>
+- [[17_65|17:65]] <span lang="en">Indeed, over My [believing] servants there is for you no authority. And sufficient is your Lord as Disposer of affairs.<sup>[761]</sup></span>
   [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/iman|Iman]] · [[tags/tawakkul|Tawakkul]]
 
 <!-- GENERATED:END -->

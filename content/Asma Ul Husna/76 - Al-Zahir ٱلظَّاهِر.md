@@ -61,7 +61,7 @@ Look at any natural thing closely — a leaf, a snowflake, your own hand — and
 
 ### <span class="num">57</span> The Iron <span lang="ar">الحديد</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[57_3|57:3]] <span lang="en">He is the First and the Last, the Ascendant and the Intimate, and He is, of all things, Knowing</span>
+- [[57_3|57:3]] <span lang="en">He is the First<sup>[1623]</sup> and the Last,<sup>[1624]</sup> the Ascendant<sup>[1625]</sup> and the Intimate,<sup>[1626]</sup> and He is, of all things, Knowing.</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]]
 
 <!-- GENERATED:END -->

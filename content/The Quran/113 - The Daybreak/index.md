@@ -51,11 +51,11 @@ The Daybreak · <span lang="ur">صبح</span>
   <span lang="ur">اور رات کی تاریکی کے شر سے جب کہ وہ چھا جائے</span>
   [[tags/dua|Dua]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/nature_signs|Signs in Creation]]
 - [[113_4|4]] <span lang="ar" id="4"><span data-script="madani">وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ</span><span data-script="indopak">وَمِنْ شَرِّ النَّفّٰثٰتِ فِي الْعُقَدِ ۝٤ۙ</span></span>
-  <span lang="en">And from the evil of the blowers in knots</span>
+  <span lang="en">And from the evil of the blowers in knots<sup>[2014]</sup></span>
   <span lang="ur">اور گرہوں میں پھونکنے والوں (یا والیوں) کے شر سے</span>
   [[tags/dua|Dua]] · [[tags/shaytan|Shaytan]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 - [[113_5|5]] <span lang="ar" id="5"><span data-script="madani">وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ</span><span data-script="indopak">وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ۝٥ࣖ</span></span>
-  <span lang="en">And from the evil of an envier when he envies</span>
+  <span lang="en">And from the evil of an envier when he envies."</span>
   <span lang="ur">اور حاسد کے شر سے جب کہ وہ حسد کرے</span>
   [[tags/dua|Dua]] · [[tags/hasad|Hasad]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 

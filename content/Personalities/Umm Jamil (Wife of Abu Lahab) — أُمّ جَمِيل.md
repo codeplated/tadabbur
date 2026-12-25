@@ -59,15 +59,15 @@ None of these ayaat names Umm Jamil in the Arabic.
 
 ### <span class="num">111</span> The Palm Fiber <span lang="ar">المسد</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
-- [[111_1|111:1]] <span lang="en">May the hands of Abu Lahab be ruined, and ruined is he</span>
+- [[111_1|111:1]] <span lang="en">May the hands of Abū Lahab be ruined, and ruined is he.<sup>[2008]</sup></span>
   [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/warnings|Warnings]] · [[tags/success_failure|Success & Failure]]
-- [[111_2|111:2]] <span lang="en">His wealth will not avail him or that which he gained</span>
+- [[111_2|111:2]] <span lang="en">His wealth will not avail him or that which he gained.</span>
   [[tags/story_abu_lahab|Abu Lahab]] · [[tags/wealth|Wealth & Spending]] · [[tags/dunya|Dunya]] · [[tags/kufr|Kufr]]
 - [[111_3|111:3]] <span lang="en">He will [enter to] burn in a Fire of [blazing] flame</span>
   [[tags/story_abu_lahab|Abu Lahab]] · [[tags/jahannam|Jahannam]] · [[tags/kufr|Kufr]]
-- [[111_4|111:4]] <span lang="en">And his wife [as well] - the carrier of firewood</span>
+- [[111_4|111:4]] <span lang="en">And his wife [as well] - the carrier of firewood.<sup>[2009]</sup></span>
   [[tags/story_abu_lahab|Abu Lahab]] · [[tags/women|Women]] · [[tags/kufr|Kufr]] · [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
-- [[111_5|111:5]] <span lang="en">Around her neck is a rope of [twisted] fiber</span>
+- [[111_5|111:5]] <span lang="en">Around her neck is a rope of [twisted] fiber.</span>
   [[tags/story_abu_lahab|Abu Lahab]] · [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
 
 <!-- GENERATED:END -->

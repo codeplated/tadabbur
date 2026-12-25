@@ -61,12 +61,12 @@ Ar-Raqib is the answer to loneliness. You are never truly alone — the most att
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_1|4:1]] <span lang="en">O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women. And fear Allah, through whom you ask one another, and the wombs. Indeed Allah is ever, over you, an Observer</span>
+- [[4_1|4:1]] <span lang="en">O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women. And fear Allāh, through whom<sup>[156]</sup> you ask one another,<sup>[157]</sup> and the wombs.<sup>[158]</sup> Indeed Allāh is ever,<sup>[159]</sup> over you, an Observer.<sup>[160]</sup></span>
   [[tags/o_mankind|O Mankind]] · [[tags/human_creation|Creation of Mankind]] · [[tags/family|Family & Kinship]] · [[tags/taqwa|Taqwa]] · [[tags/commands|Direct Commands]] · [[tags/tawheed|Tawheed]]
 
 ### <span class="num">5</span> The Table Spread <span lang="ar">المائدة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[5_117|5:117]] <span lang="en">I said not to them except what You commanded me - to worship Allah, my Lord and your Lord. And I was a witness over them as long as I was among them; but when You took me up, You were the Observer over them, and You are, over all things, Witness</span>
+- [[5_117|5:117]] <span lang="en">I said not to them except what You commanded me - to worship Allāh, my Lord and your Lord. And I was a witness over them as long as I was among them; but when You took me up, You were the Observer over them, and You are, over all things, Witness.</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/tawheed|Tawheed]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 <!-- GENERATED:END -->

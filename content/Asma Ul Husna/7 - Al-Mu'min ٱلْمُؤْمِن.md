@@ -54,7 +54,7 @@ When you feel unsafe in the world, Al-Mu'min is the ultimate guarantor of securi
 
 ### <span class="num">59</span> The Exile <span lang="ar">الحشر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[59_23|59:23]] <span lang="en">He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him</span>
+- [[59_23|59:23]] <span lang="en">He is Allāh, other than whom there is no deity, the Sovereign,<sup>[1658]</sup> the Pure,<sup>[1659]</sup> the Perfection,<sup>[1660]</sup> the Grantor of Security,<sup>[1661]</sup> the Overseer,<sup>[1662]</sup> the Exalted in Might,<sup>[1663]</sup> the Compeller,<sup>[1664]</sup> the Superior.<sup>[1665]</sup> Exalted is Allāh above whatever they associate with Him.</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/shirk|Shirk]]
 
 <!-- GENERATED:END -->

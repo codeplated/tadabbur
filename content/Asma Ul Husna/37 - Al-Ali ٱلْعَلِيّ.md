@@ -61,29 +61,29 @@ Prostrating to Al-Ali in Sujood — the most exalted being, and you with your fo
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_255|2:255]] <span lang="en">Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great</span>
+- [[2_255|2:255]] <span lang="en">Allāh - there is no deity except Him, the Ever-Living,<sup>[98]</sup> the Self-Sustaining.<sup>[99]</sup> Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them,<sup>[100]</sup> and they encompass not a thing of His knowledge except for what He wills. His Kursī<sup>[101]</sup> extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High,<sup>[102]</sup> the Most Great.<sup>[103]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_34|4:34]] <span lang="en">Men are in charge of women by [right of] what Allah has given one over the other and what they spend [for maintenance] from their wealth. So righteous women are devoutly obedient, guarding in [the husband's] absence what Allah would have them guard. But those [wives] from whom you fear arrogance - [first] advise them; [then if they persist], forsake them in bed; and [finally], strike them. But if they obey you [once more], seek no means against them. Indeed, Allah is ever Exalted and Grand</span>
+- [[4_34|4:34]] <span lang="en">Men are in charge of women<sup>[182]</sup> by [right of] what Allāh has given one over the other and what they spend [for maintenance] from their wealth. So righteous women are devoutly obedient, guarding in [the husband's] absence what Allāh would have them guard.<sup>[183]</sup> But those [wives] from whom you fear arrogance<sup>[184]</sup> - [first] advise them; [then if they persist], forsake them in bed; and [finally], strike them [lightly].<sup>[185]</sup> But if they obey you [once more], seek no means against them. Indeed, Allāh is ever Exalted and Grand.</span>
   [[tags/marriage|Marriage & Nikah]] · [[tags/women|Women]] · [[tags/family|Family & Kinship]]
 
 ### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[22_62|22:62]] <span lang="en">That is because Allah is the Truth, and that which they call upon other than Him is falsehood, and because Allah is the Most High, the Grand</span>
+- [[22_62|22:62]] <span lang="en">That is because Allāh is the True Reality, and that which they call upon other than Him is falsehood, and because Allāh is the Most High, the Grand.</span>
   [[tags/tawheed|Tawheed]] · [[tags/shirk|Shirk]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">31</span> Luqman <span lang="ar">لقمان</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[31_30|31:30]] <span lang="en">That is because Allah is the Truth, and that what they call upon other than Him is falsehood, and because Allah is the Most High, the Grand</span>
+- [[31_30|31:30]] <span lang="en">That is because Allāh is the True Reality, and that what they call upon<sup>[1167]</sup> other than Him is falsehood, and because Allāh is the Most High, the Grand.</span>
   [[tags/tawheed|Tawheed]] · [[tags/shirk|Shirk]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">42</span> The Consultation <span lang="ar">الشورى</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[42_4|42:4]] <span lang="en">To Him belongs whatever is in the heavens and whatever is in the earth, and He is the Most High, the Most Great</span>
+- [[42_4|42:4]] <span lang="en">To Him belongs whatever is in the heavens and whatever is in the earth, and He is the Most High, the Most Great.<sup>[1406]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
-- [[42_51|42:51]] <span lang="en">And it is not for any human being that Allah should speak to him except by revelation or from behind a partition or that He sends a messenger to reveal, by His permission, what He wills. Indeed, He is Most High and Wise</span>
+- [[42_51|42:51]] <span lang="en">And it is not for any human being that Allāh should speak to him except by revelation or from behind a partition or that He sends a messenger [i.e., angel] to reveal, by His permission, what He wills. Indeed, He is Most High and Wise.</span>
   [[tags/revelation|Revelation]] · [[tags/prophethood|Prophethood]] · [[tags/angels|Angels]]
 
 <!-- GENERATED:END -->

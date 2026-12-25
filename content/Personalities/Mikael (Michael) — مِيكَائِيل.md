@@ -56,7 +56,7 @@ This ayah names Mikael in the Arabic.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_98|2:98]] <span lang="en">Whoever is an enemy to Allah and His angels and His messengers and Gabriel and Michael - then indeed, Allah is an enemy to the disbelievers</span>
+- [[2_98|2:98]] <span lang="en">Whoever is an enemy to Allāh and His angels and His messengers and Gabriel and Michael - then indeed, Allāh is an enemy to the disbelievers.</span>
   [[tags/angels|Angels]] · [[tags/kufr|Kufr]] · [[tags/prophethood|Prophethood]]
 
 <!-- GENERATED:END -->

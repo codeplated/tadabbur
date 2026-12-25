@@ -342,6 +342,13 @@ html[data-mushaf="indopak"] [data-script="madani"] {
   font-family: "DigitalKhatt IndoPak", var(--arabicFont);
 }
 
+// A footnote's marker in the English ("[8]"). It must not open up the line.
+sup {
+  color: var(--darkgray);
+  font-size: 0.65em;
+  line-height: 0;
+}
+
 // Inline runs inside Latin text. Line-height stays under the block's so one
 // Arabic word doesn't stretch the line it sits on, but Nastaliq needs enough
 // room that a run wrapping onto its own line doesn't collide with the line
@@ -3553,6 +3560,19 @@ article.ayah {
     color: var(--dark);
     font-size: 1.15rem;
     line-height: 1.75;
+  }
+
+  // The translation's own footnotes, under it. Its publisher asks that they
+  // are not left out.
+  p.footnote {
+    margin: 0.5rem 0 0;
+    color: var(--qp-faded);
+    font-size: 0.95rem;
+    line-height: 1.6;
+
+    sup {
+      font-size: 0.85em;
+    }
   }
 
   h2[id^="urdu"] + p[lang="ur"] {

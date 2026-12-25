@@ -43,31 +43,31 @@ The Rivalry in world increase · <span lang="ur">کثرت</span>
   <span lang="ur">تم لوگوں کو زیادہ سے زیادہ اور ایک دوسرے سے بڑھ کر دنیا حاصل کرنے کی دھن نے غفلت میں ڈال رکھا ہے</span>
   [[tags/dunya|Dunya]] · [[tags/wealth|Wealth & Spending]] · [[tags/warnings|Warnings]]
 - [[102_2|2]] <span lang="ar" id="2"><span data-script="madani">حَتَّىٰ زُرۡتُمُ ٱلۡمَقَابِرَ</span><span data-script="indopak">حَتّٰي زُرْتُمُ الْمَقَابِرَ ۝٢ؕ</span></span>
-  <span lang="en">Until you visit the graveyards</span>
+  <span lang="en">Until you visit the graveyards.<sup>[1980]</sup></span>
   <span lang="ur">یہاں تک کہ (اسی فکر میں) تم لب گور تک پہنچ جاتے ہو</span>
   [[tags/death_reminder|Death & the Grave]] · [[tags/dunya|Dunya]]
 - [[102_3|3]] <span lang="ar" id="3"><span data-script="madani">كَلَّا سَوۡفَ تَعۡلَمُونَ</span><span data-script="indopak">كَلَّا سَوْفَ تَعْلَمُوْنَ ۝٣ۙ</span></span>
-  <span lang="en">No! You are going to know</span>
+  <span lang="en">No! You are going to know.</span>
   <span lang="ur">ہرگز نہیں، عنقریب تم کو معلوم ہو جائے گا</span>
   [[tags/warnings|Warnings]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[102_4|4]] <span lang="ar" id="4"><span data-script="madani">ثُمَّ كَلَّا سَوۡفَ تَعۡلَمُونَ</span><span data-script="indopak">ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ ۝٤ؕ</span></span>
-  <span lang="en">Then no! You are going to know</span>
+  <span lang="en">Then, no! You are going to know.</span>
   <span lang="ur">پھر (سن لو کہ) ہرگز نہیں، عنقریب تم کو معلوم ہو جائے گا</span>
   [[tags/warnings|Warnings]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[102_5|5]] <span lang="ar" id="5"><span data-script="madani">كَلَّا لَوۡ تَعۡلَمُونَ عِلۡمَ ٱلۡيَقِينِ</span><span data-script="indopak">كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِ ۝٥ؕ</span></span>
-  <span lang="en">No! If you only knew with knowledge of certainty</span>
+  <span lang="en">No! If you only knew with knowledge of certainty...<sup>[1981]</sup></span>
   <span lang="ur">ہرگز نہیں، اگر تم یقینی علم کی حیثیت سے (اِس روش کے انجام کو) جانتے ہوتے (تو تمہارا یہ طرز عمل نہ ہوتا)</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[102_6|6]] <span lang="ar" id="6"><span data-script="madani">لَتَرَوُنَّ ٱلۡجَحِيمَ</span><span data-script="indopak">لَتَرَوُنَّ الْجَحِيْمَ ۝٦ۙ</span></span>
-  <span lang="en">You will surely see the Hellfire</span>
+  <span lang="en">You will surely see the Hellfire.</span>
   <span lang="ur">تم دوزخ دیکھ کر رہو گے</span>
   [[tags/jahannam|Jahannam]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[102_7|7]] <span lang="ar" id="7"><span data-script="madani">ثُمَّ لَتَرَوُنَّهَا عَيۡنَ ٱلۡيَقِينِ</span><span data-script="indopak">ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِ ۝٧ۙ</span></span>
-  <span lang="en">Then you will surely see it with the eye of certainty</span>
+  <span lang="en">Then you will surely see it with the eye of certainty.<sup>[1982]</sup></span>
   <span lang="ur">پھر (سن لو کہ) تم بالکل یقین کے ساتھ اُسے دیکھ لو گے</span>
   [[tags/jahannam|Jahannam]] · [[tags/akhirah|Akhirah & Judgment Day]]
 - [[102_8|8]] <span lang="ar" id="8"><span data-script="madani">ثُمَّ لَتُسۡـَٔلُنَّ يَوۡمَئِذٍ عَنِ ٱلنَّعِيمِ</span><span data-script="indopak">ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ۝٨ࣖ</span></span>
-  <span lang="en">Then you will surely be asked that Day about pleasure</span>
+  <span lang="en">Then you will surely be asked that Day about pleasure.<sup>[1983]</sup></span>
   <span lang="ur">پھر ضرور اُس روز تم سے اِن نعمتوں کے بارے میں جواب طلبی کی جائے گی</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/shukr|Shukr]] · [[tags/adl|Adl]]
 

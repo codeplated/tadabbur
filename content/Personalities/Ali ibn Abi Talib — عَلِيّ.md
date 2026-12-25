@@ -57,24 +57,24 @@ None of these ayaat names Ali ibn Abi Talib in the Arabic.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_207|2:207]] <span lang="en">And of the people is he who sells himself, seeking means to the approval of Allah. And Allah is kind to [His] servants</span>
+- [[2_207|2:207]] <span lang="en">And of the people is he who sells himself, seeking means to the approval of Allāh. And Allāh is Kind to [His] servants.</span>
   [[tags/ikhlas|Ikhlas]] · [[tags/sahabah|Sahabah]]
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_61|3:61]] <span lang="en">Then whoever argues with you about it after [this] knowledge has come to you - say, "Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allah upon the liars [among us]</span>
+- [[3_61|3:61]] <span lang="en">Then whoever argues with you about it after [this] knowledge has come to you - say, "Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allāh upon the liars [among us]."</span>
   [[tags/ahl_al_kitab|People of the Book]] · [[tags/story_isa|Prophet Isa]] · [[tags/sidq|Sidq]] · [[tags/prophets_household|Prophet's Household]]
 
 ### <span class="num">5</span> The Table Spread <span lang="ar">المائدة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[5_55|5:55]] <span lang="en">Your ally is none but Allah and [therefore] His Messenger and those who have believed - those who establish prayer and give zakah, and they bow [in worship]</span>
+- [[5_55|5:55]] <span lang="en">Your ally is none but Allāh and [therefore] His Messenger and those who have believed - those who establish prayer and give zakāh, and they bow [in worship].</span>
   [[tags/wala_bara|Alliances & Loyalty]] · [[tags/salah|Salah]] · [[tags/zakat|Zakat & Sadaqah]]
 
 ### <span class="num">76</span> The Man <span lang="ar">الانسان</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[76_8|76:8]] <span lang="en">And they give food in spite of love for it to the needy, the orphan, and the captive</span>
+- [[76_8|76:8]] <span lang="en">And they give food in spite of love for it<sup>[1813]</sup> to the needy, the orphan, and the captive,</span>
   [[tags/social_justice|Social Justice]] · [[tags/ihsan|Ihsan]] · [[tags/orphans|Orphans & the Vulnerable]] · [[tags/zakat|Zakat & Sadaqah]]
-- [[76_9|76:9]] <span lang="en">[Saying], "We feed you only for the countenance of Allah. We wish not from you reward or gratitude</span>
+- [[76_9|76:9]] <span lang="en">[Saying], "We feed you only for the face [i.e., approval] of Allāh. We wish not from you reward or gratitude.</span>
   [[tags/ikhlas|Ikhlas]] · [[tags/social_justice|Social Justice]] · [[tags/zakat|Zakat & Sadaqah]]
 
 <!-- GENERATED:END -->

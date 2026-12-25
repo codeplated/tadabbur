@@ -56,12 +56,12 @@ _No connections recorded._
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_61|6:61]] <span lang="en">And He is the subjugator over His servants, and He sends over you guardian-angels until, when death comes to one of you, Our messengers take him, and they do not fail [in their duties]</span>
+- [[6_61|6:61]] <span lang="en">And He is the subjugator over His servants, and He sends over you guardian-angels until, when death comes to one of you, Our messengers [i.e., angels of death] take him, and they do not fail [in their duties].</span>
   [[tags/angels|Angels]] · [[tags/death_reminder|Death & the Grave]]
 
 ### <span class="num">32</span> The Prostration <span lang="ar">السجدة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[32_11|32:11]] <span class="named">Named</span> <span lang="en">Say, "The angel of death will take you who has been entrusted with you. Then to your Lord you will be returned</span>
+- [[32_11|32:11]] <span class="named">Named</span> <span lang="en">Say, "The angel of death who has been entrusted with you will take you. Then to your Lord you will be returned."</span>
   [[tags/death_reminder|Death & the Grave]] · [[tags/angels|Angels]]
 
 <!-- GENERATED:END -->

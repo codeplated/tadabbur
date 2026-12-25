@@ -56,12 +56,12 @@ Every one of these ayaat names Al-Yasa' in the Arabic.
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_86|6:86]] <span lang="en">And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds</span>
+- [[6_86|6:86]] <span lang="en">And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds.</span>
   [[tags/prophethood|Prophethood]]
 
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[38_48|38:48]] <span lang="en">And remember Ishmael, Elisha and Dhul-Kifl, and all are among the outstanding</span>
+- [[38_48|38:48]] <span lang="en">And remember Ishmael, Elisha and Dhul-Kifl, and all are among the outstanding.</span>
   [[tags/story_ismail|Prophet Ismail]] · [[tags/story_alyasa|Prophet Al-Yasa]] · [[tags/story_dhulkifl|Prophet Dhul-Kifl]] · [[tags/prophethood|Prophethood]]
 
 <!-- GENERATED:END -->

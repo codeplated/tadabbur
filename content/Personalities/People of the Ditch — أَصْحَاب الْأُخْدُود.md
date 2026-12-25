@@ -59,19 +59,19 @@ _No connections recorded._
 
 ### <span class="num">85</span> The Mansions of the Stars <span lang="ar">البروج</span> <span class="count">7 <span class="unit">ayaat</span></span>
 
-- [[85_4|85:4]] <span class="named">Named</span> <span lang="en">Cursed were the companions of the trench</span>
+- [[85_4|85:4]] <span class="named">Named</span> <span lang="en">Destroyed [i.e., cursed] were the companions of the trench<sup>[1895]</sup></span>
   [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/history_lessons|Lessons from History]]
-- [[85_5|85:5]] <span lang="en">[Containing] the fire full of fuel</span>
+- [[85_5|85:5]] <span lang="en">[Containing] the fire full of fuel,</span>
   [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/jahannam|Jahannam]]
-- [[85_6|85:6]] <span lang="en">When they were sitting near it</span>
+- [[85_6|85:6]] <span lang="en">When they were sitting near it.</span>
   [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
-- [[85_7|85:7]] <span lang="en">And they, to what they were doing against the believers, were witnesses</span>
+- [[85_7|85:7]] <span lang="en">And they, to what they were doing against the believers, were witnesses. <sup>[1896]</sup></span>
   [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/sabr|Sabr]]
-- [[85_8|85:8]] <span lang="en">And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy</span>
+- [[85_8|85:8]] <span lang="en">And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy,</span>
   [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/asma_ul_husna|Asma ul Husna]]
-- [[85_9|85:9]] <span lang="en">To whom belongs the dominion of the heavens and the earth. And Allah, over all things, is Witness</span>
+- [[85_9|85:9]] <span lang="en">To whom belongs the dominion of the heavens and the earth. And Allāh, over all things, is Witness.<sup>[1897]</sup></span>
   [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/taqwa|Taqwa]]
-- [[85_10|85:10]] <span lang="en">Indeed, those who have tortured the believing men and believing women and then have not repented will have the punishment of Hell, and they will have the punishment of the Burning Fire</span>
+- [[85_10|85:10]] <span lang="en">Indeed, those who have tortured<sup>[1898]</sup> the believing men and believing women and then have not repented will have the punishment of Hell, and they will have the punishment of the Burning Fire.</span>
   [[tags/story_ashab_al_ukhdud|People of the Ditch]] · [[tags/oppression|Oppression]] · [[tags/tawbah|Tawbah]] · [[tags/jahannam|Jahannam]] · [[tags/women|Women]]
 
 <!-- GENERATED:END -->

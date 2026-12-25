@@ -56,22 +56,22 @@ When your life feels scattered, Al-Jami' can bring coherence and unity. When rel
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_9|3:9]] <span lang="en">Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allah does not fail in His promise</span>
+- [[3_9|3:9]] <span lang="en">Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allāh does not fail in His promise."</span>
   [[tags/dua|Dua]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_140|4:140]] <span lang="en">And it has already come down to you in the Book that when you hear the verses of Allah [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation. Indeed, you would then be like them. Indeed Allah will gather the hypocrites and disbelievers in Hell all together</span>
+- [[4_140|4:140]] <span lang="en">And it has already come down to you in the Book [i.e., the Qur’ān] that when you hear the verses of Allāh [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation. Indeed, you would then be like them.<sup>[226]</sup> Indeed, Allāh will gather the hypocrites and disbelievers in Hell all together -</span>
   [[tags/speech_ethics|Ethics of Speech]] · [[tags/adab|Adab]] · [[tags/nifaq|Nifaq]] · [[tags/jahannam|Jahannam]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_12|6:12]] <span lang="en">Say, "To whom belongs whatever is in the heavens and earth?" Say, "To Allah." He has decreed upon Himself mercy. He will surely assemble you for the Day of Resurrection, about which there is no doubt. Those who will lose themselves [that Day] do not believe</span>
+- [[6_12|6:12]] <span lang="en">Say, "To whom belongs whatever is in the heavens and earth?" Say, "To Allāh." He has decreed upon Himself mercy. He will surely assemble you for the Day of Resurrection, about which there is no doubt. Those who will lose themselves [that Day] do not believe.</span>
   [[tags/tawheed|Tawheed]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">42</span> The Consultation <span lang="ar">الشورى</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[42_29|42:29]] <span lang="en">And of his signs is the creation of the heavens and earth and what He has dispersed throughout them of creatures. And He, for gathering them when He wills, is competent</span>
+- [[42_29|42:29]] <span lang="en">And of His signs is the creation of the heavens and earth and what He has dispersed throughout them of creatures. And He, for gathering them when He wills, is competent.</span>
   [[tags/nature_signs|Signs in Creation]] · [[tags/animals|Animals]] · [[tags/resurrection|Resurrection]]
 
 <!-- GENERATED:END -->

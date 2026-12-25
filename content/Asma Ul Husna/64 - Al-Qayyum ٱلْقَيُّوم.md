@@ -61,17 +61,17 @@ Every moment of your existence is actively sustained by Al-Qayyum. You are being
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_255|2:255]] <span lang="en">Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great</span>
+- [[2_255|2:255]] <span lang="en">Allāh - there is no deity except Him, the Ever-Living,<sup>[98]</sup> the Self-Sustaining.<sup>[99]</sup> Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them,<sup>[100]</sup> and they encompass not a thing of His knowledge except for what He wills. His Kursī<sup>[101]</sup> extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High,<sup>[102]</sup> the Most Great.<sup>[103]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_2|3:2]] <span lang="en">Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence</span>
+- [[3_2|3:2]] <span lang="en">Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining.<sup>[114]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[20_111|20:111]] <span lang="en">And [all] faces will be humbled before the Ever-Living, the Sustainer of existence. And he will have failed who carries injustice</span>
+- [[20_111|20:111]] <span lang="en">And [all] faces will be humbled before the Ever-Living, the Self-Sustaining.<sup>[858]</sup> And he will have failed who carries injustice.<sup>[859]</sup></span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/oppression|Oppression]] · [[tags/success_failure|Success & Failure]]
 
 <!-- GENERATED:END -->
