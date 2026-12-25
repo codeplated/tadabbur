@@ -480,6 +480,15 @@ Worker routes on the domain and Cloudflare Email Routing.
 Analytics is Cloudflare Web Analytics, enabled in the Pages dashboard — no
 code, which is why `analytics: null` stays.
 
+**Staging** is the branch `sources-page`, at
+https://sources-page.tadabbur-e5z.pages.dev: `git push origin main:sources-page`.
+Show a change there first; `main` is live and is pushed only on the owner's GO
+for that push. A build takes from 2 to over 5 minutes.
+
+`static/feedback.css` and `static/feedback.js` have no hash in their names and
+are cached for 4 hours, so a returning browser shows the old form for that
+long after a change. The other styles are new at once.
+
 ### Feedback Worker
 
 `feedback-worker/` is deployed separately with wrangler, at
@@ -692,6 +701,23 @@ images and icons stay crisp at 2x and 3x.
 
 ---
 
+## Buttons
+
+**A pill is pressed; a rounded box is typed in or chosen from** (owner's
+choice, 2026-12-25; `DESIGN.md`, "Shapes").
+
+- A button that stands alone: `border-radius: var(--radius-pill)`, or a circle
+  if it is only an icon. Prev and Next, Show, the ways back to the top, the
+  skip link, Feedback, "Tell us", Send.
+- Fields, selects and rows of joined buttons: `--radius`. Chips, menu rows and
+  ayah numbers: `--radius-sm`.
+- At rest a filled button is `--secondary`; `--tertiary` is for hover, focus
+  and selected.
+- A button may look smaller than `--tap-target`, but on touch it must still
+  take it: Prev and Next are 2.25rem tall with a pseudo-element around them.
+
+---
+
 ## Graph View
 
 The graph renders all 6,500+ nodes using D3 force simulation.
@@ -743,6 +769,7 @@ numbers above only ever apply to a desktop browser with a pointer.
 - Do not change `baseUrl` without also updating DNS and Cloudflare settings
 - Do not edit `quartz.ts`
 - Do not add a `prebuild` npm hook
+- Do not give a new button a radius of its own (see "Buttons")
 - Do not use `100vh` for full-screen mobile UI — use `100dvh`
 - Do not add chrome above the article on mobile without checking what it
   costs above the fold; the app bar and page header are already most of a
