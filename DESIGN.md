@@ -310,7 +310,9 @@ shadow, were replaced by a listing on 2026-10-16.)
 
 ## Shapes
 
-Corners are rounded at three sizes and nothing is square or fully round:
+Corners are rounded at three sizes. The feedback form's buttons are the one
+exception: pills, and circles where a button is only an icon (owner's choice,
+2026-12-25).
 
 - **Small (6px):** inline things: a link's fill, a tag chip, a quotation's
   edge, a row in the menu or on a front page card.

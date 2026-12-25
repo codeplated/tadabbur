@@ -25,7 +25,7 @@
   height: 3rem;
   padding: 0 1.15rem 0 1rem;
   border: none;
-  border-radius: 16px;
+  border-radius: 999px;
   font-family: var(--bodyFont);
   font-size: 0.95rem;
   font-weight: 600;
@@ -105,7 +105,7 @@
 #fb-nudge-open {
   padding: 0.35rem 0.7rem;
   border: 0;
-  border-radius: 8px;
+  border-radius: 999px;
   background: var(--secondary);
   color: var(--light);
   font: inherit;
@@ -125,7 +125,7 @@
   height: 2rem;
   padding: 0;
   border: 0;
-  border-radius: 8px;
+  border-radius: 50%;
   background: none;
   color: var(--darkgray);
   cursor: pointer;
@@ -262,7 +262,7 @@
   margin-top: -0.25rem;
   padding: 0;
   border: none;
-  border-radius: 8px;
+  border-radius: 50%;
   background: transparent;
   color: var(--gray);
   cursor: pointer;
