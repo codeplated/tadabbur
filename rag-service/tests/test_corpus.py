@@ -93,3 +93,14 @@ def test_ayaat_are_loaded_in_quran_order_and_other_files_are_skipped(tmp_path):
 def test_a_wrong_content_folder_is_reported(tmp_path):
     with pytest.raises(CorpusError, match="CONTENT_DIR"):
         load_ayaat(tmp_path)
+
+
+def test_footnotes_and_markers_stay_out_of_the_text():
+    note = (
+        '---\ntitle: "Al-Baqarah 2:2"\nsurah_name: "The Cow / x / y"\n---\n'
+        "## English (Sahih International)\n\nConscious of Allāh<sup>[8]</sup> -\n\n"
+        '<p class="footnote"><sup>[8]</sup> Literally, taqwā.</p>\n\n## Urdu (x)\n\nu\n'
+    )
+    ayah = parse_ayah(note, "The Quran/2 - The Cow/2_2.md")
+    assert ayah.text == "Conscious of Allāh -"
+    assert text_for_search(ayah).endswith("Conscious of Allah -")

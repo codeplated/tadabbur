@@ -92,6 +92,15 @@ Baseline, 2026-12-25, English ayaat only. Hit@5 / MRR@5 / precision@5:
 | hybrid | 0.95 / 0.88 / 0.61 | 0.80 / 0.72 / 0.60 | 0.33 / 0.17 / 0.17 | 0.79 / 0.69 / 0.52 | 0.19 |
 | hybrid + rerank (qwen3:8b) | 0.90 / 0.88 / 0.69 | 0.80 / 0.80 / 0.69 | 0.47 / 0.38 / 0.21 | 0.79 / 0.76 / 0.59 | 1.28 |
 
+After the English changed to QuranEnc's edition, the same day (footnotes left out, accents folded):
+
+| Search | English themes (40) | Urdu themes (20) | Words (15) | All (75) | Median s |
+|---|---|---|---|---|---|
+| vector | 0.97 / 0.91 / 0.65 | 0.95 / 0.82 / 0.65 | 0.33 / 0.28 / 0.12 | 0.84 / 0.76 / 0.54 | 0.20 |
+| keyword | 0.75 / 0.61 / 0.38 | 0.00 / 0.00 / 0.00 | 0.20 / 0.10 / 0.09 | 0.44 / 0.34 / 0.22 | 0.02 |
+| hybrid | 0.97 / 0.89 / 0.61 | 0.95 / 0.82 / 0.65 | 0.40 / 0.18 / 0.17 | 0.85 / 0.73 / 0.53 | 0.20 |
+| hybrid + rerank (qwen3:8b) | 0.95 / 0.88 / 0.73 | 0.90 / 0.90 / 0.69 | 0.60 / 0.51 / 0.23 | 0.87 / 0.81 / 0.62 | 1.34 |
+
 With 15 to 40 questions a group, one question moves hit@5 by 0.03 to 0.07: small differences mean nothing.
 
 ## Not done yet

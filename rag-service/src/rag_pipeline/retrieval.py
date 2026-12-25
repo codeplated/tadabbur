@@ -7,6 +7,7 @@ from typing import List
 from psycopg2.extras import RealDictCursor
 
 from .config import SEARCH_MODES, Settings
+from .corpus import fold_accents
 from .db_pgvector import TABLE, db_connection
 from .embeddings_ollama import embed_query
 
@@ -133,6 +134,7 @@ def retrieve(settings: Settings, query: str, mode: str | None = None) -> List[Re
     if mode not in SEARCH_MODES:
         raise ValueError(f"Unknown search mode '{mode}'. Use one of {', '.join(SEARCH_MODES)}.")
     top_k = settings.retrieval_top_k
+    query = fold_accents(query)  # the searched text is folded the same way
 
     dense: List[RetrievedChunk] = []
     sparse: List[RetrievedChunk] = []

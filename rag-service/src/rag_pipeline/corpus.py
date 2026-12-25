@@ -12,6 +12,7 @@ would let keyword search find the answers by their labels.
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterator, List
@@ -22,6 +23,9 @@ SOURCE_EN = "sahih_international"
 _AYAH_FILE = re.compile(r"^(\d+)_(\d+)\.md$")
 _FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 _ENGLISH = re.compile(r"^## English[^\n]*\n(.*?)(?=^## |^<details|^<!-- GENERATED:END|\Z)", re.S | re.M)
+# The translation's footnotes stand under it, and their markers ("[8]") in it.
+_FOOTNOTE = re.compile(r'<p class="footnote">.*?</p>', re.S)
+_MARKER = re.compile(r"<sup>\[\d+\]</sup>")
 _SLUG_DROP = re.compile(r'["?#&%]')
 
 
@@ -77,7 +81,8 @@ def parse_ayah(markdown: str, relative_path: str) -> Ayah:
     surah_name = _front_matter_value(front.group(1), "surah_name").split(" / ")[0].strip()
 
     english = _ENGLISH.search(markdown)
-    text = " ".join(english.group(1).split()) if english else ""
+    text = _MARKER.sub("", _FOOTNOTE.sub("", english.group(1))) if english else ""
+    text = " ".join(text.split())
     if not text:
         raise CorpusError(f"No English translation in {relative_path}")
 
@@ -109,10 +114,16 @@ def load_ayaat(content_dir: Path) -> List[Ayah]:
     return sorted(ayaat, key=lambda a: (a.surah, a.ayah))
 
 
+def fold_accents(text: str) -> str:
+    """"Allāh" -> "Allah": readers type it plain, and Postgres does not match the two."""
+    decomposed = unicodedata.normalize("NFD", text)
+    return unicodedata.normalize("NFC", re.sub("[\u0300-\u036f]", "", decomposed))
+
+
 def text_for_search(ayah: Ayah) -> str:
     """What is embedded and keyword-indexed: the reference, the surah's name and the translation.
 
     The name gives a short ayah some context, the same way myRAG puts the
     document title in front of each chunk.
     """
-    return f"{ayah.title} ({ayah.surah_name})\n\n{ayah.text}"
+    return fold_accents(f"{ayah.title} ({ayah.surah_name})\n\n{ayah.text}")
