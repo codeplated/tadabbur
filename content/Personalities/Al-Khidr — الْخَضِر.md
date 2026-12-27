@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/qadr|Qadr]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/sabr|Sabr]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
 

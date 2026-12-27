@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_shuayb|Prophet Shuayb]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/trade|Trade & Business]] · [[tags/adl|Adl]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
 - [[People of Midian — أَهْل مَدْيَن|People of Midian أَهْل مَدْيَن]] <span class="count">45 <span class="unit">ayaat</span></span>

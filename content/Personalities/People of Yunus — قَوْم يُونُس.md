@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_yunus|Prophet Yunus]] · [[tags/tawbah|Tawbah]] · [[tags/iman|Iman]] · [[tags/rahmah|Mercy & Forgiveness]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Yunus (Jonah) — يُونُس|Yunus (Jonah) يُونُس]] <span class="count">18 <span class="unit">ayaat</span></span>
 

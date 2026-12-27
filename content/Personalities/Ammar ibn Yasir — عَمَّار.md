@@ -17,7 +17,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/sahabah|Sahabah]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/sabr|Sabr]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Abu Jahl — أَبُو جَهْل|Abu Jahl أَبُو جَهْل]] <span class="count">10 <span class="unit">ayaat</span></span>
 - [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>

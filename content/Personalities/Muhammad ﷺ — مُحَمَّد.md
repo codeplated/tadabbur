@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/ihsan|Ihsan]] · [[tags/love_of_allah|Love of Allah]]
 
 <details class="related-pages">
-<summary>4 connected personalities</summary>
+<summary data-counted="Ayaat">4 connected personalities</summary>
 
 - [[Abu Bakr As-Siddiq — أَبُو بَكْر|Abu Bakr As-Siddiq أَبُو بَكْر]] <span class="count">6 <span class="unit">ayaat</span></span>
 - [[Ali ibn Abi Talib — عَلِيّ|Ali ibn Abi Talib عَلِيّ]] <span class="count">5 <span class="unit">ayaat</span></span>

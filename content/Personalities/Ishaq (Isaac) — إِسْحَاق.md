@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/prophethood|Prophethood]] · [[tags/family|Family & Kinship]] · [[tags/miracles|Miracles]] · [[tags/glad_tidings|Glad Tidings]]
 
 <details class="related-pages">
-<summary>4 connected personalities</summary>
+<summary data-counted="Ayaat">4 connected personalities</summary>
 
 - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
 - [[Sarah — سَارَة|Sarah سَارَة]] <span class="count">4 <span class="unit">ayaat</span></span>

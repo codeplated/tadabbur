@@ -25,16 +25,18 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/taqwa|Taqwa]] · [[tags/ihsan|Ihsan]]
 
 <details class="related-pages">
-<summary>8 related Names</summary>
+<summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
-- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
-- [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times in the Quran</span></span>
-- [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times in the Quran</span></span>
-- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
-- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times in the Quran</span></span>
-- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]]
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times</span></span>
+- [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times</span></span>
+- [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time</span></span>
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">not in this form</span></span>
+
+<p class="count-note">– not in the Quran in this form</p>
 
 </details>
 

@@ -25,16 +25,16 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/hidayah|Guidance]] · [[tags/dua|Dua]]
 
 <details class="related-pages">
-<summary>8 related Names</summary>
+<summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
-- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
-- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times in the Quran</span></span>
-- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
-- [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times</span></span>
+- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times</span></span>
+- [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
+- [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time</span></span>
+- [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time</span></span>
 
 </details>
 

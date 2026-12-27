@@ -17,7 +17,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]] · [[tags/trial_test|Trials & Tests]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
 - [[Harun (Aaron) — هَارُون|Harun (Aaron) هَارُون]] <span class="count">48 <span class="unit">ayaat</span></span>

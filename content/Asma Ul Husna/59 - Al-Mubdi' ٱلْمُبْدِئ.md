@@ -25,14 +25,16 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/human_creation|Creation of Mankind]] · [[tags/resurrection|Resurrection]] · [[tags/nature_signs|Signs in Creation]]
 
 <details class="related-pages">
-<summary>6 related Names</summary>
+<summary data-counted="Times in Quran">6 related Names</summary>
 
-- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times in the Quran</span></span>
-- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times in the Quran</span></span>
-- [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times in the Quran</span></span>
-- [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]]
-- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]]
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
+- [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">– <span class="unit">not in this form</span></span>
+
+<p class="count-note">– not in the Quran in this form</p>
 
 </details>
 

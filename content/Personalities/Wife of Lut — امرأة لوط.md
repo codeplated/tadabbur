@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/family|Family & Kinship]] · [[tags/kufr|Kufr]] · [[tags/amanah|Amanah & Promises]] · [[tags/warnings|Warnings]] · [[tags/parables|Parables & Amthal]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Lut (Lot) — لُوط|Lut (Lot) لُوط]] <span class="count">95 <span class="unit">ayaat</span></span>
 - [[Wife of Nuh — امرأة نوح|Wife of Nuh امرأة نوح]] <span class="count">2 <span class="unit">ayaat</span></span>

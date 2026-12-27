@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/shirk|Shirk]] · [[tags/parents|Parents & Elders]] · [[tags/family|Family & Kinship]] · [[tags/dawah|Da'wah]] · [[tags/kufr|Kufr]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
 - [[Nimrod (Namrud) — النَّمْرُود|Nimrod (Namrud) النَّمْرُود]] <span class="count">3 <span class="unit">ayaat</span></span>

@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/women|Women]] · [[tags/oppression|Oppression]] · [[tags/kufr|Kufr]] · [[tags/jahannam|Jahannam]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Abu Lahab — أَبُو لَهَب|Abu Lahab أَبُو لَهَب]] <span class="count">5 <span class="unit">ayaat</span></span>
 - [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>

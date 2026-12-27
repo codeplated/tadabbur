@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/prophethood|Prophethood]] · [[tags/sabr|Sabr]] · [[tags/grief_loss|Grief & Loss]] · [[tags/hope_raja|Hope & Raja]] · [[tags/family|Family & Kinship]]
 
 <details class="related-pages">
-<summary>4 connected personalities</summary>
+<summary data-counted="Ayaat">4 connected personalities</summary>
 
 - [[Ishaq (Isaac) — إِسْحَاق|Ishaq (Isaac) إِسْحَاق]] <span class="count">22 <span class="unit">ayaat</span></span>
 - [[Yusuf (Joseph) — يُوسُف|Yusuf (Joseph) يُوسُف]] <span class="count">102 <span class="unit">ayaat</span></span>

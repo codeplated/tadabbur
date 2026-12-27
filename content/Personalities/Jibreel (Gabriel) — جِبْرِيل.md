@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/angels|Angels]] · [[tags/revelation|Revelation]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_maryam|Maryam]] · [[tags/isra_miraj|Isra & Mi'raj]]
 
 <details class="related-pages">
-<summary>5 connected personalities</summary>
+<summary data-counted="Ayaat">5 connected personalities</summary>
 
 - [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
 - [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>

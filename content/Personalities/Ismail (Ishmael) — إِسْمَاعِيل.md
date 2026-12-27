@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_ismail|Prophet Ismail]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/prophethood|Prophethood]] · [[tags/trial_test|Trials & Tests]] · [[tags/sabr|Sabr]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/amanah|Amanah & Promises]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
 - [[Hajar (Hagar) — هَاجَر|Hajar (Hagar) هَاجَر]] <span class="count">2 <span class="unit">ayaat</span></span>

@@ -25,16 +25,18 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/dua|Dua]] · [[tags/rizq|Rizq]] · [[tags/shukr|Shukr]]
 
 <details class="related-pages">
-<summary>8 related Names</summary>
+<summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times in the Quran</span></span>
-- [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]]
-- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]]
+- [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times</span></span>
+- [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time</span></span>
+- [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time</span></span>
+- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time</span></span>
+- [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time</span></span>
+- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time</span></span>
+- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">not in this form</span></span>
+
+<p class="count-note">– not in the Quran in this form</p>
 
 </details>
 

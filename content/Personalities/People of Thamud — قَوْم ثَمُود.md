@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_salih|Prophet Salih]] · [[tags/kufr|Kufr]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Salih — صَالِح|Salih صَالِح]] <span class="count">72 <span class="unit">ayaat</span></span>
 

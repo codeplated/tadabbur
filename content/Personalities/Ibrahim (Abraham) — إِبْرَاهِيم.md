@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/prophethood|Prophethood]] · [[tags/tawheed|Tawheed]] · [[tags/trial_test|Trials & Tests]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/hajj|Hajj & Umrah]] · [[tags/dawah|Da'wah]]
 
 <details class="related-pages">
-<summary>7 connected personalities</summary>
+<summary data-counted="Ayaat">7 connected personalities</summary>
 
 - [[Azar (Father of Ibrahim) — آزَر|Azar (Father of Ibrahim) آزَر]] <span class="count">17 <span class="unit">ayaat</span></span>
 - [[Ismail (Ishmael) — إِسْمَاعِيل|Ismail (Ishmael) إِسْمَاعِيل]] <span class="count">21 <span class="unit">ayaat</span></span>

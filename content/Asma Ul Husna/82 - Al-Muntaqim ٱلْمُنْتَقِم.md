@@ -25,12 +25,14 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/adl|Adl]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>4 related Names</summary>
+<summary data-counted="Times in Quran">4 related Names</summary>
 
-- [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times in the Quran</span></span>
-- [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]]
-- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]]
+- [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times</span></span>
+- [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">not in this form</span></span>
+
+<p class="count-note">– not in the Quran in this form</p>
 
 </details>
 

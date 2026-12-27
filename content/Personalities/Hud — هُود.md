@@ -17,7 +17,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_hud|Prophet Hud]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[People of Aad — قَوْم عَاد|People of Aad قَوْم عَاد]] <span class="count">68 <span class="unit">ayaat</span></span>
 

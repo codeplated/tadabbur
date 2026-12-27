@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/leadership|Leadership & Authority]] · [[tags/trial_test|Trials & Tests]] · [[tags/iman|Iman]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/sabr|Sabr]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Dawud (David) — دَاوُود|Dawud (David) دَاوُود]] <span class="count">25 <span class="unit">ayaat</span></span>
 - [[Jalut (Goliath) — جَالُوت|Jalut (Goliath) جَالُوت]] <span class="count">6 <span class="unit">ayaat</span></span>

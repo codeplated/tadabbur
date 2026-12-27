@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_isa|Prophet Isa]] · [[tags/dawah|Da'wah]] · [[tags/iman|Iman]] · [[tags/miracles|Miracles]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
 - [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>

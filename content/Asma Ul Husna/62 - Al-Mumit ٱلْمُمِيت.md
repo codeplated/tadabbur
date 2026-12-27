@@ -25,11 +25,13 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/death_reminder|Death & the Grave]] · [[tags/qadr|Qadr]]
 
 <details class="related-pages">
-<summary>3 related Names</summary>
+<summary data-counted="Times in Quran">3 related Names</summary>
 
-- [[50 - Al-Ba'ith ٱلْبَاعِث|Al-Ba'ith ٱلْبَاعِث]]
-- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]]
-- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]]
+- [[50 - Al-Ba'ith ٱلْبَاعِث|Al-Ba'ith ٱلْبَاعِث]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]] <span class="count">– <span class="unit">not in this form</span></span>
+
+<p class="count-note">– not in the Quran in this form</p>
 
 </details>
 

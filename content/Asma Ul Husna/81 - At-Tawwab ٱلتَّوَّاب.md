@@ -25,16 +25,16 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawbah|Tawbah]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/hope_raja|Hope & Raja]]
 
 <details class="related-pages">
-<summary>8 related Names</summary>
+<summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times in the Quran</span></span>
-- [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times in the Quran</span></span>
-- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times in the Quran</span></span>
-- [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times in the Quran</span></span>
-- [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
-- [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times in the Quran</span></span>
-- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times in the Quran</span></span>
-- [[80 - Al-Barr ٱلْبَرّ|Al-Barr ٱلْبَرّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times</span></span>
+- [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times</span></span>
+- [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times</span></span>
+- [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times</span></span>
+- [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times</span></span>
+- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times</span></span>
+- [[80 - Al-Barr ٱلْبَرّ|Al-Barr ٱلْبَرّ]] <span class="count">1 <span class="unit">time</span></span>
 
 </details>
 

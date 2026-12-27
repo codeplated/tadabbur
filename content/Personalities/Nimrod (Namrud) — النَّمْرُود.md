@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/oppression|Oppression]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]] · [[tags/leadership|Leadership & Authority]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
 - [[Azar (Father of Ibrahim) — آزَر|Azar (Father of Ibrahim) آزَر]] <span class="count">17 <span class="unit">ayaat</span></span>

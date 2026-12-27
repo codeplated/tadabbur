@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_isa|Prophet Isa]] · [[tags/prophethood|Prophethood]] · [[tags/miracles|Miracles]] · [[tags/story_maryam|Maryam]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/tawheed|Tawheed]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 <details class="related-pages">
-<summary>5 connected personalities</summary>
+<summary data-counted="Ayaat">5 connected personalities</summary>
 
 - [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
 - [[Yahya (John the Baptist) — يَحْيَى|Yahya (John the Baptist) يَحْيَى]] <span class="count">8 <span class="unit">ayaat</span></span>

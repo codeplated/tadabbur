@@ -25,16 +25,16 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/tawbah|Tawbah]] · [[tags/hope_raja|Hope & Raja]]
 
 <details class="related-pages">
-<summary>8 related Names</summary>
+<summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times in the Quran</span></span>
-- [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times in the Quran</span></span>
-- [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times in the Quran</span></span>
-- [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times in the Quran</span></span>
-- [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times in the Quran</span></span>
-- [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
-- [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times in the Quran</span></span>
-- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times</span></span>
+- [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times</span></span>
+- [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times</span></span>
+- [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times</span></span>
+- [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times</span></span>
+- [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times</span></span>
+- [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times</span></span>
+- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times</span></span>
 
 </details>
 

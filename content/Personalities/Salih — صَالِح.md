@@ -17,7 +17,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_salih|Prophet Salih]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[People of Thamud — قَوْم ثَمُود|People of Thamud قَوْم ثَمُود]] <span class="count">82 <span class="unit">ayaat</span></span>
 

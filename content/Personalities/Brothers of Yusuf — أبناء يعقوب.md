@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/family|Family & Kinship]] · [[tags/hasad|Hasad]] · [[tags/amanah|Amanah & Promises]] · [[tags/tawbah|Tawbah]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Yusuf (Joseph) — يُوسُف|Yusuf (Joseph) يُوسُف]] <span class="count">102 <span class="unit">ayaat</span></span>
 - [[Yaqub (Jacob) — يَعْقُوب|Yaqub (Jacob) يَعْقُوب]] <span class="count">46 <span class="unit">ayaat</span></span>

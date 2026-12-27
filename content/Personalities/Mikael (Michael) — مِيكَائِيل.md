@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/angels|Angels]] · [[tags/rizq|Rizq]] · [[tags/nature_signs|Signs in Creation]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Jibreel (Gabriel) — جِبْرِيل|Jibreel (Gabriel) جِبْرِيل]] <span class="count">10 <span class="unit">ayaat</span></span>
 

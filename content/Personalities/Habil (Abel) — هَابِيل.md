@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/taqwa|Taqwa]] · [[tags/hilm|Hilm & Afw]] · [[tags/criminal_law|Crime & Punishment]] · [[tags/family|Family & Kinship]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Adam — آدَم|Adam آدَم]] <span class="count">68 <span class="unit">ayaat</span></span>
 - [[Qabil (Cain) — قَابِيل|Qabil (Cain) قَابِيل]] <span class="count">6 <span class="unit">ayaat</span></span>

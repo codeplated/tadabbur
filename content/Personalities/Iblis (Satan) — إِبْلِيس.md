@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/shaytan|Shaytan]] · [[tags/jinn|Jinn]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/kibr|Arrogance & Humility]]
 
 <details class="related-pages">
-<summary>4 connected personalities</summary>
+<summary data-counted="Ayaat">4 connected personalities</summary>
 
 - [[Adam — آدَم|Adam آدَم]] <span class="count">68 <span class="unit">ayaat</span></span>
 - [[Hawwa (Eve) — حَوَّاء|Hawwa (Eve) حَوَّاء]] <span class="count">9 <span class="unit">ayaat</span></span>

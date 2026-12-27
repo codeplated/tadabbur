@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_alyasa|Prophet Al-Yasa]] · [[tags/prophethood|Prophethood]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Ilyas (Elijah) — إِلْيَاس|Ilyas (Elijah) إِلْيَاس]] <span class="count">11 <span class="unit">ayaat</span></span>
 

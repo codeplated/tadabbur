@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/nifaq|Nifaq]] · [[tags/jahannam|Jahannam]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/battle_uhud|Battle of Uhud]] · [[tags/battle_ahzab|Battle of the Trench]] · [[tags/expedition_tabuk|Expedition of Tabuk]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
 - [[Abu Bakr As-Siddiq — أَبُو بَكْر|Abu Bakr As-Siddiq أَبُو بَكْر]] <span class="count">6 <span class="unit">ayaat</span></span>

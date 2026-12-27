@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/prophethood|Prophethood]] · [[tags/sabr|Sabr]] · [[tags/haya|Haya]] · [[tags/hilm|Hilm & Afw]] · [[tags/leadership|Leadership & Authority]] · [[tags/knowledge|Knowledge & Wisdom]]
 
 <details class="related-pages">
-<summary>5 connected personalities</summary>
+<summary data-counted="Ayaat">5 connected personalities</summary>
 
 - [[Yaqub (Jacob) — يَعْقُوب|Yaqub (Jacob) يَعْقُوب]] <span class="count">46 <span class="unit">ayaat</span></span>
 - [[Zulaikha (Wife of Al-Aziz) — زُلَيْخَا|Zulaikha (Wife of Al-Aziz) زُلَيْخَا]] <span class="count">18 <span class="unit">ayaat</span></span>

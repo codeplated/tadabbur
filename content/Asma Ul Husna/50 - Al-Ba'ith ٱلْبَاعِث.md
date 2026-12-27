@@ -25,11 +25,13 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/resurrection|Resurrection]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 <details class="related-pages">
-<summary>3 related Names</summary>
+<summary data-counted="Times in Quran">3 related Names</summary>
 
-- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]]
-- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]]
-- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]]
+- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]] <span class="count">– <span class="unit">not in this form</span></span>
+
+<p class="count-note">– not in the Quran in this form</p>
 
 </details>
 

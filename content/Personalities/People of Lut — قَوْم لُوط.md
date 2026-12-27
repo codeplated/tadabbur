@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]] · [[tags/kufr|Kufr]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Lut (Lot) — لُوط|Lut (Lot) لُوط]] <span class="count">95 <span class="unit">ayaat</span></span>
 - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>

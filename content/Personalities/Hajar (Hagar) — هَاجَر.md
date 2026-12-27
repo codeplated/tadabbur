@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_ismail|Prophet Ismail]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/women|Women]] · [[tags/tawakkul|Tawakkul]] · [[tags/hajj|Hajj & Umrah]] · [[tags/kaaba|Kaaba & Qiblah]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
 - [[Ismail (Ishmael) — إِسْمَاعِيل|Ismail (Ishmael) إِسْمَاعِيل]] <span class="count">21 <span class="unit">ayaat</span></span>

@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_yunus|Prophet Yunus]] · [[tags/prophethood|Prophethood]] · [[tags/dua|Dua]] · [[tags/tawbah|Tawbah]] · [[tags/sabr|Sabr]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[People of Yunus — قَوْم يُونُس|People of Yunus قَوْم يُونُس]] <span class="count">3 <span class="unit">ayaat</span></span>
 

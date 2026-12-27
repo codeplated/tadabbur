@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_maryam|Maryam]] · [[tags/family|Family & Kinship]] · [[tags/parenting|Parenting & Children]] · [[tags/dua|Dua]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
 - [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>

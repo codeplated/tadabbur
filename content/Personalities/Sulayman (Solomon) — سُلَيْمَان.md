@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_sulayman|Prophet Sulayman]] · [[tags/prophethood|Prophethood]] · [[tags/leadership|Leadership & Authority]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/shukr|Shukr]] · [[tags/jinn|Jinn]] · [[tags/animals|Animals]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Dawud (David) — دَاوُود|Dawud (David) دَاوُود]] <span class="count">25 <span class="unit">ayaat</span></span>
 - [[Bilqis (Queen of Sheba) — بِلْقِيس|Bilqis (Queen of Sheba) بِلْقِيس]] <span class="count">25 <span class="unit">ayaat</span></span>

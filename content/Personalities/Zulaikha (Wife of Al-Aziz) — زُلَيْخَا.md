@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/women|Women]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/haya|Haya]] · [[tags/sidq|Sidq]] · [[tags/tawbah|Tawbah]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Yusuf (Joseph) — يُوسُف|Yusuf (Joseph) يُوسُف]] <span class="count">102 <span class="unit">ayaat</span></span>
 

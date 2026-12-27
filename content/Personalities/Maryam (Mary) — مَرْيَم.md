@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_maryam|Maryam]] · [[tags/story_isa|Prophet Isa]] · [[tags/women|Women]] · [[tags/haya|Haya]] · [[tags/miracles|Miracles]] · [[tags/sidq|Sidq]] · [[tags/parables|Parables & Amthal]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
 - [[Zakariyya (Zechariah) — زَكَرِيَّا|Zakariyya (Zechariah) زَكَرِيَّا]] <span class="count">18 <span class="unit">ayaat</span></span>

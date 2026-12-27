@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/women|Women]] · [[tags/iman|Iman]] · [[tags/oppression|Oppression]] · [[tags/sabr|Sabr]] · [[tags/jannah|Jannah]] · [[tags/parables|Parables & Amthal]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
 - [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>

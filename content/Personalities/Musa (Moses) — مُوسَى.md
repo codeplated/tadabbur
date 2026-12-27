@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]] · [[tags/oppression|Oppression]] · [[tags/revelation|Revelation]] · [[tags/miracles|Miracles]] · [[tags/sabr|Sabr]] · [[tags/story_bani_israil|Bani Israil]]
 
 <details class="related-pages">
-<summary>6 connected personalities</summary>
+<summary data-counted="Ayaat">6 connected personalities</summary>
 
 - [[Harun (Aaron) — هَارُون|Harun (Aaron) هَارُون]] <span class="count">48 <span class="unit">ayaat</span></span>
 - [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>

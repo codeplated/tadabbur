@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/story_qarun|Qarun]] · [[tags/wealth|Wealth & Spending]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shukr|Shukr]] · [[tags/dunya|Dunya]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>4 connected personalities</summary>
+<summary data-counted="Ayaat">4 connected personalities</summary>
 
 - [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
 - [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>

@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/women|Women]] · [[tags/human_creation|Creation of Mankind]] · [[tags/marriage|Marriage & Nikah]] · [[tags/family|Family & Kinship]] · [[tags/tawbah|Tawbah]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Adam — آدَم|Adam آدَم]] <span class="count">68 <span class="unit">ayaat</span></span>
 - [[Iblis (Satan) — إِبْلِيس|Iblis (Satan) إِبْلِيس]] <span class="count">71 <span class="unit">ayaat</span></span>

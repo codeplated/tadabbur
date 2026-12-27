@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_idris|Prophet Idris]] · [[tags/prophethood|Prophethood]] · [[tags/sabr|Sabr]] · [[tags/sidq|Sidq]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Nuh (Noah) — نُوح|Nuh (Noah) نُوح]] <span class="count">131 <span class="unit">ayaat</span></span>
 

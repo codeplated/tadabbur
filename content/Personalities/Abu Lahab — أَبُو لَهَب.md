@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/wealth|Wealth & Spending]] · [[tags/jahannam|Jahannam]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
 - [[Umm Jamil (Wife of Abu Lahab) — أُمّ جَمِيل|Umm Jamil (Wife of Abu Lahab) أُمّ جَمِيل]] <span class="count">5 <span class="unit">ayaat</span></span>

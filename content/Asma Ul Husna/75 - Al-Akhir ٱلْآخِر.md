@@ -25,16 +25,18 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/time|Time]] · [[tags/death_reminder|Death & the Grave]]
 
 <details class="related-pages">
-<summary>8 related Names</summary>
+<summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[1 - Allah ٱللَّه|Allah ٱللَّه]] <span class="count">2,699 <span class="unit">times in the Quran</span></span>
-- [[67 - Al-Wahid ٱلْوَاحِد|Al-Wahid ٱلْوَاحِد]] <span class="count">22 <span class="unit">times in the Quran</span></span>
-- [[89 - Al-Ghani ٱلْغَنِيّ|Al-Ghani ٱلْغَنِيّ]] <span class="count">18 <span class="unit">times in the Quran</span></span>
-- [[63 - Al-Hayy ٱلْحَيّ|Al-Hayy ٱلْحَيّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
-- [[68 - Al-Ahad ٱلْأَحَد|Al-Ahad ٱلْأَحَد]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[69 - As-Samad ٱلصَّمَد|As-Samad ٱلصَّمَد]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[74 - Al-Awwal ٱلْأَوَّل|Al-Awwal ٱلْأَوَّل]] <span class="count">1 <span class="unit">time in the Quran</span></span>
-- [[97 - Al-Baqi ٱلْبَاقِي|Al-Baqi ٱلْبَاقِي]]
+- [[1 - Allah ٱللَّه|Allah ٱللَّه]] <span class="count">2,699 <span class="unit">times</span></span>
+- [[67 - Al-Wahid ٱلْوَاحِد|Al-Wahid ٱلْوَاحِد]] <span class="count">22 <span class="unit">times</span></span>
+- [[89 - Al-Ghani ٱلْغَنِيّ|Al-Ghani ٱلْغَنِيّ]] <span class="count">18 <span class="unit">times</span></span>
+- [[63 - Al-Hayy ٱلْحَيّ|Al-Hayy ٱلْحَيّ]] <span class="count">5 <span class="unit">times</span></span>
+- [[68 - Al-Ahad ٱلْأَحَد|Al-Ahad ٱلْأَحَد]] <span class="count">1 <span class="unit">time</span></span>
+- [[69 - As-Samad ٱلصَّمَد|As-Samad ٱلصَّمَد]] <span class="count">1 <span class="unit">time</span></span>
+- [[74 - Al-Awwal ٱلْأَوَّل|Al-Awwal ٱلْأَوَّل]] <span class="count">1 <span class="unit">time</span></span>
+- [[97 - Al-Baqi ٱلْبَاقِي|Al-Baqi ٱلْبَاقِي]] <span class="count">– <span class="unit">not in this form</span></span>
+
+<p class="count-note">– not in the Quran in this form</p>
 
 </details>
 

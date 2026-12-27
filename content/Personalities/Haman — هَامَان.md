@@ -17,7 +17,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/leadership|Leadership & Authority]] · [[tags/kibr|Arrogance & Humility]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
 - [[Qarun (Korah) — قَارُون|Qarun (Korah) قَارُون]] <span class="count">10 <span class="unit">ayaat</span></span>

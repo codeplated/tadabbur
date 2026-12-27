@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/sahabah|Sahabah]] · [[tags/prophets_household|Prophet's Household]] · [[tags/ihsan|Ihsan]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/hijrah|Hijrah]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
 

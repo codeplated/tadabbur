@@ -25,9 +25,9 @@ cssclasses: [profile]
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/iman|Iman]]
 
 <details class="related-pages">
-<summary>1 related Name</summary>
+<summary data-counted="Times in Quran">1 related Name</summary>
 
-- [[6 - As-Salam ٱلسَّلَام|As-Salam ٱلسَّلَام]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[6 - As-Salam ٱلسَّلَام|As-Salam ٱلسَّلَام]] <span class="count">1 <span class="unit">time</span></span>
 
 </details>
 

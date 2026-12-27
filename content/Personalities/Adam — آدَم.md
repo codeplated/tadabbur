@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/prophethood|Prophethood]] · [[tags/human_creation|Creation of Mankind]] · [[tags/purpose_of_life|Purpose of Life]] · [[tags/shaytan|Shaytan]] · [[tags/tawbah|Tawbah]] · [[tags/qadr|Qadr]]
 
 <details class="related-pages">
-<summary>4 connected personalities</summary>
+<summary data-counted="Ayaat">4 connected personalities</summary>
 
 - [[Hawwa (Eve) — حَوَّاء|Hawwa (Eve) حَوَّاء]] <span class="count">9 <span class="unit">ayaat</span></span>
 - [[Iblis (Satan) — إِبْلِيس|Iblis (Satan) إِبْلِيس]] <span class="count">71 <span class="unit">ayaat</span></span>

@@ -17,7 +17,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]] · [[tags/trial_test|Trials & Tests]] · [[tags/ahl_al_kitab|People of the Book]]
 
 <details class="related-pages">
-<summary>1 connected personality</summary>
+<summary data-counted="Ayaat">1 connected personality</summary>
 
 - [[Sulayman (Solomon) — سُلَيْمَان|Sulayman (Solomon) سُلَيْمَان]] <span class="count">53 <span class="unit">ayaat</span></span>
 

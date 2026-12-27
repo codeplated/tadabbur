@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_nuh|Prophet Nuh]] · [[tags/family|Family & Kinship]] · [[tags/kufr|Kufr]] · [[tags/kibr|Arrogance & Humility]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Nuh (Noah) — نُوح|Nuh (Noah) نُوح]] <span class="count">131 <span class="unit">ayaat</span></span>
 - [[Wife of Nuh — امرأة نوح|Wife of Nuh امرأة نوح]] <span class="count">2 <span class="unit">ayaat</span></span>

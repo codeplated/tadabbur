@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_bani_israil|Bani Israil]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/story_talut|Talut and Jalut]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/oppression|Oppression]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Dawud (David) — دَاوُود|Dawud (David) دَاوُود]] <span class="count">25 <span class="unit">ayaat</span></span>
 - [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>

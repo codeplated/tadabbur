@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_lut|Prophet Lut]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/haya|Haya]] · [[tags/family|Family & Kinship]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>3 connected personalities</summary>
+<summary data-counted="Ayaat">3 connected personalities</summary>
 
 - [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
 - [[Wife of Lut — امرأة لوط|Wife of Lut امرأة لوط]] <span class="count">9 <span class="unit">ayaat</span></span>

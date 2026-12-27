@@ -19,7 +19,7 @@ cssclasses: [profile]
 > **Themes:** [[tags/story_shuayb|Prophet Shuayb]] · [[tags/trade|Trade & Business]] · [[tags/kufr|Kufr]] · [[tags/history_lessons|Lessons from History]]
 
 <details class="related-pages">
-<summary>2 connected personalities</summary>
+<summary data-counted="Ayaat">2 connected personalities</summary>
 
 - [[Shuayb (Jethro) — شُعَيْب|Shuayb (Jethro) شُعَيْب]] <span class="count">41 <span class="unit">ayaat</span></span>
 - [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
