@@ -495,7 +495,7 @@ export async function loadQuartzConfig(
   const builtinTransformers = [builtinPlugins.ScriptLang()]
   // Run after the configured transformers: SearchText trims the text the
   // description plugin sets.
-  const builtinLateTransformers = [builtinPlugins.SearchText()]
+  const builtinLateTransformers = [builtinPlugins.SearchText(), builtinPlugins.Unlisted()]
   const builtinEmitters = [
     builtinPlugins.ComponentResources(),
     builtinPlugins.Assets(),

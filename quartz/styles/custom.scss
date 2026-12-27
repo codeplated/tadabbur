@@ -2707,6 +2707,209 @@ article.surah.sp-no-ar .script-note {
   display: none;
 }
 
+// ── What a word means ───────────────────────────────────────────────────────
+// The card on each Arabic word of an ayah's page (wordCard.ts). The word is
+// only given a ground: no letter or mark of the text changes.
+article.ayah .w {
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+
+  &.w-on {
+    background: color-mix(in srgb, var(--tertiary) 18%, transparent);
+  }
+}
+
+// Two meanings, then the way to every ayah that uses the word: a row across the
+// card's foot under a thin line, as a front page card has its rows.
+.word-card {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 998;
+  box-sizing: border-box;
+  width: max-content;
+  min-width: 13rem;
+  max-width: min(22rem, calc(100vw - 1rem));
+  border: 1px solid var(--lightgray);
+  border-radius: var(--radius-lg);
+  background: var(--light);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+  color: var(--dark);
+  font-family: var(--bodyFont);
+  animation: word-card-in 0.15s ease-out;
+
+  &[hidden],
+  .wc-step {
+    display: none;
+  }
+
+  // English at one end and Urdu at the other, on one line where both fit.
+  .wc-meanings {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 1.5rem;
+    padding: 0.45rem 1rem 0.5rem;
+  }
+
+  .wc-en {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .wc-ur {
+    // Not margin-inline-start, which is the right in Urdu.
+    margin-left: auto;
+    direction: rtl;
+    font-size: 1.1rem;
+    line-height: 2.1;
+  }
+
+  .wc-all,
+  .wc-once {
+    border-top: 1px solid var(--lightgray);
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .wc-all {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 2.5rem;
+    padding: 0 0.75rem 0 1rem;
+    border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px);
+    color: var(--secondary);
+    font-weight: 600;
+
+    &:hover {
+      background: var(--highlight);
+    }
+
+    &:focus-visible {
+      outline-offset: -3px;
+    }
+
+    svg {
+      flex: none;
+      width: 1.1rem;
+      height: 1.1rem;
+    }
+  }
+
+  .wc-once {
+    padding: 0.55rem 1rem;
+    color: color-mix(in srgb, var(--gray), var(--dark) 35%);
+  }
+
+  // A finger's row.
+  @media (hover: none) {
+    .wc-all {
+      min-height: var(--tap-target);
+    }
+  }
+
+  // A phone (DOCKED in wordCard.ts): over the thumb bar, as wide as the page's
+  // text, with the steps to the next word and the one before.
+  @media (hover: none) and ($mobile) {
+    top: auto;
+    right: 0.5rem;
+    bottom: calc(var(--thumb-bar) + env(safe-area-inset-bottom, 0px) + 0.5rem);
+    left: 0.5rem;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    width: auto;
+    max-width: 30rem;
+    margin-inline: auto;
+
+    .wc-body {
+      display: contents;
+    }
+
+    .wc-meanings {
+      grid-row: 1;
+      grid-column: 2;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      // As tall as a meaning in each language, so the buttons stay put from a
+      // word with one to a word with both.
+      min-height: 4.6rem;
+      padding-inline: 0.25rem;
+      text-align: center;
+    }
+
+    .wc-ur {
+      margin: 0;
+    }
+
+    .wc-all,
+    .wc-once {
+      grid-row: 2;
+      grid-column: 1 / -1;
+    }
+
+    .wc-once {
+      min-height: var(--tap-target);
+      box-sizing: border-box;
+      padding-block: 0.75rem;
+      text-align: center;
+    }
+
+    .wc-step {
+      display: grid;
+      grid-row: 1;
+      place-items: center;
+      width: var(--tap-target);
+      height: var(--tap-target);
+      margin: 0 0.5rem;
+      padding: 0;
+      border: 1px solid var(--gray);
+      border-radius: var(--radius-pill);
+      background: none;
+      color: var(--secondary);
+      cursor: pointer;
+
+      &:active {
+        border-color: var(--tertiary);
+        color: var(--tertiary);
+      }
+
+      &:disabled {
+        border-color: var(--lightgray);
+        color: var(--gray);
+      }
+
+      svg {
+        width: 1.2rem;
+        height: 1.2rem;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes word-card-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.word-card-spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 // ── A surah's page ──────────────────────────────────────────────────────────
 article.surah {
   // The surah's picture, small, beside its name. 1280×720 at full width it
@@ -4254,7 +4457,7 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
 // scripts off. A reader's own notes under "Study Notes" are left as they are.
 // profilePage.inline.ts adds the surah index (see "The surah index" below) and
 // makes a click anywhere on an ayah open it.
-$pf-surah: "h2:is(#mentioned-in-quran, #key-ayaat) ~ h3:not(h2#study-notes ~ *)";
+$pf-surah: "h2:is(#mentioned-in-quran, #key-ayaat, #every-ayah) ~ h3:not(h2#study-notes ~ *)";
 
 article.profile {
   // A surah's heading: its number, its names, how many ayaat.
@@ -4290,7 +4493,7 @@ article.profile {
     }
   }
 
-  h2:is(#mentioned-in-quran, #key-ayaat) + h3,
+  h2:is(#mentioned-in-quran, #key-ayaat, #every-ayah) + h3,
   .tt-bar + h3 {
     margin-top: 0.75rem;
   }
@@ -4510,6 +4713,404 @@ article.profile {
   article.profile .pf-named-switch button {
     height: auto;
     min-height: calc(var(--tap-target) - 2px);
+  }
+}
+
+// ── A word's page ───────────────────────────────────────────────────────────
+// Every ayah that uses one Arabic word (the generator's word_pages.py), reached
+// from the word's card on an ayah's page. Its head is a person's page's; its
+// ayaat are set as a surah's page sets them, each also saying what the word
+// means there.
+// A jump to a surah is made at once: a smooth one aims at where the surah seems
+// to be, and the ayaat it passes only get their real height on the way.
+html:has(article.word) {
+  scroll-behavior: auto;
+}
+
+article.word {
+  h1 [lang="ar"] {
+    font-size: 1.2em;
+    font-weight: 400;
+  }
+
+  // The buttons below say the same.
+  &.pf-by-translation blockquote:first-of-type p:nth-of-type(2) {
+    display: none;
+  }
+
+  // ── The words of the same root ──
+  // A list of the column's kind: the meaning, the word, how often it is used.
+  // Beside the page on a desktop, where it shares the height with the surahs;
+  // anywhere narrower folded under the head, as a surah's themes are.
+  .word-related {
+    margin: 0.5rem 0 0;
+
+    summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-height: 2.25rem;
+      color: var(--secondary);
+      font-size: 0.95rem;
+      font-weight: 600;
+      list-style: none;
+      cursor: pointer;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      &::after {
+        content: "";
+        width: 0.45rem;
+        height: 0.45rem;
+        margin: 0 0.2rem 0.2rem;
+        border: solid currentColor;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+
+      &:hover {
+        color: var(--tertiary);
+      }
+
+      @media (hover: none) {
+        min-height: var(--tap-target);
+      }
+    }
+
+    &[open] summary::after {
+      margin-bottom: -0.15rem;
+      transform: rotate(-135deg);
+    }
+
+    p {
+      margin: 0.35rem 0.5rem 0.15rem;
+      color: var(--pf-faded);
+      font-size: 0.8rem;
+      line-height: 1.4;
+
+      [lang="ar"] {
+        color: var(--dark);
+        font-size: 1.35em;
+      }
+    }
+
+    ul {
+      columns: 15rem;
+      column-gap: 2.5rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      min-height: 1.9rem;
+      margin: 0;
+      padding: 0 0.5rem;
+      border-radius: var(--radius-sm);
+      break-inside: avoid;
+      line-height: 1.4;
+
+      @media (hover: none) {
+        min-height: var(--tap-target);
+      }
+
+      &:hover {
+        background: var(--highlight);
+      }
+    }
+
+    // The whole row is the link.
+    a.internal {
+      display: flex;
+      flex: 1;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.6rem;
+      min-width: 0;
+      padding: 0;
+      background: none;
+      color: var(--darkgray);
+      font-size: 0.9rem;
+      font-weight: 400;
+
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: var(--radius-sm);
+      }
+
+      [lang="ar"] {
+        flex: none;
+        color: var(--dark);
+        font-size: 1.15rem;
+      }
+    }
+
+    .count {
+      min-width: 1.9rem;
+      color: var(--pf-faded);
+      font-size: 0.8rem;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    .unit {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
+
+  .pf-aside .word-related {
+    flex: none;
+    margin: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    // The name of a list in this column, not a control: it is always open.
+    summary {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      display: block;
+      min-height: 0;
+      padding: 0 0.5rem 0.45rem;
+      border-bottom: 1px solid var(--gray);
+      background: var(--light);
+      color: var(--dark);
+      font-family: var(--headerFont);
+      font-size: 1rem;
+      line-height: 1.4;
+      pointer-events: none;
+
+      &::after {
+        display: none;
+      }
+    }
+
+    ul {
+      columns: auto;
+    }
+  }
+
+  // All of them in view, for nearly every word: the surahs, a list to scroll
+  // anyway, take what is left. (Of the panel's height, which is no length a
+  // percentage could be of.)
+  .pf-aside:has(.tt-jump) .word-related {
+    max-height: calc((100dvh - 15.5rem) * 0.75);
+    scrollbar-width: thin;
+  }
+
+  // ── The controls ──
+  // Which texts are shown, then how the word is translated: names in one
+  // column, controls in the next, so both rows start on one line.
+  .pf-controls {
+    container-type: inline-size;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.6rem 0.85rem;
+    margin: 0.9rem 0 1.25rem;
+
+    .sp-show {
+      justify-self: start;
+    }
+
+    // Level with the first line of buttons, not the middle of two.
+    #pf-as-label {
+      align-self: start;
+      line-height: 2.25rem;
+    }
+
+    .tt-select-wrap {
+      display: none;
+    }
+  }
+
+  // A phone with the text size doubled: each name over its control.
+  @container (max-width: 15rem) {
+    .pf-controls > * {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (hover: none) {
+    .sp-show button {
+      height: calc(var(--tap-target) - 2px);
+    }
+
+    .pf-controls #pf-as-label {
+      line-height: var(--tap-target);
+    }
+  }
+
+  // A phone: the switches and the select are as wide as each other.
+  @media all and ($mobile) {
+    .pf-controls {
+      margin-bottom: 0.25rem;
+
+      .sp-show {
+        justify-self: stretch;
+      }
+
+      .sp-show button {
+        flex: 1 1 auto;
+        min-width: 0;
+        padding-inline: 0.2rem;
+      }
+
+      .pf-as-row {
+        display: none;
+      }
+
+      .tt-select-wrap {
+        display: block;
+      }
+    }
+  }
+
+  .pf-as-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+
+    button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 2.25rem;
+      padding: 0.2rem 0.75rem;
+      border: 1px solid var(--gray);
+      border-radius: var(--radius);
+      background: none;
+      color: var(--darkgray);
+      font-family: var(--bodyFont);
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.3;
+      cursor: pointer;
+
+      &:hover {
+        border-color: var(--tertiary);
+        color: var(--tertiary);
+      }
+
+      &[aria-pressed="true"] {
+        border-color: var(--secondary);
+        background: var(--secondary);
+        color: var(--light);
+
+        .pf-named-count {
+          color: inherit;
+        }
+      }
+
+      @media (hover: none) {
+        min-height: var(--tap-target);
+      }
+    }
+  }
+
+  // ── An ayah ──
+  #{$pf-surah} + ul > li {
+    // Room inside the lines for the wash to frame the text, as on a surah's page.
+    padding: 1.1rem 0.75rem 1.2rem 4.5rem;
+    // The longest page is 1,821 ayaat: those off the screen are not laid out.
+    content-visibility: auto;
+    contain-intrinsic-size: auto 18rem;
+
+    > a.internal:first-child {
+      top: 1.6rem;
+      left: 0.75rem;
+    }
+
+    > span[lang] {
+      display: block;
+      margin: 0.35rem 0 0;
+    }
+
+    > span[lang="ar"] {
+      margin: 0;
+      color: var(--dark);
+      font-size: 1.65rem;
+      line-height: 2.1;
+      direction: rtl;
+      text-align: right;
+    }
+
+    > span[lang="ur"] {
+      color: var(--darkgray);
+      font-size: 1.15rem;
+      line-height: 2.3;
+      direction: rtl;
+      text-align: right;
+    }
+
+    // What the word means in this ayah.
+    > .here {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 0.9rem;
+
+      b {
+        color: var(--dark);
+        font-weight: 600;
+      }
+
+      [lang="ur"] {
+        margin-inline-start: 0.5rem;
+        color: var(--dark);
+        font-size: 1rem;
+      }
+    }
+  }
+
+  // Not laid out also means cut off at the edges: a wash wider than the ayah
+  // lost its corners.
+  &.pf-ready #{$pf-surah} + ul > li::before {
+    inset: 0.3rem 0;
+  }
+
+  &.sp-no-ar #{$pf-surah} + ul > li > span[lang="ar"],
+  &.sp-no-en #{$pf-surah} + ul > li > span[lang="en"],
+  &.sp-no-ur #{$pf-surah} + ul > li > span[lang="ur"] {
+    display: none;
+  }
+
+  &.sp-no-ar #{$pf-surah} + ul > li > a.internal:first-child {
+    top: 1.3rem;
+  }
+
+  // The ground of the word on an ayah's page while its card is open. No
+  // padding: the letters stay where their edition puts them.
+  mark {
+    border-radius: var(--radius-sm);
+    background: color-mix(in srgb, var(--tertiary) 18%, transparent);
+    color: inherit;
+  }
+
+  // A phone: the reference goes over the ayah, which gets the whole width.
+  @media all and (max-width: 600px) {
+    #{$pf-surah} + ul > li {
+      padding: 0.9rem 0.5rem 1rem;
+
+      > a.internal:first-child {
+        position: static;
+      }
+
+      > span[lang="ar"] {
+        font-size: 1.5rem;
+      }
+    }
   }
 }
 

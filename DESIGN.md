@@ -436,6 +436,35 @@ it is.
 - **Tafsirs:** folded, one per row between 1px lines, a Lora title with the
   author in Faded Ink Strong and a chevron at the end.
 
+### Word card (an ayah's page)
+
+- **Style:** a Large-corner container with a thin Parchment Edge line and a
+  soft shadow. The word's meaning in English (weight 600) at one end and in
+  Urdu at the other, on one line where both fit; under a thin line, one row
+  across the foot, "See all 15 uses" with a chevron, Ink Teal, on an Ink Teal
+  Wash when hovered. A particle has no foot; a word used once says so there.
+- **Opening:** resting the mouse on a word shows it for that long; a click or a
+  tap keeps it until a click elsewhere. No button leads to it.
+- **Wide or with a mouse:** floats by the word, and leaves the screen with it.
+- **Phone:** docked over the thumb bar at the page's width, with round buttons
+  to the next word (left, as Arabic runs) and the one before.
+
+### A word's page
+
+- **Head:** as a person's; the word in Arabic at 1.2 times the heading, its
+  Urdu under it, one line of counts.
+- **Related words:** the other words of the same root: meaning, word, number of
+  uses, the whole row a link. On a desktop over the surahs in the right column,
+  all in view for nearly every word; narrower, folded under the head.
+- **Every Ayah:** under the heading two rows, their names in one column and
+  their controls in the next, so both controls start on one line. "Show": the
+  Arabic, English and Urdu switches (a surah's, the same setting). "Translated
+  as": separate 10px buttons with counts, the chosen one filled Ink Teal; a
+  select on a phone, as wide as the switches.
+- **Ayah:** as in a surah's text, the word on a wash of Olive Leaf (18%), and a
+  line in Label size, "Here: " and what the word means in that ayah. On a phone
+  the reference stands over the ayah, which takes the whole width.
+
 ### Search field
 
 - **Style:** outlined, 10px corners, a magnifier and the word Search. It fills

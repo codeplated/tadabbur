@@ -1,8 +1,11 @@
 // A person's page and a Name's page (`cssclasses: [profile]`): their ayaat as
 // a theme's page shows them.
 //
-// The generator lists the ayaat last, under "Mentioned in Quran" (a person) or
-// "Key Ayaat" (a Name): a heading per surah, then each ayah's reference, its
+// A word's page (`[profile, word]`, reached from the card on an ayah's page) is
+// built the same way, with the Arabic and the Urdu of each ayah too.
+//
+// The generator lists the ayaat last, under "Mentioned in Quran" (a person),
+// "Key Ayaat" (a Name) or "Every Ayah" (a word): a heading per surah, then each ayah's reference, its
 // English and its themes. That much is the page with scripts off. This adds
 // what a theme's page has around its ayaat:
 //   - on a desktop, a column beside the page that stays in view: the page's
@@ -11,13 +14,16 @@
 //   - anywhere narrower, a select of the surahs that stays under the top of
 //     the screen while the ayaat are read;
 //   - a click anywhere on an ayah opens its page, as on a surah's page;
+//   - on a word's page, the Show switches a surah's page has, and the ayaat by
+//     how the word is translated in them;
 //   - on a person's page, a switch between all their ayaat, those that say
 //     their name and those that do not.
 // surahIndex.ts does the marking and the moving, for theme pages too.
 
+import { showSwitch } from "./showSwitch"
 import { followSurahs } from "./surahIndex"
 
-const AYAAT = "h2#mentioned-in-quran, h2#key-ayaat"
+const AYAAT = "h2#mentioned-in-quran, h2#key-ayaat, h2#every-ayah"
 
 const CHEVRON_UP =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>'
@@ -113,6 +119,84 @@ document.addEventListener("nav", () => {
     heading.after(chooser)
   }
 
+  // ── By translation (a word's page) ──────────────────────────────────────
+  // Each ayah says what the word means in it, and which translation that counts
+  // under (`data-tr`). The ayaat can be narrowed to one: buttons where there is
+  // room, a select on a phone, as the surahs are a list or a select. It takes
+  // the place of the generator's line that lists the same translations.
+  const isWord = article.classList.contains("word")
+  const translated = (ayah: Element) =>
+    ayah.querySelector<HTMLElement>(":scope > .here")?.dataset.tr?.split("|") ?? []
+  const kept = new Set<string>()
+  // What the script's next part goes after.
+  let start: HTMLElement = heading
+  let kindSelect: HTMLSelectElement | null = null
+  if (isWord) {
+    const counts = new Map<string, number>()
+    for (const ayah of ayaat) {
+      for (const name of translated(ayah)) counts.set(name, (counts.get(name) ?? 0) + 1)
+    }
+    const named = [...counts].filter(([, count]) => count > 1).sort((a, b) => b[1] - a[1])
+    // Under six ayaat, or all translated alike, there is nothing to narrow.
+    if (ayaat.length > 5 && counts.size > 1 && named.length > 0) {
+      for (const [name] of named.slice(0, 5)) kept.add(name)
+      const others = ayaat.filter((ayah) => translated(ayah).some((name) => !kept.has(name)))
+      const kinds: [string, string, number][] = [
+        ["all", "All", ayaat.length],
+        ...named.slice(0, 5).map(([name, n]): [string, string, number] => [name, name, n]),
+      ]
+      if (others.length) kinds.push(["other", "Other", others.length])
+
+      chooser = el("div", "pf-as")
+      const label = el("span", "pf-named-label", "Translated as")
+      label.id = "pf-as-label"
+      const row = el("div", "pf-as-row")
+      row.setAttribute("role", "group")
+      row.setAttribute("aria-labelledby", label.id)
+      const wrap = el("span", "tt-select-wrap")
+      kindSelect = el("select", "tt-select")
+      kindSelect.setAttribute("aria-labelledby", label.id)
+      for (const [kind, name, n] of kinds) {
+        const count = n.toLocaleString("en")
+        const button = el("button", "")
+        button.type = "button"
+        button.dataset.kind = kind
+        button.append(el("span", "", name), el("span", "pf-named-count", count))
+        kindButtons.push(button)
+        row.append(button)
+        const option = el("option", "", `${name} (${count})`)
+        option.value = kind
+        kindSelect.append(option)
+      }
+      wrap.append(kindSelect)
+      chooser.append(label, row, wrap)
+      heading.after(chooser)
+      article.classList.add("pf-by-translation")
+    }
+    // Over it: which of the three texts are shown. The two are rows of one
+    // block, their names in one column and their controls in the next.
+    const show = showSwitch(article, ["ar", "en", "ur"])
+    const label = el("span", "pf-named-label", "Show")
+    label.id = "pf-show-label"
+    show.element.removeAttribute("aria-label")
+    show.element.setAttribute("aria-labelledby", label.id)
+    const controls = el("div", "pf-controls")
+    controls.append(label, show.element, ...(chooser?.childNodes ?? []))
+    chooser?.remove()
+    if (chooser) chooser = controls
+    heading.after(controls)
+    start = controls
+    window.addCleanup(() => show.remove())
+  }
+
+  // Whether an ayah is of the chosen kind.
+  const isOf = (ayah: HTMLElement, kind: string) => {
+    if (kind === "all") return true
+    if (!isWord) return (kind === "named") === isNamed(ayah)
+    const names = translated(ayah)
+    return kind === "other" ? names.some((name) => !kept.has(name)) : names.includes(kind)
+  }
+
   // ── The column beside the page (a desktop) ──────────────────────────────
   const aside = el("aside", "pf-aside")
   aside.setAttribute("aria-label", "On this page")
@@ -130,7 +214,8 @@ document.addEventListener("nav", () => {
     sections.append(item)
   }
   contents.append(sections)
-  aside.append(contents)
+  // A list of one section, the one being read, leads nowhere.
+  if (sections.children.length > 1) aside.append(contents)
 
   let rail: HTMLElement | null = null
   let bar: HTMLElement | null = null
@@ -175,7 +260,26 @@ document.addEventListener("nav", () => {
     up.setAttribute("aria-label", "Back to the first surah")
     up.innerHTML = CHEVRON_UP
     bar.append(wrap, up)
-    ;(chooser ?? heading).after(bar)
+    ;(chooser ?? start).after(bar)
+  }
+
+  // The words of the same root (a word's page): over the surahs in the column,
+  // open; anywhere narrower where the generator put them, folded.
+  const related = body.querySelector<HTMLDetailsElement>(":scope > details.word-related")
+  if (related) {
+    // No preview: it would fetch a whole page of ayaat to show its heading.
+    related.querySelectorAll("a").forEach((link) => (link.dataset.noPopover = "true"))
+    const home = document.createComment("related words")
+    related.before(home)
+    const desktop = window.matchMedia("(min-width: 1200px)")
+    const placeRelated = () => {
+      related.open = desktop.matches
+      if (desktop.matches) aside.prepend(related)
+      else home.after(related)
+    }
+    placeRelated()
+    desktop.addEventListener("change", placeRelated)
+    window.addCleanup(() => desktop.removeEventListener("change", placeRelated))
   }
 
   // The page goes into one block beside the column, so its spacing is what it
@@ -192,6 +296,8 @@ document.addEventListener("nav", () => {
     ":scope > ul > li > a:first-child",
   )) {
     number.setAttribute("aria-label", `Ayah ${number.textContent}: tafsir and recitation`)
+    // The preview of an ayah that is already here in full only covers it.
+    if (isWord) number.dataset.noPopover = "true"
   }
   const onAyah = (event: MouseEvent) => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
@@ -220,7 +326,7 @@ document.addEventListener("nav", () => {
       const list = group.nextElementSibling
       let shown = 0
       for (const ayah of list instanceof HTMLUListElement ? list.children : []) {
-        const on = kind === "all" || (kind === "named") === isNamed(ayah as HTMLElement)
+        const on = isOf(ayah as HTMLElement, kind)
         ;(ayah as HTMLElement).hidden = !on
         if (on) shown++
       }
@@ -251,6 +357,7 @@ document.addEventListener("nav", () => {
     for (const button of kindButtons) {
       button.setAttribute("aria-pressed", String(button.dataset.kind === kind))
     }
+    if (kindSelect) kindSelect.value = kind
     article.dataset.ayaat = kind
     index?.refresh()
   }
@@ -258,11 +365,8 @@ document.addEventListener("nav", () => {
   if (chooser) {
     const params = new URLSearchParams(location.search)
     const asked = params.get("ayaat")
-    show(asked === "named" || asked === "not-named" ? asked : "all")
-    const onKind = (event: MouseEvent) => {
-      const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button[data-kind]")
-      if (!button) return
-      const kind = button.dataset.kind!
+    show(kindButtons.some((button) => button.dataset.kind === asked) ? asked! : "all")
+    const choose = (kind: string) => {
       show(kind)
       const query = new URLSearchParams(location.search)
       if (kind === "all") query.delete("ayaat")
@@ -274,8 +378,17 @@ document.addEventListener("nav", () => {
         location.pathname + (search ? "?" + search : "") + location.hash,
       )
     }
+    const onKind = (event: MouseEvent) => {
+      const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button[data-kind]")
+      if (button) choose(button.dataset.kind!)
+    }
+    const onKindSelect = () => choose(kindSelect!.value)
     chooser.addEventListener("click", onKind)
-    window.addCleanup(() => chooser!.removeEventListener("click", onKind))
+    kindSelect?.addEventListener("change", onKindSelect)
+    window.addCleanup(() => {
+      chooser!.removeEventListener("click", onKind)
+      kindSelect?.removeEventListener("change", onKindSelect)
+    })
   }
 
   // A link to a surah or a section was followed before the page was laid out

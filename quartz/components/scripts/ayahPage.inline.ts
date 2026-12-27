@@ -1,4 +1,4 @@
-// Four small things for reaching and reading an ayah.
+// Five small things for reaching and reading an ayah.
 //
 // At the end of an ayah's page, a line that opens the feedback form about
 // that ayah.
@@ -11,11 +11,14 @@
 // On an ayah's page, under the Arabic, which edition it is in and the way to
 // the other, Madani or Indo-Pak (scriptSwitch.ts).
 //
+// On each Arabic word, a card with what it means (wordCard.ts).
+//
 // In the search field, a reference (2:255, Baqarah 255) followed by Enter
 // goes straight to the ayah instead of searching for the text "2:255".
 
 import { go, loadSurahs, resolve } from "./ayahRef"
 import { scriptSwitch } from "./scriptSwitch"
+import { wordCard } from "./wordCard"
 
 const OPEN = "tadabbur:tafsir-open"
 
@@ -80,11 +83,20 @@ document.addEventListener("nav", () => {
   // After the last Arabic paragraph: a surah's first ayah has its bismillah
   // in a paragraph of its own before it.
   let last: Element = heading
-  while (last.nextElementSibling?.matches('p[lang="ar"]')) last = last.nextElementSibling
+  const paragraphs: HTMLElement[] = []
+  while (last.nextElementSibling?.matches('p[lang="ar"]')) {
+    last = last.nextElementSibling
+    paragraphs.push(last as HTMLElement)
+  }
   const script = scriptSwitch()
   last.after(script.element)
 
-  window.addCleanup(() => script.remove())
+  const words = wordCard(paragraphs)
+
+  window.addCleanup(() => {
+    words?.remove()
+    script.remove()
+  })
 })
 
 // Caught on the way down, before the search plugin's own Enter opens a result.

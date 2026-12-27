@@ -20,6 +20,41 @@ export type SurahIndex = {
   top?: HTMLElement
 }
 
+/**
+ * Moves the page to a surah. A heading that sticks to the top of the screen
+ * says it is there already once it has been passed, so going back to it is
+ * worked out from the ayaat under it. On a word's page the ayaat off the screen
+ * have a guessed height until they are drawn (custom.scss), so the page is
+ * moved again until the surah is where it should be.
+ */
+function goTo(group: HTMLElement) {
+  const list = group.nextElementSibling
+  if (!(group instanceof HTMLHeadingElement) || !list) {
+    group.scrollIntoView()
+    return
+  }
+  const off = () =>
+    list.getBoundingClientRect().top -
+    group.offsetHeight -
+    parseFloat(getComputedStyle(group).scrollMarginTop)
+  // A smooth scroll is one movement; correcting it on the way would stop it.
+  if (getComputedStyle(document.documentElement).scrollBehavior === "smooth") {
+    window.scrollBy({ top: off() })
+    return
+  }
+  // The ayaat get their height a frame or two after they come into view, so
+  // once in the right place is not enough: it has to stay there.
+  let frames = 30
+  let still = 0
+  const move = () => {
+    const by = off()
+    still = Math.abs(by) < 1 ? still + 1 : 0
+    if (still === 0) window.scrollBy({ top: by })
+    if (still < 5 && --frames > 0) requestAnimationFrame(move)
+  }
+  move()
+}
+
 export function followSurahs({ root, groups, rail, bar, select, top }: SurahIndex) {
   const links = new Map<string, HTMLAnchorElement>()
   for (const link of rail?.querySelectorAll<HTMLAnchorElement>("li > a") ?? []) {
@@ -73,8 +108,22 @@ export function followSurahs({ root, groups, rail, bar, select, top }: SurahInde
     if (!select) return
     const target = document.getElementById(select.value)
     if (!target) return
-    target.scrollIntoView()
+    goTo(target)
     history.replaceState(history.state, "", "#" + select.value)
+  }
+
+  // A surah in the list: the page goes there as the select takes it. A click
+  // meant for a new tab is left to the browser.
+  const onLink = (event: MouseEvent) => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
+      return
+    const link = (event.target as HTMLElement).closest<HTMLAnchorElement>("li > a")
+    const target = link && document.getElementById(decodeURIComponent(link.hash.slice(1)))
+    if (!link || !target) return
+    event.preventDefault()
+    event.stopPropagation()
+    goTo(target)
+    history.pushState({}, "", link.href)
   }
 
   const onTop = (event: Event) => {
@@ -88,11 +137,13 @@ export function followSurahs({ root, groups, rail, bar, select, top }: SurahInde
   window.addEventListener("scroll", onScroll, { passive: true })
   window.addEventListener("resize", onScroll)
   select?.addEventListener("change", onSelect)
+  rail?.addEventListener("click", onLink)
   root.addEventListener("click", onTop)
   window.addCleanup(() => {
     window.removeEventListener("scroll", onScroll)
     window.removeEventListener("resize", onScroll)
     select?.removeEventListener("change", onSelect)
+    rail?.removeEventListener("click", onLink)
     root.removeEventListener("click", onTop)
   })
 

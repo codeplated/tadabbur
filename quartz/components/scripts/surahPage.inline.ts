@@ -8,7 +8,7 @@
 //     anywhere), switches that show or hide each language and the themes,
 //     and the number of the ayah being read. Below a desktop's width it stays
 //     under the top of the screen; on a desktop it sits in the panel, which
-//     stays in view. The switches keep the Show setting (settings.ts);
+//     stays in view. The switches are showSwitch.ts;
 //   - over the first ayah, which edition the Arabic is in and the way to the
 //     other (scriptSwitch.ts), which an ayah's page has too;
 //   - every ayah a way to its own page: a click anywhere on it that is not a
@@ -18,15 +18,7 @@
 
 import { go, loadSurahs, resolve, Surah } from "./ayahRef"
 import { scriptSwitch } from "./scriptSwitch"
-import { get, set, setting } from "./settings"
-
-// What can be shown, and which of it is text: one language always stays.
-const SHOW = setting("show")
-const PARTS = SHOW.options.map((option) => ({
-  key: option.value,
-  label: option.label,
-  text: SHOW.keepOne!.includes(option.value),
-}))
+import { showSwitch } from "./showSwitch"
 
 const DESKTOP = "(min-width: 1200px)"
 
@@ -60,15 +52,7 @@ document.addEventListener("nav", () => {
   ;(line ?? heading).after(aside)
 
   // ── Show and hide ───────────────────────────────────────────────────────
-  let shown = new Set(get("show"))
-  const show = document.createElement("div")
-  show.className = "sp-show"
-  show.setAttribute("role", "group")
-  show.setAttribute("aria-label", "Show in the text")
-  show.innerHTML = PARTS.map(
-    (part) => `<button type="button" data-part="${part.key}">${part.label}</button>`,
-  ).join("")
-  const switches = [...show.querySelectorAll<HTMLButtonElement>("button")]
+  const show = showSwitch(article)
 
   // Which edition of the Arabic: said once, over the first ayah, under the
   // bismillah where there is one.
@@ -79,40 +63,7 @@ document.addEventListener("nav", () => {
   const switchBox = document.createElement("div")
   switchBox.className = "sp-switches"
   switchBox.id = "sp-show"
-  switchBox.append(show)
-
-  // get() keeps one language on: a surah with no text is a column of numbers.
-  function applyShown() {
-    for (const part of PARTS) article!.classList.toggle(`sp-no-${part.key}`, !shown.has(part.key))
-    const languages = PARTS.filter((part) => part.text && shown.has(part.key)).length
-    for (const button of switches) {
-      const part = PARTS.find((candidate) => candidate.key === button.dataset.part)!
-      const on = shown.has(part.key)
-      button.setAttribute("aria-pressed", String(on))
-      // The last language left cannot be switched off.
-      button.disabled = on && part.text && languages === 1
-    }
-  }
-
-  const onSwitch = (event: Event) => {
-    const button = (event.target as HTMLElement).closest<HTMLButtonElement>("button[data-part]")
-    if (!button || button.disabled) return
-    const key = button.dataset.part!
-    const next = new Set(shown)
-    if (next.has(key)) next.delete(key)
-    else next.add(key)
-    set("show", [...next])
-  }
-  show.addEventListener("click", onSwitch)
-
-  // A change here, on an ayah's page or in another tab.
-  const onSetting = (event: Event) => {
-    const { key, values } = (event as CustomEvent<{ key: string; values: string[] }>).detail
-    if (key !== "show") return
-    shown = new Set(values)
-    applyShown()
-  }
-  document.addEventListener("settingchange", onSetting)
+  switchBox.append(show.element)
 
   // ── The controls: go to an ayah, what to show, where the reader is ────────
   const bar = document.createElement("div")
@@ -269,9 +220,8 @@ document.addEventListener("nav", () => {
     window.removeEventListener("scroll", onScroll)
     window.removeEventListener("resize", onScroll)
     desktop.removeEventListener("change", place)
-    show.removeEventListener("click", onSwitch)
+    show.remove()
     script.remove()
-    document.removeEventListener("settingchange", onSetting)
     showToggle.removeEventListener("click", onShowToggle)
     document.removeEventListener("click", onOutside)
     document.removeEventListener("keydown", onEscape)
@@ -281,7 +231,6 @@ document.addEventListener("nav", () => {
     list.removeEventListener("click", onAyah)
   })
 
-  applyShown()
   place()
   // Before going to an ayah: the class sets the two-column layout on a
   // desktop, which changes every ayah's height.
