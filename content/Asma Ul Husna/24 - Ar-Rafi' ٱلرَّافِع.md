@@ -7,7 +7,7 @@ transliteration: "Ar-Rafi'"
 root: "ر-ف-ع"
 root_meaning: "To raise, to elevate, to honor"
 category: "Names of Power & Sovereignty"
-quran_occurrences: 0
+quran_occurrences: 1
 tags: ["asma_ul_husna", "kibr", "akhirah", "qadr"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 بلند کرنے والا
 
-> Name 24 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: not in this form
+> Name 24 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 1 time
 >
 > **Root:** ر-ف-ع · To raise, to elevate, to honor
 >
@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times</span></span>
 - [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times</span></span>
 - [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time</span></span>
-- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time</span></span>
-- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time</span></span>
-- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time</span></span>
-- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -62,9 +62,11 @@ When you work hard and feel overlooked, Ar-Rafi' is the One who actually elevate
 
 ## Key Ayaat
 
+**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_55|3:55]] <span lang="en">[Mention] when Allāh said, "O Jesus, indeed I will take you and raise you to Myself and purify [i.e., free] you from those who disbelieve and make those who follow you [in submission to Allāh alone] superior to those who disbelieve until the Day of Resurrection. Then to Me is your return, and I will judge between you concerning that in which you used to differ.</span>
+- [[3_55|3:55]] <span class="named">Named</span> <span lang="en">[Mention] when Allāh said, "O Jesus, indeed I will take you and raise you to Myself and purify [i.e., free] you from those who disbelieve and make those who follow you [in submission to Allāh alone] superior to those who disbelieve until the Day of Resurrection. Then to Me is your return, and I will judge between you concerning that in which you used to differ.</span>
   [[tags/story_isa|Prophet Isa]] · [[tags/miracles|Miracles]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>

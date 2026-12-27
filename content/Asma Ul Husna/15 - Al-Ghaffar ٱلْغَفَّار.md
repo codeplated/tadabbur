@@ -60,6 +60,8 @@ The sin you keep committing and repenting from — Al-Ghaffar does not tire of y
 
 ## Key Ayaat
 
+Every one of these ayaat uses the Name for Allah.
+
 ### <span class="num">20</span> Ta-Ha <span lang="ar">طه</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[20_82|20:82]] <span lang="en">But indeed, I am the Perpetual Forgiver of whoever repents and believes and does righteousness and then continues in guidance.</span>

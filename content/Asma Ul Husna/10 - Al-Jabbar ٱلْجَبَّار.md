@@ -32,11 +32,11 @@ cssclasses: [profile]
 - [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times</span></span>
 - [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time</span></span>
 - [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time</span></span>
-- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time</span></span>
-- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ If you are broken — by loss, betrayal, failure, illness — Al-Jabbar is the D
 ---
 
 ## Key Ayaat
+
+This ayah uses the Name for Allah.
 
 ### <span class="num">59</span> The Exile <span lang="ar">الحشر</span> <span class="count">1 <span class="unit">ayah</span></span>
 

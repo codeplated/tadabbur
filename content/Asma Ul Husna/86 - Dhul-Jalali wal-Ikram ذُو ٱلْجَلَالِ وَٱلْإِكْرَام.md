@@ -32,11 +32,11 @@ cssclasses: [profile]
 - [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time</span></span>
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ When worship becomes only fear or only familiarity, Dhul-Jalali wal-Ikram calls 
 ---
 
 ## Key Ayaat
+
+Every one of these ayaat uses the Name for Allah.
 
 ### <span class="num">55</span> The Beneficent <span lang="ar">الرحمن</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

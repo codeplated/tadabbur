@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 بزرگ
 
-> Name 66 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: not in this form
+> Name 66 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** م-ج-د · Glory, honor, magnanimity
 >
@@ -33,10 +33,10 @@ cssclasses: [profile]
 - [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times</span></span>
 - [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times</span></span>
 - [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time</span></span>
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ Approach Al-Majid in dua with high expectations — His glory demands generosity
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 

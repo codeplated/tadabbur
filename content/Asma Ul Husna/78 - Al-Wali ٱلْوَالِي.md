@@ -32,11 +32,11 @@ cssclasses: [profile]
 - [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times</span></span>
 - [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time</span></span>
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -62,9 +62,11 @@ Nothing in your life is outside Al-Wali's administration. The systems and circum
 
 ## Key Ayaat
 
+**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">13</span> The Thunder <span lang="ar">الرعد</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[13_11|13:11]] <span lang="en">For him [i.e., each one] are successive [angels]<sup>[631]</sup> before and behind him who protect him by the decree of Allāh.<sup>[632]</sup> Indeed, Allāh will not change the condition of a people until they change what is in themselves. And when Allāh intends for a people ill,<sup>[633]</sup> there is no repelling it. And there is not for them besides Him any patron.</span>
+- [[13_11|13:11]] <span class="named">Named</span> <span lang="en">For him [i.e., each one] are successive [angels]<sup>[631]</sup> before and behind him who protect him by the decree of Allāh.<sup>[632]</sup> Indeed, Allāh will not change the condition of a people until they change what is in themselves. And when Allāh intends for a people ill,<sup>[633]</sup> there is no repelling it. And there is not for them besides Him any patron.</span>
   [[tags/tazkiyah|Tazkiyah]] · [[tags/qadr|Qadr]] · [[tags/community|Ummah & Brotherhood]] · [[tags/angels|Angels]] · [[tags/tawakkul|Tawakkul]]
 
 ### <span class="num">18</span> The Cave <span lang="ar">الكهف</span> <span class="count">1 <span class="unit">ayah</span></span>

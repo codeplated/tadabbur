@@ -29,10 +29,10 @@ cssclasses: [profile]
 
 - [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[82 - Al-Muntaqim ٱلْمُنْتَقِم|Al-Muntaqim ٱلْمُنْتَقِم]] <span class="count">3 <span class="unit">times</span></span>
-- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -58,9 +58,11 @@ When you cannot get justice through earthly courts, Al-Hakam is the final court.
 
 ## Key Ayaat
 
+**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_114|6:114]] <span lang="en">[Say], "Then is it other than Allāh I should seek as judge while it is He who has revealed to you the Book [i.e., the Qur’ān] explained in detail?" And those to whom We [previously] gave the Scripture know that it is sent down from your Lord in truth, so never be among the doubters.</span>
+- [[6_114|6:114]] <span class="named">Named</span> <span lang="en">[Say], "Then is it other than Allāh I should seek as judge while it is He who has revealed to you the Book [i.e., the Qur’ān] explained in detail?" And those to whom We [previously] gave the Scripture know that it is sent down from your Lord in truth, so never be among the doubters.</span>
   [[tags/revelation|Revelation]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/iman|Iman]]
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>

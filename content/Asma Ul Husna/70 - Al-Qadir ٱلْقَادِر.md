@@ -32,11 +32,11 @@ cssclasses: [profile]
 - [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times</span></span>
 - [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time</span></span>
 - [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time</span></span>
-- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ The limitation you see in your situation is not a limitation on Al-Qadir. What s
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">5 <span class="unit">ayaat</span></span>
 

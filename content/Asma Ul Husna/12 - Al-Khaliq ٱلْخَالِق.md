@@ -28,13 +28,13 @@ cssclasses: [profile]
 <summary data-counted="Times in Quran">6 related Names</summary>
 
 - [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
 - [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -59,6 +59,8 @@ When you feel like you have no resources to work with, Al-Khaliq creates from no
 ---
 
 ## Key Ayaat
+
+Every one of these ayaat uses the Name for Allah.
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 

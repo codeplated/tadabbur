@@ -31,9 +31,9 @@ cssclasses: [profile]
 - [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times</span></span>
 - [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times</span></span>
 - [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times</span></span>
+- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">19 <span class="unit">times</span></span>
 - [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times</span></span>
 - [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times</span></span>
-- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">5 <span class="unit">times</span></span>
 - [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times</span></span>
 
 </details>
@@ -59,6 +59,8 @@ You cannot hide your true intentions from Al-Khabir. But also: He knows the true
 ---
 
 ## Key Ayaat
+
+Every one of these ayaat uses the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

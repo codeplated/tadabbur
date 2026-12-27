@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 پست کرنے والا
 
-> Name 23 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: not in this form
+> Name 23 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** خ-ف-ض · To lower, to abase, to humble
 >
@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times</span></span>
 - [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time</span></span>
 - [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time</span></span>
-- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time</span></span>
-- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time</span></span>
-- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time</span></span>
-- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">1 <span class="unit">time</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ When you see the arrogant thriving and the humble struggling, Al-Khafid reminds 
 ---
 
 ## Key Ayaat
+
+This ayah has the meaning of the Name, not the Name itself.
 
 ### <span class="num">56</span> The Inevitable <span lang="ar">الواقعة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

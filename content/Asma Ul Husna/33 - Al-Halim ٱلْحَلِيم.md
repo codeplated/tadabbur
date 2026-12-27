@@ -60,6 +60,8 @@ The patience Allah has shown with your own disobedience is Al-Halim. He could ha
 
 ## Key Ayaat
 
+Every one of these ayaat uses the Name for Allah.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
 - [[2_225|2:225]] <span lang="en">Allāh does not impose blame upon you for what is unintentional in your oaths, but He imposes blame upon you for what your hearts have earned. And Allāh is Forgiving and Forbearing.<sup>[84]</sup></span>

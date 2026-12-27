@@ -29,14 +29,14 @@ cssclasses: [profile]
 
 - [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
 - [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
 - [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time</span></span>
-- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time</span></span>
-- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -62,9 +62,11 @@ When you feel spiritually lost or in darkness, An-Nur is the direct source of il
 
 ## Key Ayaat
 
+**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">24</span> The Light <span lang="ar">النور</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[24_35|24:35]] <span lang="en">Allāh is the Light<sup>[996]</sup> of the heavens and the earth. The example of His light<sup>[997]</sup> is like a niche within which is a lamp;<sup>[998]</sup> the lamp is within glass, the glass as if it were a pearly [white] star lit from [the oil of] a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire. Light upon light. Allāh guides to His light whom He wills. And Allāh presents examples for the people, and Allāh is Knowing of all things.</span>
+- [[24_35|24:35]] <span class="named">Named</span> <span lang="en">Allāh is the Light<sup>[996]</sup> of the heavens and the earth. The example of His light<sup>[997]</sup> is like a niche within which is a lamp;<sup>[998]</sup> the lamp is within glass, the glass as if it were a pearly [white] star lit from [the oil of] a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire. Light upon light. Allāh guides to His light whom He wills. And Allāh presents examples for the people, and Allāh is Knowing of all things.</span>
   [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/parables|Parables & Amthal]] · [[tags/hidayah|Guidance]] · [[tags/tawheed|Tawheed]]
 
 ### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">1 <span class="unit">ayah</span></span>

@@ -7,7 +7,7 @@ transliteration: "Al-Hadi"
 root: "ه-د-و"
 root_meaning: "Guidance, to lead to the right path"
 category: "Names of Knowledge"
-quran_occurrences: 1
+quran_occurrences: 2
 tags: ["asma_ul_husna", "hidayah", "dua"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 ہدایت دینے والا
 
-> Name 95 of 99 · [[Asma Ul Husna/index#Knowledge|Names of Knowledge]] · In the Quran: 1 time
+> Name 95 of 99 · [[Asma Ul Husna/index#Knowledge|Names of Knowledge]] · In the Quran: 2 times
 >
 > **Root:** ه-د-و · Guidance, to lead to the right path
 >
@@ -33,10 +33,10 @@ cssclasses: [profile]
 - [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
 - [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time</span></span>
 - [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time</span></span>
-- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -62,6 +62,8 @@ Every istikhara is asking Al-Hadi to guide your decision. Every time you read Qu
 
 ## Key Ayaat
 
+**Named** in 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[2_272|2:272]] <span lang="en">Not upon you, [O Muḥammad], is [responsibility for] their guidance, but Allāh guides whom He wills. And whatever good you [believers] spend is for yourselves, and you do not spend except seeking the face [i.e., approval] of Allāh. And whatever you spend of good<sup>[109]</sup> - it will be fully repaid to you, and you will not be wronged.</span>
@@ -74,12 +76,12 @@ Every istikhara is asking Al-Hadi to guide your decision. Every time you read Qu
 
 ### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[22_54|22:54]] <span lang="en">And so those who were given knowledge may know that it is the truth from your Lord and [therefore] believe in it, and their hearts humbly submit to it. And indeed is Allāh the Guide of those who have believed to a straight path.</span>
+- [[22_54|22:54]] <span class="named">Named</span> <span lang="en">And so those who were given knowledge may know that it is the truth from your Lord and [therefore] believe in it, and their hearts humbly submit to it. And indeed is Allāh the Guide of those who have believed to a straight path.</span>
   [[tags/knowledge|Knowledge & Wisdom]] · [[tags/iman|Iman]] · [[tags/hidayah|Guidance]]
 
 ### <span class="num">25</span> The Criterion <span lang="ar">الفرقان</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[25_31|25:31]] <span lang="en">And thus have We made for every prophet an enemy from among the criminals. But sufficient is your Lord as a guide and a helper.</span>
+- [[25_31|25:31]] <span class="named">Named</span> <span lang="en">And thus have We made for every prophet an enemy from among the criminals. But sufficient is your Lord as a guide and a helper.</span>
   [[tags/prophethood|Prophethood]] · [[tags/hidayah|Guidance]] · [[tags/tawakkul|Tawakkul]]
 
 ### <span class="num">39</span> The Troops <span lang="ar">الزمر</span> <span class="count">1 <span class="unit">ayah</span></span>

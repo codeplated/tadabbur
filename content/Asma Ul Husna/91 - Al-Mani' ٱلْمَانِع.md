@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 روکنے والا
 
-> Name 91 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: not in this form
+> Name 91 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** م-ن-ع · To prevent, to protect, to withhold
 >
@@ -34,9 +34,9 @@ cssclasses: [profile]
 - [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time</span></span>
-- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ What did not come to you — the job, the relationship, the thing you wanted —
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

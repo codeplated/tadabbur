@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times</span></span>
 - [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time</span></span>
 - [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time</span></span>
-- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time</span></span>
 - [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time</span></span>
-- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ The specific form of sustenance you need — the exact nourishment your soul, bo
 ---
 
 ## Key Ayaat
+
+This ayah uses the Name for Allah.
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 

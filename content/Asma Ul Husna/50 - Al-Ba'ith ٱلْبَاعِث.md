@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 اٹھانے والا
 
-> Name 50 of 99 · [[Asma Ul Husna/index#The Hereafter|Names of the Hereafter]] · In the Quran: not in this form
+> Name 50 of 99 · [[Asma Ul Husna/index#The Hereafter|Names of the Hereafter]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ب-ع-ث · To send, to raise, to awaken, to dispatch
 >
@@ -27,11 +27,11 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">3 related Names</summary>
 
-- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]] <span class="count">3 <span class="unit">times</span></span>
+- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]] <span class="count">2 <span class="unit">times</span></span>
+- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -56,6 +56,8 @@ Every morning when you wake from sleep is a small reminder that resurrection is 
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -60,6 +60,8 @@ When you feel unloved or abandoned by people — the One whose love is most real
 
 ## Key Ayaat
 
+Every one of these ayaat uses the Name for Allah.
+
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[11_90|11:90]] <span lang="en">And ask forgiveness of your Lord and then repent to Him. Indeed, my Lord is Merciful and Affectionate."</span>

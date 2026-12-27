@@ -7,7 +7,7 @@ transliteration: "Al-Mudhill"
 root: "ذ-ل-ل"
 root_meaning: "To humiliate, to make submissive, to abase"
 category: "Names of Power & Sovereignty"
-quran_occurrences: 1
+quran_occurrences: 0
 tags: ["asma_ul_husna", "qadr", "kibr", "oppression"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 ذلیل کرنے والا
 
-> Name 26 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 1 time
+> Name 26 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ذ-ل-ل · To humiliate, to make submissive, to abase
 >
@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times</span></span>
 - [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times</span></span>
 - [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times</span></span>
-- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time</span></span>
-- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time</span></span>
-- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">1 <span class="unit">time</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ When you fear humiliation for standing on principle, Al-Mudhill's judgment super
 ---
 
 ## Key Ayaat
+
+This ayah has the meaning of the Name, not the Name itself.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

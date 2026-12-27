@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times</span></span>
 - [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times</span></span>
 - [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times</span></span>
-- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">2 <span class="unit">times</span></span>
 - [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times</span></span>
 - [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time</span></span>
-- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ Tawakkul is the active appointment of Al-Wakil to handle what is beyond your con
 ---
 
 ## Key Ayaat
+
+Every one of these ayaat uses the Name for Allah.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

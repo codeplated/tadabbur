@@ -28,15 +28,15 @@ cssclasses: [profile]
 <summary data-counted="Times in Quran">8 related Names</summary>
 
 - [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
-- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">5 <span class="unit">times</span></span>
+- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">19 <span class="unit">times</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
 - [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time</span></span>
-- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time</span></span>
-- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ Al-Batin prevents you from thinking you have fully understood God. Every time yo
 ---
 
 ## Key Ayaat
+
+This ayah uses the Name for Allah.
 
 ### <span class="num">57</span> The Iron <span lang="ar">الحديد</span> <span class="count">1 <span class="unit">ayah</span></span>
 

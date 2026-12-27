@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 عادل
 
-> Name 30 of 99 · [[Asma Ul Husna/index#Justice|Names of Justice]] · In the Quran: not in this form
+> Name 30 of 99 · [[Asma Ul Husna/index#Justice|Names of Justice]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ع-د-ل · Justice, balance, straightness
 >
@@ -30,9 +30,9 @@ cssclasses: [profile]
 - [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[82 - Al-Muntaqim ٱلْمُنْتَقِم|Al-Muntaqim ٱلْمُنْتَقِم]] <span class="count">3 <span class="unit">times</span></span>
 - [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time</span></span>
-- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -57,6 +57,8 @@ When you witness injustice and feel despair, Al-Adl guarantees the books will be
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -7,7 +7,7 @@ transliteration: "Al-Qabid"
 root: "ق-ب-ض"
 root_meaning: "To grasp, to contract, to withhold"
 category: "Names of Power & Sovereignty"
-quran_occurrences: 1
+quran_occurrences: 0
 tags: ["asma_ul_husna", "rizq", "qadr", "trial_test"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 روکنے والا
 
-> Name 21 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 1 time
+> Name 21 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ق-ب-ض · To grasp, to contract, to withhold
 >
@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times</span></span>
 - [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time</span></span>
 - [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time</span></span>
-- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time</span></span>
-- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time</span></span>
-- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">1 <span class="unit">time</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ When you are in a period of constriction — financially, emotionally, spiritual
 ---
 
 ## Key Ayaat
+
+This ayah has the meaning of the Name, not the Name itself.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

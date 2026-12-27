@@ -29,10 +29,10 @@ cssclasses: [profile]
 
 - [[82 - Al-Muntaqim ٱلْمُنْتَقِم|Al-Muntaqim ٱلْمُنْتَقِم]] <span class="count">3 <span class="unit">times</span></span>
 - [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time</span></span>
-- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -58,6 +58,8 @@ Al-Hasib has two meanings: the One who takes perfect account of all deeds, and t
 
 ## Key Ayaat
 
+**Named** in 3 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[3_173|3:173]] <span lang="en">Those to whom people [i.e., hypocrites] said, "Indeed, the people have gathered against you, so fear them." But it [merely] increased them in faith, and they said, "Sufficient for us is Allāh, and [He is] the best Disposer of affairs."<sup>[150]</sup></span>
@@ -65,14 +67,14 @@ Al-Hasib has two meanings: the One who takes perfect account of all deeds, and t
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[4_6|4:6]] <span lang="en">And test the orphans [in their abilities] until they reach marriageable age. Then if you perceive in them sound judgement, release their property to them. And do not consume it excessively and quickly, [anticipating] that they will grow up. And whoever, [when acting as guardian], is self-sufficient should refrain [from taking a fee]; and whoever is poor - let him take according to what is acceptable. Then when you release their property to them, bring witnesses upon them. And sufficient is Allāh as Accountant.</span>
+- [[4_6|4:6]] <span class="named">Named</span> <span lang="en">And test the orphans [in their abilities] until they reach marriageable age. Then if you perceive in them sound judgement, release their property to them. And do not consume it excessively and quickly, [anticipating] that they will grow up. And whoever, [when acting as guardian], is self-sufficient should refrain [from taking a fee]; and whoever is poor - let him take according to what is acceptable. Then when you release their property to them, bring witnesses upon them. And sufficient is Allāh as Accountant.</span>
   [[tags/orphans|Orphans & the Vulnerable]] · [[tags/wealth|Wealth & Spending]] · [[tags/amanah|Amanah & Promises]] · [[tags/commands|Direct Commands]]
-- [[4_86|4:86]] <span lang="en">And when you are greeted with a greeting, greet [in return] with one better than it or [at least] return it [in a like manner]. Indeed Allāh is ever, over all things, an Accountant.</span>
+- [[4_86|4:86]] <span class="named">Named</span> <span lang="en">And when you are greeted with a greeting, greet [in return] with one better than it or [at least] return it [in a like manner]. Indeed Allāh is ever, over all things, an Accountant.</span>
   [[tags/adab|Adab]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/commands|Direct Commands]]
 
 ### <span class="num">33</span> The Combined Forces <span lang="ar">الأحزاب</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[33_39|33:39]] <span lang="en">[Allāh praises] those who convey the messages of Allāh<sup>[1203]</sup> and fear Him and do not fear anyone but Allāh. And sufficient is Allāh as Accountant.</span>
+- [[33_39|33:39]] <span class="named">Named</span> <span lang="en">[Allāh praises] those who convey the messages of Allāh<sup>[1203]</sup> and fear Him and do not fear anyone but Allāh. And sufficient is Allāh as Accountant.</span>
   [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/taqwa|Taqwa]]
 
 <!-- GENERATED:END -->

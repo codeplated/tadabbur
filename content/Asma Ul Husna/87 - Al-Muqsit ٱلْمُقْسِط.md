@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 انصاف کرنے والا
 
-> Name 87 of 99 · [[Asma Ul Husna/index#Justice|Names of Justice]] · In the Quran: not in this form
+> Name 87 of 99 · [[Asma Ul Husna/index#Justice|Names of Justice]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ق-س-ط · Justice, equity, balance
 >
@@ -30,9 +30,9 @@ cssclasses: [profile]
 - [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[82 - Al-Muntaqim ٱلْمُنْتَقِم|Al-Muntaqim ٱلْمُنْتَقِم]] <span class="count">3 <span class="unit">times</span></span>
 - [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time</span></span>
-- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -57,6 +57,8 @@ Perfect justice is rare in this world — but Al-Muqsit's scales are perfectly c
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

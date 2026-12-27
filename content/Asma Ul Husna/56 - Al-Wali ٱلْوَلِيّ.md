@@ -60,38 +60,40 @@ Loneliness is the disease of the modern age. Al-Wali is the answer — a real, a
 
 ## Key Ayaat
 
+**Named** in 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[2_107|2:107]] <span lang="en">Do you not know that to Allāh belongs the dominion of the heavens and the earth and [that] you have not besides Allāh any protector or any helper?</span>
+- [[2_107|2:107]] <span class="named">Named</span> <span lang="en">Do you not know that to Allāh belongs the dominion of the heavens and the earth and [that] you have not besides Allāh any protector or any helper?</span>
   [[tags/tawheed|Tawheed]] · [[tags/tawakkul|Tawakkul]]
-- [[2_257|2:257]] <span lang="en">Allāh is the Ally<sup>[105]</sup> of those who believe. He brings them out from darknesses into the light. And those who disbelieve - their allies are ṭāghūt. They take them out of the light into darknesses.<sup>[106]</sup> Those are the companions of the Fire; they will abide eternally therein.</span>
+- [[2_257|2:257]] <span class="named">Named</span> <span lang="en">Allāh is the Ally<sup>[105]</sup> of those who believe. He brings them out from darknesses into the light. And those who disbelieve - their allies are ṭāghūt. They take them out of the light into darknesses.<sup>[106]</sup> Those are the companions of the Fire; they will abide eternally therein.</span>
   [[tags/wala_bara|Alliances & Loyalty]] · [[tags/hidayah|Guidance]] · [[tags/iman|Iman]] · [[tags/kufr|Kufr]]
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_68|3:68]] <span lang="en">Indeed, the most worthy of Abraham among the people are those who followed him [in submission to Allāh] and this prophet [i.e., Muḥammad (ﷺ)] and those who believe [in his message]. And Allāh is the Ally<sup>[130]</sup> of the believers.</span>
+- [[3_68|3:68]] <span class="named">Named</span> <span lang="en">Indeed, the most worthy of Abraham among the people are those who followed him [in submission to Allāh] and this prophet [i.e., Muḥammad (ﷺ)] and those who believe [in his message]. And Allāh is the Ally<sup>[130]</sup> of the believers.</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/iman|Iman]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[4_45|4:45]] <span lang="en">And Allāh is most knowing of your enemies; and sufficient is Allāh as an ally, and sufficient is Allāh as a helper.</span>
+- [[4_45|4:45]] <span class="named">Named</span> <span lang="en">And Allāh is most knowing of your enemies; and sufficient is Allāh as an ally, and sufficient is Allāh as a helper.</span>
   [[tags/wala_bara|Alliances & Loyalty]] · [[tags/tawakkul|Tawakkul]]
 - [[4_119|4:119]] <span lang="en">And I will mislead them, and I will arouse in them [sinful] desires, and I will command them so they will slit the ears of cattle, and I will command them so they will change the creation of Allāh." And whoever takes Satan as an ally instead of Allāh has certainly sustained a clear loss.</span>
   [[tags/story_iblis|Iblis]] · [[tags/shaytan|Shaytan]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/success_failure|Success & Failure]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[6_14|6:14]] <span lang="en">Say, "Is it other than Allāh I should take as a protector, Creator of the heavens and earth, while it is He who feeds and is not fed?" Say, [O Muḥammad], "Indeed, I have been commanded to be the first [among you] who submit [to Allāh] and [was commanded], 'Do not ever be of the polytheists.'"</span>
+- [[6_14|6:14]] <span class="named">Named</span> <span lang="en">Say, "Is it other than Allāh I should take as a protector, Creator of the heavens and earth, while it is He who feeds and is not fed?" Say, [O Muḥammad], "Indeed, I have been commanded to be the first [among you] who submit [to Allāh] and [was commanded], 'Do not ever be of the polytheists.'"</span>
   [[tags/tawheed|Tawheed]] · [[tags/wala_bara|Alliances & Loyalty]] · [[tags/rizq|Rizq]] · [[tags/shirk|Shirk]]
 
 ### <span class="num">7</span> The Heights <span lang="ar">الأعراف</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[7_196|7:196]] <span lang="en">Indeed, my protector is Allāh, who has sent down the Book; and He is an ally to the righteous.</span>
+- [[7_196|7:196]] <span class="named">Named</span> <span lang="en">Indeed, my protector is Allāh, who has sent down the Book; and He is an ally to the righteous.</span>
   [[tags/wala_bara|Alliances & Loyalty]] · [[tags/tawakkul|Tawakkul]] · [[tags/revelation|Revelation]]
 
 ### <span class="num">9</span> The Repentance <span lang="ar">التوبة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[9_116|9:116]] <span lang="en">Indeed, to Allāh belongs the dominion of the heavens and the earth; He gives life and causes death. And you have not besides Allāh any protector or any helper.</span>
+- [[9_116|9:116]] <span class="named">Named</span> <span lang="en">Indeed, to Allāh belongs the dominion of the heavens and the earth; He gives life and causes death. And you have not besides Allāh any protector or any helper.</span>
   [[tags/tawheed|Tawheed]] · [[tags/death_reminder|Death & the Grave]] · [[tags/wala_bara|Alliances & Loyalty]]
 
 <!-- GENERATED:END -->

@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times</span></span>
 - [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time</span></span>
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ Intellectual humility before Al-Muta'ali: your understanding, your mental image 
 ---
 
 ## Key Ayaat
+
+This ayah uses the Name for Allah.
 
 ### <span class="num">13</span> The Thunder <span lang="ar">الرعد</span> <span class="count">1 <span class="unit">ayah</span></span>
 

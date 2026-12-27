@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 پیچھے کرنے والا
 
-> Name 73 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: not in this form
+> Name 73 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** أ-خ-ر · To delay, to defer, to put back
 >
@@ -33,10 +33,10 @@ cssclasses: [profile]
 - [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time</span></span>
 - [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time</span></span>
-- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ The prayer not yet answered, the door not yet opened — Al-Mu'akhkhir is delayi
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -31,12 +31,12 @@ cssclasses: [profile]
 - [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times</span></span>
 - [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time</span></span>
 - [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time</span></span>
-- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time</span></span>
 - [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time</span></span>
-- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -62,6 +62,8 @@ Al-Mujib's response takes one of three forms: He gives what you asked, gives som
 
 ## Key Ayaat
 
+**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[2_186|2:186]] <span lang="en">And when My servants ask you, [O Muḥammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.</span>
@@ -69,7 +71,7 @@ Al-Mujib's response takes one of three forms: He gives what you asked, gives som
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[11_61|11:61]] <span lang="en">And to Thamūd [We sent] their brother Ṣāliḥ. He said, "O my people, worship Allāh; you have no deity other than Him. He has produced you from the earth and settled you in it, so ask forgiveness of Him and then repent to Him. Indeed, my Lord is near and responsive."</span>
+- [[11_61|11:61]] <span class="named">Named</span> <span lang="en">And to Thamūd [We sent] their brother Ṣāliḥ. He said, "O my people, worship Allāh; you have no deity other than Him. He has produced you from the earth and settled you in it, so ask forgiveness of Him and then repent to Him. Indeed, my Lord is near and responsive."</span>
   [[tags/story_salih|Prophet Salih]] · [[tags/tawheed|Tawheed]] · [[tags/tawbah|Tawbah]] · [[tags/human_creation|Creation of Mankind]] · [[tags/dua|Dua]]
 
 ### <span class="num">40</span> The Forgiver <span lang="ar">غافر</span> <span class="count">1 <span class="unit">ayah</span></span>

@@ -34,9 +34,9 @@ cssclasses: [profile]
 - [[69 - As-Samad ٱلصَّمَد|As-Samad ٱلصَّمَد]] <span class="count">1 <span class="unit">time</span></span>
 - [[74 - Al-Awwal ٱلْأَوَّل|Al-Awwal ٱلْأَوَّل]] <span class="count">1 <span class="unit">time</span></span>
 - [[75 - Al-Akhir ٱلْآخِر|Al-Akhir ٱلْآخِر]] <span class="count">1 <span class="unit">time</span></span>
-- [[97 - Al-Baqi ٱلْبَاقِي|Al-Baqi ٱلْبَاقِي]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[97 - Al-Baqi ٱلْبَاقِي|Al-Baqi ٱلْبَاقِي]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -61,6 +61,8 @@ Worshipping Al-Wahid simplifies life profoundly: one ultimate authority, one ult
 ---
 
 ## Key Ayaat
+
+Every one of these ayaat uses the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

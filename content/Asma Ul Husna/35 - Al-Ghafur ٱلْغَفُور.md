@@ -60,6 +60,8 @@ The sheer frequency of Al-Ghafur in the Quran is itself a message: forgiveness i
 
 ## Key Ayaat
 
+Every one of these ayaat uses the Name for Allah.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
 - [[2_173|2:173]] <span lang="en">He has only forbidden to you dead animals,<sup>[60]</sup> blood, the flesh of swine, and that which has been dedicated to other than Allāh. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allāh is Forgiving and Merciful.</span>

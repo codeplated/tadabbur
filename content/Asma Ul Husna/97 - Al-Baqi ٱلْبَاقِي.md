@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 باقی رہنے والا
 
-> Name 97 of 99 · [[Asma Ul Husna/index#Essential Nature|Names of Essential Nature]] · In the Quran: not in this form
+> Name 97 of 99 · [[Asma Ul Husna/index#Essential Nature|Names of Essential Nature]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ب-ق-و · To remain, to last, to endure
 >
@@ -59,6 +59,8 @@ Every act of worship, every sadaqah jariyah, every prayer for others — these '
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 

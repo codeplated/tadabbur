@@ -29,10 +29,10 @@ cssclasses: [profile]
 
 - [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time</span></span>
-- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -58,6 +58,8 @@ This name is not permission to seek private revenge. It is the assurance that di
 
 ## Key Ayaat
 
+**Named** in 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[3_4|3:4]] <span lang="en">Before, as guidance for the people. And He revealed the Criterion [i.e., the Qur’ān]. Indeed, those who disbelieve in the verses of Allāh will have a severe punishment, and Allāh is Exalted in Might, the Owner of Retribution.<sup>[115]</sup></span>
@@ -75,7 +77,7 @@ This name is not permission to seek private revenge. It is the assurance that di
 
 ### <span class="num">32</span> The Prostration <span lang="ar">السجدة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[32_22|32:22]] <span lang="en">And who is more unjust than one who is reminded of the verses of his Lord; then he turns away from them? Indeed We, from the criminals, will take retribution.</span>
+- [[32_22|32:22]] <span class="named">Named</span> <span lang="en">And who is more unjust than one who is reminded of the verses of his Lord; then he turns away from them? Indeed We, from the criminals, will take retribution.</span>
   [[tags/kufr|Kufr]] · [[tags/warnings|Warnings]]
 
 ### <span class="num">39</span> The Troops <span lang="ar">الزمر</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -85,7 +87,7 @@ This name is not permission to seek private revenge. It is the assurance that di
 
 ### <span class="num">44</span> The Smoke <span lang="ar">الدخان</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[44_16|44:16]] <span lang="en">The Day We will strike with the greatest assault, indeed, We will take retribution.</span>
+- [[44_16|44:16]] <span class="named">Named</span> <span lang="en">The Day We will strike with the greatest assault, indeed, We will take retribution.</span>
   [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/warnings|Warnings]]
 
 <!-- GENERATED:END -->

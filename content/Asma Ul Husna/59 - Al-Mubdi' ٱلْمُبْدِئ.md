@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 شروع کرنے والا
 
-> Name 59 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: not in this form
+> Name 59 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ب-د-أ · To begin, to start from scratch, unprecedented
 >
@@ -29,12 +29,12 @@ cssclasses: [profile]
 
 - [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times</span></span>
 - [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
 - [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
-- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -59,6 +59,8 @@ When you need a fresh start — after failure, after sin, after loss — Al-Mubd
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">1 <span class="unit">ayah</span></span>
 

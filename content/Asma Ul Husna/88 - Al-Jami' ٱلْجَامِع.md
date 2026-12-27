@@ -7,7 +7,7 @@ transliteration: "Al-Jami'"
 root: "ج-م-ع"
 root_meaning: "To gather, to collect, to unite"
 category: "Names of the Hereafter"
-quran_occurrences: 0
+quran_occurrences: 2
 tags: ["asma_ul_husna", "akhirah", "resurrection"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 جمع کرنے والا
 
-> Name 88 of 99 · [[Asma Ul Husna/index#The Hereafter|Names of the Hereafter]] · In the Quran: not in this form
+> Name 88 of 99 · [[Asma Ul Husna/index#The Hereafter|Names of the Hereafter]] · In the Quran: 2 times
 >
 > **Root:** ج-م-ع · To gather, to collect, to unite
 >
@@ -27,11 +27,11 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">3 related Names</summary>
 
-- [[50 - Al-Ba'ith ٱلْبَاعِث|Al-Ba'ith ٱلْبَاعِث]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]] <span class="count">3 <span class="unit">times</span></span>
+- [[50 - Al-Ba'ith ٱلْبَاعِث|Al-Ba'ith ٱلْبَاعِث]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -57,14 +57,16 @@ When your life feels scattered, Al-Jami' can bring coherence and unity. When rel
 
 ## Key Ayaat
 
+**Named** in 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[3_9|3:9]] <span lang="en">Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allāh does not fail in His promise."</span>
+- [[3_9|3:9]] <span class="named">Named</span> <span lang="en">Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allāh does not fail in His promise."</span>
   [[tags/dua|Dua]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_140|4:140]] <span lang="en">And it has already come down to you in the Book [i.e., the Qur’ān] that when you hear the verses of Allāh [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation. Indeed, you would then be like them.<sup>[226]</sup> Indeed, Allāh will gather the hypocrites and disbelievers in Hell all together -</span>
+- [[4_140|4:140]] <span class="named">Named</span> <span lang="en">And it has already come down to you in the Book [i.e., the Qur’ān] that when you hear the verses of Allāh [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation. Indeed, you would then be like them.<sup>[226]</sup> Indeed, Allāh will gather the hypocrites and disbelievers in Hell all together -</span>
   [[tags/speech_ethics|Ethics of Speech]] · [[tags/adab|Adab]] · [[tags/nifaq|Nifaq]] · [[tags/jahannam|Jahannam]]
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>

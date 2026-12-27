@@ -60,6 +60,8 @@ Every morning you wake up is Ar-Rahman in action. Every breath, every heartbeat 
 
 ## Key Ayaat
 
+Every one of these ayaat uses the Name for Allah.
+
 ### <span class="num">1</span> The Opener <span lang="ar">الفاتحة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[1_3|1:3]] <span lang="en">The Entirely Merciful, the Especially Merciful,</span>

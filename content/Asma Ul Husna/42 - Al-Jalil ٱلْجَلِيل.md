@@ -7,7 +7,7 @@ transliteration: "Al-Jalil"
 root: "ج-ل-ل"
 root_meaning: "Majesty, glory, greatness of status"
 category: "Names of Power & Sovereignty"
-quran_occurrences: 2
+quran_occurrences: 0
 tags: ["asma_ul_husna", "tawheed", "taqwa", "anxiety_fear"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 جلیل القدر
 
-> Name 42 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 2 times
+> Name 42 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: its meaning only, not the Name itself
 >
 > **Root:** ج-ل-ل · Majesty, glory, greatness of status
 >
@@ -59,6 +59,8 @@ Awe of Al-Jalil is the antidote to petty fears. When His majesty fills your hear
 ---
 
 ## Key Ayaat
+
+These ayaat have the meaning of the Name, not the Name itself.
 
 ### <span class="num">55</span> The Beneficent <span lang="ar">الرحمن</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

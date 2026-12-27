@@ -29,12 +29,12 @@ cssclasses: [profile]
 
 - [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times</span></span>
 - [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -60,6 +60,8 @@ When you struggle with your appearance, Al-Musawwir shaped you deliberately, wit
 
 ## Key Ayaat
 
+**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 
 - [[3_6|3:6]] <span lang="en">It is He who forms you in the wombs however He wills. There is no deity except Him, the Exalted in Might, the Wise.</span>
@@ -67,7 +69,7 @@ When you struggle with your appearance, Al-Musawwir shaped you deliberately, wit
 
 ### <span class="num">59</span> The Exile <span lang="ar">الحشر</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[59_24|59:24]] <span lang="en">He is Allāh, the Creator,<sup>[1666]</sup> the Producer,<sup>[1667]</sup> the Fashioner;<sup>[1668]</sup> to Him belong the best names.<sup>[1669]</sup> Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.<sup>[1670]</sup></span>
+- [[59_24|59:24]] <span class="named">Named</span> <span lang="en">He is Allāh, the Creator,<sup>[1666]</sup> the Producer,<sup>[1667]</sup> the Fashioner;<sup>[1668]</sup> to Him belong the best names.<sup>[1669]</sup> Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.<sup>[1670]</sup></span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/nature_signs|Signs in Creation]]
 
 <!-- GENERATED:END -->

@@ -33,10 +33,10 @@ cssclasses: [profile]
 - [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times</span></span>
 - [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times</span></span>
 - [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time</span></span>
-- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -62,26 +62,28 @@ The practice of Hamd — conscious, intentional praise — trains the heart to s
 
 ## Key Ayaat
 
+**Named** in 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[2_267|2:267]] <span lang="en">O you who have believed, spend from the good things which you have earned and from that which We have produced for you from the earth. And do not aim toward the defective therefrom, spending [from that] while you would not take it [yourself] except with closed eyes. And know that Allāh is Free of need and Praiseworthy.</span>
+- [[2_267|2:267]] <span class="named">Named</span> <span lang="en">O you who have believed, spend from the good things which you have earned and from that which We have produced for you from the earth. And do not aim toward the defective therefrom, spending [from that] while you would not take it [yourself] except with closed eyes. And know that Allāh is Free of need and Praiseworthy.</span>
   [[tags/o_believers|O You Who Believe]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/commands|Direct Commands]] · [[tags/work_ethics|Work & Effort]]
 
 ### <span class="num">4</span> The Women <span lang="ar">النساء</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[4_131|4:131]] <span lang="en">And to Allāh belongs whatever is in the heavens and whatever is on the earth. And We have instructed those who were given the Scripture before you and yourselves to fear Allāh. But if you disbelieve - then to Allāh belongs whatever is in the heavens and whatever is on the earth. And ever is Allāh Free of need and Praiseworthy.</span>
+- [[4_131|4:131]] <span class="named">Named</span> <span lang="en">And to Allāh belongs whatever is in the heavens and whatever is on the earth. And We have instructed those who were given the Scripture before you and yourselves to fear Allāh. But if you disbelieve - then to Allāh belongs whatever is in the heavens and whatever is on the earth. And ever is Allāh Free of need and Praiseworthy.</span>
   [[tags/taqwa|Taqwa]] · [[tags/tawheed|Tawheed]]
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[11_73|11:73]] <span lang="en">They said, "Are you amazed at the decree of Allāh? May the mercy of Allāh and His blessings be upon you, people of the house. Indeed, He is Praiseworthy and Honorable."</span>
+- [[11_73|11:73]] <span class="named">Named</span> <span lang="en">They said, "Are you amazed at the decree of Allāh? May the mercy of Allāh and His blessings be upon you, people of the house. Indeed, He is Praiseworthy and Honorable."</span>
   [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/family|Family & Kinship]]
 
 ### <span class="num">14</span> Abraham <span lang="ar">ابراهيم</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[14_1|14:1]] <span lang="en">Alif, Lām, Rā.<sup>[648]</sup> [This is] a Book which We have revealed to you, [O Muḥammad], that you might bring mankind out of darknesses into the light by permission of their Lord - to the path of the Exalted in Might, the Praiseworthy -</span>
+- [[14_1|14:1]] <span class="named">Named</span> <span lang="en">Alif, Lām, Rā.<sup>[648]</sup> [This is] a Book which We have revealed to you, [O Muḥammad], that you might bring mankind out of darknesses into the light by permission of their Lord - to the path of the Exalted in Might, the Praiseworthy -</span>
   [[tags/muqattaat|Muqatta'at]] · [[tags/revelation|Revelation]] · [[tags/hidayah|Guidance]]
-- [[14_8|14:8]] <span lang="en">And Moses said, "If you should disbelieve, you and whoever is on the earth entirely - indeed, Allāh is Free of need and Praiseworthy."</span>
+- [[14_8|14:8]] <span class="named">Named</span> <span lang="en">And Moses said, "If you should disbelieve, you and whoever is on the earth entirely - indeed, Allāh is Free of need and Praiseworthy."</span>
   [[tags/story_musa|Prophet Musa]] · [[tags/tawheed|Tawheed]]
 
 ### <span class="num">17</span> The Night Journey <span lang="ar">الإسراء</span> <span class="count">1 <span class="unit">ayah</span></span>
@@ -91,9 +93,9 @@ The practice of Hamd — conscious, intentional praise — trains the heart to s
 
 ### <span class="num">22</span> The Pilgrimage <span lang="ar">الحج</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[22_24|22:24]] <span lang="en">And they had been guided [in worldly life] to good speech, and they were guided to the path of the Praiseworthy.</span>
+- [[22_24|22:24]] <span class="named">Named</span> <span lang="en">And they had been guided [in worldly life] to good speech, and they were guided to the path of the Praiseworthy.</span>
   [[tags/hidayah|Guidance]] · [[tags/speech_ethics|Ethics of Speech]] · [[tags/jannah|Jannah]]
-- [[22_64|22:64]] <span lang="en">To Him belongs what is in the heavens and what is on the earth. And indeed, Allāh is the Free of need, the Praiseworthy.</span>
+- [[22_64|22:64]] <span class="named">Named</span> <span lang="en">To Him belongs what is in the heavens and what is on the earth. And indeed, Allāh is the Free of need, the Praiseworthy.</span>
   [[tags/tawheed|Tawheed]] · [[tags/asma_ul_husna|Asma ul Husna]]
 
 <!-- GENERATED:END -->

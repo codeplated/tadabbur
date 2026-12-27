@@ -60,6 +60,8 @@ When you turn toward Him in repentance, you find He was already facing you. The 
 
 ## Key Ayaat
 
+Every one of these ayaat uses the Name for Allah.
+
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">4 <span class="unit">ayaat</span></span>
 
 - [[2_37|2:37]] <span lang="en">Then Adam received from his Lord [some] words,<sup>[22]</sup> and He accepted his repentance. Indeed, it is He who is the Accepting of Repentance,<sup>[23]</sup> the Merciful.</span>

@@ -7,7 +7,7 @@ transliteration: "Al-Muhyi"
 root: "ح-ي-و"
 root_meaning: "Life, vitality, to enliven"
 category: "Names of Creation"
-quran_occurrences: 0
+quran_occurrences: 2
 tags: ["asma_ul_husna", "resurrection", "nature_signs", "death_reminder"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 زندگی دینے والا
 
-> Name 61 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: not in this form
+> Name 61 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: 2 times
 >
 > **Root:** ح-ي-و · Life, vitality, to enliven
 >
@@ -31,10 +31,10 @@ cssclasses: [profile]
 - [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
 - [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -59,6 +59,8 @@ When your heart feels spiritually dead — disconnected, cold — Al-Muhyi is th
 ---
 
 ## Key Ayaat
+
+**Named** in 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 6 ayaat: the ayah has the meaning of the Name, not the Name itself.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
@@ -89,12 +91,12 @@ When your heart feels spiritually dead — disconnected, cold — Al-Muhyi is th
 
 ### <span class="num">30</span> The Romans <span lang="ar">الروم</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[30_50|30:50]] <span lang="en">So observe the effects of the mercy of Allāh - how He gives life to the earth after its lifelessness. Indeed, that [same one] will give life to the dead, and He is over all things competent.</span>
+- [[30_50|30:50]] <span class="named">Named</span> <span lang="en">So observe the effects of the mercy of Allāh - how He gives life to the earth after its lifelessness. Indeed, that [same one] will give life to the dead, and He is over all things competent.</span>
   [[tags/nature_signs|Signs in Creation]] · [[tags/resurrection|Resurrection]] · [[tags/rahmah|Mercy & Forgiveness]]
 
 ### <span class="num">41</span> Explained in Detail <span lang="ar">فصلت</span> <span class="count">1 <span class="unit">ayah</span></span>
 
-- [[41_39|41:39]] <span lang="en">And of His signs is that you see the earth stilled, but when We send down upon it rain, it quivers and grows. Indeed, He who has given it life is the Giver of Life to the dead. Indeed, He is over all things competent.</span>
+- [[41_39|41:39]] <span class="named">Named</span> <span lang="en">And of His signs is that you see the earth stilled, but when We send down upon it rain, it quivers and grows. Indeed, He who has given it life is the Giver of Life to the dead. Indeed, He is over all things competent.</span>
   [[tags/nature_signs|Signs in Creation]] · [[tags/resurrection|Resurrection]]
 
 <!-- GENERATED:END -->

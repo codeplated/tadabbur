@@ -30,13 +30,13 @@ cssclasses: [profile]
 - [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times</span></span>
 - [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time</span></span>
 - [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time</span></span>
-- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time</span></span>
 - [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time</span></span>
 - [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time</span></span>
-- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">not in this form</span></span>
-- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">not in this form</span></span>
+- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">meaning only</span></span>
+- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">meaning only</span></span>
 
-<p class="count-note">– not in the Quran in this form</p>
+<p class="count-note">– the Quran has the meaning, not the Name itself</p>
 
 </details>
 
@@ -62,18 +62,20 @@ When you feel you have nothing to offer Allah in exchange for what you need, Al-
 
 ## Key Ayaat
 
+**Named** in 3 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[3_8|3:8]] <span lang="en">[Who say], "Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.<sup>[117]</sup></span>
+- [[3_8|3:8]] <span class="named">Named</span> <span lang="en">[Who say], "Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.<sup>[117]</sup></span>
   [[tags/dua|Dua]] · [[tags/hidayah|Guidance]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/rahmah|Mercy & Forgiveness]]
 - [[3_38|3:38]] <span lang="en">At that, Zechariah called upon his Lord, saying, "My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication."</span>
   [[tags/story_zakariya|Prophet Zakariya]] · [[tags/dua|Dua]] · [[tags/parenting|Parenting & Children]]
 
 ### <span class="num">38</span> The Letter "Saad" <span lang="ar">ص</span> <span class="count">2 <span class="unit">ayaat</span></span>
 
-- [[38_9|38:9]] <span lang="en">Or do they have the depositories of the mercy of your Lord, the Exalted in Might, the Bestower?<sup>[1320]</sup></span>
+- [[38_9|38:9]] <span class="named">Named</span> <span lang="en">Or do they have the depositories of the mercy of your Lord, the Exalted in Might, the Bestower?<sup>[1320]</sup></span>
   [[tags/rahmah|Mercy & Forgiveness]] · [[tags/asma_ul_husna|Asma ul Husna]]
-- [[38_35|38:35]] <span lang="en">He said, "My Lord, forgive me and grant me a kingdom such as will not belong to anyone after me. Indeed, You are the Bestower."</span>
+- [[38_35|38:35]] <span class="named">Named</span> <span lang="en">He said, "My Lord, forgive me and grant me a kingdom such as will not belong to anyone after me. Indeed, You are the Bestower."</span>
   [[tags/story_sulayman|Prophet Sulayman]] · [[tags/dua|Dua]] · [[tags/tawbah|Tawbah]] · [[tags/leadership|Leadership & Authority]]
 
 <!-- GENERATED:END -->
