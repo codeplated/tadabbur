@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/hidayah|Guidance]] · [[tags/iman|Iman]] · [[tags/revelation|Revelation]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]]
+- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]]
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ An-Nur is the Light — source of all light, physical and spiritual. Ayat an-Nur
 ## In Daily Life
 
 When you feel spiritually lost or in darkness, An-Nur is the direct source of illumination. 'Allahu nurus samawati wal-ard.' Ask An-Nur for light.
-
----
-
-## Related Names
-
-- [[20 - Al-Alim ٱلْعَلِيم]]
-- [[27 - As-Sami' ٱلسَّمِيع]]
-- [[58 - Al-Muhsi ٱلْمُحْصِي]]
-- [[65 - Al-Wajid ٱلْوَاجِد]]
-- [[76 - Al-Zahir ٱلظَّاهِر]]
-- [[77 - Al-Batin ٱلْبَاطِن]]
-- [[95 - Al-Hadi ٱلْهَادِي]]
-- [[99 - Ar-Rashid ٱلرَّشِيد]]
 
 ---
 

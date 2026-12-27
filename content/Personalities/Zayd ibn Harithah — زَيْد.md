@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/sahabah|Sahabah]] · [[tags/family|Family & Kinship]] · [[tags/marriage|Marriage & Nikah]] · [[tags/divorce|Divorce & Iddah]] · [[tags/prophets_household|Prophet's Household]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,12 +51,6 @@ The freed slave and adopted son of the Prophet ﷺ. The only companion mentioned
 2. Adoption is honored but does not create biological legal status
 3. The Prophet himself feared people's reaction — vulnerability even in prophets
 4. Honor of being named in the Quran — the only companion with this distinction
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
 
 ---
 

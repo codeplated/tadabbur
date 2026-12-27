@@ -44,12 +44,6 @@ Referenced in 39:73: 'And those who feared their Lord will be led to Paradise in
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 This ayah does not name Ridwan in the Arabic.

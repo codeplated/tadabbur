@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/hidayah|Guidance]] · [[tags/dua|Dua]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times in the Quran</span></span>
+- [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]]
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Hadi guides creation to what is beneficial and right — giving instinct to a
 ## In Daily Life
 
 Every istikhara is asking Al-Hadi to guide your decision. Every time you read Quran for clarity, you are accessing His guidance.
-
----
-
-## Related Names
-
-- [[20 - Al-Alim ٱلْعَلِيم]]
-- [[27 - As-Sami' ٱلسَّمِيع]]
-- [[28 - Al-Basir ٱلْبَصِير]]
-- [[65 - Al-Wajid ٱلْوَاجِد]]
-- [[76 - Al-Zahir ٱلظَّاهِر]]
-- [[77 - Al-Batin ٱلْبَاطِن]]
-- [[94 - An-Nur ٱلنُّور]]
-- [[99 - Ar-Rashid ٱلرَّشِيد]]
 
 ---
 

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawakkul|Tawakkul]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[57 - Al-Hamid ٱلْحَمِيد|Al-Hamid ٱلْحَمِيد]] <span class="count">17 <span class="unit">times in the Quran</span></span>
+- [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Wakil manages all affairs on behalf of those who entrust themselves to Him. I
 ## In Daily Life
 
 Tawakkul is the active appointment of Al-Wakil to handle what is beyond your control. Do what you can; then formally hand the rest to Al-Wakil.
-
----
-
-## Related Names
-
-- [[39 - Al-Hafiz ٱلْحَفِيظ]]
-- [[42 - Al-Jalil ٱلْجَلِيل]]
-- [[49 - Al-Majid ٱلْمَجِيد]]
-- [[52 - Al-Haqq ٱلْحَقّ]]
-- [[54 - Al-Qawi ٱلْقَوِيّ]]
-- [[55 - Al-Matin ٱلْمَتِين]]
-- [[57 - Al-Hamid ٱلْحَمِيد]]
-- [[66 - Al-Majid ٱلْمَاجِد]]
 
 ---
 

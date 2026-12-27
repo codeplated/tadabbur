@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/story_wife_of_aziz|The Wife of al-Aziz]] · [[tags/women|Women]] · [[tags/tazkiyah|Tazkiyah]] · [[tags/haya|Haya]] · [[tags/sidq|Sidq]] · [[tags/tawbah|Tawbah]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Yusuf (Joseph) — يُوسُف|Yusuf (Joseph) يُوسُف]] <span class="count">102 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Mixed — Erred, Repented, or Complex | مخلوط
@@ -44,12 +51,6 @@ Wife of the Egyptian nobleman (Al-Aziz) who bought Yusuf. She fell deeply in lov
 2. Truth emerges even from the most carefully constructed lie
 3. Public confession of wrongdoing — the courage of Zulaikha's ultimate admission
 4. A person can be both perpetrator and eventual truth-teller
-
----
-
-## Connected Personalities
-
-- [[Yusuf (Joseph) — يُوسُف]]
 
 ---
 

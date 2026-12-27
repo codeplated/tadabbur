@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/women|Women]] · [[tags/oppression|Oppression]] · [[tags/kufr|Kufr]] · [[tags/jahannam|Jahannam]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Abu Lahab — أَبُو لَهَب|Abu Lahab أَبُو لَهَب]] <span class="count">5 <span class="unit">ayaat</span></span>
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,13 +51,6 @@ Wife of Abu Lahab and sister of Abu Sufyan. She would carry bundles of thorns an
 1. Active persecution of the Prophet is specifically recorded and punished
 2. Female agency in persecution and female accountability in the Quran
 3. Small acts of harassment against truth accumulate into major condemnation
-
----
-
-## Connected Personalities
-
-- [[Abu Lahab — أَبُو لَهَب]]
-- [[Muhammad ﷺ — مُحَمَّد]]
 
 ---
 

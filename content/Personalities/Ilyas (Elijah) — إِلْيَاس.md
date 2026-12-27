@@ -44,12 +44,6 @@ Sent to a people who worshipped the idol Ba'l. He called them to abandon it and 
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 3 ayaat: the Arabic names Ilyas, as Ilyas twice and Il-Yasin once. **Not named** in 8 ayaat: the ayah is about Ilyas, but the name is not in the Arabic (the English sometimes adds it).

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/leadership|Leadership & Authority]] · [[tags/qadr|Qadr]] · [[tags/tawheed|Tawheed]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]]
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]]
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]]
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Malik-ul-Mulk is the absolute proprietor of all kingship itself. All other kings
 ## In Daily Life
 
 Every government and authority operates on borrowed sovereignty from Malik-ul-Mulk. When these structures fail you, the original Owner of all sovereignty is your recourse.
-
----
-
-## Related Names
-
-- [[4 - Al-Malik ٱلْمَلِك]]
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم]]
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر]]
-- [[78 - Al-Wali ٱلْوَالِي]]
-- [[79 - Al-Muta'ali ٱلْمُتَعَالِي]]
-- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]]
-- [[91 - Al-Mani' ٱلْمَانِع]]
-- [[92 - Ad-Darr ٱلضَّارّ]]
 
 ---
 

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/tawakkul|Tawakkul]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[57 - Al-Hamid ٱلْحَمِيد|Al-Hamid ٱلْحَمِيد]] <span class="count">17 <span class="unit">times in the Quran</span></span>
+- [[70 - Al-Qadir ٱلْقَادِر|Al-Qadir ٱلْقَادِر]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]]
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]]
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Muqtadir is an intensified form of Al-Qadir — absolutely, prevailingly powe
 ## In Daily Life
 
 When the opposition you face seems overwhelming, Al-Muqtadir's prevailing power is the counterweight. No force can successfully resist what He has decreed.
-
----
-
-## Related Names
-
-- [[55 - Al-Matin ٱلْمَتِين]]
-- [[57 - Al-Hamid ٱلْحَمِيد]]
-- [[66 - Al-Majid ٱلْمَاجِد]]
-- [[70 - Al-Qadir ٱلْقَادِر]]
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم]]
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر]]
-- [[78 - Al-Wali ٱلْوَالِي]]
-- [[79 - Al-Muta'ali ٱلْمُتَعَالِي]]
 
 ---
 

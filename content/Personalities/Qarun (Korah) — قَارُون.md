@@ -18,6 +18,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/story_qarun|Qarun]] · [[tags/wealth|Wealth & Spending]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shukr|Shukr]] · [[tags/dunya|Dunya]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>4 connected personalities</summary>
+
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+- [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
+- [[Haman — هَامَان|Haman هَامَان]] <span class="count">7 <span class="unit">ayaat</span></span>
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -45,15 +55,6 @@ A man from Bani Israel who was given such enormous wealth that the keys to his t
 3. The envy of onlookers converted to gratitude the moment Qarun was destroyed
 4. The earth can swallow everything — no wealth is truly secure
 5. Advice given by the righteous: 'seek the next world but do not forget your share in this'
-
----
-
-## Connected Personalities
-
-- [[Musa (Moses) — مُوسَى]]
-- [[Fir'awn (Pharaoh) — فِرْعَوْن]]
-- [[Haman — هَامَان]]
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
 
 ---
 

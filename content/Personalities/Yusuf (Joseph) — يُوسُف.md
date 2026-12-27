@@ -18,6 +18,17 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/prophethood|Prophethood]] · [[tags/sabr|Sabr]] · [[tags/haya|Haya]] · [[tags/hilm|Hilm & Afw]] · [[tags/leadership|Leadership & Authority]] · [[tags/knowledge|Knowledge & Wisdom]]
 
+<details class="related-pages">
+<summary>5 connected personalities</summary>
+
+- [[Yaqub (Jacob) — يَعْقُوب|Yaqub (Jacob) يَعْقُوب]] <span class="count">46 <span class="unit">ayaat</span></span>
+- [[Zulaikha (Wife of Al-Aziz) — زُلَيْخَا|Zulaikha (Wife of Al-Aziz) زُلَيْخَا]] <span class="count">18 <span class="unit">ayaat</span></span>
+- [[Brothers of Yusuf — أبناء يعقوب|Brothers of Yusuf أبناء يعقوب]] <span class="count">42 <span class="unit">ayaat</span></span>
+- [[Ishaq (Isaac) — إِسْحَاق|Ishaq (Isaac) إِسْحَاق]] <span class="count">22 <span class="unit">ayaat</span></span>
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -46,16 +57,6 @@ The most complete human story in the Quran — the entire Surah Yusuf is his sto
 4. Never use power for revenge — use it for mercy
 5. Dreams are real — divine communication through visions
 6. Sabr without despair leads to the most beautiful outcomes
-
----
-
-## Connected Personalities
-
-- [[Yaqub (Jacob) — يَعْقُوب]]
-- [[Zulaikha (Wife of Al-Aziz) — زُلَيْخَا]]
-- [[Brothers of Yusuf — أبناء يعقوب]]
-- [[Ishaq (Isaac) — إِسْحَاق]]
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
 
 ---
 

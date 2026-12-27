@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/kibr|Arrogance & Humility]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/qadr|Qadr]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Ar-Rafi' raises and elevates whomever He wills — in rank, in station, in honor
 ## In Daily Life
 
 When you work hard and feel overlooked, Ar-Rafi' is the One who actually elevates — not subject to office politics or bias. Seek elevation from Him.
-
----
-
-## Related Names
-
-- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر]]
-- [[16 - Al-Qahhar ٱلْقَهَّار]]
-- [[21 - Al-Qabid ٱلْقَابِض]]
-- [[23 - Al-Khafid ٱلْخَافِض]]
-- [[25 - Al-Mu'izz ٱلْمُعِزّ]]
-- [[26 - Al-Mudhill ٱلْمُذِلّ]]
-- [[34 - Al-Azim ٱلْعَظِيم]]
-- [[37 - Al-Ali ٱلْعَلِيّ]]
 
 ---
 

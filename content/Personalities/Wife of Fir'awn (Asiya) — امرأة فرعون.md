@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/women|Women]] · [[tags/iman|Iman]] · [[tags/oppression|Oppression]] · [[tags/sabr|Sabr]] · [[tags/jannah|Jannah]] · [[tags/parables|Parables & Amthal]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,13 +53,6 @@ Wife of Fir'awn who is the counterpart to the wives of Nuh and Lut — while tho
 3. Her prayer (66:11) is a model for anyone trapped in an oppressive environment
 4. Jannah shown at the moment of death as the ultimate comfort
 5. The prophet cited her as one of four greatest women — dignity in oppression
-
----
-
-## Connected Personalities
-
-- [[Fir'awn (Pharaoh) — فِرْعَوْن]]
-- [[Musa (Moses) — مُوسَى]]
 
 ---
 

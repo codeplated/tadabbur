@@ -44,12 +44,6 @@ Referenced in the Quran as 'the Angel of Death who has been entrusted with you' 
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 1 ayah: the Arabic names Izraeel. **Not named** in 1 ayah: the ayah is about Izraeel, but the name is not in the Arabic (the English sometimes adds it).

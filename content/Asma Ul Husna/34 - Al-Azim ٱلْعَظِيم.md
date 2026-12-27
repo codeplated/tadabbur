@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/kibr|Arrogance & Humility]] · [[tags/dhikr|Dhikr & Tasbih]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]]
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Azim denotes immensity that is beyond the capacity of the mind to fully grasp
 ## In Daily Life
 
 Whatever seems enormous in your life shrinks in comparison to Al-Azim. Your biggest problem is small before Him.
-
----
-
-## Related Names
-
-- [[23 - Al-Khafid ٱلْخَافِض]]
-- [[24 - Ar-Rafi' ٱلرَّافِع]]
-- [[25 - Al-Mu'izz ٱلْمُعِزّ]]
-- [[26 - Al-Mudhill ٱلْمُذِلّ]]
-- [[37 - Al-Ali ٱلْعَلِيّ]]
-- [[38 - Al-Kabir ٱلْكَبِير]]
-- [[39 - Al-Hafiz ٱلْحَفِيظ]]
-- [[42 - Al-Jalil ٱلْجَلِيل]]
 
 ---
 

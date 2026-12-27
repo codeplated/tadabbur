@@ -18,6 +18,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/prophethood|Prophethood]] · [[tags/human_creation|Creation of Mankind]] · [[tags/purpose_of_life|Purpose of Life]] · [[tags/shaytan|Shaytan]] · [[tags/tawbah|Tawbah]] · [[tags/qadr|Qadr]]
 
+<details class="related-pages">
+<summary>4 connected personalities</summary>
+
+- [[Hawwa (Eve) — حَوَّاء|Hawwa (Eve) حَوَّاء]] <span class="count">9 <span class="unit">ayaat</span></span>
+- [[Iblis (Satan) — إِبْلِيس|Iblis (Satan) إِبْلِيس]] <span class="count">71 <span class="unit">ayaat</span></span>
+- [[Habil (Abel) — هَابِيل|Habil (Abel) هَابِيل]] <span class="count">6 <span class="unit">ayaat</span></span>
+- [[Qabil (Cain) — قَابِيل|Qabil (Cain) قَابِيل]] <span class="count">6 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,15 +55,6 @@ Created from clay as Allah's vicegerent on earth. Taught the names of all things
 3. Knowledge (of names/reality) is humanity's distinguishing gift
 4. The earth is a test, not a punishment
 5. Human dignity was established before the first sin
-
----
-
-## Connected Personalities
-
-- [[Hawwa (Eve) — حَوَّاء]]
-- [[Iblis (Satan) — إِبْلِيس]]
-- [[Habil (Abel) — هَابِيل]]
-- [[Qabil (Cain) — قَابِيل]]
 
 ---
 

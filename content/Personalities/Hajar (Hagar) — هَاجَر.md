@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_ismail|Prophet Ismail]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/women|Women]] · [[tags/tawakkul|Tawakkul]] · [[tags/hajj|Hajj & Umrah]] · [[tags/kaaba|Kaaba & Qiblah]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Ismail (Ishmael) — إِسْمَاعِيل|Ismail (Ishmael) إِسْمَاعِيل]] <span class="count">21 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,13 +52,6 @@ Wife of Ibrahim and mother of Ismail. Left with her infant in the barren, uninha
 2. Action + trust: she ran (took action) while trusting Allah
 3. One woman's act of desperation and faith became eternal worship for billions
 4. Asking one clear question — 'is this Allah's command?' — and then fully submitting
-
----
-
-## Connected Personalities
-
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Ismail (Ishmael) — إِسْمَاعِيل]]
 
 ---
 

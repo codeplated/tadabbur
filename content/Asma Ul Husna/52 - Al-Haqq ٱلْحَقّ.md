@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/hidayah|Guidance]] · [[tags/shirk|Shirk]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[57 - Al-Hamid ٱلْحَمِيد|Al-Hamid ٱلْحَمِيد]] <span class="count">17 <span class="unit">times in the Quran</span></span>
+- [[53 - Al-Wakil ٱلْوَكِيل|Al-Wakil ٱلْوَكِيل]] <span class="count">14 <span class="unit">times in the Quran</span></span>
+- [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Haqq is not just truthful, but Truth itself — the ultimate reality. He is p
 ## In Daily Life
 
 In a world of misinformation and uncertainty, orienting yourself to Al-Haqq is the compass. Let what you know about Him be the anchor.
-
----
-
-## Related Names
-
-- [[38 - Al-Kabir ٱلْكَبِير]]
-- [[39 - Al-Hafiz ٱلْحَفِيظ]]
-- [[42 - Al-Jalil ٱلْجَلِيل]]
-- [[49 - Al-Majid ٱلْمَجِيد]]
-- [[53 - Al-Wakil ٱلْوَكِيل]]
-- [[54 - Al-Qawi ٱلْقَوِيّ]]
-- [[55 - Al-Matin ٱلْمَتِين]]
-- [[57 - Al-Hamid ٱلْحَمِيد]]
 
 ---
 

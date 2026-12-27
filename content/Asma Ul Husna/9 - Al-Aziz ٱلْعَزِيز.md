@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawakkul|Tawakkul]] · [[tags/oppression|Oppression]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]]
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Aziz is the One whose might is absolute and unconquerable. He is never defeat
 ## In Daily Life
 
 When you face opponents or injustice that seems impossible to resist, Al-Aziz is the One whose support makes you unconquerable. If He is with you, who can truly overpower you?
-
----
-
-## Related Names
-
-- [[4 - Al-Malik ٱلْمَلِك]]
-- [[8 - Al-Muhaymin ٱلْمُهَيْمِن]]
-- [[10 - Al-Jabbar ٱلْجَبَّار]]
-- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر]]
-- [[16 - Al-Qahhar ٱلْقَهَّار]]
-- [[21 - Al-Qabid ٱلْقَابِض]]
-- [[91 - Al-Mani' ٱلْمَانِع]]
-- [[92 - Ad-Darr ٱلضَّارّ]]
 
 ---
 

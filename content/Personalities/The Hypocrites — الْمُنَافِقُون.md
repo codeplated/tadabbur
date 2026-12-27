@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/nifaq|Nifaq]] · [[tags/jahannam|Jahannam]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/battle_uhud|Battle of Uhud]] · [[tags/battle_ahzab|Battle of the Trench]] · [[tags/expedition_tabuk|Expedition of Tabuk]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+- [[Abu Bakr As-Siddiq — أَبُو بَكْر|Abu Bakr As-Siddiq أَبُو بَكْر]] <span class="count">6 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -45,13 +53,6 @@ The hypocrites of Madinah who outwardly professed Islam while concealing disbeli
 3. The signs of nifaq: lying, breaking promises, betrayal of trust (Hadith)
 4. The lowest level of Hell reserved for them — a serious warning
 5. Community threat from within is more dangerous than open enemies
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
-- [[Abu Bakr As-Siddiq — أَبُو بَكْر]]
 
 ---
 

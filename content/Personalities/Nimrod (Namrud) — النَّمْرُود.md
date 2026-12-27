@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/oppression|Oppression]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]] · [[tags/leadership|Leadership & Authority]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Azar (Father of Ibrahim) — آزَر|Azar (Father of Ibrahim) آزَر]] <span class="count">17 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -44,13 +52,6 @@ The king of the time of Ibrahim who claimed to be a god. The Quran records his d
 2. Ibrahim's logical argument silenced the most powerful king
 3. Allah uses the smallest means to destroy the greatest tyrants
 4. Claiming divinity is the ultimate arrogance — and always falls
-
----
-
-## Connected Personalities
-
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Azar (Father of Ibrahim) — آزَر]]
 
 ---
 

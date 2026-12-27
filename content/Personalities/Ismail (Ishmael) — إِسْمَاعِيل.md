@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_ismail|Prophet Ismail]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/prophethood|Prophethood]] · [[tags/trial_test|Trials & Tests]] · [[tags/sabr|Sabr]] · [[tags/kaaba|Kaaba & Qiblah]] · [[tags/amanah|Amanah & Promises]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Hajar (Hagar) — هَاجَر|Hajar (Hagar) هَاجَر]] <span class="count">2 <span class="unit">ayaat</span></span>
+- [[Ishaq (Isaac) — إِسْحَاق|Ishaq (Isaac) إِسْحَاق]] <span class="count">22 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,14 +53,6 @@ Son of Ibrahim and Hajar, left as an infant in the barren valley of Makkah. The 
 2. Sabr (patience) declared before the test even begins
 3. Father and son both submitted — tawakkul is generational
 4. The meaning of Islam — submission — embodied perfectly
-
----
-
-## Connected Personalities
-
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Hajar (Hagar) — هَاجَر]]
-- [[Ishaq (Isaac) — إِسْحَاق]]
 
 ---
 

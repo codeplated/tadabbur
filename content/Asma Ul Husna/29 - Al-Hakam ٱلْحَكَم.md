@@ -24,6 +24,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/adl|Adl]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
+<details class="related-pages">
+<summary>4 related Names</summary>
+
+- [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[82 - Al-Muntaqim ٱلْمُنْتَقِم|Al-Muntaqim ٱلْمُنْتَقِم]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]]
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,15 +51,6 @@ Al-Hakam is the ultimate Judge whose verdicts are perfect, final, and without bi
 ## In Daily Life
 
 When you cannot get justice through earthly courts, Al-Hakam is the final court. When falsely accused, His knowledge of your truth is your ultimate defense.
-
----
-
-## Related Names
-
-- [[30 - Al-Adl ٱلْعَدْل]]
-- [[41 - Al-Hasib ٱلْحَسِيب]]
-- [[82 - Al-Muntaqim ٱلْمُنْتَقِم]]
-- [[87 - Al-Muqsit ٱلْمُقْسِط]]
 
 ---
 

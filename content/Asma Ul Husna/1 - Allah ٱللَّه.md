@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/dhikr|Dhikr & Tasbih]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[67 - Al-Wahid ٱلْوَاحِد|Al-Wahid ٱلْوَاحِد]] <span class="count">22 <span class="unit">times in the Quran</span></span>
+- [[89 - Al-Ghani ٱلْغَنِيّ|Al-Ghani ٱلْغَنِيّ]] <span class="count">18 <span class="unit">times in the Quran</span></span>
+- [[63 - Al-Hayy ٱلْحَيّ|Al-Hayy ٱلْحَيّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[64 - Al-Qayyum ٱلْقَيُّوم|Al-Qayyum ٱلْقَيُّوم]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[68 - Al-Ahad ٱلْأَحَد|Al-Ahad ٱلْأَحَد]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[74 - Al-Awwal ٱلْأَوَّل|Al-Awwal ٱلْأَوَّل]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[75 - Al-Akhir ٱلْآخِر|Al-Akhir ٱلْآخِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[97 - Al-Baqi ٱلْبَاقِي|Al-Baqi ٱلْبَاقِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ The greatest and most comprehensive name of Allah. It is the proper name of God 
 ## In Daily Life
 
 When you say 'Bismillah' before any action, you invoke the complete reality of God. This name reminds you that all power, provision, and mercy flows from one single source.
-
----
-
-## Related Names
-
-- [[63 - Al-Hayy ٱلْحَيّ]]
-- [[64 - Al-Qayyum ٱلْقَيُّوم]]
-- [[67 - Al-Wahid ٱلْوَاحِد]]
-- [[68 - Al-Ahad ٱلْأَحَد]]
-- [[74 - Al-Awwal ٱلْأَوَّل]]
-- [[75 - Al-Akhir ٱلْآخِر]]
-- [[89 - Al-Ghani ٱلْغَنِيّ]]
-- [[97 - Al-Baqi ٱلْبَاقِي]]
 
 ---
 

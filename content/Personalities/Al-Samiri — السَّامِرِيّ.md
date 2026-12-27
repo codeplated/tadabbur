@@ -16,6 +16,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/story_bani_israil|Bani Israil]] · [[tags/story_golden_calf|The Golden Calf]] · [[tags/shirk|Shirk]] · [[tags/trial_test|Trials & Tests]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+- [[Harun (Aaron) — هَارُون|Harun (Aaron) هَارُون]] <span class="count">48 <span class="unit">ayaat</span></span>
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -42,14 +51,6 @@ A man among Bani Israel who, during Musa's absence to receive the Torah, collect
 2. The golden calf — material attraction dressed as spirituality
 3. A specific, crafted lie ('I took dust from the messenger's footstep') — deception always needs a story
 4. Social isolation as punishment — the opposite of community
-
----
-
-## Connected Personalities
-
-- [[Musa (Moses) — مُوسَى]]
-- [[Harun (Aaron) — هَارُون]]
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
 
 ---
 

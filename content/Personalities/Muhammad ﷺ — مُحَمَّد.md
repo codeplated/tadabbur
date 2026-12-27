@@ -18,6 +18,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/prophethood|Prophethood]] · [[tags/revelation|Revelation]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/ihsan|Ihsan]] · [[tags/love_of_allah|Love of Allah]]
 
+<details class="related-pages">
+<summary>4 connected personalities</summary>
+
+- [[Abu Bakr As-Siddiq — أَبُو بَكْر|Abu Bakr As-Siddiq أَبُو بَكْر]] <span class="count">6 <span class="unit">ayaat</span></span>
+- [[Ali ibn Abi Talib — عَلِيّ|Ali ibn Abi Talib عَلِيّ]] <span class="count">5 <span class="unit">ayaat</span></span>
+- [[Aisha bint Abi Bakr — عَائِشَة|Aisha bint Abi Bakr عَائِشَة]] <span class="count">16 <span class="unit">ayaat</span></span>
+- [[Jibreel (Gabriel) — جِبْرِيل|Jibreel (Gabriel) جِبْرِيل]] <span class="count">10 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -46,15 +56,6 @@ The final prophet and messenger of Allah. Born in Makkah, the city of Ibrahim. N
 4. His character (68:4) — the Quran is the description; his life is the commentary
 5. Rahmatan lil-alamin — mercy is the defining mission, not power
 6. Last sermon as a complete ethical charter for humanity
-
----
-
-## Connected Personalities
-
-- [[Abu Bakr As-Siddiq — أَبُو بَكْر]]
-- [[Ali ibn Abi Talib — عَلِيّ]]
-- [[Aisha bint Abi Bakr — عَائِشَة]]
-- [[Jibreel (Gabriel) — جِبْرِيل]]
 
 ---
 

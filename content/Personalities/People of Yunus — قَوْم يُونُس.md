@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_yunus|Prophet Yunus]] · [[tags/tawbah|Tawbah]] · [[tags/iman|Iman]] · [[tags/rahmah|Mercy & Forgiveness]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Yunus (Jonah) — يُونُس|Yunus (Jonah) يُونُس]] <span class="count">18 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -43,12 +50,6 @@ The people of Yunus (Nineveh). When Yunus left them, punishment signs appeared. 
 1. Repentance before punishment fully arrives can still be accepted
 2. The timing of sincerity matters
 3. Collective repentance of an entire city — the greatest example of mass return to faith
-
----
-
-## Connected Personalities
-
-- [[Yunus (Jonah) — يُونُس]]
 
 ---
 

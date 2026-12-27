@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_yusuf|Prophet Yusuf]] · [[tags/family|Family & Kinship]] · [[tags/hasad|Hasad]] · [[tags/amanah|Amanah & Promises]] · [[tags/tawbah|Tawbah]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Yusuf (Joseph) — يُوسُف|Yusuf (Joseph) يُوسُف]] <span class="count">102 <span class="unit">ayaat</span></span>
+- [[Yaqub (Jacob) — يَعْقُوب|Yaqub (Jacob) يَعْقُوب]] <span class="count">46 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Mixed — Erred, Repented, or Complex | مخلوط
@@ -44,13 +52,6 @@ Eleven brothers who were jealous of Yusuf's special place in their father's hear
 2. Sin has consequences that last for years but can be forgiven
 3. The one you wronged may be the one who saves you
 4. Forgiveness is possible for the gravest betrayals
-
----
-
-## Connected Personalities
-
-- [[Yusuf (Joseph) — يُوسُف]]
-- [[Yaqub (Jacob) — يَعْقُوب]]
 
 ---
 

@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_maryam|Maryam]] · [[tags/family|Family & Kinship]] · [[tags/parenting|Parenting & Children]] · [[tags/dua|Dua]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
+- [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
+- [[Zakariyya (Zechariah) — زَكَرِيَّا|Zakariyya (Zechariah) زَكَرِيَّا]] <span class="count">18 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -43,14 +52,6 @@ Father of Maryam, chosen by Allah among the families (3:33). His wife Hannah mad
 1. Dedication of children to Allah's service — Maryam's life of devotion
 2. Allah's plan is better than ours — Hannah wanted a boy; Allah gave the mother of the Messiah
 3. Family lines chosen for divine purpose
-
----
-
-## Connected Personalities
-
-- [[Maryam (Mary) — مَرْيَم]]
-- [[Isa (Jesus) — عِيسَى]]
-- [[Zakariyya (Zechariah) — زَكَرِيَّا]]
 
 ---
 

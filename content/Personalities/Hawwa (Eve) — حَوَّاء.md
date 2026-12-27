@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/women|Women]] · [[tags/human_creation|Creation of Mankind]] · [[tags/marriage|Marriage & Nikah]] · [[tags/family|Family & Kinship]] · [[tags/tawbah|Tawbah]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Adam — آدَم|Adam آدَم]] <span class="count">68 <span class="unit">ayaat</span></span>
+- [[Iblis (Satan) — إِبْلِيس|Iblis (Satan) إِبْلِيس]] <span class="count">71 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -43,13 +51,6 @@ Created as a companion for Adam. Together they lived in Jannah. Iblis deceived t
 1. Accountability in Islam is individual — Quran does not blame Hawwa alone
 2. Partnership in both trial and repentance
 3. The Quran corrects the narrative that woman caused the fall
-
----
-
-## Connected Personalities
-
-- [[Adam — آدَم]]
-- [[Iblis (Satan) — إِبْلِيس]]
 
 ---
 

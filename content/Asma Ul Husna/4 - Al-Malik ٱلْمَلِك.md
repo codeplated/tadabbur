@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/leadership|Leadership & Authority]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">92 <span class="unit">times in the Quran</span></span>
+- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]]
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Malik is the King whose dominion is absolute, unconditional, and eternal. Hum
 ## In Daily Life
 
 When you feel powerless before worldly authorities, Al-Malik reminds you that the ultimate authority rests elsewhere. No decree of any earthly king can override His.
-
----
-
-## Related Names
-
-- [[8 - Al-Muhaymin ٱلْمُهَيْمِن]]
-- [[9 - Al-Aziz ٱلْعَزِيز]]
-- [[10 - Al-Jabbar ٱلْجَبَّار]]
-- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر]]
-- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]]
-- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]]
-- [[91 - Al-Mani' ٱلْمَانِع]]
-- [[92 - Ad-Darr ٱلضَّارّ]]
 
 ---
 

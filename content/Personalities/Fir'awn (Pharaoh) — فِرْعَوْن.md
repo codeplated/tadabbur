@@ -18,6 +18,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/story_firawn|Fir'awn (Pharaoh)]] · [[tags/oppression|Oppression]] · [[tags/kibr|Arrogance & Humility]] · [[tags/shirk|Shirk]] · [[tags/leadership|Leadership & Authority]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>6 connected personalities</summary>
+
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+- [[Harun (Aaron) — هَارُون|Harun (Aaron) هَارُون]] <span class="count">48 <span class="unit">ayaat</span></span>
+- [[Haman — هَامَان|Haman هَامَان]] <span class="count">7 <span class="unit">ayaat</span></span>
+- [[Qarun (Korah) — قَارُون|Qarun (Korah) قَارُون]] <span class="count">10 <span class="unit">ayaat</span></span>
+- [[Wife of Fir'awn (Asiya) — امرأة فرعون|Wife of Fir'awn (Asiya) امرأة فرعون]] <span class="count">2 <span class="unit">ayaat</span></span>
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -45,17 +57,6 @@ The ultimate symbol of tyranny in the Quran. Claimed to be the highest lord ('An
 3. Allah preserves some bodies as signs — Fir'awn's mummified body is a lesson
 4. Power and wealth are not signs of Allah's approval
 5. The system of Fir'awn (claiming divine authority over people) is a recurring danger
-
----
-
-## Connected Personalities
-
-- [[Musa (Moses) — مُوسَى]]
-- [[Harun (Aaron) — هَارُون]]
-- [[Haman — هَامَان]]
-- [[Qarun (Korah) — قَارُون]]
-- [[Wife of Fir'awn (Asiya) — امرأة فرعون]]
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
 
 ---
 

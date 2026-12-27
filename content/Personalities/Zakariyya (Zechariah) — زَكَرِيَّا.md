@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_zakariya|Prophet Zakariya]] · [[tags/prophethood|Prophethood]] · [[tags/dua|Dua]] · [[tags/hope_raja|Hope & Raja]] · [[tags/miracles|Miracles]] · [[tags/family|Family & Kinship]] · [[tags/story_maryam|Maryam]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Yahya (John the Baptist) — يَحْيَى|Yahya (John the Baptist) يَحْيَى]] <span class="count">8 <span class="unit">ayaat</span></span>
+- [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
+- [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,14 +54,6 @@ Prophet and guardian of Maryam in the temple. When he saw miraculous provision a
 3. Never losing hope despite old age, barren wife, and apparent impossibility
 4. Signs of faith: asking for a sign not from doubt but from wanting to increase in certainty
 5. Witnessing a miracle (Maryam's food) often unlocks the courage to ask for your own miracle
-
----
-
-## Connected Personalities
-
-- [[Yahya (John the Baptist) — يَحْيَى]]
-- [[Maryam (Mary) — مَرْيَم]]
-- [[Isa (Jesus) — عِيسَى]]
 
 ---
 

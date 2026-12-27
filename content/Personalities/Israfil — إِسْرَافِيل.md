@@ -44,12 +44,6 @@ Not named in the Quran but extensively referenced as the blower of the Sur (trum
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 None of these ayaat names Israfil in the Arabic.

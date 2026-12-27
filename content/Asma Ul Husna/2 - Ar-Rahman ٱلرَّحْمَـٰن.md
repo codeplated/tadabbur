@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/hope_raja|Hope & Raja]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times in the Quran</span></span>
+- [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times in the Quran</span></span>
+- [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[80 - Al-Barr ٱلْبَرّ|Al-Barr ٱلْبَرّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Ar-Rahman describes Allah's vast, all-encompassing mercy that extends to every s
 ## In Daily Life
 
 Every morning you wake up is Ar-Rahman in action. Every breath, every heartbeat is unearned mercy. When you feel unworthy of God's attention, remember — Ar-Rahman's mercy does not require your worthiness.
-
----
-
-## Related Names
-
-- [[3 - Ar-Rahim ٱلرَّحِيم]]
-- [[15 - Al-Ghaffar ٱلْغَفَّار]]
-- [[33 - Al-Halim ٱلْحَلِيم]]
-- [[35 - Al-Ghafur ٱلْغَفُور]]
-- [[80 - Al-Barr ٱلْبَرّ]]
-- [[81 - At-Tawwab ٱلتَّوَّاب]]
-- [[83 - Al-Afuww ٱلْعَفُوّ]]
-- [[84 - Ar-Ra'uf ٱلرَّءُوف]]
 
 ---
 

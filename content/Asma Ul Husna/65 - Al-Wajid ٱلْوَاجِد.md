@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rizq|Rizq]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/hope_raja|Hope & Raja]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times in the Quran</span></span>
+- [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Wajid finds and perceives all things — nothing is hidden, nothing eludes Hi
 ## In Daily Life
 
 What you think is lost or inaccessible is found by Al-Wajid. When you cannot find a way or a resource, Al-Wajid has it in inexhaustible abundance.
-
----
-
-## Related Names
-
-- [[46 - Al-Wasi' ٱلْوَاسِع]]
-- [[47 - Al-Hakim ٱلْحَكِيم]]
-- [[51 - Ash-Shahid ٱلشَّهِيد]]
-- [[58 - Al-Muhsi ٱلْمُحْصِي]]
-- [[76 - Al-Zahir ٱلظَّاهِر]]
-- [[77 - Al-Batin ٱلْبَاطِن]]
-- [[94 - An-Nur ٱلنُّور]]
-- [[95 - Al-Hadi ٱلْهَادِي]]
 
 ---
 

@@ -48,12 +48,6 @@ A wise man mentioned in the Quran who was given wisdom by Allah (31:12). Not con
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 2 ayaat: the Arabic names Luqman. **Not named** in 6 ayaat: the ayah is about Luqman, but the name is not in the Arabic (the English sometimes adds it).

@@ -16,6 +16,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_salih|Prophet Salih]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[People of Thamud — قَوْم ثَمُود|People of Thamud قَوْم ثَمُود]] <span class="count">82 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -42,12 +49,6 @@ Sent to Thamud, a people who carved homes in mountains. Given the miracle of the
 2. Signs from Allah are not to be challenged or dismissed
 3. Peer pressure in sin — only one person hamstrung the camel but all bore responsibility (91:12)
 4. Three days warning — Allah gives time even after transgression
-
----
-
-## Connected Personalities
-
-- [[People of Thamud — قَوْم ثَمُود]]
 
 ---
 

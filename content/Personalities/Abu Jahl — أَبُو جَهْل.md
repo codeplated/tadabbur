@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/oppression|Oppression]] · [[tags/kufr|Kufr]] · [[tags/kibr|Arrogance & Humility]] · [[tags/battle_badr|Battle of Badr]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,12 +50,6 @@ One of the chieftains of Quraysh and the most vicious persecutor of the Prophet 
 1. Preventing people from worship is specifically condemned
 2. The Quran's prophecy about his forelock was literally fulfilled at Badr
 3. Despite great social power and intellect, he chose destruction
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
 
 ---
 

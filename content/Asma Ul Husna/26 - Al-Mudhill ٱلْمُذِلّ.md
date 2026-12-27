@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/kibr|Arrogance & Humility]] · [[tags/oppression|Oppression]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]]
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Mudhill humiliates and abases whomever He wills — particularly those who so
 ## In Daily Life
 
 When you fear humiliation for standing on principle, Al-Mudhill's judgment supersedes all human verdicts. The honor or shame that comes from Him is what lasts.
-
----
-
-## Related Names
-
-- [[21 - Al-Qabid ٱلْقَابِض]]
-- [[23 - Al-Khafid ٱلْخَافِض]]
-- [[24 - Ar-Rafi' ٱلرَّافِع]]
-- [[25 - Al-Mu'izz ٱلْمُعِزّ]]
-- [[34 - Al-Azim ٱلْعَظِيم]]
-- [[37 - Al-Ali ٱلْعَلِيّ]]
-- [[38 - Al-Kabir ٱلْكَبِير]]
-- [[39 - Al-Hafiz ٱلْحَفِيظ]]
 
 ---
 

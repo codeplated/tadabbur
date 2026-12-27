@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rizq|Rizq]] · [[tags/qadr|Qadr]] · [[tags/trial_test|Trials & Tests]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">92 <span class="unit">times in the Quran</span></span>
+- [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]]
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Qabid withholds, constrains, and constricts — rizq, souls at death, the hea
 ## In Daily Life
 
 When you are in a period of constriction — financially, emotionally, spiritually — Al-Qabid is teaching, pruning, or redirecting. Constriction is not abandonment; it is purposeful.
-
----
-
-## Related Names
-
-- [[9 - Al-Aziz ٱلْعَزِيز]]
-- [[10 - Al-Jabbar ٱلْجَبَّار]]
-- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر]]
-- [[16 - Al-Qahhar ٱلْقَهَّار]]
-- [[23 - Al-Khafid ٱلْخَافِض]]
-- [[24 - Ar-Rafi' ٱلرَّافِع]]
-- [[25 - Al-Mu'izz ٱلْمُعِزّ]]
-- [[26 - Al-Mudhill ٱلْمُذِلّ]]
 
 ---
 

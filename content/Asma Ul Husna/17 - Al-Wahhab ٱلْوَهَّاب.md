@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/dua|Dua]] · [[tags/rizq|Rizq]] · [[tags/shukr|Shukr]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]]
+- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Wahhab gives freely, abundantly, and without any expectation of return. Unlik
 ## In Daily Life
 
 When you feel you have nothing to offer Allah in exchange for what you need, Al-Wahhab gives without requiring exchange. Your emptiness is not a barrier to His generosity.
-
----
-
-## Related Names
-
-- [[18 - Ar-Razzaq ٱلرَّزَّاق]]
-- [[19 - Al-Fattah ٱلْفَتَّاح]]
-- [[22 - Al-Basit ٱلْبَاسِط]]
-- [[40 - Al-Muqit ٱلْمُقِيت]]
-- [[43 - Al-Karim ٱلْكَرِيم]]
-- [[45 - Al-Mujib ٱلْمُجِيب]]
-- [[90 - Al-Mughni ٱلْمُغْنِي]]
-- [[93 - An-Nafi' ٱلنَّافِع]]
 
 ---
 

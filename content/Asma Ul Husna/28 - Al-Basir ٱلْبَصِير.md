@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/taqwa|Taqwa]] · [[tags/ihsan|Ihsan]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Basir sees all things simultaneously. His sight penetrates darkness, sealed r
 ## In Daily Life
 
 Every good deed done in private, every sacrifice no one saw, every hurt endured alone — Al-Basir witnessed it all. Nothing done for His sake goes unobserved.
-
----
-
-## Related Names
-
-- [[20 - Al-Alim ٱلْعَلِيم]]
-- [[27 - As-Sami' ٱلسَّمِيع]]
-- [[31 - Al-Latif ٱللَّطِيف]]
-- [[32 - Al-Khabir ٱلْخَبِير]]
-- [[44 - Ar-Raqib ٱلرَّقِيب]]
-- [[46 - Al-Wasi' ٱلْوَاسِع]]
-- [[95 - Al-Hadi ٱلْهَادِي]]
-- [[99 - Ar-Rashid ٱلرَّشِيد]]
 
 ---
 

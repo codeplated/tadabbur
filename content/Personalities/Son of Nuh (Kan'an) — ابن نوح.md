@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_nuh|Prophet Nuh]] · [[tags/family|Family & Kinship]] · [[tags/kufr|Kufr]] · [[tags/kibr|Arrogance & Humility]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Nuh (Noah) — نُوح|Nuh (Noah) نُوح]] <span class="count">131 <span class="unit">ayaat</span></span>
+- [[Wife of Nuh — امرأة نوح|Wife of Nuh امرأة نوح]] <span class="count">2 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -44,13 +52,6 @@ When the flood came and Nuh called his son to board the ark, the son refused —
 2. Family in Islam is defined by faith, not blood
 3. A prophet's love for his child cannot override divine decree
 4. Arrogance in crisis — the mountain vs the ark — is fatal
-
----
-
-## Connected Personalities
-
-- [[Nuh (Noah) — نُوح]]
-- [[Wife of Nuh — امرأة نوح]]
 
 ---
 

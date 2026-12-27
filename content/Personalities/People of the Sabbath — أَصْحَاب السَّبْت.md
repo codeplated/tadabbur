@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_bani_israil|Bani Israil]] · [[tags/story_ashab_al_sabt|People of the Sabbath]] · [[tags/trial_test|Trials & Tests]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -44,12 +51,6 @@ A community by the sea who were forbidden from fishing on the Sabbath (Saturday)
 2. Tests come in the form of abundant temptation at exactly the forbidden time
 3. Deterrent punishment: visible transformation as a sign for others
 4. Community responsibility — the righteous who warned were saved
-
----
-
-## Connected Personalities
-
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
 
 ---
 

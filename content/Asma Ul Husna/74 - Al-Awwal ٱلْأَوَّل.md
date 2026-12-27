@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/time|Time]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[1 - Allah ٱللَّه|Allah ٱللَّه]] <span class="count">2,699 <span class="unit">times in the Quran</span></span>
+- [[67 - Al-Wahid ٱلْوَاحِد|Al-Wahid ٱلْوَاحِد]] <span class="count">22 <span class="unit">times in the Quran</span></span>
+- [[89 - Al-Ghani ٱلْغَنِيّ|Al-Ghani ٱلْغَنِيّ]] <span class="count">18 <span class="unit">times in the Quran</span></span>
+- [[64 - Al-Qayyum ٱلْقَيُّوم|Al-Qayyum ٱلْقَيُّوم]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[68 - Al-Ahad ٱلْأَحَد|Al-Ahad ٱلْأَحَد]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[69 - As-Samad ٱلصَّمَد|As-Samad ٱلصَّمَد]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[75 - Al-Akhir ٱلْآخِر|Al-Akhir ٱلْآخِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[97 - Al-Baqi ٱلْبَاقِي|Al-Baqi ٱلْبَاقِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Awwal is the First — before Whom there is nothing. He has no beginning; He 
 ## In Daily Life
 
 Before every relationship, every possession, every opportunity — Al-Awwal was there. Everything came after Him and through Him. Start every endeavor by acknowledging Al-Awwal.
-
----
-
-## Related Names
-
-- [[1 - Allah ٱللَّه]]
-- [[64 - Al-Qayyum ٱلْقَيُّوم]]
-- [[67 - Al-Wahid ٱلْوَاحِد]]
-- [[68 - Al-Ahad ٱلْأَحَد]]
-- [[69 - As-Samad ٱلصَّمَد]]
-- [[75 - Al-Akhir ٱلْآخِر]]
-- [[89 - Al-Ghani ٱلْغَنِيّ]]
-- [[97 - Al-Baqi ٱلْبَاقِي]]
 
 ---
 

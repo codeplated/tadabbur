@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/tawakkul|Tawakkul]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">92 <span class="unit">times in the Quran</span></span>
+- [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Mani' withholds what He wills and prevents what He wills. The Hadith: 'What Y
 ## In Daily Life
 
 What did not come to you — the job, the relationship, the thing you wanted — Al-Mani' withheld it. This may be the greatest mercy. Trust the withholding as much as the giving.
-
----
-
-## Related Names
-
-- [[4 - Al-Malik ٱلْمَلِك]]
-- [[8 - Al-Muhaymin ٱلْمُهَيْمِن]]
-- [[9 - Al-Aziz ٱلْعَزِيز]]
-- [[78 - Al-Wali ٱلْوَالِي]]
-- [[79 - Al-Muta'ali ٱلْمُتَعَالِي]]
-- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]]
-- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]]
-- [[92 - Ad-Darr ٱلضَّارّ]]
 
 ---
 

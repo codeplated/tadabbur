@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/kibr|Arrogance & Humility]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">92 <span class="unit">times in the Quran</span></span>
+- [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]]
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Mutakabbir is the One whose greatness is absolute — He alone has the right 
 ## In Daily Life
 
 Whenever arrogance rises in you — about achievements, looks, status, or knowledge — Al-Mutakabbir is the reminder that true greatness belongs to One alone.
-
----
-
-## Related Names
-
-- [[4 - Al-Malik ٱلْمَلِك]]
-- [[8 - Al-Muhaymin ٱلْمُهَيْمِن]]
-- [[9 - Al-Aziz ٱلْعَزِيز]]
-- [[10 - Al-Jabbar ٱلْجَبَّار]]
-- [[16 - Al-Qahhar ٱلْقَهَّار]]
-- [[21 - Al-Qabid ٱلْقَابِض]]
-- [[23 - Al-Khafid ٱلْخَافِض]]
-- [[24 - Ar-Rafi' ٱلرَّافِع]]
 
 ---
 

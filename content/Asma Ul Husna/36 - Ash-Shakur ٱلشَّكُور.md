@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/shukr|Shukr]] · [[tags/hope_raja|Hope & Raja]] · [[tags/ihsan|Ihsan]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times in the Quran</span></span>
+- [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times in the Quran</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[80 - Al-Barr ٱلْبَرّ|Al-Barr ٱلْبَرّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Ash-Shakur appreciates even the smallest good deeds and rewards them far beyond 
 ## In Daily Life
 
 When you feel your good deeds are too small to matter, Ash-Shakur notices every single one. The cup of water given to a thirsty dog entered someone into Jannah. Nothing is too small.
-
----
-
-## Related Names
-
-- [[3 - Ar-Rahim ٱلرَّحِيم]]
-- [[15 - Al-Ghaffar ٱلْغَفَّار]]
-- [[33 - Al-Halim ٱلْحَلِيم]]
-- [[35 - Al-Ghafur ٱلْغَفُور]]
-- [[48 - Al-Wadud ٱلْوَدُود]]
-- [[56 - Al-Wali ٱلْوَلِيّ]]
-- [[80 - Al-Barr ٱلْبَرّ]]
-- [[81 - At-Tawwab ٱلتَّوَّاب]]
 
 ---
 

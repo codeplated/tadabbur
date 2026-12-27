@@ -24,6 +24,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/death_reminder|Death & the Grave]] · [[tags/qadr|Qadr]]
 
+<details class="related-pages">
+<summary>3 related Names</summary>
+
+- [[50 - Al-Ba'ith ٱلْبَاعِث|Al-Ba'ith ٱلْبَاعِث]]
+- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]]
+- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,14 +50,6 @@ Al-Mumit causes death at the appointed time, without fail. No one dies before th
 ## In Daily Life
 
 Knowing Al-Mumit controls death completely liberates you from cowardice. You will not die one moment before your appointed time — so act with courage, stand for truth.
-
----
-
-## Related Names
-
-- [[50 - Al-Ba'ith ٱلْبَاعِث]]
-- [[88 - Al-Jami' ٱلْجَامِع]]
-- [[98 - Al-Warith ٱلْوَارِث]]
 
 ---
 

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/taqwa|Taqwa]] · [[tags/ikhlas|Ikhlas]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
+- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times in the Quran</span></span>
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times in the Quran</span></span>
+- [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
+- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Khabir has expert, penetrating knowledge of all things — not just surface a
 ## In Daily Life
 
 You cannot hide your true intentions from Al-Khabir. But also: He knows the true purity of your intentions even when others judge you by appearances.
-
----
-
-## Related Names
-
-- [[20 - Al-Alim ٱلْعَلِيم]]
-- [[27 - As-Sami' ٱلسَّمِيع]]
-- [[28 - Al-Basir ٱلْبَصِير]]
-- [[31 - Al-Latif ٱللَّطِيف]]
-- [[44 - Ar-Raqib ٱلرَّقِيب]]
-- [[46 - Al-Wasi' ٱلْوَاسِع]]
-- [[47 - Al-Hakim ٱلْحَكِيم]]
-- [[51 - Ash-Shahid ٱلشَّهِيد]]
 
 ---
 

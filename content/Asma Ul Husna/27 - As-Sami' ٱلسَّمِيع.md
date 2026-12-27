@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/dua|Dua]] · [[tags/speech_ethics|Ethics of Speech]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
+- [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times in the Quran</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ As-Sami' hears every sound simultaneously — every voice, every whisper, every 
 ## In Daily Life
 
 When you pray in the middle of the night and feel no one can hear you — As-Sami' is listening to every word, every sob, every plea. You are never speaking into silence.
-
----
-
-## Related Names
-
-- [[20 - Al-Alim ٱلْعَلِيم]]
-- [[28 - Al-Basir ٱلْبَصِير]]
-- [[31 - Al-Latif ٱللَّطِيف]]
-- [[32 - Al-Khabir ٱلْخَبِير]]
-- [[44 - Ar-Raqib ٱلرَّقِيب]]
-- [[94 - An-Nur ٱلنُّور]]
-- [[95 - Al-Hadi ٱلْهَادِي]]
-- [[99 - Ar-Rashid ٱلرَّشِيد]]
 
 ---
 

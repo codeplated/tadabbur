@@ -18,6 +18,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_harun|Prophet Harun]] · [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]] · [[tags/family|Family & Kinship]] · [[tags/leadership|Leadership & Authority]] · [[tags/story_bani_israil|Bani Israil]]
 
+<details class="related-pages">
+<summary>4 connected personalities</summary>
+
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+- [[Al-Samiri — السَّامِرِيّ|Al-Samiri السَّامِرِيّ]] <span class="count">30 <span class="unit">ayaat</span></span>
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+- [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,15 +54,6 @@ Brother of Musa, given as a helper/prophet to assist in the mission to Pharaoh. 
 2. The tension between preventing evil and maintaining community unity
 3. Supporting a greater mission is itself a form of nobility
 4. Family prophetic pairs — Musa and Harun, a model of partnership
-
----
-
-## Connected Personalities
-
-- [[Musa (Moses) — مُوسَى]]
-- [[Al-Samiri — السَّامِرِيّ]]
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
-- [[Fir'awn (Pharaoh) — فِرْعَوْن]]
 
 ---
 

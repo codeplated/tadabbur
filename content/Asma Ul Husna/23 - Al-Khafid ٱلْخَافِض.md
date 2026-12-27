@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/kibr|Arrogance & Humility]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Khafid lowers and abases whomever He wills — the arrogant, the oppressor, t
 ## In Daily Life
 
 When you see the arrogant thriving and the humble struggling, Al-Khafid reminds that all positions are temporary and divinely managed.
-
----
-
-## Related Names
-
-- [[10 - Al-Jabbar ٱلْجَبَّار]]
-- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر]]
-- [[16 - Al-Qahhar ٱلْقَهَّار]]
-- [[21 - Al-Qabid ٱلْقَابِض]]
-- [[24 - Ar-Rafi' ٱلرَّافِع]]
-- [[25 - Al-Mu'izz ٱلْمُعِزّ]]
-- [[26 - Al-Mudhill ٱلْمُذِلّ]]
-- [[34 - Al-Azim ٱلْعَظِيم]]
 
 ---
 

@@ -24,6 +24,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/adl|Adl]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/oppression|Oppression]]
 
+<details class="related-pages">
+<summary>4 related Names</summary>
+
+- [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[82 - Al-Muntaqim ٱلْمُنْتَقِم|Al-Muntaqim ٱلْمُنْتَقِم]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,15 +51,6 @@ Al-Adl is perfectly, absolutely just. His justice is not approximate, not biased
 ## In Daily Life
 
 When you witness injustice and feel despair, Al-Adl guarantees the books will be balanced. Every account is being kept. No injustice is the final word.
-
----
-
-## Related Names
-
-- [[29 - Al-Hakam ٱلْحَكَم]]
-- [[41 - Al-Hasib ٱلْحَسِيب]]
-- [[82 - Al-Muntaqim ٱلْمُنْتَقِم]]
-- [[87 - Al-Muqsit ٱلْمُقْسِط]]
 
 ---
 

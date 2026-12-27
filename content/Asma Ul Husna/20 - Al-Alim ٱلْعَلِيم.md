@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/qadr|Qadr]] · [[tags/taqwa|Taqwa]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times in the Quran</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
+- [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Alim's knowledge is absolute, complete, and eternal — encompassing everythi
 ## In Daily Life
 
 When you feel misunderstood by everyone — when no one knows the full story of your struggle — Al-Alim knows every detail, every context, every intention. You are fully known.
-
----
-
-## Related Names
-
-- [[27 - As-Sami' ٱلسَّمِيع]]
-- [[28 - Al-Basir ٱلْبَصِير]]
-- [[31 - Al-Latif ٱللَّطِيف]]
-- [[32 - Al-Khabir ٱلْخَبِير]]
-- [[77 - Al-Batin ٱلْبَاطِن]]
-- [[94 - An-Nur ٱلنُّور]]
-- [[95 - Al-Hadi ٱلْهَادِي]]
-- [[99 - Ar-Rashid ٱلرَّشِيد]]
 
 ---
 

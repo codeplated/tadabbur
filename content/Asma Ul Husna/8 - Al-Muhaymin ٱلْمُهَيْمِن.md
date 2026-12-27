@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/taqwa|Taqwa]] · [[tags/ikhlas|Ikhlas]] · [[tags/revelation|Revelation]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">92 <span class="unit">times in the Quran</span></span>
+- [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]]
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Muhaymin watches over all things, protects them, and is fully aware of every 
 ## In Daily Life
 
 Every good deed done in private, every sacrifice no one saw — Al-Muhaymin witnessed it all. When you worry your good deeds go unnoticed, He has witnessed every one of them.
-
----
-
-## Related Names
-
-- [[4 - Al-Malik ٱلْمَلِك]]
-- [[9 - Al-Aziz ٱلْعَزِيز]]
-- [[10 - Al-Jabbar ٱلْجَبَّار]]
-- [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر]]
-- [[16 - Al-Qahhar ٱلْقَهَّار]]
-- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]]
-- [[91 - Al-Mani' ٱلْمَانِع]]
-- [[92 - Ad-Darr ٱلضَّارّ]]
 
 ---
 

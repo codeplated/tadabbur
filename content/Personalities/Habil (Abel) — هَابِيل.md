@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/taqwa|Taqwa]] · [[tags/hilm|Hilm & Afw]] · [[tags/criminal_law|Crime & Punishment]] · [[tags/family|Family & Kinship]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Adam — آدَم|Adam آدَم]] <span class="count">68 <span class="unit">ayaat</span></span>
+- [[Qabil (Cain) — قَابِيل|Qabil (Cain) قَابِيل]] <span class="count">6 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,13 +52,6 @@ Son of Adam whose sacrifice was accepted by Allah while his brother Qabil's was 
 2. The first murder in human history — and its eternal condemnation (5:32)
 3. Acceptance or rejection of deeds is from Allah — not human approval
 4. Killing one innocent is like killing all of humanity (5:32)
-
----
-
-## Connected Personalities
-
-- [[Adam — آدَم]]
-- [[Qabil (Cain) — قَابِيل]]
 
 ---
 

@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_isa|Prophet Isa]] · [[tags/dawah|Da'wah]] · [[tags/iman|Iman]] · [[tags/miracles|Miracles]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
+- [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -43,13 +51,6 @@ The chosen companions of Isa who believed in him and supported his mission. When
 1. Responding to the call with 'We are the helpers of Allah' — the model response
 2. Asking for a sign to strengthen certainty is acceptable
 3. After a clear sign, rejection is the gravest disbelief
-
----
-
-## Connected Personalities
-
-- [[Isa (Jesus) — عِيسَى]]
-- [[Maryam (Mary) — مَرْيَم]]
 
 ---
 

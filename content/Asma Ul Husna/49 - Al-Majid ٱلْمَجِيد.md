@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/ihsan|Ihsan]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[53 - Al-Wakil ٱلْوَكِيل|Al-Wakil ٱلْوَكِيل]] <span class="count">14 <span class="unit">times in the Quran</span></span>
+- [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Majid combines glory, honor, and nobility of character — magnificence that 
 ## In Daily Life
 
 Al-Majid's glory is the ultimate standard of nobility. The closer you draw to Him, the more His nobility reflects in your character.
-
----
-
-## Related Names
-
-- [[37 - Al-Ali ٱلْعَلِيّ]]
-- [[38 - Al-Kabir ٱلْكَبِير]]
-- [[39 - Al-Hafiz ٱلْحَفِيظ]]
-- [[42 - Al-Jalil ٱلْجَلِيل]]
-- [[52 - Al-Haqq ٱلْحَقّ]]
-- [[53 - Al-Wakil ٱلْوَكِيل]]
-- [[54 - Al-Qawi ٱلْقَوِيّ]]
-- [[55 - Al-Matin ٱلْمَتِين]]
 
 ---
 

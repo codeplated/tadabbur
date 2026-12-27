@@ -44,12 +44,6 @@ Mentioned alongside Ismail and Idris as patient and righteous. His identity is d
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 2 ayaat: the Arabic names Dhul-Kifl. **Not named** in 1 ayah: the ayah is about Dhul-Kifl, but the name is not in the Arabic (the English sometimes adds it).

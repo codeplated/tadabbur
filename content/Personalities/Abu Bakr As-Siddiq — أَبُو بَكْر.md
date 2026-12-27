@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/sahabah|Sahabah]] · [[tags/hijrah|Hijrah]] · [[tags/sidq|Sidq]] · [[tags/tawakkul|Tawakkul]] · [[tags/wealth|Wealth & Spending]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+- [[Aisha bint Abi Bakr — عَائِشَة|Aisha bint Abi Bakr عَائِشَة]] <span class="count">16 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -43,13 +51,6 @@ The closest companion of the Prophet ﷺ and his father-in-law. The Quran refere
 1. Companionship in the cause of Allah is itself a blessing referenced in the Quran
 2. Grief in a righteous cause is met with divine reassurance
 3. Giving wealth purely for Allah's pleasure — 92:17-21 is his portrait
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
-- [[Aisha bint Abi Bakr — عَائِشَة]]
 
 ---
 

@@ -16,6 +16,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_hud|Prophet Hud]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[People of Aad — قَوْم عَاد|People of Aad قَوْم عَاد]] <span class="count">68 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -41,12 +48,6 @@ Sent to the people of Aad — a powerful civilization in ancient Arabia known fo
 1. Physical strength and civilization are no protection against divine punishment
 2. Arrogance about power ('who is mightier than us?') is particularly dangerous
 3. The caller's duty is only to convey — results are with Allah
-
----
-
-## Connected Personalities
-
-- [[People of Aad — قَوْم عَاد]]
 
 ---
 

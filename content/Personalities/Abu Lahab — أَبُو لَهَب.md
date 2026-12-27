@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_abu_lahab|Abu Lahab]] · [[tags/kufr|Kufr]] · [[tags/family|Family & Kinship]] · [[tags/wealth|Wealth & Spending]] · [[tags/jahannam|Jahannam]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+- [[Umm Jamil (Wife of Abu Lahab) — أُمّ جَمِيل|Umm Jamil (Wife of Abu Lahab) أُمّ جَمِيل]] <span class="count">5 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -44,13 +52,6 @@ Uncle of the Prophet ﷺ (son of Abd al-Muttalib, making him a blood relative). 
 2. Active opposition to truth brings specific divine condemnation
 3. The Quran's prophecy — Abu Lahab would not believe — was fulfilled, proving the Quran's divine origin
 4. Wealth and children are no protection from divine judgment (111:2)
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
-- [[Umm Jamil (Wife of Abu Lahab) — أُمّ جَمِيل]]
 
 ---
 

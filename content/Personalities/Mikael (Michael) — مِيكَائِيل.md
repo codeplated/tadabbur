@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/angels|Angels]] · [[tags/rizq|Rizq]] · [[tags/nature_signs|Signs in Creation]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Jibreel (Gabriel) — جِبْرِيل|Jibreel (Gabriel) جِبْرِيل]] <span class="count">10 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -41,12 +48,6 @@ Named alongside Jibreel in Surah Al-Baqarah (2:98): 'Whoever is an enemy to Alla
 ## Lessons from the Quran
 
 1. Even the names of the angels are sacred — enmity to them is disbelief
-
----
-
-## Connected Personalities
-
-- [[Jibreel (Gabriel) — جِبْرِيل]]
 
 ---
 

@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/prophets_household|Prophet's Household]] · [[tags/sahabah|Sahabah]] · [[tags/incident_ifk|The Slander (Ifk)]] · [[tags/women|Women]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/speech_ethics|Ethics of Speech]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+- [[Abu Bakr As-Siddiq — أَبُو بَكْر|Abu Bakr As-Siddiq أَبُو بَكْر]] <span class="count">6 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,13 +52,6 @@ Youngest wife of the Prophet ﷺ and daughter of Abu Bakr. The incident of Al-If
 2. Slander (qadhf) is a major sin — the Quran warned severely against it
 3. Women as primary transmitters of knowledge — Aisha taught the entire ummah
 4. Patience in facing false accusation — trusting Allah's eventual clarity
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
-- [[Abu Bakr As-Siddiq — أَبُو بَكْر]]
 
 ---
 

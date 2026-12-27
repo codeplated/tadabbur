@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/story_khidr|Musa and Khidr]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/qadr|Qadr]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/sabr|Sabr]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,12 +52,6 @@ Described as a servant of Allah 'upon whom We had bestowed mercy from Ourselves 
 3. The most learned person (Musa) needed to learn from someone else
 4. Patience in learning requires suspending judgment
 5. Allah's mercy reaches people through means they cannot see or control
-
----
-
-## Connected Personalities
-
-- [[Musa (Moses) — مُوسَى]]
 
 ---
 

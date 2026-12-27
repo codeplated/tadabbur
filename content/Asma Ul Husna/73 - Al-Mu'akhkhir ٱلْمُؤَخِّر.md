@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/time|Time]] · [[tags/tawbah|Tawbah]] · [[tags/sabr|Sabr]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[70 - Al-Qadir ٱلْقَادِر|Al-Qadir ٱلْقَادِر]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]]
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Mu'akhkhir delays what He wills — deferring punishment for the sinner to gi
 ## In Daily Life
 
 The prayer not yet answered, the door not yet opened — Al-Mu'akhkhir is delaying for a reason you may not see yet. The delay is not a denial; it is divine timing.
-
----
-
-## Related Names
-
-- [[66 - Al-Majid ٱلْمَاجِد]]
-- [[70 - Al-Qadir ٱلْقَادِر]]
-- [[71 - Al-Muqtadir ٱلْمُقْتَدِر]]
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم]]
-- [[78 - Al-Wali ٱلْوَالِي]]
-- [[79 - Al-Muta'ali ٱلْمُتَعَالِي]]
-- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]]
-- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]]
 
 ---
 

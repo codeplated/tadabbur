@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/rizq|Rizq]] · [[tags/knowledge|Knowledge & Wisdom]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times in the Quran</span></span>
+- [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times in the Quran</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
+- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]]
+- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Wasi' is vast and all-encompassing — His knowledge, mercy, provision, and f
 ## In Daily Life
 
 When your problem seems too vast for any solution, Al-Wasi' is vaster still. When your sin seems too large to forgive, Al-Wasi's mercy is larger.
-
----
-
-## Related Names
-
-- [[28 - Al-Basir ٱلْبَصِير]]
-- [[31 - Al-Latif ٱللَّطِيف]]
-- [[32 - Al-Khabir ٱلْخَبِير]]
-- [[44 - Ar-Raqib ٱلرَّقِيب]]
-- [[47 - Al-Hakim ٱلْحَكِيم]]
-- [[51 - Ash-Shahid ٱلشَّهِيد]]
-- [[58 - Al-Muhsi ٱلْمُحْصِي]]
-- [[65 - Al-Wajid ٱلْوَاجِد]]
 
 ---
 

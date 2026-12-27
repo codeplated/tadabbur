@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_sulayman|Prophet Sulayman]] · [[tags/prophethood|Prophethood]] · [[tags/leadership|Leadership & Authority]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/shukr|Shukr]] · [[tags/jinn|Jinn]] · [[tags/animals|Animals]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Dawud (David) — دَاوُود|Dawud (David) دَاوُود]] <span class="count">25 <span class="unit">ayaat</span></span>
+- [[Bilqis (Queen of Sheba) — بِلْقِيس|Bilqis (Queen of Sheba) بِلْقِيس]] <span class="count">25 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,13 +53,6 @@ Son of Dawud, given an unrivalled kingdom (38:35) — command over wind, jinn, b
 3. Asking Allah for an unrivalled gift and being granted it — the boldness of dua
 4. Jinn can work — and those who misattributed magic to Sulayman were the disbelievers
 5. The power to understand all creatures — listening to the smallest
-
----
-
-## Connected Personalities
-
-- [[Dawud (David) — دَاوُود]]
-- [[Bilqis (Queen of Sheba) — بِلْقِيس]]
 
 ---
 

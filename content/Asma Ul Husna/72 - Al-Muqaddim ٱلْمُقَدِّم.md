@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/time|Time]] · [[tags/tawakkul|Tawakkul]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[57 - Al-Hamid ٱلْحَمِيد|Al-Hamid ٱلْحَمِيد]] <span class="count">17 <span class="unit">times in the Quran</span></span>
+- [[70 - Al-Qadir ٱلْقَادِر|Al-Qadir ٱلْقَادِر]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]]
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Muqaddim brings forward what He wills — advancing it in time, priority, or 
 ## In Daily Life
 
 The timing of blessings is managed by Al-Muqaddim. What comes early in your life, what opportunity appears at the perfect moment — trust His timing of advancement.
-
----
-
-## Related Names
-
-- [[57 - Al-Hamid ٱلْحَمِيد]]
-- [[66 - Al-Majid ٱلْمَاجِد]]
-- [[70 - Al-Qadir ٱلْقَادِر]]
-- [[71 - Al-Muqtadir ٱلْمُقْتَدِر]]
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر]]
-- [[78 - Al-Wali ٱلْوَالِي]]
-- [[79 - Al-Muta'ali ٱلْمُتَعَالِي]]
-- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]]
 
 ---
 

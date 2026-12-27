@@ -47,12 +47,6 @@ A powerful ruler given dominion across the earth by Allah. He traveled to the we
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 1 ayah: the Arabic names Dhul-Qarnayn. **Not named** in 17 ayaat: the ayah is about Dhul-Qarnayn, but the name is not in the Arabic (the English sometimes adds it).

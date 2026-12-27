@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_lut|Prophet Lut]] · [[tags/haya|Haya]] · [[tags/kufr|Kufr]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Lut (Lot) — لُوط|Lut (Lot) لُوط]] <span class="count">95 <span class="unit">ayaat</span></span>
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,13 +51,6 @@ The people of Sodom and Gomorrah who had normalized homosexual acts as a public 
 1. Normalization of transgression accelerates collective punishment
 2. Transgression against guests is a specific violation of sacred hospitality
 3. Their ruins remain as a visible sign (29:35)
-
----
-
-## Connected Personalities
-
-- [[Lut (Lot) — لُوط]]
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
 
 ---
 

@@ -18,6 +18,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_bani_israil|Bani Israil]] · [[tags/amanah|Amanah & Promises]] · [[tags/prophethood|Prophethood]] · [[tags/shukr|Shukr]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>6 connected personalities</summary>
+
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+- [[Harun (Aaron) — هَارُون|Harun (Aaron) هَارُون]] <span class="count">48 <span class="unit">ayaat</span></span>
+- [[Dawud (David) — دَاوُود|Dawud (David) دَاوُود]] <span class="count">25 <span class="unit">ayaat</span></span>
+- [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
+- [[Yaqub (Jacob) — يَعْقُوب|Yaqub (Jacob) يَعْقُوب]] <span class="count">46 <span class="unit">ayaat</span></span>
+- [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Mixed — Erred, Repented, or Complex | مخلوط
@@ -45,17 +57,6 @@ The descendants of Yaqub (Israel), given immense blessings: prophets, scripture,
 3. Killing prophets is the ultimate betrayal of divine trust
 4. Covenant-breaking has generational consequences
 5. Ingratitude after miracles is particularly condemned
-
----
-
-## Connected Personalities
-
-- [[Musa (Moses) — مُوسَى]]
-- [[Harun (Aaron) — هَارُون]]
-- [[Dawud (David) — دَاوُود]]
-- [[Isa (Jesus) — عِيسَى]]
-- [[Yaqub (Jacob) — يَعْقُوب]]
-- [[Fir'awn (Pharaoh) — فِرْعَوْن]]
 
 ---
 

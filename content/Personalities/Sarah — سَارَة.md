@@ -16,6 +16,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/women|Women]] · [[tags/family|Family & Kinship]] · [[tags/miracles|Miracles]] · [[tags/glad_tidings|Glad Tidings]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Ishaq (Isaac) — إِسْحَاق|Ishaq (Isaac) إِسْحَاق]] <span class="count">22 <span class="unit">ayaat</span></span>
+- [[Hajar (Hagar) — هَاجَر|Hajar (Hagar) هَاجَر]] <span class="count">2 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -41,14 +50,6 @@ Wife of Ibrahim and mother of Ishaq. When the angels visited with glad tidings t
 1. Human reaction to the miraculous — initial disbelief quickly corrected by faith
 2. Allah's power is not limited by natural laws
 3. Both Hajar and Sarah were honored wives of Ibrahim with different, equally valid roles
-
----
-
-## Connected Personalities
-
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Ishaq (Isaac) — إِسْحَاق]]
-- [[Hajar (Hagar) — هَاجَر]]
 
 ---
 

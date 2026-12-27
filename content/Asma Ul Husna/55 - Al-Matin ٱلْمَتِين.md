@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rizq|Rizq]] · [[tags/tawakkul|Tawakkul]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[57 - Al-Hamid ٱلْحَمِيد|Al-Hamid ٱلْحَمِيد]] <span class="count">17 <span class="unit">times in the Quran</span></span>
+- [[53 - Al-Wakil ٱلْوَكِيل|Al-Wakil ٱلْوَكِيل]] <span class="count">14 <span class="unit">times in the Quran</span></span>
+- [[70 - Al-Qadir ٱلْقَادِر|Al-Qadir ٱلْقَادِر]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Matin is firm and unshakeable — His promises do not waver, His plans are no
 ## In Daily Life
 
 When the world feels unstable — relationships, institutions, economies all shifting — Al-Matin is the unmovable foundation. Build your life on Him.
-
----
-
-## Related Names
-
-- [[49 - Al-Majid ٱلْمَجِيد]]
-- [[52 - Al-Haqq ٱلْحَقّ]]
-- [[53 - Al-Wakil ٱلْوَكِيل]]
-- [[54 - Al-Qawi ٱلْقَوِيّ]]
-- [[57 - Al-Hamid ٱلْحَمِيد]]
-- [[66 - Al-Majid ٱلْمَاجِد]]
-- [[70 - Al-Qadir ٱلْقَادِر]]
-- [[71 - Al-Muqtadir ٱلْمُقْتَدِر]]
 
 ---
 

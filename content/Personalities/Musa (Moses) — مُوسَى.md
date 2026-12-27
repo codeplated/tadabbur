@@ -18,6 +18,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/prophethood|Prophethood]] · [[tags/oppression|Oppression]] · [[tags/revelation|Revelation]] · [[tags/miracles|Miracles]] · [[tags/sabr|Sabr]] · [[tags/story_bani_israil|Bani Israil]]
 
+<details class="related-pages">
+<summary>6 connected personalities</summary>
+
+- [[Harun (Aaron) — هَارُون|Harun (Aaron) هَارُون]] <span class="count">48 <span class="unit">ayaat</span></span>
+- [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
+- [[Al-Khidr — الْخَضِر|Al-Khidr الْخَضِر]] <span class="count">23 <span class="unit">ayaat</span></span>
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+- [[Shuayb (Jethro) — شُعَيْب|Shuayb (Jethro) شُعَيْب]] <span class="count">41 <span class="unit">ayaat</span></span>
+- [[Al-Samiri — السَّامِرِيّ|Al-Samiri السَّامِرِيّ]] <span class="count">30 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -47,17 +59,6 @@ The most mentioned prophet in the Quran. Born in Egypt during Pharaoh's decree t
 5. Facing the greatest tyrant with only a staff — tawakkul in the face of impossible odds
 6. Even a prophet's people can fall into shirk the moment he turns his back
 7. The Khidr story: sometimes what appears as injustice contains mercy we cannot see
-
----
-
-## Connected Personalities
-
-- [[Harun (Aaron) — هَارُون]]
-- [[Fir'awn (Pharaoh) — فِرْعَوْن]]
-- [[Al-Khidr — الْخَضِر]]
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
-- [[Shuayb (Jethro) — شُعَيْب]]
-- [[Al-Samiri — السَّامِرِيّ]]
 
 ---
 

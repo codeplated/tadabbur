@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_lut|Prophet Lut]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/haya|Haya]] · [[tags/family|Family & Kinship]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Wife of Lut — امرأة لوط|Wife of Lut امرأة لوط]] <span class="count">9 <span class="unit">ayaat</span></span>
+- [[People of Lut — قَوْم لُوط|People of Lut قَوْم لُوط]] <span class="count">90 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,14 +53,6 @@ Nephew of Ibrahim, sent as prophet to the cities known for their sexual transgre
 2. A prophet's loneliness — 'I wish I had strength against you or refuge in a strong support' (11:80)
 3. Leaving a sinful environment when escape is possible
 4. A spouse's disbelief can end in destruction even while the prophet is saved
-
----
-
-## Connected Personalities
-
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Wife of Lut — امرأة لوط]]
-- [[People of Lut — قَوْم لُوط]]
 
 ---
 

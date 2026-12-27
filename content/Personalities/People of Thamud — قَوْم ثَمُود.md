@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_salih|Prophet Salih]] · [[tags/kufr|Kufr]] · [[tags/miracles|Miracles]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Salih — صَالِح|Salih صَالِح]] <span class="count">72 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,12 +50,6 @@ A people who carved homes in the mountains. Given the she-camel as a miracle and
 1. Collective responsibility for the act of one — the most wretched represents the community's choice
 2. A specific divine sign deliberately destroyed — the ultimate ingratitude
 3. Three days' warning — divine justice gives notice before punishment
-
----
-
-## Connected Personalities
-
-- [[Salih — صَالِح]]
 
 ---
 

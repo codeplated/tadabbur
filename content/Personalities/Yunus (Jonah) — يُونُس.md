@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_yunus|Prophet Yunus]] · [[tags/prophethood|Prophethood]] · [[tags/dua|Dua]] · [[tags/tawbah|Tawbah]] · [[tags/sabr|Sabr]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[People of Yunus — قَوْم يُونُس|People of Yunus قَوْم يُونُس]] <span class="count">3 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,12 +52,6 @@ Sent to the people of Nineveh. Left them in frustration before receiving permiss
 3. No darkness is so deep that Allah cannot hear you
 4. The only community saved by belief after seeing punishment — timing of repentance matters
 5. Allah's mercy: illness, shade, food — gentle restoration after trauma
-
----
-
-## Connected Personalities
-
-- [[People of Yunus — قَوْم يُونُس]]
 
 ---
 

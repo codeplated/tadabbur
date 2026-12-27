@@ -24,6 +24,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/resurrection|Resurrection]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
+<details class="related-pages">
+<summary>3 related Names</summary>
+
+- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]]
+- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]]
+- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,14 +50,6 @@ Al-Ba'ith sends prophets to humanity and will resurrect all souls on the Day of 
 ## In Daily Life
 
 Every morning when you wake from sleep is a small reminder that resurrection is real. Sleep is the minor death; waking is the minor resurrection.
-
----
-
-## Related Names
-
-- [[62 - Al-Mumit ٱلْمُمِيت]]
-- [[88 - Al-Jami' ٱلْجَامِع]]
-- [[98 - Al-Warith ٱلْوَارِث]]
 
 ---
 

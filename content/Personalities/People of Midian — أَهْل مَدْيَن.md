@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_shuayb|Prophet Shuayb]] · [[tags/trade|Trade & Business]] · [[tags/kufr|Kufr]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Shuayb (Jethro) — شُعَيْب|Shuayb (Jethro) شُعَيْب]] <span class="count">41 <span class="unit">ayaat</span></span>
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -42,13 +50,6 @@ The people of Midian who cheated in weights and measures and engaged in highway 
 
 1. Business ethics are a religious obligation — their violation destroys communities
 2. Economic injustice left uncorrected accumulates into divine punishment
-
----
-
-## Connected Personalities
-
-- [[Shuayb (Jethro) — شُعَيْب]]
-- [[Musa (Moses) — مُوسَى]]
 
 ---
 

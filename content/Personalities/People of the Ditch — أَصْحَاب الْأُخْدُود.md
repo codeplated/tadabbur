@@ -47,12 +47,6 @@ Rulers who dug a trench, filled it with fire, and burned alive believers who ref
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 1 ayah: the Arabic names the people of the Ditch. **Not named** in 6 ayaat: the ayah is about the people of the Ditch, but the name is not in the Arabic (the English sometimes adds it).

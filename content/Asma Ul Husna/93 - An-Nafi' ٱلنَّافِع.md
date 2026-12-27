@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/tawakkul|Tawakkul]] · [[tags/shirk|Shirk]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[17 - Al-Wahhab ٱلْوَهَّاب|Al-Wahhab ٱلْوَهَّاب]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ An-Nafi' is the source and giver of all benefit — every good thing, every adva
 ## In Daily Life
 
 When you are unsure which path will benefit you, consult An-Nafi' through Istikhara. When you need benefit no human can supply, seek it from its source.
-
----
-
-## Related Names
-
-- [[17 - Al-Wahhab ٱلْوَهَّاب]]
-- [[18 - Ar-Razzaq ٱلرَّزَّاق]]
-- [[19 - Al-Fattah ٱلْفَتَّاح]]
-- [[22 - Al-Basit ٱلْبَاسِط]]
-- [[40 - Al-Muqit ٱلْمُقِيت]]
-- [[43 - Al-Karim ٱلْكَرِيم]]
-- [[45 - Al-Mujib ٱلْمُجِيب]]
-- [[90 - Al-Mughni ٱلْمُغْنِي]]
 
 ---
 

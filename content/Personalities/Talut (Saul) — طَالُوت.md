@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_bani_israil|Bani Israil]] · [[tags/story_talut|Talut and Jalut]] · [[tags/leadership|Leadership & Authority]] · [[tags/trial_test|Trials & Tests]] · [[tags/iman|Iman]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/sabr|Sabr]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Dawud (David) — دَاوُود|Dawud (David) دَاوُود]] <span class="count">25 <span class="unit">ayaat</span></span>
+- [[Jalut (Goliath) — جَالُوت|Jalut (Goliath) جَالُوت]] <span class="count">6 <span class="unit">ayaat</span></span>
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,14 +53,6 @@ Chosen by Allah as king of Bani Israel when they asked for a king to lead them a
 2. The river test: commitment is proven in small moments of restraint
 3. Most people fail tests of self-restraint — but a faithful few are enough
 4. Do not judge leadership by worldly standards
-
----
-
-## Connected Personalities
-
-- [[Dawud (David) — دَاوُود]]
-- [[Jalut (Goliath) — جَالُوت]]
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
 
 ---
 

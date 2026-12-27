@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/dhikr|Dhikr & Tasbih]] · [[tags/death_reminder|Death & the Grave]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]]
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]]
+- [[92 - Ad-Darr ٱلضَّارّ|Ad-Darr ٱلضَّارّ]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Combining Jalal (majesty that inspires awe) and Ikram (generosity that draws one
 ## In Daily Life
 
 When worship becomes only fear or only familiarity, Dhul-Jalali wal-Ikram calls you to the balance — awe and love, reverence and nearness, simultaneously.
-
----
-
-## Related Names
-
-- [[4 - Al-Malik ٱلْمَلِك]]
-- [[8 - Al-Muhaymin ٱلْمُهَيْمِن]]
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر]]
-- [[78 - Al-Wali ٱلْوَالِي]]
-- [[79 - Al-Muta'ali ٱلْمُتَعَالِي]]
-- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]]
-- [[91 - Al-Mani' ٱلْمَانِع]]
-- [[92 - Ad-Darr ٱلضَّارّ]]
 
 ---
 

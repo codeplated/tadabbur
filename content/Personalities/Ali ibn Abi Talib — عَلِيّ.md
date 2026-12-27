@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/sahabah|Sahabah]] · [[tags/prophets_household|Prophet's Household]] · [[tags/ihsan|Ihsan]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/hijrah|Hijrah]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -42,12 +49,6 @@ Cousin and son-in-law of the Prophet ﷺ. The first child to embrace Islam. Slep
 
 1. Sacrifice of self for a greater cause — sleeping in the Prophet's bed
 2. Feeding the poor despite personal need — the epitome of ithar (preferring others)
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
 
 ---
 

@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_nuh|Prophet Nuh]] · [[tags/women|Women]] · [[tags/family|Family & Kinship]] · [[tags/kufr|Kufr]] · [[tags/amanah|Amanah & Promises]] · [[tags/warnings|Warnings]] · [[tags/parables|Parables & Amthal]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Nuh (Noah) — نُوح|Nuh (Noah) نُوح]] <span class="count">131 <span class="unit">ayaat</span></span>
+- [[Wife of Lut — امرأة لوط|Wife of Lut امرأة لوط]] <span class="count">9 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,13 +51,6 @@ The Quran presents her as one of two women cited as warnings (66:10) — alongsi
 1. Proximity to a prophet does not guarantee guidance
 2. Faith is an individual choice — no spouse can carry another's burden
 3. Betrayal of trust is a major sin
-
----
-
-## Connected Personalities
-
-- [[Nuh (Noah) — نُوح]]
-- [[Wife of Lut — امرأة لوط]]
 
 ---
 

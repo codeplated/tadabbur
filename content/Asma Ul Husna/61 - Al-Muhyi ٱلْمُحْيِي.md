@@ -24,6 +24,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/resurrection|Resurrection]] · [[tags/nature_signs|Signs in Creation]] · [[tags/death_reminder|Death & the Grave]]
 
+<details class="related-pages">
+<summary>6 related Names</summary>
+
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]]
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,17 +53,6 @@ Al-Muhyi gives life — to the body, to the soul, to dead earth through rain, to
 ## In Daily Life
 
 When your heart feels spiritually dead — disconnected, cold — Al-Muhyi is the One who can revive it. The same power that will raise the dead can revive a dry heart.
-
----
-
-## Related Names
-
-- [[12 - Al-Khaliq ٱلْخَالِق]]
-- [[13 - Al-Bari' ٱلْبَارِئ]]
-- [[14 - Al-Musawwir ٱلْمُصَوِّر]]
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ]]
-- [[60 - Al-Mu'id ٱلْمُعِيد]]
-- [[96 - Al-Badi' ٱلْبَدِيع]]
 
 ---
 

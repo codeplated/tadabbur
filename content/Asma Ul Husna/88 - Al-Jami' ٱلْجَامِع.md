@@ -24,6 +24,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/resurrection|Resurrection]]
 
+<details class="related-pages">
+<summary>3 related Names</summary>
+
+- [[50 - Al-Ba'ith ٱلْبَاعِث|Al-Ba'ith ٱلْبَاعِث]]
+- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]]
+- [[98 - Al-Warith ٱلْوَارِث|Al-Warith ٱلْوَارِث]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,14 +50,6 @@ Al-Jami' gathers all things — scattered atoms recreated into bodies on the Day
 ## In Daily Life
 
 When your life feels scattered, Al-Jami' can bring coherence and unity. When relationships are broken, He is the One who can gather hearts back together.
-
----
-
-## Related Names
-
-- [[50 - Al-Ba'ith ٱلْبَاعِث]]
-- [[62 - Al-Mumit ٱلْمُمِيت]]
-- [[98 - Al-Warith ٱلْوَارِث]]
 
 ---
 

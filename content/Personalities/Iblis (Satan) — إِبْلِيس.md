@@ -18,6 +18,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/shaytan|Shaytan]] · [[tags/jinn|Jinn]] · [[tags/story_adam|Prophet Adam]] · [[tags/story_iblis|Iblis]] · [[tags/kibr|Arrogance & Humility]]
 
+<details class="related-pages">
+<summary>4 connected personalities</summary>
+
+- [[Adam — آدَم|Adam آدَم]] <span class="count">68 <span class="unit">ayaat</span></span>
+- [[Hawwa (Eve) — حَوَّاء|Hawwa (Eve) حَوَّاء]] <span class="count">9 <span class="unit">ayaat</span></span>
+- [[Habil (Abel) — هَابِيل|Habil (Abel) هَابِيل]] <span class="count">6 <span class="unit">ayaat</span></span>
+- [[Qabil (Cain) — قَابِيل|Qabil (Cain) قَابِيل]] <span class="count">6 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -45,15 +55,6 @@ A jinn (not an angel) who had risen to the rank of angels through worship. When 
 3. Knowledge of Allah does not guarantee obedience — Iblis knew Allah perfectly
 4. Iblis is a jinn, not a fallen angel — important theological distinction
 5. His strategy: come from front, back, left, right — comprehensive attack on human resolve
-
----
-
-## Connected Personalities
-
-- [[Adam — آدَم]]
-- [[Hawwa (Eve) — حَوَّاء]]
-- [[Habil (Abel) — هَابِيل]]
-- [[Qabil (Cain) — قَابِيل]]
 
 ---
 

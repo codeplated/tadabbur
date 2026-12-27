@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/leadership|Leadership & Authority]] · [[tags/kibr|Arrogance & Humility]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]]
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Mu'izz gives honor, might, and dignity to whomever He wills. True honor belon
 ## In Daily Life
 
 When you compromise your values to gain people's approval, you are seeking honor from those who cannot give it. Al-Mu'izz is the only source of honor that actually matters.
-
----
-
-## Related Names
-
-- [[16 - Al-Qahhar ٱلْقَهَّار]]
-- [[21 - Al-Qabid ٱلْقَابِض]]
-- [[23 - Al-Khafid ٱلْخَافِض]]
-- [[24 - Ar-Rafi' ٱلرَّافِع]]
-- [[26 - Al-Mudhill ٱلْمُذِلّ]]
-- [[34 - Al-Azim ٱلْعَظِيم]]
-- [[37 - Al-Ali ٱلْعَلِيّ]]
-- [[38 - Al-Kabir ٱلْكَبِير]]
 
 ---
 

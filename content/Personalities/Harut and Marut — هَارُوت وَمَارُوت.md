@@ -16,6 +16,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/angels|Angels]] · [[tags/shaytan|Shaytan]] · [[tags/trial_test|Trials & Tests]] · [[tags/ahl_al_kitab|People of the Book]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Sulayman (Solomon) — سُلَيْمَان|Sulayman (Solomon) سُلَيْمَان]] <span class="count">53 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -42,12 +49,6 @@ Mentioned in 2:102 in the context of correcting the falsehood that Sulayman prac
 2. Every harm in this world requires Allah's permission
 3. Even a test comes with a warning — those who fail chose to fail
 4. Sulayman was completely innocent of magic — the Quran corrects slander
-
----
-
-## Connected Personalities
-
-- [[Sulayman (Solomon) — سُلَيْمَان]]
 
 ---
 

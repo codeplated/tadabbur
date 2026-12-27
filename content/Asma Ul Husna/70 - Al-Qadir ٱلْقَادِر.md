@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/qadr|Qadr]] · [[tags/tawakkul|Tawakkul]] · [[tags/resurrection|Resurrection]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[57 - Al-Hamid ٱلْحَمِيد|Al-Hamid ٱلْحَمِيد]] <span class="count">17 <span class="unit">times in the Quran</span></span>
+- [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[78 - Al-Wali ٱلْوَالِي|Al-Wali ٱلْوَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]]
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]]
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Qadir is perfectly capable over all things — nothing is beyond His ability,
 ## In Daily Life
 
 The limitation you see in your situation is not a limitation on Al-Qadir. What seems impossible — a healing, a change of heart, an open door — is trivially easy for the Absolutely Capable.
-
----
-
-## Related Names
-
-- [[54 - Al-Qawi ٱلْقَوِيّ]]
-- [[55 - Al-Matin ٱلْمَتِين]]
-- [[57 - Al-Hamid ٱلْحَمِيد]]
-- [[66 - Al-Majid ٱلْمَاجِد]]
-- [[71 - Al-Muqtadir ٱلْمُقْتَدِر]]
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم]]
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر]]
-- [[78 - Al-Wali ٱلْوَالِي]]
 
 ---
 

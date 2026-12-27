@@ -18,6 +18,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_ishaq|Prophet Ishaq]] · [[tags/story_ibrahim|Prophet Ibrahim]] · [[tags/prophethood|Prophethood]] · [[tags/family|Family & Kinship]] · [[tags/miracles|Miracles]] · [[tags/glad_tidings|Glad Tidings]]
 
+<details class="related-pages">
+<summary>4 connected personalities</summary>
+
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Sarah — سَارَة|Sarah سَارَة]] <span class="count">4 <span class="unit">ayaat</span></span>
+- [[Yaqub (Jacob) — يَعْقُوب|Yaqub (Jacob) يَعْقُوب]] <span class="count">46 <span class="unit">ayaat</span></span>
+- [[Ismail (Ishmael) — إِسْمَاعِيل|Ismail (Ishmael) إِسْمَاعِيل]] <span class="count">21 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -42,15 +52,6 @@ Son of Ibrahim and Sarah, born miraculously to an elderly barren woman. Promised
 
 1. Miracles of birth — Allah's power over natural limits
 2. Prophecy can run in families — but it is Allah's gift, not inheritance
-
----
-
-## Connected Personalities
-
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Sarah — سَارَة]]
-- [[Yaqub (Jacob) — يَعْقُوب]]
-- [[Ismail (Ishmael) — إِسْمَاعِيل]]
 
 ---
 

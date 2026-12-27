@@ -48,12 +48,6 @@ A prophet who was afflicted with severe illness and loss for years. He called up
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 4 ayaat: the Arabic names Ayyub. **Not named** in 4 ayaat: the ayah is about Ayyub, but the name is not in the Arabic (the English sometimes adds it).

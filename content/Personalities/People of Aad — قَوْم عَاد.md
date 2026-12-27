@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_hud|Prophet Hud]] · [[tags/kibr|Arrogance & Humility]] · [[tags/kufr|Kufr]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Hud — هُود|Hud هُود]] <span class="count">59 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,12 +50,6 @@ A powerful, arrogant civilization in ancient Arabia known for their towering pil
 1. Physical strength and civilization are temporary
 2. Arrogance about power is the most cited reason for divine punishment
 3. The wind: Allah destroys with the weakest of natural forces what armies cannot
-
----
-
-## Connected Personalities
-
-- [[Hud — هُود]]
 
 ---
 

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawbah|Tawbah]] · [[tags/hilm|Hilm & Afw]] · [[tags/rahmah|Mercy & Forgiveness]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times in the Quran</span></span>
+- [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times in the Quran</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[80 - Al-Barr ٱلْبَرّ|Al-Barr ٱلْبَرّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Afuww effaces sins entirely — not just forgives and covers (like Al-Ghafur)
 ## In Daily Life
 
 Make this du'a every Laylatul Qadr: 'Allahumma innaka afuwwun tuhibbul afwa fa'fu anni.' One night of sincere calling on Al-Afuww can wipe a lifetime of sins clean.
-
----
-
-## Related Names
-
-- [[2 - Ar-Rahman ٱلرَّحْمَـٰن]]
-- [[3 - Ar-Rahim ٱلرَّحِيم]]
-- [[15 - Al-Ghaffar ٱلْغَفَّار]]
-- [[48 - Al-Wadud ٱلْوَدُود]]
-- [[56 - Al-Wali ٱلْوَلِيّ]]
-- [[80 - Al-Barr ٱلْبَرّ]]
-- [[81 - At-Tawwab ٱلتَّوَّاب]]
-- [[84 - Ar-Ra'uf ٱلرَّءُوف]]
 
 ---
 

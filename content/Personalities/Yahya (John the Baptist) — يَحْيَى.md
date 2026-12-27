@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_yahya|Prophet Yahya]] · [[tags/story_zakariya|Prophet Zakariya]] · [[tags/prophethood|Prophethood]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/haya|Haya]] · [[tags/parents|Parents & Elders]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Zakariyya (Zechariah) — زَكَرِيَّا|Zakariyya (Zechariah) زَكَرِيَّا]] <span class="count">18 <span class="unit">ayaat</span></span>
+- [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
+- [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -44,14 +53,6 @@ Son of Zakariyya, named by Allah before his birth — a unique honor. Given wisd
 2. Wisdom given to the young — age is not a prerequisite for knowledge
 3. Chastity, kindness to parents, lack of arrogance — the three pillars of his character
 4. Peace at birth, death, and resurrection — the completeness of divine blessing
-
----
-
-## Connected Personalities
-
-- [[Zakariyya (Zechariah) — زَكَرِيَّا]]
-- [[Isa (Jesus) — عِيسَى]]
-- [[Maryam (Mary) — مَرْيَم]]
 
 ---
 

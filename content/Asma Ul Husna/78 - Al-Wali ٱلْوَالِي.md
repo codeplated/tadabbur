@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/leadership|Leadership & Authority]] · [[tags/tawakkul|Tawakkul]] · [[tags/qadr|Qadr]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[70 - Al-Qadir ٱلْقَادِر|Al-Qadir ٱلْقَادِر]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[79 - Al-Muta'ali ٱلْمُتَعَالِي|Al-Muta'ali ٱلْمُتَعَالِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ|Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]]
+- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر|Al-Mu'akhkhir ٱلْمُؤَخِّر]]
+- [[91 - Al-Mani' ٱلْمَانِع|Al-Mani' ٱلْمَانِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Wali (the Governor, different from Al-Wali the Friend) is the supreme adminis
 ## In Daily Life
 
 Nothing in your life is outside Al-Wali's administration. The systems and circumstances around you are managed by the supreme Governor — trust the governance.
-
----
-
-## Related Names
-
-- [[70 - Al-Qadir ٱلْقَادِر]]
-- [[71 - Al-Muqtadir ٱلْمُقْتَدِر]]
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم]]
-- [[73 - Al-Mu'akhkhir ٱلْمُؤَخِّر]]
-- [[79 - Al-Muta'ali ٱلْمُتَعَالِي]]
-- [[85 - Malik-ul-Mulk مَالِكُ ٱلْمُلْكِ]]
-- [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]]
-- [[91 - Al-Mani' ٱلْمَانِع]]
 
 ---
 

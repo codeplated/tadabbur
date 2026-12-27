@@ -18,6 +18,17 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/angels|Angels]] · [[tags/revelation|Revelation]] · [[tags/amanah|Amanah & Promises]] · [[tags/story_muhammad|Prophet Muhammad ﷺ]] · [[tags/story_maryam|Maryam]] · [[tags/isra_miraj|Isra & Mi'raj]]
 
+<details class="related-pages">
+<summary>5 connected personalities</summary>
+
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+- [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+- [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -43,16 +54,6 @@ The greatest of the angels, the bearer of divine revelation. Brought the Quran t
 1. The trustworthiness of the conveyor ensures the trustworthiness of the message
 2. Enmity to Jibreel is enmity to Allah — the carrier of divine words is sacred
 3. His appearance in human form — the bridge between the divine and human
-
----
-
-## Connected Personalities
-
-- [[Muhammad ﷺ — مُحَمَّد]]
-- [[Maryam (Mary) — مَرْيَم]]
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Musa (Moses) — مُوسَى]]
-- [[Isa (Jesus) — عِيسَى]]
 
 ---
 

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/kibr|Arrogance & Humility]] · [[tags/salah|Salah]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Ali is absolutely transcendent — above all things in His essence, attribute
 ## In Daily Life
 
 Prostrating to Al-Ali in Sujood — the most exalted being, and you with your forehead on the ground — is the most honest physical expression of the Creator-creation relationship.
-
----
-
-## Related Names
-
-- [[24 - Ar-Rafi' ٱلرَّافِع]]
-- [[25 - Al-Mu'izz ٱلْمُعِزّ]]
-- [[26 - Al-Mudhill ٱلْمُذِلّ]]
-- [[34 - Al-Azim ٱلْعَظِيم]]
-- [[38 - Al-Kabir ٱلْكَبِير]]
-- [[39 - Al-Hafiz ٱلْحَفِيظ]]
-- [[42 - Al-Jalil ٱلْجَلِيل]]
-- [[49 - Al-Majid ٱلْمَجِيد]]
 
 ---
 

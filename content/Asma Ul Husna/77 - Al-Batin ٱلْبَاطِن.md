@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawheed|Tawheed]] · [[tags/knowledge|Knowledge & Wisdom]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times in the Quran</span></span>
+- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]]
+- [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]]
+- [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Batin is hidden — not perceivable by the senses, not containable within hum
 ## In Daily Life
 
 Al-Batin prevents you from thinking you have fully understood God. Every time you feel you've grasped His full reality, Al-Batin reminds you the deepest reality always exceeds the grasp.
-
----
-
-## Related Names
-
-- [[20 - Al-Alim ٱلْعَلِيم]]
-- [[51 - Ash-Shahid ٱلشَّهِيد]]
-- [[58 - Al-Muhsi ٱلْمُحْصِي]]
-- [[65 - Al-Wajid ٱلْوَاجِد]]
-- [[76 - Al-Zahir ٱلظَّاهِر]]
-- [[94 - An-Nur ٱلنُّور]]
-- [[95 - Al-Hadi ٱلْهَادِي]]
-- [[99 - Ar-Rashid ٱلرَّشِيد]]
 
 ---
 

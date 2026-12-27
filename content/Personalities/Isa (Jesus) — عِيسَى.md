@@ -18,6 +18,17 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_isa|Prophet Isa]] · [[tags/prophethood|Prophethood]] · [[tags/miracles|Miracles]] · [[tags/story_maryam|Maryam]] · [[tags/ahl_al_kitab|People of the Book]] · [[tags/tawheed|Tawheed]] · [[tags/akhirah|Akhirah & Judgment Day]]
 
+<details class="related-pages">
+<summary>5 connected personalities</summary>
+
+- [[Maryam (Mary) — مَرْيَم|Maryam (Mary) مَرْيَم]] <span class="count">47 <span class="unit">ayaat</span></span>
+- [[Yahya (John the Baptist) — يَحْيَى|Yahya (John the Baptist) يَحْيَى]] <span class="count">8 <span class="unit">ayaat</span></span>
+- [[The Disciples of Isa — الْحَوَارِيُّون|The Disciples of Isa الْحَوَارِيُّون]] <span class="count">8 <span class="unit">ayaat</span></span>
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -46,16 +57,6 @@ Born without a father to Maryam bint Imran — a miracle. Spoke in the cradle (1
 4. Predicting Muhammad ﷺ — the continuity of prophetic mission
 5. The return of Isa — a major sign before the Day of Judgment
 6. Being called 'Kalimullah' and 'Ruhullah' — special status without divinity
-
----
-
-## Connected Personalities
-
-- [[Maryam (Mary) — مَرْيَم]]
-- [[Yahya (John the Baptist) — يَحْيَى]]
-- [[The Disciples of Isa — الْحَوَارِيُّون]]
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Musa (Moses) — مُوسَى]]
 
 ---
 

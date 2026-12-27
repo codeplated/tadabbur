@@ -24,6 +24,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/human_creation|Creation of Mankind]] · [[tags/nature_signs|Signs in Creation]]
 
+<details class="related-pages">
+<summary>6 related Names</summary>
+
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]]
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]]
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,17 +53,6 @@ Al-Musawwir is the Divine Artist who gives every created thing its unique form, 
 ## In Daily Life
 
 When you struggle with your appearance, Al-Musawwir shaped you deliberately, with intention. Your form is His direct handiwork.
-
----
-
-## Related Names
-
-- [[12 - Al-Khaliq ٱلْخَالِق]]
-- [[13 - Al-Bari' ٱلْبَارِئ]]
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ]]
-- [[60 - Al-Mu'id ٱلْمُعِيد]]
-- [[61 - Al-Muhyi ٱلْمُحْيِي]]
-- [[96 - Al-Badi' ٱلْبَدِيع]]
 
 ---
 

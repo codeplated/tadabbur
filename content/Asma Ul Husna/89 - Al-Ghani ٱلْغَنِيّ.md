@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/wealth|Wealth & Spending]] · [[tags/zakat|Zakat & Sadaqah]] · [[tags/tawheed|Tawheed]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[1 - Allah ٱللَّه|Allah ٱللَّه]] <span class="count">2,699 <span class="unit">times in the Quran</span></span>
+- [[63 - Al-Hayy ٱلْحَيّ|Al-Hayy ٱلْحَيّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[64 - Al-Qayyum ٱلْقَيُّوم|Al-Qayyum ٱلْقَيُّوم]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[68 - Al-Ahad ٱلْأَحَد|Al-Ahad ٱلْأَحَد]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[69 - As-Samad ٱلصَّمَد|As-Samad ٱلصَّمَد]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[74 - Al-Awwal ٱلْأَوَّل|Al-Awwal ٱلْأَوَّل]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[75 - Al-Akhir ٱلْآخِر|Al-Akhir ٱلْآخِر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[97 - Al-Baqi ٱلْبَاقِي|Al-Baqi ٱلْبَاقِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Ghani is completely self-sufficient — He needs nothing from anyone. Your wo
 ## In Daily Life
 
 Worship Al-Ghani because it transforms you, not because He needs it. Worship out of need (which you have) rather than obligation (which is distorted) — it becomes the most rational act.
-
----
-
-## Related Names
-
-- [[1 - Allah ٱللَّه]]
-- [[63 - Al-Hayy ٱلْحَيّ]]
-- [[64 - Al-Qayyum ٱلْقَيُّوم]]
-- [[68 - Al-Ahad ٱلْأَحَد]]
-- [[69 - As-Samad ٱلصَّمَد]]
-- [[74 - Al-Awwal ٱلْأَوَّل]]
-- [[75 - Al-Akhir ٱلْآخِر]]
-- [[97 - Al-Baqi ٱلْبَاقِي]]
 
 ---
 

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/ihsan|Ihsan]] · [[tags/rizq|Rizq]] · [[tags/hope_raja|Hope & Raja]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[17 - Al-Wahhab ٱلْوَهَّاب|Al-Wahhab ٱلْوَهَّاب]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]]
+- [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Karim is generous without reminding of the favor, without making the recipien
 ## In Daily Life
 
 When you feel you don't deserve Allah's blessings because of your sins, Al-Karim gives even to the undeserving. His generosity is not contingent on your worthiness.
-
----
-
-## Related Names
-
-- [[17 - Al-Wahhab ٱلْوَهَّاب]]
-- [[18 - Ar-Razzaq ٱلرَّزَّاق]]
-- [[19 - Al-Fattah ٱلْفَتَّاح]]
-- [[22 - Al-Basit ٱلْبَاسِط]]
-- [[40 - Al-Muqit ٱلْمُقِيت]]
-- [[45 - Al-Mujib ٱلْمُجِيب]]
-- [[90 - Al-Mughni ٱلْمُغْنِي]]
-- [[93 - An-Nafi' ٱلنَّافِع]]
 
 ---
 

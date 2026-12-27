@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_shuayb|Prophet Shuayb]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/trade|Trade & Business]] · [[tags/adl|Adl]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+- [[People of Midian — أَهْل مَدْيَن|People of Midian أَهْل مَدْيَن]] <span class="count">45 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -43,13 +51,6 @@ Sent to the people of Midian who cheated in weights and measures and robbed on t
 1. Business ethics are a core part of Islam — not separate from religion
 2. Economic injustice is a spiritual problem
 3. Standing for justice in the marketplace is prophetic
-
----
-
-## Connected Personalities
-
-- [[Musa (Moses) — مُوسَى]]
-- [[People of Midian — أَهْل مَدْيَن]]
 
 ---
 

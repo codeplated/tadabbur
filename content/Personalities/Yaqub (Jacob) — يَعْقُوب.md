@@ -18,6 +18,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_yaqub|Prophet Yaqub]] · [[tags/story_yusuf|Prophet Yusuf]] · [[tags/prophethood|Prophethood]] · [[tags/sabr|Sabr]] · [[tags/grief_loss|Grief & Loss]] · [[tags/hope_raja|Hope & Raja]] · [[tags/family|Family & Kinship]]
 
+<details class="related-pages">
+<summary>4 connected personalities</summary>
+
+- [[Ishaq (Isaac) — إِسْحَاق|Ishaq (Isaac) إِسْحَاق]] <span class="count">22 <span class="unit">ayaat</span></span>
+- [[Yusuf (Joseph) — يُوسُف|Yusuf (Joseph) يُوسُف]] <span class="count">102 <span class="unit">ayaat</span></span>
+- [[Ibrahim (Abraham) — إِبْرَاهِيم|Ibrahim (Abraham) إِبْرَاهِيم]] <span class="count">184 <span class="unit">ayaat</span></span>
+- [[Brothers of Yusuf — أبناء يعقوب|Brothers of Yusuf أبناء يعقوب]] <span class="count">42 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,15 +55,6 @@ Son of Ishaq, father of twelve sons including Yusuf. Warned Yusuf not to tell hi
 3. Never lose hope in Allah's mercy — 'do not despair of relief from Allah' (12:87)
 4. A father's love and a prophet's faith can coexist
 5. Certainty about inner sense — he knew Yusuf was alive despite all evidence otherwise
-
----
-
-## Connected Personalities
-
-- [[Ishaq (Isaac) — إِسْحَاق]]
-- [[Yusuf (Joseph) — يُوسُف]]
-- [[Ibrahim (Abraham) — إِبْرَاهِيم]]
-- [[Brothers of Yusuf — أبناء يعقوب]]
 
 ---
 

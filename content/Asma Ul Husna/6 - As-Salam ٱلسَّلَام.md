@@ -24,6 +24,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/jannah|Jannah]]
 
+<details class="related-pages">
+<summary>1 related Name</summary>
+
+- [[7 - Al-Mu'min ٱلْمُؤْمِن|Al-Mu'min ٱلْمُؤْمِن]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,12 +48,6 @@ As-Salam is the source and embodiment of all peace — He Himself is free from e
 ## In Daily Life
 
 Anxiety often comes from seeking peace in things that cannot give it. As-Salam is a reminder that peace is a Person to turn to, not a circumstance to achieve.
-
----
-
-## Related Names
-
-- [[7 - Al-Mu'min ٱلْمُؤْمِن]]
 
 ---
 

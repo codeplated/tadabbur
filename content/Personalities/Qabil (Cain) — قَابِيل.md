@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_adam|Prophet Adam]] · [[tags/story_sons_of_adam|The Two Sons of Adam]] · [[tags/hasad|Hasad]] · [[tags/criminal_law|Crime & Punishment]] · [[tags/family|Family & Kinship]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Adam — آدَم|Adam آدَم]] <span class="count">68 <span class="unit">ayaat</span></span>
+- [[Habil (Abel) — هَابِيل|Habil (Abel) هَابِيل]] <span class="count">6 <span class="unit">ayaat</span></span>
+- [[Iblis (Satan) — إِبْلِيس|Iblis (Satan) إِبْلِيس]] <span class="count">71 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -44,14 +53,6 @@ Son of Adam whose sacrifice was not accepted while his brother's was. Instead of
 2. Refusing to correct the inner cause (deficiency in sacrifice) and blaming others instead
 3. The weight of innovation in sin: the first murderer carries every subsequent murder's burden
 4. Regret after an irreversible act — remorse too late
-
----
-
-## Connected Personalities
-
-- [[Adam — آدَم]]
-- [[Habil (Abel) — هَابِيل]]
-- [[Iblis (Satan) — إِبْلِيس]]
 
 ---
 

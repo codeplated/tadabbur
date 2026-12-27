@@ -16,6 +16,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/sahabah|Sahabah]] · [[tags/oppression|Oppression]] · [[tags/iman|Iman]] · [[tags/sabr|Sabr]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Abu Jahl — أَبُو جَهْل|Abu Jahl أَبُو جَهْل]] <span class="count">10 <span class="unit">ayaat</span></span>
+- [[Muhammad ﷺ — مُحَمَّد|Muhammad ﷺ مُحَمَّد]] <span class="count">282 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -41,13 +49,6 @@ Son of Yasir and Sumayyah. Tortured in Makkah. Under extreme duress he verbally 
 1. Coercion (ikrah) creates a different standard — forced words do not break faith
 2. The heart's condition is what Allah judges, not only the tongue
 3. Weeping at the perceived failure — the sincerity of Ammar's faith
-
----
-
-## Connected Personalities
-
-- [[Abu Jahl — أَبُو جَهْل]]
-- [[Muhammad ﷺ — مُحَمَّد]]
 
 ---
 

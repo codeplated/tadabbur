@@ -24,6 +24,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/nature_signs|Signs in Creation]] · [[tags/human_creation|Creation of Mankind]] · [[tags/tawheed|Tawheed]]
 
+<details class="related-pages">
+<summary>6 related Names</summary>
+
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]]
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]]
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,17 +53,6 @@ Al-Khaliq creates from absolute nothingness — a creative act utterly unique to
 ## In Daily Life
 
 When you feel like you have no resources to work with, Al-Khaliq creates from nothing. Your apparent emptiness is not a limitation on what He can build through you.
-
----
-
-## Related Names
-
-- [[13 - Al-Bari' ٱلْبَارِئ]]
-- [[14 - Al-Musawwir ٱلْمُصَوِّر]]
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ]]
-- [[60 - Al-Mu'id ٱلْمُعِيد]]
-- [[61 - Al-Muhyi ٱلْمُحْيِي]]
-- [[96 - Al-Badi' ٱلْبَدِيع]]
 
 ---
 

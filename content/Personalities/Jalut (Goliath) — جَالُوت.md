@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_bani_israil|Bani Israil]] · [[tags/story_dawud|Prophet Dawud]] · [[tags/story_talut|Talut and Jalut]] · [[tags/conflict|War, Ethics & Peace]] · [[tags/oppression|Oppression]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Dawud (David) — دَاوُود|Dawud (David) دَاوُود]] <span class="count">25 <span class="unit">ayaat</span></span>
+- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل|Bani Israel (Children of Israel) بَنُو إِسْرَائِيل]] <span class="count">136 <span class="unit">ayaat</span></span>
+- [[Talut (Saul) — طَالُوت|Talut (Saul) طَالُوت]] <span class="count">6 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,14 +52,6 @@ The giant warrior of the enemy forces against Bani Israel. The small believing a
 1. Physical might means nothing before faith
 2. Small numbers + tawakkul > large numbers without it
 3. The stone that killed Jalut launched Dawud's prophethood
-
----
-
-## Connected Personalities
-
-- [[Dawud (David) — دَاوُود]]
-- [[Bani Israel (Children of Israel) — بَنُو إِسْرَائِيل]]
-- [[Talut (Saul) — طَالُوت]]
 
 ---
 

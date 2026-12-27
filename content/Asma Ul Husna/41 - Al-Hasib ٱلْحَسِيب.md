@@ -24,6 +24,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawakkul|Tawakkul]] · [[tags/akhirah|Akhirah & Judgment Day]] · [[tags/adl|Adl]]
 
+<details class="related-pages">
+<summary>4 related Names</summary>
+
+- [[82 - Al-Muntaqim ٱلْمُنْتَقِم|Al-Muntaqim ٱلْمُنْتَقِم]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]]
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,15 +51,6 @@ Al-Hasib has two meanings: the One who takes perfect account of all deeds, and t
 ## In Daily Life
 
 'Hasbunallah' is the active declaration that Al-Hasib is sufficient for your situation. When resources, support, and options run out, He remains.
-
----
-
-## Related Names
-
-- [[29 - Al-Hakam ٱلْحَكَم]]
-- [[30 - Al-Adl ٱلْعَدْل]]
-- [[82 - Al-Muntaqim ٱلْمُنْتَقِم]]
-- [[87 - Al-Muqsit ٱلْمُقْسِط]]
 
 ---
 

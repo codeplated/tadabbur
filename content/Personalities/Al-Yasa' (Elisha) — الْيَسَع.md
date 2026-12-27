@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_alyasa|Prophet Al-Yasa]] · [[tags/prophethood|Prophethood]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Ilyas (Elijah) — إِلْيَاس|Ilyas (Elijah) إِلْيَاس]] <span class="count">11 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -41,12 +48,6 @@ Mentioned twice in the Quran, placed among the excellent prophets. He is underst
 ## Lessons from the Quran
 
 1. Every prophet, however briefly mentioned, carries divine honor
-
----
-
-## Connected Personalities
-
-- [[Ilyas (Elijah) — إِلْيَاس]]
 
 ---
 

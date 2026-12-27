@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_dawud|Prophet Dawud]] · [[tags/prophethood|Prophethood]] · [[tags/leadership|Leadership & Authority]] · [[tags/tawbah|Tawbah]] · [[tags/revelation|Revelation]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/adl|Adl]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Sulayman (Solomon) — سُلَيْمَان|Sulayman (Solomon) سُلَيْمَان]] <span class="count">53 <span class="unit">ayaat</span></span>
+- [[Jalut (Goliath) — جَالُوت|Jalut (Goliath) جَالُوت]] <span class="count">6 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,13 +53,6 @@ Prophet and king of Israel. Killed the giant Jalut (Goliath) as a young man. Tau
 3. Khalifah on earth — with the warning about following hawa (desire)
 4. The Psalms — worship through beautiful voice is a divine gift
 5. Creation joins in tasbih — everything has its own glorification
-
----
-
-## Connected Personalities
-
-- [[Sulayman (Solomon) — سُلَيْمَان]]
-- [[Jalut (Goliath) — جَالُوت]]
 
 ---
 

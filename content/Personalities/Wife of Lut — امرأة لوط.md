@@ -18,6 +18,14 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_lut|Prophet Lut]] · [[tags/women|Women]] · [[tags/family|Family & Kinship]] · [[tags/kufr|Kufr]] · [[tags/amanah|Amanah & Promises]] · [[tags/warnings|Warnings]] · [[tags/parables|Parables & Amthal]]
 
+<details class="related-pages">
+<summary>2 connected personalities</summary>
+
+- [[Lut (Lot) — لُوط|Lut (Lot) لُوط]] <span class="count">95 <span class="unit">ayaat</span></span>
+- [[Wife of Nuh — امرأة نوح|Wife of Nuh امرأة نوح]] <span class="count">2 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -43,13 +51,6 @@ Wife of the prophet Lut who secretly sympathized with her people rather than her
 1. Internal loyalty is what matters — not external proximity to a prophet
 2. One act of disobedience (looking back) brought destruction
 3. Betrayal of trust within the household is a serious sin
-
----
-
-## Connected Personalities
-
-- [[Lut (Lot) — لُوط]]
-- [[Wife of Nuh — امرأة نوح]]
 
 ---
 

@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/taqwa|Taqwa]] · [[tags/ihsan|Ihsan]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times in the Quran</span></span>
+- [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times in the Quran</span></span>
+- [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times in the Quran</span></span>
+- [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times in the Quran</span></span>
+- [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Ar-Raqib watches over all things with complete, continuous, attentive observatio
 ## In Daily Life
 
 Ar-Raqib is the answer to loneliness. You are never truly alone — the most attentive observer in existence is always watching, always aware of exactly where you are.
-
----
-
-## Related Names
-
-- [[27 - As-Sami' ٱلسَّمِيع]]
-- [[28 - Al-Basir ٱلْبَصِير]]
-- [[31 - Al-Latif ٱللَّطِيف]]
-- [[32 - Al-Khabir ٱلْخَبِير]]
-- [[46 - Al-Wasi' ٱلْوَاسِع]]
-- [[47 - Al-Hakim ٱلْحَكِيم]]
-- [[51 - Ash-Shahid ٱلشَّهِيد]]
-- [[58 - Al-Muhsi ٱلْمُحْصِي]]
 
 ---
 

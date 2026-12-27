@@ -24,6 +24,16 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/adl|Adl]] · [[tags/oppression|Oppression]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>4 related Names</summary>
+
+- [[41 - Al-Hasib ٱلْحَسِيب|Al-Hasib ٱلْحَسِيب]] <span class="count">3 <span class="unit">times in the Quran</span></span>
+- [[29 - Al-Hakam ٱلْحَكَم|Al-Hakam ٱلْحَكَم]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[30 - Al-Adl ٱلْعَدْل|Al-Adl ٱلْعَدْل]]
+- [[87 - Al-Muqsit ٱلْمُقْسِط|Al-Muqsit ٱلْمُقْسِط]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,15 +51,6 @@ Al-Muntaqim takes retribution on behalf of His creation against those who persis
 ## In Daily Life
 
 This name is not permission to seek private revenge. It is the assurance that divine justice catches every escaping wrongdoer. Leave it to Al-Muntaqim.
-
----
-
-## Related Names
-
-- [[29 - Al-Hakam ٱلْحَكَم]]
-- [[30 - Al-Adl ٱلْعَدْل]]
-- [[41 - Al-Hasib ٱلْحَسِيب]]
-- [[87 - Al-Muqsit ٱلْمُقْسِط]]
 
 ---
 

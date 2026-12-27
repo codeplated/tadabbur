@@ -24,6 +24,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/human_creation|Creation of Mankind]] · [[tags/resurrection|Resurrection]] · [[tags/nature_signs|Signs in Creation]]
 
+<details class="related-pages">
+<summary>6 related Names</summary>
+
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]]
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,17 +53,6 @@ Al-Mubdi' originated creation — started it all from absolute nothing, without 
 ## In Daily Life
 
 When you need a fresh start — after failure, after sin, after loss — Al-Mubdi' creates new beginnings. He started the universe from nothing; He can start a new chapter in your life.
-
----
-
-## Related Names
-
-- [[12 - Al-Khaliq ٱلْخَالِق]]
-- [[13 - Al-Bari' ٱلْبَارِئ]]
-- [[14 - Al-Musawwir ٱلْمُصَوِّر]]
-- [[60 - Al-Mu'id ٱلْمُعِيد]]
-- [[61 - Al-Muhyi ٱلْمُحْيِي]]
-- [[96 - Al-Badi' ٱلْبَدِيع]]
 
 ---
 

@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_idris|Prophet Idris]] · [[tags/prophethood|Prophethood]] · [[tags/sabr|Sabr]] · [[tags/sidq|Sidq]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Nuh (Noah) — نُوح|Nuh (Noah) نُوح]] <span class="count">131 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -41,12 +48,6 @@ Mentioned as a prophet, a truthful one, and one raised to a high station (rafa'n
 ## Lessons from the Quran
 
 1. Truthfulness (sidq) and patience are the foundation of prophetic character
-
----
-
-## Connected Personalities
-
-- [[Nuh (Noah) — نُوح]]
 
 ---
 

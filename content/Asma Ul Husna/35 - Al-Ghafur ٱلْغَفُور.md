@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/tawbah|Tawbah]] · [[tags/hope_raja|Hope & Raja]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times in the Quran</span></span>
+- [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times in the Quran</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[80 - Al-Barr ٱلْبَرّ|Al-Barr ٱلْبَرّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Ghafur is the most frequently mentioned of the divine names of forgiveness (9
 ## In Daily Life
 
 The sheer frequency of Al-Ghafur in the Quran is itself a message: forgiveness is not a rare exception — it is His primary mode of dealing with sinners who return to Him.
-
----
-
-## Related Names
-
-- [[2 - Ar-Rahman ٱلرَّحْمَـٰن]]
-- [[3 - Ar-Rahim ٱلرَّحِيم]]
-- [[15 - Al-Ghaffar ٱلْغَفَّار]]
-- [[33 - Al-Halim ٱلْحَلِيم]]
-- [[36 - Ash-Shakur ٱلشَّكُور]]
-- [[48 - Al-Wadud ٱلْوَدُود]]
-- [[56 - Al-Wali ٱلْوَلِيّ]]
-- [[80 - Al-Barr ٱلْبَرّ]]
 
 ---
 

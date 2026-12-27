@@ -24,6 +24,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/nature_signs|Signs in Creation]] · [[tags/tawheed|Tawheed]]
 
+<details class="related-pages">
+<summary>6 related Names</summary>
+
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]]
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]]
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,17 +53,6 @@ Al-Badi' creates in a completely unprecedented way — with no prior model, no c
 ## In Daily Life
 
 When you feel stuck in conventional thinking about your problem, Al-Badi' can create unprecedented solutions. No situation is without a creative resolution for the One who created the universe from nothing.
-
----
-
-## Related Names
-
-- [[12 - Al-Khaliq ٱلْخَالِق]]
-- [[13 - Al-Bari' ٱلْبَارِئ]]
-- [[14 - Al-Musawwir ٱلْمُصَوِّر]]
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ]]
-- [[60 - Al-Mu'id ٱلْمُعِيد]]
-- [[61 - Al-Muhyi ٱلْمُحْيِي]]
 
 ---
 

@@ -24,6 +24,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/iman|Iman]]
 
+<details class="related-pages">
+<summary>1 related Name</summary>
+
+- [[6 - As-Salam ٱلسَّلَام|As-Salam ٱلسَّلَام]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,12 +48,6 @@ Al-Mu'min gives security and safety to His creation. He is the source of iman it
 ## In Daily Life
 
 When you feel unsafe in the world, Al-Mu'min is the ultimate guarantor of security. The physical world may be unpredictable, but His protection of your soul is absolute.
-
----
-
-## Related Names
-
-- [[6 - As-Salam ٱلسَّلَام]]
 
 ---
 

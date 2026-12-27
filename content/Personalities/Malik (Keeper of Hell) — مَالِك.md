@@ -44,12 +44,6 @@ Named in the Quran in 43:77 where the people of Hell will call out to him: 'O Ma
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 This ayah names Malik in the Arabic.

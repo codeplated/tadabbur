@@ -48,12 +48,6 @@ A group of young men (with their dog) who rejected the polytheism of their socie
 
 ---
 
-## Connected Personalities
-
-_No connections recorded._
-
----
-
 ## Mentioned in Quran
 
 **Named** in 1 ayah: the Arabic names the people of the Cave. **Not named** in 17 ayaat: the ayah is about the people of the Cave, but the name is not in the Arabic (the English sometimes adds it).

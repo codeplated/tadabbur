@@ -18,6 +18,13 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_sulayman|Prophet Sulayman]] · [[tags/story_bilqis|The Queen of Saba]] · [[tags/women|Women]] · [[tags/leadership|Leadership & Authority]] · [[tags/shura|Shura]] · [[tags/iman|Iman]] · [[tags/knowledge|Knowledge & Wisdom]] · [[tags/kibr|Arrogance & Humility]]
 
+<details class="related-pages">
+<summary>1 connected personality</summary>
+
+- [[Sulayman (Solomon) — سُلَيْمَان|Sulayman (Solomon) سُلَيْمَان]] <span class="count">53 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,12 +52,6 @@ Queen of Yemen (Sheba) and her people worshipped the sun. The Hudhud reported he
 3. The moment of clarity — the glass palace was the mirror of reality
 4. A queen's humble admission: 'I have wronged myself'
 5. Submission to truth regardless of what you would lose in status
-
----
-
-## Connected Personalities
-
-- [[Sulayman (Solomon) — سُلَيْمَان]]
 
 ---
 

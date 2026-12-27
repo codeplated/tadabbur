@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/tawakkul|Tawakkul]] · [[tags/anxiety_fear|Anxiety, Fear & Sakinah]] · [[tags/revelation|Revelation]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[53 - Al-Wakil ٱلْوَكِيل|Al-Wakil ٱلْوَكِيل]] <span class="count">14 <span class="unit">times in the Quran</span></span>
+- [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times in the Quran</span></span>
+- [[42 - Al-Jalil ٱلْجَلِيل|Al-Jalil ٱلْجَلِيل]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Hafiz preserves all things — records of deeds, the heavens and earth, lives
 ## In Daily Life
 
 Your good deeds are preserved — not one moment of sincerity is lost. And the protection around you daily: the accidents that did not happen, the harm that did not reach you — Al-Hafiz.
-
----
-
-## Related Names
-
-- [[26 - Al-Mudhill ٱلْمُذِلّ]]
-- [[34 - Al-Azim ٱلْعَظِيم]]
-- [[37 - Al-Ali ٱلْعَلِيّ]]
-- [[38 - Al-Kabir ٱلْكَبِير]]
-- [[42 - Al-Jalil ٱلْجَلِيل]]
-- [[49 - Al-Majid ٱلْمَجِيد]]
-- [[52 - Al-Haqq ٱلْحَقّ]]
-- [[53 - Al-Wakil ٱلْوَكِيل]]
 
 ---
 

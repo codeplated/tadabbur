@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_nuh|Prophet Nuh]] · [[tags/prophethood|Prophethood]] · [[tags/dawah|Da'wah]] · [[tags/sabr|Sabr]] · [[tags/family|Family & Kinship]] · [[tags/history_lessons|Lessons from History]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Wife of Nuh — امرأة نوح|Wife of Nuh امرأة نوح]] <span class="count">2 <span class="unit">ayaat</span></span>
+- [[Son of Nuh (Kan'an) — ابن نوح|Son of Nuh (Kan'an) ابن نوح]] <span class="count">5 <span class="unit">ayaat</span></span>
+- [[Iblis (Satan) — إِبْلِيس|Iblis (Satan) إِبْلِيس]] <span class="count">71 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -45,14 +54,6 @@ Called his people for 950 years (29:14). They rejected him, mocked him, and cove
 3. No one is too far to call — but no one is guaranteed guidance
 4. Mocking the truth is a sign of a doomed civilization
 5. Salvation is by faith, not by birth or relationship to a prophet
-
----
-
-## Connected Personalities
-
-- [[Wife of Nuh — امرأة نوح]]
-- [[Son of Nuh (Kan'an) — ابن نوح]]
-- [[Iblis (Satan) — إِبْلِيس]]
 
 ---
 

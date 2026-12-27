@@ -18,6 +18,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_maryam|Maryam]] · [[tags/story_isa|Prophet Isa]] · [[tags/women|Women]] · [[tags/haya|Haya]] · [[tags/miracles|Miracles]] · [[tags/sidq|Sidq]] · [[tags/parables|Parables & Amthal]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Isa (Jesus) — عِيسَى|Isa (Jesus) عِيسَى]] <span class="count">67 <span class="unit">ayaat</span></span>
+- [[Zakariyya (Zechariah) — زَكَرِيَّا|Zakariyya (Zechariah) زَكَرِيَّا]] <span class="count">18 <span class="unit">ayaat</span></span>
+- [[Imran — عِمْرَان|Imran عِمْرَان]] <span class="count">3 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Straight Path | صراط مستقیم
@@ -46,14 +55,6 @@ Born to Imran and Hannah, dedicated to the temple before birth. Cared for by Zak
 4. Her silence strategy: 'I have vowed a fast of silence' — not defending against slander
 5. The baby speaking in the cradle answered all accusations
 6. One of four greatest women ever — Asiya, Khadijah, Fatimah, Maryam
-
----
-
-## Connected Personalities
-
-- [[Isa (Jesus) — عِيسَى]]
-- [[Zakariyya (Zechariah) — زَكَرِيَّا]]
-- [[Imran — عِمْرَان]]
 
 ---
 

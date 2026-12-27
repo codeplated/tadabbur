@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/ihsan|Ihsan]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/jannah|Jannah]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times in the Quran</span></span>
+- [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times in the Quran</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[48 - Al-Wadud ٱلْوَدُود|Al-Wadud ٱلْوَدُود]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Barr is the source of all goodness and kindness — from Him flows every act 
 ## In Daily Life
 
 Every act of genuine kindness you witness in people is a reflection of Al-Barr — they are channels of divine goodness. Seek goodness by returning to its source.
-
----
-
-## Related Names
-
-- [[2 - Ar-Rahman ٱلرَّحْمَـٰن]]
-- [[35 - Al-Ghafur ٱلْغَفُور]]
-- [[36 - Ash-Shakur ٱلشَّكُور]]
-- [[48 - Al-Wadud ٱلْوَدُود]]
-- [[56 - Al-Wali ٱلْوَلِيّ]]
-- [[81 - At-Tawwab ٱلتَّوَّاب]]
-- [[83 - Al-Afuww ٱلْعَفُوّ]]
-- [[84 - Ar-Ra'uf ٱلرَّءُوف]]
 
 ---
 

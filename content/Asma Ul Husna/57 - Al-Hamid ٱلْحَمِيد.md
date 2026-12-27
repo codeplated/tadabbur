@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/shukr|Shukr]] · [[tags/dhikr|Dhikr & Tasbih]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[53 - Al-Wakil ٱلْوَكِيل|Al-Wakil ٱلْوَكِيل]] <span class="count">14 <span class="unit">times in the Quran</span></span>
+- [[70 - Al-Qadir ٱلْقَادِر|Al-Qadir ٱلْقَادِر]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times in the Quran</span></span>
+- [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times in the Quran</span></span>
+- [[71 - Al-Muqtadir ٱلْمُقْتَدِر|Al-Muqtadir ٱلْمُقْتَدِر]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[55 - Al-Matin ٱلْمَتِين|Al-Matin ٱلْمَتِين]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[66 - Al-Majid ٱلْمَاجِد|Al-Majid ٱلْمَاجِد]]
+- [[72 - Al-Muqaddim ٱلْمُقَدِّم|Al-Muqaddim ٱلْمُقَدِّم]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Hamid is intrinsically worthy of all praise — not because people praise Him
 ## In Daily Life
 
 The practice of Hamd — conscious, intentional praise — trains the heart to see goodness in every situation. Looking for what is praiseworthy in your circumstances is the worship of Al-Hamid.
-
----
-
-## Related Names
-
-- [[52 - Al-Haqq ٱلْحَقّ]]
-- [[53 - Al-Wakil ٱلْوَكِيل]]
-- [[54 - Al-Qawi ٱلْقَوِيّ]]
-- [[55 - Al-Matin ٱلْمَتِين]]
-- [[66 - Al-Majid ٱلْمَاجِد]]
-- [[70 - Al-Qadir ٱلْقَادِر]]
-- [[71 - Al-Muqtadir ٱلْمُقْتَدِر]]
-- [[72 - Al-Muqaddim ٱلْمُقَدِّم]]
 
 ---
 

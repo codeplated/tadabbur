@@ -24,6 +24,18 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/human_creation|Creation of Mankind]] · [[tags/nature_signs|Signs in Creation]]
 
+<details class="related-pages">
+<summary>6 related Names</summary>
+
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times in the Quran</span></span>
+- [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times in the Quran</span></span>
+- [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+- [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]]
+- [[60 - Al-Mu'id ٱلْمُعِيد|Al-Mu'id ٱلْمُعِيد]]
+- [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,17 +53,6 @@ Al-Bari' creates things distinct from one another — He individuates creation i
 ## In Daily Life
 
 You were created distinct from every other human who has ever lived. Al-Bari' did not make you a copy. Your uniqueness is not accidental — it is divinely intentional.
-
----
-
-## Related Names
-
-- [[12 - Al-Khaliq ٱلْخَالِق]]
-- [[14 - Al-Musawwir ٱلْمُصَوِّر]]
-- [[59 - Al-Mubdi' ٱلْمُبْدِئ]]
-- [[60 - Al-Mu'id ٱلْمُعِيد]]
-- [[61 - Al-Muhyi ٱلْمُحْيِي]]
-- [[96 - Al-Badi' ٱلْبَدِيع]]
 
 ---
 

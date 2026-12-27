@@ -16,6 +16,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/story_musa|Prophet Musa]] · [[tags/oppression|Oppression]] · [[tags/leadership|Leadership & Authority]] · [[tags/kibr|Arrogance & Humility]]
 
+<details class="related-pages">
+<summary>3 connected personalities</summary>
+
+- [[Fir'awn (Pharaoh) — فِرْعَوْن|Fir'awn (Pharaoh) فِرْعَوْن]] <span class="count">286 <span class="unit">ayaat</span></span>
+- [[Qarun (Korah) — قَارُون|Qarun (Korah) قَارُون]] <span class="count">10 <span class="unit">ayaat</span></span>
+- [[Musa (Moses) — مُوسَى|Musa (Moses) مُوسَى]] <span class="count">442 <span class="unit">ayaat</span></span>
+
+</details>
+
 ---
 
 ## Path — Deviated Path | گمراہی
@@ -41,14 +50,6 @@ Fir'awn's chief minister and close ally in oppression. Fir'awn commanded him to 
 1. Enablers of tyranny share the tyrant's sin and fate
 2. Those who build systems of oppression are as guilty as those who command it
 3. Mockery of Allah's transcendence — building towers to 'reach God'
-
----
-
-## Connected Personalities
-
-- [[Fir'awn (Pharaoh) — فِرْعَوْن]]
-- [[Qarun (Korah) — قَارُون]]
-- [[Musa (Moses) — مُوسَى]]
 
 ---
 

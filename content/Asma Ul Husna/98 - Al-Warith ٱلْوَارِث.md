@@ -24,6 +24,15 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/death_reminder|Death & the Grave]] · [[tags/dunya|Dunya]] · [[tags/wealth|Wealth & Spending]]
 
+<details class="related-pages">
+<summary>3 related Names</summary>
+
+- [[50 - Al-Ba'ith ٱلْبَاعِث|Al-Ba'ith ٱلْبَاعِث]]
+- [[62 - Al-Mumit ٱلْمُمِيت|Al-Mumit ٱلْمُمِيت]]
+- [[88 - Al-Jami' ٱلْجَامِع|Al-Jami' ٱلْجَامِع]]
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,14 +50,6 @@ Al-Warith is the ultimate inheritor — He remains after all of creation passes 
 ## In Daily Life
 
 You are a temporary custodian of your wealth, time, and talents — Al-Warith is the ultimate owner. Spend as a trustee who knows the real owner will reclaim everything.
-
----
-
-## Related Names
-
-- [[50 - Al-Ba'ith ٱلْبَاعِث]]
-- [[62 - Al-Mumit ٱلْمُمِيت]]
-- [[88 - Al-Jami' ٱلْجَامِع]]
 
 ---
 

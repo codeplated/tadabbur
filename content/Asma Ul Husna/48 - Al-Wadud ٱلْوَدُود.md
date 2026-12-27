@@ -24,6 +24,20 @@ cssclasses: [profile]
 >
 > **Themes:** [[tags/asma_ul_husna|Asma ul Husna]] · [[tags/love_of_allah|Love of Allah]] · [[tags/rahmah|Mercy & Forgiveness]] · [[tags/tawbah|Tawbah]]
 
+<details class="related-pages">
+<summary>8 related Names</summary>
+
+- [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times in the Quran</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times in the Quran</span></span>
+- [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times in the Quran</span></span>
+- [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times in the Quran</span></span>
+- [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times in the Quran</span></span>
+- [[80 - Al-Barr ٱلْبَرّ|Al-Barr ٱلْبَرّ]] <span class="count">1 <span class="unit">time in the Quran</span></span>
+
+</details>
+
 ---
 
 ## Meaning — English
@@ -41,19 +55,6 @@ Al-Wadud is the One whose love is the deepest, most tender, and most constant. T
 ## In Daily Life
 
 When you feel unloved or abandoned by people — the One whose love is most real, most stable, and most complete loves you.
-
----
-
-## Related Names
-
-- [[15 - Al-Ghaffar ٱلْغَفَّار]]
-- [[33 - Al-Halim ٱلْحَلِيم]]
-- [[35 - Al-Ghafur ٱلْغَفُور]]
-- [[36 - Ash-Shakur ٱلشَّكُور]]
-- [[56 - Al-Wali ٱلْوَلِيّ]]
-- [[80 - Al-Barr ٱلْبَرّ]]
-- [[81 - At-Tawwab ٱلتَّوَّاب]]
-- [[83 - Al-Afuww ٱلْعَفُوّ]]
 
 ---
 
