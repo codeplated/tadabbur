@@ -4150,9 +4150,28 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
     display: none;
   }
 
-  .tt-jump-head .tt-top {
-    font-family: var(--bodyFont);
+  // What the numbers count, over them. It and the way back up stay in view
+  // while the list between them scrolls.
+  .tt-jump-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--light);
+  }
+
+  .tt-jump > .tt-top {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    min-height: 1.9rem;
+    padding: 0 0.5rem;
+    background: var(--light);
     font-size: 0.85rem;
+
+    @media (hover: none) {
+      min-height: var(--tap-target);
+    }
   }
 
   .tt-jump ul {
@@ -4684,6 +4703,14 @@ article.profile {
 // Where a page leads, the most useful first: an ayah's themes, Names and people;
 // the words, Names or people related to a word, a Name or a person. A row is
 // one link: a name, the name in Arabic, and how much is behind it.
+@mixin count-label {
+  flex: none;
+  color: var(--links-faded);
+  font-family: var(--bodyFont);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
 @mixin link-rows {
   li {
     position: relative;
@@ -4779,8 +4806,20 @@ article.profile {
   }
 }
 
+// What a dash in place of a number means.
+.count-note {
+  margin: 0.25rem 0.5rem 0;
+  color: var(--links-faded);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
 // In the page: pills, a line or two of them.
 article.ayah .ayah-links {
+  .count-note {
+    display: none;
+  }
+
   h2 {
     margin: 1.25rem 0 0.5rem;
   }
@@ -4829,10 +4868,9 @@ article.ayah .ayah-links {
     }
   }
 
+  // A pill has no room to say what its number counts.
   .count {
-    color: var(--links-faded);
-    font-size: 0.8rem;
-    font-variant-numeric: tabular-nums;
+    display: none;
   }
 
   // Under a line of its own the head's label would cost the verse a line.
@@ -4873,6 +4911,9 @@ article.ayah .ayah-links {
   }
 
   h2 {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
     margin: 0 0 0.25rem;
     padding: 0 0.5rem 0.4rem;
     border-bottom: 1px solid var(--gray);
@@ -4881,6 +4922,16 @@ article.ayah .ayah-links {
     font-size: 1rem;
     font-weight: 600;
     line-height: 1.4;
+  }
+
+  // What the numbers count. Every row says it too, for a screen reader.
+  h2::after {
+    @include count-label;
+    content: "Ayaat" / "";
+  }
+
+  h2#names-of-allah::after {
+    content: "Times in Quran" / "";
   }
 
   .ayah-links h2 > a[role="anchor"] {
@@ -4900,7 +4951,8 @@ article.ayah .ayah-links {
 }
 
 // The whole column scrolls when the lists are longer than the screen, and
-// stays clear of the feedback button. The graph comes after what can be read.
+// stays clear of the feedback button. The graph is first (owner, 2026-12-27): it
+// puts the themes level with the ayah.
 @media all and ($desktop) {
   .page:has(article.ayah) > #quartz-body > .sidebar.right {
     overflow-y: auto;
@@ -4913,7 +4965,7 @@ article.ayah .ayah-links {
     }
 
     > .graph {
-      order: 1;
+      order: -1;
     }
 
     // The lists over the contents, which need no second way to them.
@@ -4995,6 +5047,16 @@ article.profile {
     @include link-rows;
   }
 
+  .pf-main .related-pages .count-note {
+    display: none;
+  }
+
+  // In the page there is room for the unit in each row.
+  .pf-main .related-pages .unit {
+    position: static;
+    clip-path: none;
+  }
+
   .pf-aside .related-pages {
     flex: none;
     margin: 0;
@@ -5006,7 +5068,6 @@ article.profile {
       position: sticky;
       top: 0;
       z-index: 2;
-      display: block;
       min-height: 0;
       padding: 0 0.5rem 0.45rem;
       border-bottom: 1px solid var(--gray);
@@ -5017,8 +5078,18 @@ article.profile {
       line-height: 1.4;
       pointer-events: none;
 
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+
       &::after {
-        display: none;
+        @include count-label;
+        content: attr(data-counted) / "";
+        width: auto;
+        height: auto;
+        margin: 0;
+        border: 0;
+        transform: none;
       }
     }
 
@@ -5380,6 +5451,13 @@ article.profile .pf-rail-head,
   color: var(--dark);
   font-family: var(--headerFont);
   font-weight: 600;
+}
+
+.page :is(.tt-tag-page, .profile) .tt-jump-head .tt-col {
+  color: var(--tt-faded, var(--pf-faded));
+  font-family: var(--bodyFont);
+  font-size: 0.8rem;
+  font-weight: 400;
 }
 
 // ── Lists and links outside the article ─────────────────────────────────────

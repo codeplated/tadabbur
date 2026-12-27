@@ -224,10 +224,9 @@ document.addEventListener("nav", () => {
     rail = el("nav", "tt-jump")
     rail.setAttribute("aria-label", "Surahs on this page")
     const head = el("div", "tt-jump-head")
-    head.append(el("span", "", "Surahs"))
-    const top = el("a", "tt-top", "Top")
+    head.append(el("span", "", "Surahs"), el("span", "tt-col", "Ayaat"))
+    const top = el("a", "tt-top", "Back to first surah")
     top.href = `#${heading.id}`
-    head.append(top)
     const list = el("ul", "")
     for (const surah of surahs) {
       const link = el("a", "")
@@ -241,7 +240,7 @@ document.addEventListener("nav", () => {
       item.append(link)
       list.append(item)
     }
-    rail.append(head, list)
+    rail.append(head, list, top)
     aside.append(rail)
 
     // ── The select (anywhere narrower) ────────────────────────────────────

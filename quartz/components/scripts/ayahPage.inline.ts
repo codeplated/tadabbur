@@ -97,7 +97,10 @@ document.addEventListener("nav", () => {
   const place = () => {
     if (desktop.matches) {
       aside.append(...blocks)
-      column.prepend(aside)
+      // Under the graph, which is first (order: -1 in custom.scss).
+      const graph = column.querySelector(":scope > .graph")
+      if (graph) graph.after(aside)
+      else column.prepend(aside)
     } else {
       blocks.forEach((block, at) => homes[at].after(block))
       aside.remove()

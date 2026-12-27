@@ -1,5 +1,5 @@
 diff --git a/node_modules/@quartz-community/tag-page/dist/components/index.js b/node_modules/@quartz-community/tag-page/dist/components/index.js
-index c58e177..aed47d3 100644
+index c58e177..815c097 100644
 --- a/node_modules/@quartz-community/tag-page/dist/components/index.js
 +++ b/node_modules/@quartz-community/tag-page/dist/components/index.js
 @@ -2795,6 +2795,7 @@ function i18n(locale) {
@@ -220,7 +220,7 @@ index c58e177..aed47d3 100644
 +      groups.length > 1 && u2("nav", { class: "tt-jump", "aria-label": "Surahs in this theme", children: [
 +        u2("div", { class: "tt-jump-head", children: [
 +          u2("span", { children: "Surahs" }),
-+          u2("a", { class: "tt-top", href: "#", children: "Top" })
++          u2("span", { class: "tt-col", children: "Ayaat" })
 +        ] }),
 +        u2("ul", { children: [
 +          groups.map((g2) => u2("li", { children: u2("a", {
@@ -239,12 +239,12 @@ index c58e177..aed47d3 100644
 +            href: "#related",
 +            children: [
 +              u2("span", { class: "tt-jump-num" }),
-+              u2("span", { class: "tt-jump-name", children: "Related pages" }),
-+              " ",
-+              u2("span", { class: "tt-count", children: others.length })
++              // Not in the column of numbers, which counts ayaat.
++              u2("span", { class: "tt-jump-name", children: `Related pages (${others.length})` })
 +            ]
 +          }) })
-+        ] })
++        ] }),
++        u2("a", { class: "tt-top", href: "#", children: "Back to top" })
 +      ] }),
 +      groups.length > 1 && u2("div", { class: "tt-bar", children: [
 +        u2("span", { class: "tt-select-wrap", children: u2("select", { class: "tt-select", "aria-label": "Jump to surah", children: [
@@ -296,7 +296,7 @@ index c58e177..aed47d3 100644
  });
  
 diff --git a/node_modules/@quartz-community/tag-page/dist/index.js b/node_modules/@quartz-community/tag-page/dist/index.js
-index 9a9ecda..6615cdb 100644
+index 9a9ecda..60510c0 100644
 --- a/node_modules/@quartz-community/tag-page/dist/index.js
 +++ b/node_modules/@quartz-community/tag-page/dist/index.js
 @@ -2779,6 +2779,7 @@ function i18n(locale) {
@@ -517,7 +517,7 @@ index 9a9ecda..6615cdb 100644
 +      groups.length > 1 && u2("nav", { class: "tt-jump", "aria-label": "Surahs in this theme", children: [
 +        u2("div", { class: "tt-jump-head", children: [
 +          u2("span", { children: "Surahs" }),
-+          u2("a", { class: "tt-top", href: "#", children: "Top" })
++          u2("span", { class: "tt-col", children: "Ayaat" })
 +        ] }),
 +        u2("ul", { children: [
 +          groups.map((g2) => u2("li", { children: u2("a", {
@@ -536,12 +536,12 @@ index 9a9ecda..6615cdb 100644
 +            href: "#related",
 +            children: [
 +              u2("span", { class: "tt-jump-num" }),
-+              u2("span", { class: "tt-jump-name", children: "Related pages" }),
-+              " ",
-+              u2("span", { class: "tt-count", children: others.length })
++              // Not in the column of numbers, which counts ayaat.
++              u2("span", { class: "tt-jump-name", children: `Related pages (${others.length})` })
 +            ]
 +          }) })
-+        ] })
++        ] }),
++        u2("a", { class: "tt-top", href: "#", children: "Back to top" })
 +      ] }),
 +      groups.length > 1 && u2("div", { class: "tt-bar", children: [
 +        u2("span", { class: "tt-select-wrap", children: u2("select", { class: "tt-select", "aria-label": "Jump to surah", children: [
