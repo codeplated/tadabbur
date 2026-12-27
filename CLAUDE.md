@@ -512,6 +512,15 @@ records: they belong to the Belambo site and its mail.
 Analytics is Cloudflare Web Analytics, enabled in the Pages dashboard — no
 code, which is why `analytics: null` stays.
 
+**Before every push to the live site** run `node scripts/check-taps.mjs <staging
+address>`; push only if it ends with "All taps reach their link." It looks for
+anything lying over a link or a button, on one page of each kind at 390, 820 and
+1280px, and sends real touches to an ayah's page. Layout numbers, screenshots and
+clicks made by a script do not show an invisible box on top: on 2026-12-27 one went
+live and took every tap on most ayah pages. A new kind of page goes in its `PAGES`.
+An `::after` that enlarges a link needs `position: relative` on the element it
+should fill.
+
 **Staging** is the branch `sources-page`, at
 https://sources-page.tadabbur-e5z.pages.dev: `git push origin main:sources-page`.
 Show a change there first; `main` is live and is pushed only on the owner's GO
