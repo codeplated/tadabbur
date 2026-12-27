@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">153 <span class="unit">times</span></span>
 - [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times</span></span>
 - [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times</span></span>
 - [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
@@ -62,7 +62,7 @@ Every istikhara is asking Al-Hadi to guide your decision. Every time you read Qu
 
 ## Key Ayaat
 
-**Named** in 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 2 of these 5 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

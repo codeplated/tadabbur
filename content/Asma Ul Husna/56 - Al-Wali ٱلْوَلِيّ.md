@@ -7,7 +7,7 @@ transliteration: "Al-Wali"
 root: "و-ل-و"
 root_meaning: "Closeness, friendship, guardianship, support"
 category: "Names of Forgiveness & Mercy"
-quran_occurrences: 12
+quran_occurrences: 25
 tags: ["asma_ul_husna", "wala_bara", "tawakkul", "love_of_allah", "hidayah"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 دوست، سرپرست
 
-> Name 56 of 99 · [[Asma Ul Husna/index#Forgiveness & Mercy|Names of Forgiveness & Mercy]] · In the Quran: 12 times
+> Name 56 of 99 · [[Asma Ul Husna/index#Forgiveness & Mercy|Names of Forgiveness & Mercy]] · In the Quran: 25 times
 >
 > **Root:** و-ل-و · Closeness, friendship, guardianship, support
 >
@@ -60,7 +60,7 @@ Loneliness is the disease of the modern age. Al-Wali is the answer — a real, a
 
 ## Key Ayaat
 
-**Named** in 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 7 of these 8 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

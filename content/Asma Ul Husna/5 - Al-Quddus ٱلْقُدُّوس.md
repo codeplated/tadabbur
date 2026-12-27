@@ -46,7 +46,7 @@ When you doubt whether Allah could be just given the suffering you see, Al-Quddu
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 2 of these ayaat use the Name for Allah.
 
 ### <span class="num">59</span> The Exile <span lang="ar">الحشر</span> <span class="count">1 <span class="unit">ayah</span></span>
 

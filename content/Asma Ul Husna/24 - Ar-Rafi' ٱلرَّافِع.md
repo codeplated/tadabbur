@@ -27,9 +27,9 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times</span></span>
 - [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times</span></span>
 - [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times</span></span>
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">6 <span class="unit">times</span></span>
 - [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time</span></span>
 - [[21 - Al-Qabid ٱلْقَابِض|Al-Qabid ٱلْقَابِض]] <span class="count">– <span class="unit">meaning only</span></span>
 - [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ When you work hard and feel overlooked, Ar-Rafi' is the One who actually elevate
 
 ## Key Ayaat
 
-**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 1 of these 5 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

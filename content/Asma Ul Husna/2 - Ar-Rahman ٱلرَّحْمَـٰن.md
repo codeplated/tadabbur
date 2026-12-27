@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times</span></span>
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">114 <span class="unit">times</span></span>
 - [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times</span></span>
 - [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times</span></span>
 - [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times</span></span>
@@ -60,7 +60,7 @@ Every morning you wake up is Ar-Rahman in action. Every breath, every heartbeat 
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 6 of these ayaat use the Name for Allah.
 
 ### <span class="num">1</span> The Opener <span lang="ar">الفاتحة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

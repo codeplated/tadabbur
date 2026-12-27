@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">153 <span class="unit">times</span></span>
 - [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times</span></span>
 - [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times</span></span>
 - [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times</span></span>
@@ -60,7 +60,7 @@ When you cannot see where your situation is heading, Ar-Rashid is directing it t
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+None of these ayaat uses the Name for Allah. They are about its meaning.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

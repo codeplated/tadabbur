@@ -27,8 +27,8 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">6 related Names</summary>
 
-- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times</span></span>
-- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">11 <span class="unit">times</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">3 <span class="unit">times</span></span>
 - [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
 - [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
@@ -60,7 +60,7 @@ When you need a fresh start — after failure, after sin, after loss — Al-Mubd
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+None of these ayaat uses the Name for Allah. They are about its meaning.
 
 ### <span class="num">10</span> Jonah <span lang="ar">يونس</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -27,9 +27,9 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times</span></span>
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">114 <span class="unit">times</span></span>
 - [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times</span></span>
-- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">25 <span class="unit">times</span></span>
 - [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times</span></span>
 - [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times</span></span>
 - [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times</span></span>
@@ -60,7 +60,7 @@ Make this du'a every Laylatul Qadr: 'Allahumma innaka afuwwun tuhibbul afwa fa'f
 
 ## Key Ayaat
 
-**Named** in 5 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 5 of these 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

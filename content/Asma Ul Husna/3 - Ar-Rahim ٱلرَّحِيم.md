@@ -7,7 +7,7 @@ transliteration: "Ar-Rahim"
 root: "ر-ح-م"
 root_meaning: "Mercy that returns repeatedly"
 category: "Names of Forgiveness & Mercy"
-quran_occurrences: 95
+quran_occurrences: 114
 tags: ["asma_ul_husna", "rahmah", "tawbah", "hope_raja"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 بار بار رحم کرنے والا
 
-> Name 3 of 99 · [[Asma Ul Husna/index#Forgiveness & Mercy|Names of Forgiveness & Mercy]] · In the Quran: 95 times
+> Name 3 of 99 · [[Asma Ul Husna/index#Forgiveness & Mercy|Names of Forgiveness & Mercy]] · In the Quran: 114 times
 >
 > **Root:** ر-ح-م · Mercy that returns repeatedly
 >
@@ -60,7 +60,7 @@ When you repent after making a mistake, you are turning to Ar-Rahim — the merc
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 7 of these ayaat use the Name for Allah.
 
 ### <span class="num">1</span> The Opener <span lang="ar">الفاتحة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

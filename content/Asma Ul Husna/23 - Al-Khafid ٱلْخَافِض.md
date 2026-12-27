@@ -27,8 +27,8 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times</span></span>
 - [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times</span></span>
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">6 <span class="unit">times</span></span>
 - [[10 - Al-Jabbar ٱلْجَبَّار|Al-Jabbar ٱلْجَبَّار]] <span class="count">1 <span class="unit">time</span></span>
 - [[11 - Al-Mutakabbir ٱلْمُتَكَبِّر|Al-Mutakabbir ٱلْمُتَكَبِّر]] <span class="count">1 <span class="unit">time</span></span>
 - [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">1 <span class="unit">time</span></span>
@@ -62,7 +62,7 @@ When you see the arrogant thriving and the humble struggling, Al-Khafid reminds 
 
 ## Key Ayaat
 
-This ayah has the meaning of the Name, not the Name itself.
+This ayah does not use the Name for Allah. It is about its meaning.
 
 ### <span class="num">56</span> The Inevitable <span lang="ar">الواقعة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

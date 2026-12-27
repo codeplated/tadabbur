@@ -7,7 +7,7 @@ transliteration: "Al-Mujib"
 root: "ج-و-ب"
 root_meaning: "To respond, to answer, to grant"
 category: "Names of Generosity & Provision"
-quran_occurrences: 1
+quran_occurrences: 2
 tags: ["asma_ul_husna", "dua", "hope_raja", "anxiety_fear"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 قبول کرنے والا
 
-> Name 45 of 99 · [[Asma Ul Husna/index#Generosity & Provision|Names of Generosity & Provision]] · In the Quran: 1 time
+> Name 45 of 99 · [[Asma Ul Husna/index#Generosity & Provision|Names of Generosity & Provision]] · In the Quran: 2 times
 >
 > **Root:** ج-و-ب · To respond, to answer, to grant
 >
@@ -62,7 +62,7 @@ Al-Mujib's response takes one of three forms: He gives what you asked, gives som
 
 ## Key Ayaat
 
-**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 1 of these 3 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

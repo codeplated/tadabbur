@@ -29,9 +29,9 @@ cssclasses: [profile]
 
 - [[17 - Al-Wahhab ٱلْوَهَّاب|Al-Wahhab ٱلْوَهَّاب]] <span class="count">3 <span class="unit">times</span></span>
 - [[43 - Al-Karim ٱلْكَرِيم|Al-Karim ٱلْكَرِيم]] <span class="count">2 <span class="unit">times</span></span>
+- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">2 <span class="unit">times</span></span>
 - [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time</span></span>
 - [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time</span></span>
-- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time</span></span>
 - [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">– <span class="unit">meaning only</span></span>
 - [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">meaning only</span></span>
 - [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ Anxiety about income is addressed directly by this name. Ar-Razzaq has never fai
 
 ## Key Ayaat
 
-**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 1 of these 5 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 

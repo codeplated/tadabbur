@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">92 <span class="unit">times</span></span>
+- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">88 <span class="unit">times</span></span>
 - [[16 - Al-Qahhar ٱلْقَهَّار|Al-Qahhar ٱلْقَهَّار]] <span class="count">6 <span class="unit">times</span></span>
 - [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times</span></span>
 - [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time</span></span>

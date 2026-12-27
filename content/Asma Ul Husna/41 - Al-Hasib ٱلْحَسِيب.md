@@ -58,7 +58,7 @@ Al-Hasib has two meanings: the One who takes perfect account of all deeds, and t
 
 ## Key Ayaat
 
-**Named** in 3 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 3 of these 4 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

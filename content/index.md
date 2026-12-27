@@ -14,7 +14,7 @@ The whole Quran, ayah by ayah: recitation, translation and tafsir for each one, 
     - [[tags/akhirah|Akhirah & Judgment Day]] <span class="count">794 <span class="unit">ayaat</span></span>
 - [[Asma Ul Husna/index|Asma Ul Husna]] <small>The 99 Names of Allah, each with its meaning in English and Urdu, its root and its ayaat. Filter by name, meaning or root, or arrange by meaning, 1–99, A–Z or most in the Quran.</small>
     - [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman]] <span class="count">57 <span class="unit">times</span></span>
-    - [[20 - Al-Alim ٱلْعَلِيم|Al-Alim]] <span class="count">157 <span class="unit">times</span></span>
+    - [[20 - Al-Alim ٱلْعَلِيم|Al-Alim]] <span class="count">153 <span class="unit">times</span></span>
     - [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur]] <span class="count">91 <span class="unit">times</span></span>
 - [[Personalities/index|Personalities]] <small>The 77 prophets, angels, jinn, companions, people and nations the Quran speaks about. Beside each, its ayaat named/not named: those that say the name, and those about it that do not. Filter by name, or arrange by type, path, A–Z or most named.</small>
     - [[Musa (Moses) — مُوسَى|Musa (Moses)]] <span class="counts"><span class="count">131 <span class="unit">named</span></span> <span class="sep">/</span> <span class="count not-named">311 <span class="unit">not named</span></span></span>

@@ -62,7 +62,7 @@ The practice of Hamd — conscious, intentional praise — trains the heart to s
 
 ## Key Ayaat
 
-**Named** in 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 7 of these 8 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

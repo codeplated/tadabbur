@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times</span></span>
+- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">91 <span class="unit">times</span></span>
 - [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">19 <span class="unit">times</span></span>
 - [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times</span></span>
 - [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">2 <span class="unit">times</span></span>
@@ -62,7 +62,7 @@ What you think is lost or inaccessible is found by Al-Wajid. When you cannot fin
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+None of these ayaat uses the Name for Allah. They are about its meaning.
 
 ### <span class="num">93</span> The Morning Hours <span lang="ar">الضحى</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

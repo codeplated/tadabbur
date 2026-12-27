@@ -27,9 +27,9 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times</span></span>
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">6 <span class="unit">times</span></span>
 - [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times</span></span>
-- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">3 <span class="unit">times</span></span>
 - [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times</span></span>
 - [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">1 <span class="unit">time</span></span>
 - [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ Prostrating to Al-Ali in Sujood — the most exalted being, and you with your fo
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 6 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

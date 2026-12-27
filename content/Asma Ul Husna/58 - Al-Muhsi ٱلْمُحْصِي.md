@@ -27,10 +27,10 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times</span></span>
+- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">91 <span class="unit">times</span></span>
 - [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">19 <span class="unit">times</span></span>
 - [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times</span></span>
-- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
 - [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time</span></span>
 - [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time</span></span>
@@ -62,7 +62,7 @@ When you feel your small acts of goodness don't add up, Al-Muhsi's count include
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+None of these ayaat uses the Name for Allah. They are about its meaning.
 
 ### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 

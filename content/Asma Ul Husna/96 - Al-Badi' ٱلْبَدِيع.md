@@ -27,8 +27,8 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">6 related Names</summary>
 
-- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times</span></span>
-- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">11 <span class="unit">times</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">3 <span class="unit">times</span></span>
 - [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
 - [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -60,7 +60,7 @@ When you feel stuck in conventional thinking about your problem, Al-Badi' can cr
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 2 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

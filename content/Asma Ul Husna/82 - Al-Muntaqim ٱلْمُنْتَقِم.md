@@ -58,7 +58,7 @@ This name is not permission to seek private revenge. It is the assurance that di
 
 ## Key Ayaat
 
-**Named** in 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 2 of these 6 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 4: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -57,7 +57,7 @@ You are a temporary custodian of your wealth, time, and talents — Al-Warith is
 
 ## Key Ayaat
 
-**Named** in 3 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 3 of these 6 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

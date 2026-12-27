@@ -27,10 +27,10 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">97 <span class="unit">times</span></span>
+- [[47 - Al-Hakim ٱلْحَكِيم|Al-Hakim ٱلْحَكِيم]] <span class="count">91 <span class="unit">times</span></span>
 - [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times</span></span>
 - [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times</span></span>
-- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
 - [[77 - Al-Batin ٱلْبَاطِن|Al-Batin ٱلْبَاطِن]] <span class="count">1 <span class="unit">time</span></span>
 - [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ Your private struggles, private worship, and private virtues are witnessed by As
 
 ## Key Ayaat
 
-**Named** in 6 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 6 of these 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

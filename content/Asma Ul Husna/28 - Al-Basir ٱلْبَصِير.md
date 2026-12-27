@@ -27,12 +27,12 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">153 <span class="unit">times</span></span>
 - [[27 - As-Sami' ٱلسَّمِيع|As-Sami' ٱلسَّمِيع]] <span class="count">45 <span class="unit">times</span></span>
 - [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times</span></span>
 - [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times</span></span>
 - [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times</span></span>
-- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">meaning only</span></span>
 
@@ -62,7 +62,7 @@ Every good deed done in private, every sacrifice no one saw, every hurt endured 
 
 ## Key Ayaat
 
-**Named** in 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 7 of these 8 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 

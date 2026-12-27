@@ -27,11 +27,11 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">157 <span class="unit">times</span></span>
+- [[20 - Al-Alim ٱلْعَلِيم|Al-Alim ٱلْعَلِيم]] <span class="count">153 <span class="unit">times</span></span>
 - [[32 - Al-Khabir ٱلْخَبِير|Al-Khabir ٱلْخَبِير]] <span class="count">45 <span class="unit">times</span></span>
 - [[28 - Al-Basir ٱلْبَصِير|Al-Basir ٱلْبَصِير]] <span class="count">42 <span class="unit">times</span></span>
 - [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times</span></span>
-- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[95 - Al-Hadi ٱلْهَادِي|Al-Hadi ٱلْهَادِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[94 - An-Nur ٱلنُّور|An-Nur ٱلنُّور]] <span class="count">1 <span class="unit">time</span></span>
 - [[99 - Ar-Rashid ٱلرَّشِيد|Ar-Rashid ٱلرَّشِيد]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ When you pray in the middle of the night and feel no one can hear you — As-Sam
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 6 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">4 <span class="unit">ayaat</span></span>
 

@@ -29,11 +29,11 @@ cssclasses: [profile]
 
 - [[53 - Al-Wakil ٱلْوَكِيل|Al-Wakil ٱلْوَكِيل]] <span class="count">14 <span class="unit">times</span></span>
 - [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times</span></span>
-- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times</span></span>
 - [[54 - Al-Qawi ٱلْقَوِيّ|Al-Qawi ٱلْقَوِيّ]] <span class="count">9 <span class="unit">times</span></span>
 - [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times</span></span>
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">6 <span class="unit">times</span></span>
 - [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times</span></span>
-- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">3 <span class="unit">times</span></span>
 - [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times</span></span>
 
 </details>
@@ -60,7 +60,7 @@ Awe of Al-Jalil is the antidote to petty fears. When His majesty fills your hear
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+None of these ayaat uses the Name for Allah. They are about its meaning.
 
 ### <span class="num">55</span> The Beneficent <span lang="ar">الرحمن</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

@@ -27,8 +27,8 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">6 related Names</summary>
 
-- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times</span></span>
-- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">11 <span class="unit">times</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">3 <span class="unit">times</span></span>
 - [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
 - [[59 - Al-Mubdi' ٱلْمُبْدِئ|Al-Mubdi' ٱلْمُبْدِئ]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -60,7 +60,7 @@ When you struggle with your appearance, Al-Musawwir shaped you deliberately, wit
 
 ## Key Ayaat
 
-**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1 ayah: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 1 of these 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 1: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">3</span> Family of Imran <span lang="ar">آل عمران</span> <span class="count">1 <span class="unit">ayah</span></span>
 

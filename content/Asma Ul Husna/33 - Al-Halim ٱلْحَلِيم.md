@@ -27,10 +27,10 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">95 <span class="unit">times</span></span>
+- [[3 - Ar-Rahim ٱلرَّحِيم|Ar-Rahim ٱلرَّحِيم]] <span class="count">114 <span class="unit">times</span></span>
 - [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times</span></span>
 - [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times</span></span>
-- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">25 <span class="unit">times</span></span>
 - [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times</span></span>
 - [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times</span></span>
 - [[36 - Ash-Shakur ٱلشَّكُور|Ash-Shakur ٱلشَّكُور]] <span class="count">4 <span class="unit">times</span></span>
@@ -60,7 +60,7 @@ The patience Allah has shown with your own disobedience is Al-Halim. He could ha
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 8 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

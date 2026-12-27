@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">8 related Names</summary>
 
-- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">92 <span class="unit">times</span></span>
+- [[9 - Al-Aziz ٱلْعَزِيز|Al-Aziz ٱلْعَزِيز]] <span class="count">88 <span class="unit">times</span></span>
 - [[4 - Al-Malik ٱلْمَلِك|Al-Malik ٱلْمَلِك]] <span class="count">5 <span class="unit">times</span></span>
 - [[86 - Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام|Dhul-Jalali wal-Ikram ذُو ٱلْجَلَالِ وَٱلْإِكْرَام]] <span class="count">2 <span class="unit">times</span></span>
 - [[8 - Al-Muhaymin ٱلْمُهَيْمِن|Al-Muhaymin ٱلْمُهَيْمِن]] <span class="count">1 <span class="unit">time</span></span>
@@ -62,7 +62,7 @@ Every hardship passed through Al-Darr's permission. It was not imposed by an ind
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+None of these ayaat uses the Name for Allah. They are about its meaning.
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 

@@ -28,10 +28,10 @@ cssclasses: [profile]
 <summary data-counted="Times in Quran">8 related Names</summary>
 
 - [[17 - Al-Wahhab ٱلْوَهَّاب|Al-Wahhab ٱلْوَهَّاب]] <span class="count">3 <span class="unit">times</span></span>
+- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">2 <span class="unit">times</span></span>
 - [[18 - Ar-Razzaq ٱلرَّزَّاق|Ar-Razzaq ٱلرَّزَّاق]] <span class="count">1 <span class="unit">time</span></span>
 - [[19 - Al-Fattah ٱلْفَتَّاح|Al-Fattah ٱلْفَتَّاح]] <span class="count">1 <span class="unit">time</span></span>
 - [[40 - Al-Muqit ٱلْمُقِيت|Al-Muqit ٱلْمُقِيت]] <span class="count">1 <span class="unit">time</span></span>
-- [[45 - Al-Mujib ٱلْمُجِيب|Al-Mujib ٱلْمُجِيب]] <span class="count">1 <span class="unit">time</span></span>
 - [[22 - Al-Basit ٱلْبَاسِط|Al-Basit ٱلْبَاسِط]] <span class="count">– <span class="unit">meaning only</span></span>
 - [[90 - Al-Mughni ٱلْمُغْنِي|Al-Mughni ٱلْمُغْنِي]] <span class="count">– <span class="unit">meaning only</span></span>
 - [[93 - An-Nafi' ٱلنَّافِع|An-Nafi' ٱلنَّافِع]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ When you feel you don't deserve Allah's blessings because of your sins, Al-Karim
 
 ## Key Ayaat
 
-**Named** in 2 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 2 of these 4 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">23</span> The Believers <span lang="ar">المؤمنون</span> <span class="count">1 <span class="unit">ayah</span></span>
 

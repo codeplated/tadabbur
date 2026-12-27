@@ -62,7 +62,7 @@ Worshipping Al-Wahid simplifies life profoundly: one ultimate authority, one ult
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 10 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

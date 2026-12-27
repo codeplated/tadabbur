@@ -62,7 +62,7 @@ In Tahajjud, when the world sleeps, Al-Hayy is awake and present. 'Ya Hayyu ya Q
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 5 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

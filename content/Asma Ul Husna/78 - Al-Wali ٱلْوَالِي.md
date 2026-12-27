@@ -62,7 +62,7 @@ Nothing in your life is outside Al-Wali's administration. The systems and circum
 
 ## Key Ayaat
 
-**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 1 of these 3 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">13</span> The Thunder <span lang="ar">الرعد</span> <span class="count">1 <span class="unit">ayah</span></span>
 

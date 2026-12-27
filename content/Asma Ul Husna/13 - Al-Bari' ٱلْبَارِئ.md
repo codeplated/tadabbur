@@ -7,7 +7,7 @@ transliteration: "Al-Bari'"
 root: "ب-ر-أ"
 root_meaning: "To bring into existence distinct from all else"
 category: "Names of Creation"
-quran_occurrences: 2
+quran_occurrences: 3
 tags: ["asma_ul_husna", "human_creation", "nature_signs"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 بنانے والا
 
-> Name 13 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: 2 times
+> Name 13 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: 3 times
 >
 > **Root:** ب-ر-أ · To bring into existence distinct from all else
 >
@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">6 related Names</summary>
 
-- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">8 <span class="unit">times</span></span>
+- [[12 - Al-Khaliq ٱلْخَالِق|Al-Khaliq ٱلْخَالِق]] <span class="count">11 <span class="unit">times</span></span>
 - [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
 - [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
@@ -60,7 +60,7 @@ You were created distinct from every other human who has ever lived. Al-Bari' di
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 2 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

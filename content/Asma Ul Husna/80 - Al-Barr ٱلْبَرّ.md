@@ -29,7 +29,7 @@ cssclasses: [profile]
 
 - [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times</span></span>
 - [[2 - Ar-Rahman ٱلرَّحْمَـٰن|Ar-Rahman ٱلرَّحْمَـٰن]] <span class="count">57 <span class="unit">times</span></span>
-- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">25 <span class="unit">times</span></span>
 - [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times</span></span>
 - [[84 - Ar-Ra'uf ٱلرَّءُوف|Ar-Ra'uf ٱلرَّءُوف]] <span class="count">10 <span class="unit">times</span></span>
 - [[83 - Al-Afuww ٱلْعَفُوّ|Al-Afuww ٱلْعَفُوّ]] <span class="count">5 <span class="unit">times</span></span>

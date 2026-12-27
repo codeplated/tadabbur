@@ -62,7 +62,7 @@ When worship becomes only fear or only familiarity, Dhul-Jalali wal-Ikram calls 
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 2 of these ayaat use the Name for Allah.
 
 ### <span class="num">55</span> The Beneficent <span lang="ar">الرحمن</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

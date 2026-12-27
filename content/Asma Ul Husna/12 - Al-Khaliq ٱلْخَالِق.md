@@ -7,7 +7,7 @@ transliteration: "Al-Khaliq"
 root: "خ-ل-ق"
 root_meaning: "To create from nothing, to measure precisely"
 category: "Names of Creation"
-quran_occurrences: 8
+quran_occurrences: 11
 tags: ["asma_ul_husna", "nature_signs", "human_creation", "tawheed"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 پیدا کرنے والا
 
-> Name 12 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: 8 times
+> Name 12 of 99 · [[Asma Ul Husna/index#Creation|Names of Creation]] · In the Quran: 11 times
 >
 > **Root:** خ-ل-ق · To create from nothing, to measure precisely
 >
@@ -27,7 +27,7 @@ cssclasses: [profile]
 <details class="related-pages">
 <summary data-counted="Times in Quran">6 related Names</summary>
 
-- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">2 <span class="unit">times</span></span>
+- [[13 - Al-Bari' ٱلْبَارِئ|Al-Bari' ٱلْبَارِئ]] <span class="count">3 <span class="unit">times</span></span>
 - [[61 - Al-Muhyi ٱلْمُحْيِي|Al-Muhyi ٱلْمُحْيِي]] <span class="count">2 <span class="unit">times</span></span>
 - [[96 - Al-Badi' ٱلْبَدِيع|Al-Badi' ٱلْبَدِيع]] <span class="count">2 <span class="unit">times</span></span>
 - [[14 - Al-Musawwir ٱلْمُصَوِّر|Al-Musawwir ٱلْمُصَوِّر]] <span class="count">1 <span class="unit">time</span></span>
@@ -60,7 +60,7 @@ When you feel like you have no resources to work with, Al-Khaliq creates from no
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 8 of these ayaat use the Name for Allah.
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 

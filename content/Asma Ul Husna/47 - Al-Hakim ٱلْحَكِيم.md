@@ -7,7 +7,7 @@ transliteration: "Al-Hakim"
 root: "ح-ك-م"
 root_meaning: "Wisdom, precision, placing things in their right place"
 category: "Names of Knowledge"
-quran_occurrences: 97
+quran_occurrences: 91
 tags: ["asma_ul_husna", "knowledge", "qadr"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 حکیم، دانا
 
-> Name 47 of 99 · [[Asma Ul Husna/index#Knowledge|Names of Knowledge]] · In the Quran: 97 times
+> Name 47 of 99 · [[Asma Ul Husna/index#Knowledge|Names of Knowledge]] · In the Quran: 91 times
 >
 > **Root:** ح-ك-م · Wisdom, precision, placing things in their right place
 >
@@ -31,7 +31,7 @@ cssclasses: [profile]
 - [[51 - Ash-Shahid ٱلشَّهِيد|Ash-Shahid ٱلشَّهِيد]] <span class="count">19 <span class="unit">times</span></span>
 - [[46 - Al-Wasi' ٱلْوَاسِع|Al-Wasi' ٱلْوَاسِع]] <span class="count">9 <span class="unit">times</span></span>
 - [[31 - Al-Latif ٱللَّطِيف|Al-Latif ٱللَّطِيف]] <span class="count">7 <span class="unit">times</span></span>
-- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">2 <span class="unit">times</span></span>
+- [[44 - Ar-Raqib ٱلرَّقِيب|Ar-Raqib ٱلرَّقِيب]] <span class="count">3 <span class="unit">times</span></span>
 - [[76 - Al-Zahir ٱلظَّاهِر|Al-Zahir ٱلظَّاهِر]] <span class="count">1 <span class="unit">time</span></span>
 - [[58 - Al-Muhsi ٱلْمُحْصِي|Al-Muhsi ٱلْمُحْصِي]] <span class="count">– <span class="unit">meaning only</span></span>
 - [[65 - Al-Wajid ٱلْوَاجِد|Al-Wajid ٱلْوَاجِد]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ When something seems pointless or cruel — a loss, a failure, a closed door —
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 7 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">4 <span class="unit">ayaat</span></span>
 

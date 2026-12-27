@@ -7,7 +7,7 @@ transliteration: "Al-Alim"
 root: "ع-ل-م"
 root_meaning: "Knowledge, awareness, certainty"
 category: "Names of Knowledge"
-quran_occurrences: 157
+quran_occurrences: 153
 tags: ["asma_ul_husna", "knowledge", "qadr", "taqwa"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 سب کچھ جاننے والا
 
-> Name 20 of 99 · [[Asma Ul Husna/index#Knowledge|Names of Knowledge]] · In the Quran: 157 times
+> Name 20 of 99 · [[Asma Ul Husna/index#Knowledge|Names of Knowledge]] · In the Quran: 153 times
 >
 > **Root:** ع-ل-م · Knowledge, awareness, certainty
 >
@@ -62,7 +62,7 @@ When you feel misunderstood by everyone — when no one knows the full story of 
 
 ## Key Ayaat
 
-**Named** in 5 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 5 of these 7 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 

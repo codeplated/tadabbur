@@ -58,7 +58,7 @@ When you cannot get justice through earthly courts, Al-Hakam is the final court.
 
 ## Key Ayaat
 
-**Named** in 1 ayah: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 1 of these 4 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 3: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
 

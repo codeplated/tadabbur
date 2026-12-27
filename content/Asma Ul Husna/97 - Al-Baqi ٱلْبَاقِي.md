@@ -60,7 +60,7 @@ Every act of worship, every sadaqah jariyah, every prayer for others — these '
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+None of these ayaat uses the Name for Allah. They are about its meaning.
 
 ### <span class="num">19</span> Mary <span lang="ar">مريم</span> <span class="count">1 <span class="unit">ayah</span></span>
 

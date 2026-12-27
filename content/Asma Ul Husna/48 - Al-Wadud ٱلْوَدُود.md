@@ -28,7 +28,7 @@ cssclasses: [profile]
 <summary data-counted="Times in Quran">8 related Names</summary>
 
 - [[35 - Al-Ghafur ٱلْغَفُور|Al-Ghafur ٱلْغَفُور]] <span class="count">91 <span class="unit">times</span></span>
-- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">12 <span class="unit">times</span></span>
+- [[56 - Al-Wali ٱلْوَلِيّ|Al-Wali ٱلْوَلِيّ]] <span class="count">25 <span class="unit">times</span></span>
 - [[33 - Al-Halim ٱلْحَلِيم|Al-Halim ٱلْحَلِيم]] <span class="count">11 <span class="unit">times</span></span>
 - [[81 - At-Tawwab ٱلتَّوَّاب|At-Tawwab ٱلتَّوَّاب]] <span class="count">11 <span class="unit">times</span></span>
 - [[15 - Al-Ghaffar ٱلْغَفَّار|Al-Ghaffar ٱلْغَفَّار]] <span class="count">5 <span class="unit">times</span></span>
@@ -60,7 +60,7 @@ When you feel unloved or abandoned by people — the One whose love is most real
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 2 of these ayaat use the Name for Allah.
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 

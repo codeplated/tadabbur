@@ -62,7 +62,7 @@ The limitation you see in your situation is not a limitation on Al-Qadir. What s
 
 ## Key Ayaat
 
-These ayaat have the meaning of the Name, not the Name itself.
+**Named** in 2 of these 10 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 8: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">5 <span class="unit">ayaat</span></span>
 
@@ -88,6 +88,16 @@ These ayaat have the meaning of the Name, not the Name itself.
 
 - [[4_133|4:133]] <span lang="en">If He wills, He can do away with you, O people, and bring others [in your place]. And ever is Allāh competent to do that.</span>
   [[tags/o_mankind|O Mankind]] · [[tags/qadr|Qadr]] · [[tags/warnings|Warnings]]
+
+### <span class="num">6</span> The Cattle <span lang="ar">الأنعام</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[6_65|6:65]] <span class="named">Named</span> <span lang="en">Say, "He is the [one] Able to send upon you affliction from above you or from beneath your feet or to confuse you [so you become] sects<sup>[314]</sup> and make you taste the violence of one another." Look how We diversify the signs that they might understand.</span>
+  [[tags/warnings|Warnings]] · [[tags/community|Ummah & Brotherhood]] · [[tags/qadr|Qadr]]
+
+### <span class="num">36</span> Ya Sin <span lang="ar">يس</span> <span class="count">1 <span class="unit">ayah</span></span>
+
+- [[36_81|36:81]] <span class="named">Named</span> <span lang="en">Is not He who created the heavens and the earth Able to create the likes of them? Yes, [it is so]; and He is the Knowing Creator.</span>
+  [[tags/resurrection|Resurrection]] · [[tags/nature_signs|Signs in Creation]]
 
 <!-- GENERATED:END -->
 ## Study Notes

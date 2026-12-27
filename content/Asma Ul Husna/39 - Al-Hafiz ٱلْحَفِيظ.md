@@ -7,7 +7,7 @@ transliteration: "Al-Hafiz"
 root: "ح-ف-ظ"
 root_meaning: "To guard, to preserve, to protect"
 category: "Names of Power & Sovereignty"
-quran_occurrences: 4
+quran_occurrences: 3
 tags: ["asma_ul_husna", "tawakkul", "anxiety_fear", "revelation"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 حفاظت کرنے والا
 
-> Name 39 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 4 times
+> Name 39 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 3 times
 >
 > **Root:** ح-ف-ظ · To guard, to preserve, to protect
 >
@@ -29,8 +29,8 @@ cssclasses: [profile]
 
 - [[53 - Al-Wakil ٱلْوَكِيل|Al-Wakil ٱلْوَكِيل]] <span class="count">14 <span class="unit">times</span></span>
 - [[52 - Al-Haqq ٱلْحَقّ|Al-Haqq ٱلْحَقّ]] <span class="count">10 <span class="unit">times</span></span>
-- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">9 <span class="unit">times</span></span>
 - [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times</span></span>
+- [[34 - Al-Azim ٱلْعَظِيم|Al-Azim ٱلْعَظِيم]] <span class="count">6 <span class="unit">times</span></span>
 - [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times</span></span>
 - [[49 - Al-Majid ٱلْمَجِيد|Al-Majid ٱلْمَجِيد]] <span class="count">2 <span class="unit">times</span></span>
 - [[26 - Al-Mudhill ٱلْمُذِلّ|Al-Mudhill ٱلْمُذِلّ]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ Your good deeds are preserved — not one moment of sincerity is lost. And the p
 
 ## Key Ayaat
 
-**Named** in 3 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2 ayaat: the ayah has the meaning of the Name, not the Name itself.
+**Named** in 3 of these 5 ayaat: the Arabic uses the Name for Allah, with or without “Al-”. **Not named** in 2: the ayah is about the meaning of the Name, or uses the word for something else.
 
 ### <span class="num">11</span> Hud <span lang="ar">هود</span> <span class="count">1 <span class="unit">ayah</span></span>
 

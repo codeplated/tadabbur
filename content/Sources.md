@@ -86,7 +86,7 @@ If you made or publish one of these works and something here is wrong, please te
 Some of what you read here comes from none of the works above. It was written for this site by [Claude](https://claude.com), an AI model made by Anthropic, and not by a scholar:
 
 - the themes, and the choice of ayaat under each one
-- the explanations of the Names of Allah
+- the explanations of the Names of Allah, and which ayaat use each Name
 - the stories of the personalities
 
 The pictures of the surahs are also made by AI, with [ComfyUI](https://www.comfy.org).

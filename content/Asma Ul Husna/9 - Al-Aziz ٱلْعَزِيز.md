@@ -7,7 +7,7 @@ transliteration: "Al-Aziz"
 root: "ع-ز-ز"
 root_meaning: "To be mighty, rare, precious, unconquerable"
 category: "Names of Power & Sovereignty"
-quran_occurrences: 92
+quran_occurrences: 88
 tags: ["asma_ul_husna", "tawakkul", "oppression"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 غالب
 
-> Name 9 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 92 times
+> Name 9 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 88 times
 >
 > **Root:** ع-ز-ز · To be mighty, rare, precious, unconquerable
 >
@@ -62,7 +62,7 @@ When you face opponents or injustice that seems impossible to resist, Al-Aziz is
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 6 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">3 <span class="unit">ayaat</span></span>
 

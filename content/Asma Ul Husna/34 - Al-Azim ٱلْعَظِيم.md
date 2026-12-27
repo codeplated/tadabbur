@@ -7,7 +7,7 @@ transliteration: "Al-Azim"
 root: "ع-ظ-م"
 root_meaning: "Greatness in magnitude beyond comprehension"
 category: "Names of Power & Sovereignty"
-quran_occurrences: 9
+quran_occurrences: 6
 tags: ["asma_ul_husna", "tawheed", "kibr", "dhikr"]
 cssclasses: [profile]
 ---
@@ -18,7 +18,7 @@ cssclasses: [profile]
 
 عظیم
 
-> Name 34 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 9 times
+> Name 34 of 99 · [[Asma Ul Husna/index#Power & Sovereignty|Names of Power & Sovereignty]] · In the Quran: 6 times
 >
 > **Root:** ع-ظ-م · Greatness in magnitude beyond comprehension
 >
@@ -29,7 +29,7 @@ cssclasses: [profile]
 
 - [[37 - Al-Ali ٱلْعَلِيّ|Al-Ali ٱلْعَلِيّ]] <span class="count">8 <span class="unit">times</span></span>
 - [[38 - Al-Kabir ٱلْكَبِير|Al-Kabir ٱلْكَبِير]] <span class="count">6 <span class="unit">times</span></span>
-- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">4 <span class="unit">times</span></span>
+- [[39 - Al-Hafiz ٱلْحَفِيظ|Al-Hafiz ٱلْحَفِيظ]] <span class="count">3 <span class="unit">times</span></span>
 - [[24 - Ar-Rafi' ٱلرَّافِع|Ar-Rafi' ٱلرَّافِع]] <span class="count">1 <span class="unit">time</span></span>
 - [[23 - Al-Khafid ٱلْخَافِض|Al-Khafid ٱلْخَافِض]] <span class="count">– <span class="unit">meaning only</span></span>
 - [[25 - Al-Mu'izz ٱلْمُعِزّ|Al-Mu'izz ٱلْمُعِزّ]] <span class="count">– <span class="unit">meaning only</span></span>
@@ -62,7 +62,7 @@ Whatever seems enormous in your life shrinks in comparison to Al-Azim. Your bigg
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 5 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 

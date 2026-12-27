@@ -62,7 +62,7 @@ Worship Al-Ghani because it transforms you, not because He needs it. Worship out
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 10 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">2 <span class="unit">ayaat</span></span>
 

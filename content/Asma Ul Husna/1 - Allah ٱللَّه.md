@@ -62,7 +62,7 @@ When you say 'Bismillah' before any action, you invoke the complete reality of G
 
 ## Key Ayaat
 
-Every one of these ayaat uses the Name for Allah.
+All 4 of these ayaat use the Name for Allah.
 
 ### <span class="num">2</span> The Cow <span lang="ar">البقرة</span> <span class="count">1 <span class="unit">ayah</span></span>
 
