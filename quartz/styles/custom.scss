@@ -4737,7 +4737,7 @@ article.profile {
   }
 
   // The whole row is the link.
-  a.internal {
+  li a.internal {
     display: flex;
     flex: 1;
     align-items: baseline;
@@ -4851,7 +4851,9 @@ article.ayah .ayah-links {
     }
   }
 
-  a.internal {
+  // Only in a pill: the heading has a link too, and the box below, with no pill
+  // to hold it, covered the whole screen and took every tap (2026-12-27).
+  li a.internal {
     padding: 0;
     background: none;
     font-size: 0.9rem;
@@ -4946,7 +4948,7 @@ article.ayah .ayah-links {
   }
 
   // The themes are what most readers want here: in the link colour, bolder.
-  .themes a.internal {
+  .themes li a.internal {
     color: var(--secondary);
     font-size: 0.95rem;
     font-weight: 600;
