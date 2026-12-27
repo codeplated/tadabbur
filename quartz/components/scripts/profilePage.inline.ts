@@ -263,13 +263,13 @@ document.addEventListener("nav", () => {
     ;(chooser ?? start).after(bar)
   }
 
-  // The words of the same root (a word's page): over the surahs in the column,
-  // open; anywhere narrower where the generator put them, folded.
-  const related = body.querySelector<HTMLDetailsElement>(":scope > details.word-related")
+  // The words of the same root, the related Names, the connected people: first in
+  // the column, open; anywhere narrower where the generator put them, folded.
+  const related = body.querySelector<HTMLDetailsElement>(":scope > details.related-pages")
   if (related) {
     // No preview: it would fetch a whole page of ayaat to show its heading.
     related.querySelectorAll("a").forEach((link) => (link.dataset.noPopover = "true"))
-    const home = document.createComment("related words")
+    const home = document.createComment("related pages")
     related.before(home)
     const desktop = window.matchMedia("(min-width: 1200px)")
     const placeRelated = () => {

@@ -1,4 +1,8 @@
-// Five small things for reaching and reading an ayah.
+// Six small things for reaching and reading an ayah.
+//
+// On a desktop, the ayah's themes, the Names in it and the people in it move to
+// the top of the column beside it. Anywhere narrower they stay where the
+// generator put them: the themes in the head, the others after the Urdu.
 //
 // At the end of an ayah's page, a line that opens the feedback form about
 // that ayah.
@@ -71,6 +75,39 @@ document.addEventListener("nav", () => {
   for (const tafsir of tafsirs) tafsir.addEventListener("toggle", onToggle)
   window.addCleanup(() => {
     for (const tafsir of tafsirs) tafsir.removeEventListener("toggle", onToggle)
+  })
+})
+
+document.addEventListener("nav", () => {
+  const blocks = [...document.querySelectorAll<HTMLElement>("article.ayah .ayah-links")]
+  const column = document.querySelector<HTMLElement>(".sidebar.right")
+  if (!blocks.length || !column) return
+
+  const aside = document.createElement("nav")
+  aside.className = "ayah-aside"
+  aside.setAttribute("aria-label", "Themes, Names and people of this ayah")
+  const homes = blocks.map((block) => {
+    const home = document.createComment("ayah links")
+    block.before(home)
+    return home
+  })
+  // Not at 1200px itself: the tablet rules hold there too and put the column
+  // under the page.
+  const desktop = window.matchMedia("(min-width: 1200.02px)")
+  const place = () => {
+    if (desktop.matches) {
+      aside.append(...blocks)
+      column.prepend(aside)
+    } else {
+      blocks.forEach((block, at) => homes[at].after(block))
+      aside.remove()
+    }
+  }
+  place()
+  desktop.addEventListener("change", place)
+  window.addCleanup(() => {
+    desktop.removeEventListener("change", place)
+    aside.remove()
   })
 })
 

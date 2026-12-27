@@ -147,6 +147,7 @@ plugins:
     layout:
       position: right
       priority: 50
+      condition: stock-backlinks # an ayah's, a person's and a Name's page list these themselves
 
   - source: "@quartz-community/article-title"
     enabled: true

@@ -3653,7 +3653,7 @@ article.ayah {
   // The ayah before, the player, the ayah after. The generator writes them in
   // that order with an empty <span> for a missing neighbour, so the three are
   // told apart by position.
-  h1 + p + p {
+  p:has(> audio) {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
     align-items: center;
@@ -3763,7 +3763,7 @@ article.ayah {
 
   h2[id^="english"],
   h2[id^="urdu"],
-  h2#themes {
+  .ayah-links h2 {
     margin: 2rem 0 0.25rem;
     color: var(--qp-faded);
     font-family: var(--bodyFont);
@@ -3797,38 +3797,6 @@ article.ayah {
     color: var(--dark);
     font-size: 1.3rem;
     line-height: 2.4;
-  }
-
-  // Themes as chips. Zeroing the line's size drops the dots between them; the
-  // chips set their own.
-  h2#themes + p {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin: 0.25rem 0 0;
-    font-size: 0;
-    line-height: 0;
-
-    a.internal {
-      display: inline-flex;
-      align-items: center;
-      min-height: 2rem;
-      padding: 0 0.65rem;
-      border-radius: var(--radius-sm);
-      background: var(--highlight);
-      font-size: 0.9rem;
-      font-weight: 600;
-      line-height: 1.3;
-
-      // Filled with the interaction colour, with the page's colour on it.
-      // !important because every link's hover colour is --tertiary, !important
-      // ("Interaction colour"), which made the name olive on olive: the chip
-      // went blank.
-      &:hover {
-        background: var(--tertiary);
-        color: var(--light) !important;
-      }
-    }
   }
 
   // ── The tafsirs, folded ─────────────────────────────────────────────────
@@ -3986,7 +3954,7 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
 // A phone: the player takes its own row, with the two steps under it at
 // either end. Three in one row left the player too narrow for its time.
 @media all and (max-width: 600px) {
-  article.ayah h1 + p + p {
+  article.ayah p:has(> audio) {
     grid-template-columns: 1fr 1fr;
 
     > audio {
@@ -4074,10 +4042,6 @@ body:has(article :is(h2#surah-notes, h2#tafsir-notes):last-child)
     justify-content: center;
     min-width: var(--tap-target);
     height: var(--tap-target);
-  }
-
-  article.ayah h2#themes + p a.internal {
-    min-height: var(--tap-target);
   }
 
   article.ayah details.tafsir summary {
@@ -4716,33 +4680,257 @@ article.profile {
   }
 }
 
-// ── A word's page ───────────────────────────────────────────────────────────
-// Every ayah that uses one Arabic word (the generator's word_pages.py), reached
-// from the word's card on an ayah's page. Its head is a person's page's; its
-// ayaat are set as a surah's page sets them, each also saying what the word
-// means there.
-// A jump to a surah is made at once: a smooth one aims at where the surah seems
-// to be, and the ayaat it passes only get their real height on the way.
-html:has(article.word) {
-  scroll-behavior: auto;
-}
+// ── Lists of links beside a page ────────────────────────────────────────────
+// Where a page leads, the most useful first: an ayah's themes, Names and people;
+// the words, Names or people related to a word, a Name or a person. A row is
+// one link: a name, the name in Arabic, and how much is behind it.
+@mixin link-rows {
+  li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 1.9rem;
+    margin: 0;
+    padding: 0 0.5rem;
+    border-radius: var(--radius-sm);
+    break-inside: avoid;
+    line-height: 1.4;
 
-article.word {
-  h1 [lang="ar"] {
-    font-size: 1.2em;
-    font-weight: 400;
+    @media (hover: none) {
+      min-height: var(--tap-target);
+    }
+
+    &:hover {
+      background: var(--highlight);
+    }
   }
 
-  // The buttons below say the same.
-  &.pf-by-translation blockquote:first-of-type p:nth-of-type(2) {
+  // The whole row is the link.
+  a.internal {
+    display: flex;
+    flex: 1;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.6rem;
+    min-width: 0;
+    padding: 0;
+    background: none;
+    color: var(--darkgray);
+    font-size: 0.9rem;
+    font-weight: 400;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-sm);
+    }
+
+    [lang="ar"] {
+      flex: none;
+      color: var(--dark);
+      font-size: 1.15rem;
+    }
+  }
+
+  .count {
+    min-width: 1.9rem;
+    color: var(--links-faded);
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+
+  .unit {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+// ── Where an ayah leads: its themes, the Names in it, the people in it ──────
+// The themes are how a reader gets from one ayah to every other on the same
+// subject, so they come first everywhere: at the top of the column beside the
+// ayah on a desktop, and in the head, over the player, anywhere narrower.
+// ayahPage.inline.ts moves both blocks; until it has, a desktop does not show
+// them, so nothing jumps.
+.ayah-links {
+  --links-faded: color-mix(in srgb, var(--gray), var(--dark) 35%);
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+  }
+
+  .unit {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+// In the page: pills, a line or two of them.
+article.ayah .ayah-links {
+  h2 {
+    margin: 1.25rem 0 0.5rem;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  li {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 2.25rem;
+    padding: 0.1rem 0.8rem;
+    border: 1px solid var(--qp-line);
+    border-radius: var(--radius-pill);
+    line-height: 1.4;
+
+    &:hover {
+      border-color: var(--tertiary);
+    }
+  }
+
+  a.internal {
+    padding: 0;
+    background: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    // The whole pill is the link, and a little over it: 44px for a finger,
+    // with the 8px between two rows shared.
+    &::after {
+      content: "";
+      position: absolute;
+      inset: calc((2.25rem - var(--tap-target)) / 2 - 1px) 0;
+    }
+
+    [lang="ar"] {
+      font-size: 1.1rem;
+      font-weight: 400;
+    }
+  }
+
+  .count {
+    color: var(--links-faded);
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  // Under a line of its own the head's label would cost the verse a line.
+  &.themes h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  &.themes ul {
+    margin-top: 1rem;
+  }
+}
+
+@media all and (min-width: 1200.02px) and (scripting: enabled) {
+  article.ayah .ayah-links {
+    display: none;
+  }
+}
+
+// Beside the ayah: rows, as the other lists in this column.
+.ayah-aside {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  .ayah-links {
+    @include link-rows;
+  }
+
+  .ayah-links.who {
+    display: flex;
+    flex-direction: column;
+  }
+
+  h2 {
+    margin: 0 0 0.25rem;
+    padding: 0 0.5rem 0.4rem;
+    border-bottom: 1px solid var(--gray);
+    color: var(--dark);
+    font-family: var(--headerFont);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .ayah-links h2 > a[role="anchor"] {
     display: none;
   }
 
-  // ── The words of the same root ──
-  // A list of the column's kind: the meaning, the word, how often it is used.
-  // Beside the page on a desktop, where it shares the height with the surahs;
-  // anywhere narrower folded under the head, as a surah's themes are.
-  .word-related {
+  ul + h2 {
+    margin-top: 1.5rem;
+  }
+
+  // The themes are what most readers want here: in the link colour, bolder.
+  .themes a.internal {
+    color: var(--secondary);
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+}
+
+// The whole column scrolls when the lists are longer than the screen, and
+// stays clear of the feedback button. The graph comes after what can be read.
+@media all and ($desktop) {
+  .page:has(article.ayah) > #quartz-body > .sidebar.right {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    padding-bottom: 6rem;
+
+    > * {
+      flex: none;
+    }
+
+    > .graph {
+      order: 1;
+    }
+
+    // The lists over the contents, which need no second way to them.
+    .toc
+      li:has(> a:is([data-for="themes"], [data-for="names-of-allah"], [data-for="personalities"])) {
+      display: none;
+    }
+  }
+}
+
+article.profile {
+  --links-faded: var(--pf-faded);
+
+  // The pages related to a word, a Name or a person (notes.related_pages in the
+  // generator). Beside the page on a desktop, over its surahs; anywhere narrower
+  // folded under the head, as a surah's themes are.
+  .related-pages {
     margin: 0.5rem 0 0;
 
     summary {
@@ -4786,7 +4974,7 @@ article.word {
 
     p {
       margin: 0.35rem 0.5rem 0.15rem;
-      color: var(--pf-faded);
+      color: var(--links-faded);
       font-size: 0.8rem;
       line-height: 1.4;
 
@@ -4804,73 +4992,10 @@ article.word {
       list-style: none;
     }
 
-    li {
-      position: relative;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      min-height: 1.9rem;
-      margin: 0;
-      padding: 0 0.5rem;
-      border-radius: var(--radius-sm);
-      break-inside: avoid;
-      line-height: 1.4;
-
-      @media (hover: none) {
-        min-height: var(--tap-target);
-      }
-
-      &:hover {
-        background: var(--highlight);
-      }
-    }
-
-    // The whole row is the link.
-    a.internal {
-      display: flex;
-      flex: 1;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 0.6rem;
-      min-width: 0;
-      padding: 0;
-      background: none;
-      color: var(--darkgray);
-      font-size: 0.9rem;
-      font-weight: 400;
-
-      &::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        border-radius: var(--radius-sm);
-      }
-
-      [lang="ar"] {
-        flex: none;
-        color: var(--dark);
-        font-size: 1.15rem;
-      }
-    }
-
-    .count {
-      min-width: 1.9rem;
-      color: var(--pf-faded);
-      font-size: 0.8rem;
-      font-variant-numeric: tabular-nums;
-      text-align: right;
-    }
-
-    .unit {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip-path: inset(50%);
-    }
+    @include link-rows;
   }
 
-  .pf-aside .word-related {
+  .pf-aside .related-pages {
     flex: none;
     margin: 0;
     overflow-y: auto;
@@ -4902,12 +5027,58 @@ article.word {
     }
   }
 
-  // All of them in view, for nearly every word: the surahs, a list to scroll
-  // anyway, take what is left. (Of the panel's height, which is no length a
-  // percentage could be of.)
-  .pf-aside:has(.tt-jump) .word-related {
-    max-height: calc((100dvh - 15.5rem) * 0.75);
+  // The related pages, then the surahs of the ayaat, then the page's own
+  // sections, which scrolling finds as well. A word's list may be long and its
+  // page has no sections; the surahs, a list to scroll anyway, take what is
+  // left. (Of the panel's height, which is no length a percentage could be of.)
+  .pf-aside:has(.related-pages) {
+    overflow-y: auto;
+    overscroll-behavior: contain;
     scrollbar-width: thin;
+
+    .related-pages {
+      max-height: calc((100dvh - 15.5rem) * 0.75);
+      scrollbar-width: thin;
+    }
+
+    .tt-jump {
+      flex: 0 1 auto;
+
+      &:has(li:nth-child(3)) {
+        min-height: 7rem;
+      }
+
+      &:has(li:nth-child(4)) {
+        min-height: 10rem;
+      }
+    }
+
+    .pf-contents {
+      order: 1;
+    }
+  }
+}
+
+// ── A word's page ───────────────────────────────────────────────────────────
+// Every ayah that uses one Arabic word (the generator's word_pages.py), reached
+// from the word's card on an ayah's page. Its head is a person's page's; its
+// ayaat are set as a surah's page sets them, each also saying what the word
+// means there.
+// A jump to a surah is made at once: a smooth one aims at where the surah seems
+// to be, and the ayaat it passes only get their real height on the way.
+html:has(article.word) {
+  scroll-behavior: auto;
+}
+
+article.word {
+  h1 [lang="ar"] {
+    font-size: 1.2em;
+    font-weight: 400;
+  }
+
+  // The buttons below say the same.
+  &.pf-by-translation blockquote:first-of-type p:nth-of-type(2) {
+    display: none;
   }
 
   // ── The controls ──

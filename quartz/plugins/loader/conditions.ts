@@ -39,6 +39,9 @@ const builtinConditions: Record<string, ConditionPredicate> = {
   // The tag chips show keys (`story_adam`). A person's, a Name's and an
   // ayah's page name their themes in the note instead.
   "tag-chips": (props) => !hasClass(props, "profile") && !hasClass(props, "ayah"),
+  // An ayah's page lists its Names and people itself, and a person's or a Name's
+  // page lists its ayaat: what links to them is there already, better sorted.
+  "stock-backlinks": (props) => !hasClass(props, "profile") && !hasClass(props, "ayah"),
   "has-tags": (props) => {
     const tags = props.fileData.frontmatter?.tags
     return Array.isArray(tags) && tags.length > 0
