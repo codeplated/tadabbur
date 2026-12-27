@@ -4712,10 +4712,13 @@ article.profile {
 }
 
 @mixin link-rows {
+  // A long name takes two lines: its Arabic and its number stay on the first.
   li {
     position: relative;
-    display: flex;
-    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    align-content: center;
     gap: 0.6rem;
     min-height: 1.9rem;
     margin: 0;
