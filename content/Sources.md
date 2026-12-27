@@ -42,13 +42,13 @@ If you made or publish one of these works and something here is wrong, please te
 ### Meaning of each word, English
 
 - **By** Shehnaz Shaikh and Kausar Khatri, revised by the [Quranic Arabic Corpus](https://corpus.quran.com), Kais Dukes
-- **Taken from** the [Quran.com API](https://api.quran.com), word by word
+- **Taken from** [Tarteel's Quranic Universal Library](https://qul.tarteel.ai), [its download](https://qul.tarteel.ai/resources/translation/english-word-by-word-translation) of 4 December 2025
 - **Used for** the card on each Arabic word of an ayah's page, and the word's own page
 
 ### Meaning of each word, Urdu
 
 - **Published by** [Tarteel's Quranic Universal Library](https://qul.tarteel.ai), under the [QUL Licence](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation?tab=licence)
-- **Taken from** [QUL's download](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation), the file of 27 May 2025
+- **Taken from** [Tarteel's Quranic Universal Library](https://qul.tarteel.ai), [its download](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation) of 27 May 2025
 - **Used for** the card on each Arabic word of an ayah's page, and the word's own page
 
 ### Dictionary form of each word
