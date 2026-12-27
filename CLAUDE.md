@@ -472,10 +472,14 @@ change to what the generator writes, build and check:
 `find public -type f -size +20M`. The search index is the file at risk; what
 goes into it is decided in `quartz/plugins/transformers/searchText.ts`.
 
-**DNS is at IONOS, not Cloudflare** (`belambo.com`'s nameservers are
-`ui-dns.*`). The custom domain is added in the Pages dashboard, and IONOS holds
-a `CNAME tadabbur → <project>.pages.dev` record. The same reason rules out
-Worker routes on the domain and Cloudflare Email Routing.
+**DNS is in Cloudflare since 2026-12-17**, in the same account as this
+project: `belambo.com` moved its nameservers from IONOS to Cloudflare when the
+Belambo site became a static Pages site. The zone holds a proxied
+`CNAME tadabbur → tadabbur-e5z.pages.dev`; the custom domain is still managed
+in the Pages dashboard. Mail for `belambo.com` stays at IONOS (MX records point
+there), so Cloudflare Email Routing remains out. Worker routes on the domain
+are now possible, but discuss before adding one. Don't touch the zone's other
+records: they belong to the Belambo site and its mail.
 
 Analytics is Cloudflare Web Analytics, enabled in the Pages dashboard — no
 code, which is why `analytics: null` stays.
