@@ -37,6 +37,26 @@ If you made or publish one of these works and something here is wrong, please te
 - **Taken from** [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api)
 - **Used for** the Urdu under every ayah
 
+## Word meanings
+
+### Meaning of each word, English
+
+- **By** Shehnaz Shaikh and Kausar Khatri, revised by the [Quranic Arabic Corpus](https://corpus.quran.com), Kais Dukes
+- **Taken from** the [Quran.com API](https://api.quran.com), word by word
+- **Used for** the card on each Arabic word of an ayah's page, and the word's own page
+
+### Meaning of each word, Urdu
+
+- **Published by** [Tarteel's Quranic Universal Library](https://qul.tarteel.ai), under the [QUL Licence](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation?tab=licence)
+- **Taken from** [QUL's download](https://qul.tarteel.ai/resources/translation/urdu-wbw-translation), the file of 27 May 2025
+- **Used for** the card on each Arabic word of an ayah's page, and the word's own page
+
+### Dictionary form of each word
+
+- **By** [Quranic Arabic Corpus](https://corpus.quran.com), Kais Dukes
+- **Taken from** its morphology file, version 0.4 (GNU General Public License)
+- **Used for** how often a word is used in the Quran, and the ayaat on its page
+
 ## Tafsir
 
 ### Bayan ul Quran (Urdu)
