@@ -44,6 +44,7 @@ If you made or publish one of these works and something here is wrong, please te
 - **By** Shehnaz Shaikh and Kausar Khatri, revised by the [Quranic Arabic Corpus](https://corpus.quran.com), Kais Dukes
 - **Taken from** [Tarteel's Quranic Universal Library](https://qul.tarteel.ai), [its download](https://qul.tarteel.ai/resources/translation/english-word-by-word-translation) of 4 December 2025
 - **Used for** the card on each Arabic word of an ayah's page, and the word's own page
+- **From the authors** [the paperback in 3 volumes](https://amzn.to/3NVyXoB), on Amazon, and [free videos](https://bit.ly/46xVlfm) of the word-for-word English translation of the entire Quran
 
 ### Meaning of each word, Urdu
 
